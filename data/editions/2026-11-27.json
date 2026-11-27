@@ -1,0 +1,119 @@
+{
+  "blocked": [
+    "China Times politics index (https://www.chinatimes.com/politic/total?chdtv): HTTP 403; one China Times article page did load and is cited",
+    "US News copy of the Reuters election-eve report (usnews.com): request timed out; the same Reuters text was read on ThePrint",
+    "Taiwan Affairs Office Nov. 25 press conference transcript (https://www.gwytb.gov.cn/xwdt/xwfb/xwfbh/202611/t20261125_12826737.htm): page text returned mis-encoded and unreadable, so not quoted",
+    "Storm Media politics channel (storm.mg/channel/7): redirect loop, no content retrieved",
+    "United Daily News nuclear referendum explainer (https://udn.com/news/story/121461/9900878): only headline and navigation loaded, body not available",
+    "The Washington Post and The New York Times originals were not opened (paywalled); their reports are cited only as relayed by CNA and the Taipei Times",
+    "Not reached in the time available: FTV, The Reporter, The News Lens, BBC, Nikkei Asia, The Guardian, NHK, The Diplomat",
+    "CommonWealth Magazine https://www.cw.com.tw/article/5143668 - HTTP 403",
+    "The News Lens https://www.thenewslens.com/article/271313 - HTTP 403",
+    "Radio Taiwan International https://rti.org.tw/news?pid=1054012&uid=3 - host did not resolve",
+    "Reuters, Bloomberg, Nikkei Asia, Financial Times, AP, BBC - no article on these stories surfaced in search, so none was opened; wire copy (AFP, Reuters/Bloomberg) was read only as republished in the Taipei Times",
+    "The Reporter - no relevant Nov. 26-27 article surfaced in search; not opened",
+    "DGBAS release tables (Excel/ODF attachments) - not readable; export, investment and consumption figures are taken from CNA and Economic Daily News reports",
+    "Central bank, Taipower, TWSE and Ministry of Finance sites - not opened; no release from them was identified for Nov. 26-27",
+    "https://www.itv.com/news/2026-11-25/book-sparking-debate-amongst-readers-wins-waterstones-book-of-the-year - request timed out twice; not used",
+    "https://www.waterstones.com/book-of-the-year - HTTP 403; not used",
+    "China Times search (https://www.chinatimes.com/search/...) - HTTP 403; no China Times article read",
+    "TVBS site search (news.tvbs.com.tw/news/searchresult/...) - request aborted; TVBS society index and one article were readable",
+    "udn.com VIP articles (vip.udn.com) - paywalled, not opened",
+    "SETN, FTV, The Reporter, The News Lens, CommonWealth, Reuters, AP, BBC, The Guardian, NHK, Nikkei Asia - not blocked, but no relevant Nov. 26-27 article on these two stories was located through search, so none is cited"
+  ],
+  "date": "2026-11-27",
+  "sentence": "Taiwan votes Saturday in local elections and a referendum on nuclear power, as officials report Chinese pressure on a Taipei candidate and the statistics agency lifts its 2026 growth forecast to 13.28 percent.",
+  "source_count": 97,
+  "stories": [
+    {
+      "beat": "politics",
+      "camps": [
+        "independent",
+        "green",
+        "blue",
+        "international"
+      ],
+      "context": "Taiwan votes Saturday, Nov. 28, for mayors, county magistrates, councilors and other local posts in all 22 cities and counties, plus a national referendum on nuclear power.",
+      "headline": "Taiwan's parties hold final rallies before local elections, with Taipei and New Taipei in focus",
+      "headline_zh": "選前之夜拚場 九合一選舉今決勝",
+      "id": "election-eve-final-rallies"
+    },
+    {
+      "beat": "energy",
+      "camps": [
+        "independent",
+        "blue",
+        "green"
+      ],
+      "context": "Taiwan shut its last reactor in May 2025 under the governing party's 'nuclear-free homeland' policy; the opposition-led legislature put the policy to a national vote.",
+      "headline": "Parties and anti-nuclear groups make final appeals before Saturday's vote on ending the nuclear-free policy",
+      "headline_zh": "廢除非核家園公投28日投票　藍籲終結錯誤能源政策",
+      "id": "nuclear-free-homeland-referendum-eve"
+    },
+    {
+      "beat": "cross-strait",
+      "camps": [
+        "independent",
+        "green",
+        "blue",
+        "international"
+      ],
+      "context": "Beijing claims Taiwan as its territory; Chinese police have said they are investigating Puma Shen, the governing party's Taipei mayoral candidate, for alleged separatism.",
+      "headline": "Taiwan officials say Chinese state media singled out a Taipei candidate as 30 warplanes flew near the island",
+      "headline_zh": "安全官員示警中國介選　選前之夜官媒集中攻擊沈伯洋",
+      "id": "china-interference-warnings-election-eve"
+    },
+    {
+      "beat": "economy",
+      "camps": [
+        "official",
+        "independent",
+        "green",
+        "blue"
+      ],
+      "context": "Taiwan's statistics agency, the DGBAS, updates its growth forecast quarterly; demand for AI servers and chips has pushed growth into double digits since late 2025.",
+      "headline": "Taiwan raises 2026 growth forecast to 13.28 percent, the highest in nearly half a century",
+      "headline_zh": "48年來最強！今年經濟成長率上修至13.28％、明年成長6.51％",
+      "id": "dgbas-raises-2026-growth-forecast"
+    },
+    {
+      "beat": "economy",
+      "camps": [
+        "independent",
+        "green",
+        "blue",
+        "international"
+      ],
+      "context": "After the U.S. Supreme Court struck down President Trump's broad 'reciprocal' tariffs in February, Washington has been rebuilding them through Section 301 trade investigations.",
+      "headline": "Taipei says it is confident U.S. tariff will hold at 15 percent after Washington's overcapacity proposal",
+      "headline_zh": "美301調查 對台灣建議稅率15％不疊加 鄭麗君：2232品項豁免比ART還多",
+      "id": "us-section-301-overcapacity-tariff-15-percent"
+    },
+    {
+      "beat": "society",
+      "camps": [
+        "independent",
+        "green",
+        "blue"
+      ],
+      "context": "Local governments in Taiwan pay licensed nursing homes to house psychiatric patients and people with disabilities; local health bureaus inspect the homes yearly and the central government evaluates them every four years.",
+      "headline": "Six detained as New Taipei closes two psychiatric nursing homes accused of confining more than 100 residents",
+      "headline_zh": "蘆洲敏金、家妘護理之家宛如集中營！病患死諫 負責人母子收押",
+      "id": "new-taipei-psychiatric-nursing-homes-confinement"
+    },
+    {
+      "beat": "culture",
+      "camps": [
+        "independent",
+        "blue",
+        "international",
+        "green"
+      ],
+      "context": "Yang Shuang-zi's 2020 novel, set in Japanese-ruled Taiwan in 1938 and translated into English by Lin King, won the International Booker Prize in May.",
+      "headline": "'Taiwan Travelogue' named fiction book of the year by Britain's largest bookshop chain",
+      "headline_zh": "「臺灣漫遊錄」再獲肯定　奪英國最大連鎖書店年度最佳虛構小說",
+      "id": "taiwan-travelogue-waterstones-fiction-book-of-the-year"
+    }
+  ],
+  "week": "2026-11-23"
+}

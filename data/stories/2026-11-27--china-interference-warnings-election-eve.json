@@ -1,0 +1,163 @@
+{
+  "beat": "cross-strait",
+  "chart": null,
+  "context": "Beijing claims Taiwan as its territory; Chinese police have said they are investigating Puma Shen, the governing party's Taipei mayoral candidate, for alleged separatism.",
+  "date": "2026-11-27",
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "SETN, Taipei Times",
+      "text": "Presented the Soros story, an 'invisible ink' ballot rumor and anonymous online allegations as parts of one coordinated foreign campaign against Mr. Shen."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, China Times",
+      "text": "Treated the Soros grants as a question of disclosure by a candidate, headlining that Mr. Shen 'admitted' the funding, and reported the military flights as a defense story without linking the two."
+    },
+    {
+      "camp": "independent",
+      "outlets": "CNA / Focus Taiwan",
+      "text": "Carried the officials' warnings with attribution and gave Mr. Fu's reading of the court ruling alongside Mr. Shen's."
+    },
+    {
+      "camp": "international",
+      "outlets": "Reuters, AP",
+      "text": "Reuters paired the flights with the campaign's close; the AP quoted scholars who said China was a minor theme in a campaign about local issues."
+    },
+    {
+      "camp": "prc",
+      "outlets": "Taiwan Affairs Office",
+      "text": "The office's Nov. 25 news conference transcript could not be read because of an encoding fault; Focus Taiwan reported that the office said its support for cross-strait exchanges, including the Taipei-Shanghai forum, had not changed."
+    }
+  ],
+  "headline": "Taiwan officials say Chinese state media singled out a Taipei candidate as 30 warplanes flew near the island",
+  "headline_zh": "安全官員示警中國介選　選前之夜官媒集中攻擊沈伯洋",
+  "id": "china-interference-warnings-election-eve",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "TAIPEI — Taiwanese security officials said on Friday that Chinese state media ran a concentrated series of reports against Puma Shen, the Democratic Progressive Party's candidate for mayor of Taipei, on the night before Taiwan's local elections, the Central News Agency reported. The same day, the Ministry of National Defense said it had tracked 30 Chinese military aircraft around the island. [1][4]",
+        "The reports, including on China Central Television, alleged that Mr. Shen had taken money from the foundation of the financier George Soros and described this as foreign interference, the agency said. [1] Huang Chong-yen, an adviser at the National Security Council, wrote on Facebook that outlets under China's propaganda department and its Taiwan Affairs Office had attacked particular parties and candidates with matching narratives, \"like a live broadcast link\" (translated). [1]",
+        "The defense ministry said the aircraft, which included J-10 and J-16 fighters, H-6K bombers and drones, began flying at 9:25 a.m. and that 26 crossed the median line of the Taiwan Strait in what Beijing calls a joint combat readiness patrol with warships, the United Daily News reported. It was the second such patrol in a week. [4] China's Defense Ministry did not respond to a Reuters request for comment. [5]",
+        "Separately, the Central News Agency quoted an unnamed senior figure in the information technology industry as saying that nearly 300 accounts on Threads had published more than 1,100 coordinated posts in the week before the vote, and that more than 100 accounts liked one post about Mr. Soros in the same second on Nov. 25. Some accounts carried Chinese or Hong Kong phone numbers or location records, the source said. [3]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The Washington Post, as summarized by the Central News Agency, reported that the research group Doublethink Lab had identified 549 false Threads accounts that produced more than 460,000 posts and comments before the election. [2] A Vanderbilt University study reported by The New York Times, and relayed by the Taipei Times, found Beijing-aligned accounts that posted on food or celebrities for months before turning to politics. [6]",
+        "The Soros funding is also a domestic dispute. Open Society Foundations data show Doublethink Lab, which Mr. Shen founded, applied for about $1.35 million over four years, the United Daily News reported. Mr. Shen says that as the group's unpaid chairman he received none of it. [7] Kuomintang legislators have demanded that he disclose all foreign funding, the China Times reported. [8] A Taipei court ruled against Mr. Shen in a defamation suit he brought against Fu Kun-chi, the Kuomintang caucus leader; he has appealed. [9]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The account-level claims rest on an unnamed source and on research groups, and none of the outlets reviewed here verified them independently. One of those groups, Doublethink Lab, was founded by the candidate at the center of the story. [2][3][7]",
+        "The two sides read the court ruling differently. Mr. Shen said the judge found the accusation too far-fetched to be believed; Mr. Fu said the judgment confirmed his statement was factual. [9]",
+        "How much the activity matters is contested. Huang Wei-hao of National Sun Yat-sen University told The Associated Press that the Chinese Communist Party's importance in Taiwan's local elections was \"not much.\" [10] The Mainland Affairs Council, citing the National Security Bureau, said cyberattacks from China recently averaged about 2.58 million a day. [11]"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "date": "2026-11-27",
+      "lean": "independent",
+      "n": 1,
+      "outlet": "CNA",
+      "title": "安全官員示警中國介選　選前之夜官媒集中攻擊沈伯洋",
+      "title_en": "Security officials warn of Chinese election interference; state media concentrate attacks on Puma Shen on election eve",
+      "url": "https://www.cna.com.tw/news/aipl/202611270270.aspx"
+    },
+    {
+      "date": "2026-11-27",
+      "lean": "independent",
+      "n": 2,
+      "outlet": "CNA",
+      "title": "台灣人超愛用　華郵揭中國鎖定Threads進行資訊操作",
+      "title_en": "Taiwanese are heavy users: Washington Post reports China targets Threads for information operations",
+      "url": "https://www.cna.com.tw/news/aipl/202611270269.aspx"
+    },
+    {
+      "date": "2026-11-27",
+      "lean": "green",
+      "n": 3,
+      "outlet": "SETN (CNA wire)",
+      "title": "資訊界人士：選前社群異常　上百帳號同秒按讚",
+      "title_en": "IT industry figure: abnormal social media activity before vote, 100-plus accounts 'like' in the same second",
+      "url": "https://www.setn.com/news/1946038"
+    },
+    {
+      "date": "2026-11-27",
+      "lean": "blue",
+      "n": 4,
+      "outlet": "United Daily News",
+      "title": "九合一投票前夕 30架次共機聯合戰備警巡出海擾台",
+      "title_en": "On eve of nine-in-one vote, 30 PLA aircraft sorties harass Taiwan in joint combat readiness patrol",
+      "url": "https://udn.com/news/story/10930/9905702"
+    },
+    {
+      "date": "2026-11-27",
+      "lean": "international",
+      "n": 5,
+      "outlet": "Reuters (as carried by ThePrint)",
+      "title": "Packed rallies close Taiwan election campaign; China sends warplanes",
+      "title_en": "Packed rallies close Taiwan election campaign; China sends warplanes",
+      "url": "https://theprint.in/world/packed-rallies-close-taiwan-election-campaign-china-sends-warplanes/3111273/"
+    },
+    {
+      "date": "2026-11-26",
+      "lean": "green",
+      "n": 6,
+      "outlet": "Taipei Times",
+      "title": "US report warns of Chinese AI persona tactics targeting Taiwan elections",
+      "title_en": "US report warns of Chinese AI persona tactics targeting Taiwan elections",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/11/26/2003868404"
+    },
+    {
+      "date": "2026-11-25",
+      "lean": "blue",
+      "n": 7,
+      "outlet": "United Daily News",
+      "title": "沈伯洋認了拿索羅斯錢 「一毛沒進口袋」",
+      "title_en": "Puma Shen admits taking Soros money: 'not a cent went into my pocket'",
+      "url": "https://udn.com/news/story/124652/9899853"
+    },
+    {
+      "date": "2026-11-26",
+      "lean": "blue",
+      "n": 8,
+      "outlet": "China Times",
+      "title": "藍營持續猛攻接受索羅斯金贊助 沈回擊：謠言講3年還有人上車",
+      "title_en": "Blue camp keeps up attacks over Soros funding; Shen hits back: a three-year-old rumor still finds takers",
+      "url": "https://www.chinatimes.com/realtimenews/20261126003306-260407"
+    },
+    {
+      "date": "2026-11-26",
+      "lean": "independent",
+      "n": 9,
+      "outlet": "CNA",
+      "title": "提告傅崐萁索羅斯案敗訴　沈伯洋：法官認太扯沒人信",
+      "title_en": "Shen loses suit against Fu Kun-chi over Soros claim; Shen: judge found it too far-fetched to be believed",
+      "url": "https://www.cna.com.tw/news/aipl/202611260283.aspx"
+    },
+    {
+      "date": "2026-11-26",
+      "lean": "international",
+      "n": 10,
+      "outlet": "Associated Press (as carried by WRAL)",
+      "title": "What to know about Taiwan's local elections and why they matter to China",
+      "title_en": "What to know about Taiwan's local elections and why they matter to China",
+      "url": "https://www.wral.com/news/ap/cbfaf-what-to-know-about-taiwan-s-local-elections-and-why-they-matter-to-china/"
+    },
+    {
+      "date": "2026-11-26",
+      "lean": "independent",
+      "n": 11,
+      "outlet": "Focus Taiwan (CNA)",
+      "title": "Premier Cho calls for vigilance against cyberattacks ahead of elections",
+      "title_en": "Premier Cho calls for vigilance against cyberattacks ahead of elections",
+      "url": "https://focustaiwan.tw/politics/202611260009"
+    }
+  ]
+}

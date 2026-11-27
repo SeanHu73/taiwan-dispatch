@@ -1,0 +1,144 @@
+{
+  "beat": "energy",
+  "chart": null,
+  "context": "Taiwan shut its last reactor in May 2025 under the governing party's 'nuclear-free homeland' policy; the opposition-led legislature put the policy to a national vote.",
+  "date": "2026-11-27",
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times, Taipei Times",
+      "text": "Gave space to anti-nuclear groups and the Taiwan Statebuilding Party, to the referendum's NT$800 million cost and to Taipower's point that a restart would not offset fuel costs; the Taipei Times stressed the vote's limited legal force."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, China Times, TVBS",
+      "text": "Reported the Kuomintang's get-out-the-vote appeal and its claim of a governing-party online campaign without a response from that party; China Times questioned whether the government would implement a yes result."
+    },
+    {
+      "camp": "independent",
+      "outlets": "CNA, Focus Taiwan",
+      "text": "Ran separate straight reports of each side's news conference and of the official forums, without a threshold figure in the eve-of-vote stories."
+    }
+  ],
+  "headline": "Parties and anti-nuclear groups make final appeals before Saturday's vote on ending the nuclear-free policy",
+  "headline_zh": "廢除非核家園公投28日投票　藍籲終結錯誤能源政策",
+  "id": "nuclear-free-homeland-referendum-eve",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Taiwan's voters will decide on Saturday whether the government should abandon its \"nuclear-free homeland\" energy policy, and the two sides made their final appeals on Thursday and Friday. The referendum is being held alongside local elections. [1][4]",
+        "At Kuomintang headquarters on Friday, Niu Hsu-ting, a party spokesman and legislator, urged voters not to leave the referendum ballot uncollected and to vote yes. Lee Min, a retired National Tsing Hua University professor, said, \"A referendum is a vote on policy, and policy is based on science,\" according to CNA (translated). [1][3]",
+        "Huang Shih-hsiu, founder of the pro-nuclear group Nuclear Myth Busters, accused the Democratic Progressive Party of an organized online effort to present a phrase in the proposal's statement of reasons, about authorizing the Legislative Yuan, as an expansion of opposition power. The United Daily News report of the event carried no response from the party. [3]",
+        "On Thursday, the National Nuclear Abolition Action Platform asked voters to collect the ballot and vote no. Lin Kuan-ling of Citizen of the Earth, Taiwan, said a referendum could not replace safety reviews, waste disposal or local consent. Hsieh Chih-cheng, president of the Taiwan Environmental Protection Union, said that in 532 days without nuclear power the operating reserve margin had exceeded 10 percent on 501 days. [2] Wang Hsing-huan, chairman of the Taiwan Statebuilding Party, asked what voters were deciding when the question named no plant or site, Liberty Times reported. [5]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The ballot asks: \"Do you support the government using nuclear power to revitalize the economy, in order to abolish the nuclear-free homeland energy policy?\" The Kuomintang caucus proposed it, the legislature approved it 59 to 51 on Aug. 14 with the Taiwan People's Party, and the Central Election Commission accepted it on Aug. 28. It is the fourth national vote on nuclear power in eight years. [4][8]",
+        "The last reactor, at the Maanshan plant, shut on May 17, 2025. Lai Chien-hsin, the vice minister of economic affairs, argued the opposing side in official forums. He said Taiwan Power Company was assessing whether plants could safely restart and that the No. 2 and No. 3 plants would supply about 10 percent of current generation. [9]",
+        "Taipower told Liberty Times that restarting both plants would cut costs by about NT$0.23 per kilowatt-hour, or 6 percent, saving roughly NT$60 billion a year, while its fuel bill has risen about NT$170 billion since war broke out in the Middle East. The utility said a restart \"does not mean electricity prices will definitely not rise\" (translated). A rate review is due in December. [10]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Outlets published different passage thresholds. A yes vote must outnumber no votes and equal a quarter of eligible voters. TVBS put that at 4,887,133, using the electorate of the last presidential election; a CNA explainer carried by the Economic Daily News put it at about 5,001,871, using the election commission's preliminary count of 20,007,484 referendum voters, who may be as young as 18. [4][7]",
+        "The legal effect is disputed. Su Yen-tu, a legal scholar at Academia Sinica, told the Taipei Times that a yes vote would oblige agencies to act but could not repeal the nuclear-free goal written into the Basic Environment Act and the Climate Change Response Act. [8] China Times argued that the government had carried out earlier referendum results only in form. [6] No restart date is fixed. [9]"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "date": "2026-11-27",
+      "lean": "independent",
+      "n": 1,
+      "outlet": "CNA",
+      "title": "廢除非核家園公投28日投票　藍籲終結錯誤能源政策",
+      "title_en": "Referendum on abolishing nuclear-free homeland to be held on the 28th; KMT calls for end to 'mistaken energy policy'",
+      "url": "https://www.cna.com.tw/news/aipl/202611270093.aspx"
+    },
+    {
+      "date": "2026-11-26",
+      "lean": "independent",
+      "n": 2,
+      "outlet": "CNA",
+      "title": "反核團體籲公投領票投不同意　守護非核家園",
+      "title_en": "Anti-nuclear groups urge voters to collect referendum ballot and vote no to protect nuclear-free homeland",
+      "url": "https://cna.com.tw/news/ahel/202611260101.aspx"
+    },
+    {
+      "date": "2026-11-27",
+      "lean": "blue",
+      "n": 3,
+      "outlet": "United Daily News",
+      "title": "駁網軍造謠公投讓藍白擴權 國民黨催票同意廢非核家園",
+      "title_en": "Rebutting online claims that referendum expands blue-white power, KMT urges yes vote to abolish nuclear-free homeland",
+      "url": "https://udn.com/news/story/125076/9905666"
+    },
+    {
+      "date": "2026-11-27",
+      "lean": "blue",
+      "n": 4,
+      "outlet": "TVBS",
+      "title": "2026九合一選舉公投懶人包》廢除非核家園主文、公投通過門檻與正反立場",
+      "title_en": "2026 local elections referendum explainer: question text, passage threshold and positions for and against",
+      "url": "https://news.tvbs.com.tw/politics/4038790"
+    },
+    {
+      "date": "2026-11-26",
+      "lean": "green",
+      "n": 5,
+      "outlet": "Liberty Times",
+      "title": "籲1128不同意「非核家園」公投 台灣基進三問國民黨：浪費8億違背民意值得嗎？",
+      "title_en": "Urging a no vote on Nov. 28, Taiwan Statebuilding Party puts three questions to KMT: is wasting NT$800 million against public opinion worth it?",
+      "url": "https://news.ltn.com.tw/news/Taipei/breakingnews/5654270"
+    },
+    {
+      "date": "2026-11-27",
+      "lean": "blue",
+      "n": 6,
+      "outlet": "China Times",
+      "title": "廢除非核家園公投若通過會落實？過去多次「技術性」不良紀錄引擔憂",
+      "title_en": "Would the referendum be carried out if it passes? Past 'technical' handling raises concern",
+      "url": "https://www.chinatimes.com/realtimenews/20261127004053-260407"
+    },
+    {
+      "date": "2026-11-12",
+      "lean": "blue",
+      "n": 7,
+      "outlet": "Economic Daily News (UDN, CNA copy)",
+      "title": "「廢除非核家園」公投案一次看",
+      "title_en": "The 'abolish nuclear-free homeland' referendum at a glance",
+      "url": "https://money.udn.com/money/story/7307/9874703"
+    },
+    {
+      "date": "2026-11-21",
+      "lean": "green",
+      "n": 8,
+      "outlet": "Taipei Times",
+      "title": "What Taiwan's nuclear referendum can change",
+      "title_en": "What Taiwan's nuclear referendum can change",
+      "url": "https://www.taipeitimes.com/News/feat/archives/2026/11/21/2003868117"
+    },
+    {
+      "date": "2026-11-14",
+      "lean": "independent",
+      "n": 9,
+      "outlet": "Focus Taiwan (CNA)",
+      "title": "Referendum reignites debate over Taiwan's 'non-nuclear homeland' policy",
+      "title_en": "Referendum reignites debate over Taiwan's 'non-nuclear homeland' policy",
+      "url": "https://focustaiwan.tw/politics/202611140014"
+    },
+    {
+      "date": "2026-11-23",
+      "lean": "green",
+      "n": 10,
+      "outlet": "Liberty Times",
+      "title": "發電量占比低 台電：核電重啟 不代表電價不漲",
+      "title_en": "Low share of generation; Taipower: nuclear restart does not mean electricity prices will not rise",
+      "url": "https://ec.ltn.com.tw/article/paper/1779530"
+    }
+  ]
+}

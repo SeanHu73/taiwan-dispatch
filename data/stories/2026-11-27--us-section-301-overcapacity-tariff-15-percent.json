@@ -1,0 +1,151 @@
+{
+  "beat": "economy",
+  "chart": {
+    "rows": [
+      {
+        "label": "Taiwan",
+        "value": 15
+      },
+      {
+        "label": "Japan / South Korea / EU",
+        "value": 15
+      },
+      {
+        "label": "Thailand / Indonesia / Malaysia",
+        "value": 18
+      },
+      {
+        "label": "China / Singapore",
+        "value": 20
+      },
+      {
+        "label": "Vietnam",
+        "value": 35
+      }
+    ],
+    "source": "USTR proposal as reported by Focus Taiwan (CNA) and Liberty Times",
+    "source_url": "https://focustaiwan.tw/business/202611260019",
+    "subtitle": "Proposed Section 301 rate, percent (15% tier includes existing duties; higher tiers are added to them)",
+    "title": "Taiwan sits in the lowest tier of proposed U.S. overcapacity tariffs",
+    "type": "bar"
+  },
+  "context": "After the U.S. Supreme Court struck down President Trump's broad 'reciprocal' tariffs in February, Washington has been rebuilding them through Section 301 trade investigations.",
+  "date": "2026-11-27",
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Led with the exemption list being longer than under the trade agreement and Taiwan's advantage over Southeast Asia and China; its report did not mention the 25 percent alternative rate."
+    },
+    {
+      "camp": "blue",
+      "outlets": "Economic Daily News (UDN), Commercial Times",
+      "text": "Carried the government's account in similar terms. The Economic Daily News set out the 25 percent fallback rate; the Commercial Times headline said the tariff was close to settled and tied the outcome to opening zero-tariff imports of U.S.-made cars."
+    },
+    {
+      "camp": "independent",
+      "outlets": "PTS, CNA / Focus Taiwan",
+      "text": "Added industry voices and a product-by-product explainer; the PTS report carried no opposition party response."
+    },
+    {
+      "camp": "international",
+      "outlets": "AFP (in Taipei Times)",
+      "text": "Treated the proposal as a region-wide push to make Asian governments finalize deals, with Taiwan cited as confident in contrast to India; analysts noted Washington kept the ability to raise rates if deals fall apart."
+    }
+  ],
+  "headline": "Taipei says it is confident U.S. tariff will hold at 15 percent after Washington's overcapacity proposal",
+  "headline_zh": "美301調查 對台灣建議稅率15％不疊加 鄭麗君：2232品項豁免比ART還多",
+  "id": "us-section-301-overcapacity-tariff-15-percent",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Taiwan's government said on Thursday that it was confident U.S. tariffs on Taiwanese goods would be held at 15 percent, a day after the Office of the U.S. Trade Representative proposed that rate at the end of a Section 301 investigation into manufacturing overcapacity in 14 economies. [1][3]",
+        "The proposed rate of up to 15 percent would include existing most-favored-nation duties and would not be added to a 10 percent tariff that took effect in July under a separate Section 301 investigation into forced labor, Focus Taiwan and the Economic Daily News reported. [1][3] Taiwan was placed in the lowest tier with Japan, South Korea, the European Union and Switzerland. Thailand, Indonesia and Malaysia face 18 percent, China and Singapore 20 percent and Vietnam 35 percent, in each case on top of most-favored-nation duties, according to Liberty Times and the Commercial Times. [2][5]",
+        "Cheng Li-chiun, the vice premier and Taiwan's chief trade negotiator, told a news conference that the proposal matched an investment memorandum signed in January and the Agreement on Reciprocal Trade signed in February. [1] \"The government is confident of returning to 15 percent without stacking,\" she said, according to Liberty Times (translated). [2]",
+        "Ms. Cheng said the report exempts 2,232 products, among them 322 agricultural items such as moth orchids, tea, mangoes and pineapples, and industrial goods including aircraft parts and communications equipment. [2][3]",
+        "The trade office will take written comments through Jan. 5, 2027, and begin hearings on Jan. 25. Ms. Cheng said a final report was expected in January or February, after which the two agreements would be sent to the Legislative Yuan. [1][2]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "Washington set a 32 percent rate for Taiwan in April 2025 and lowered it to 20 percent that August. [1] The goods covered by the two Section 301 actions, such as machine tools and bicycles, make up 24 percent of Taiwan's exports to the United States, according to the Ministry of Economic Affairs. The remaining 76 percent, mainly semiconductors and related products, auto parts and drones, fall under Section 232 national-security tariffs. [1]",
+        "Kung Ming-hsin, the economics minister, said companies were not afraid of competition as long as the rate stayed at 15 percent without stacking, the Public Television Service reported. Lu Jheng-hua, secretary general of the Chinese National Federation of Industries, urged that the negotiated terms be carried out and said firms should review supply chain risks and not only the rate. [4]",
+        "Yang Te-hua, chairman of the machine tool maker Goodway Machine, told CNA that 15 percent would put Taiwan level with Japan and South Korea and was unlikely to weaken its position in the U.S. market. [6]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The report includes an alternative rate if Washington judges later talks or commitments insufficient: 25 percent for Taiwan, South Korea, Indonesia and Thailand, 20 percent for Japan and the European Union and 40 percent for China, the Economic Daily News reported. Ms. Cheng called it a standard clause applied to all the economies. [3] The trade office has not said when the tariffs would take effect. [1]",
+        "Arrangements for semiconductors under Section 232, including import quotas, have not been announced. [1] Outlets differed on small points: Liberty Times counted 1,910 exempt industrial items and the Economic Daily News 1,909. [2][3] Focus Taiwan listed India at 25 percent; Agence France-Presse, in the Taipei Times, reported 17 percent for India, rising to 25 percent without a deal. [1][7]"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "date": "2026-11-26",
+      "lean": "independent",
+      "n": 1,
+      "outlet": "Focus Taiwan (CNA)",
+      "title": "Q&A / What to know about the latest U.S. tariff proposals for Taiwan",
+      "title_en": "Q&A / What to know about the latest U.S. tariff proposals for Taiwan",
+      "url": "https://focustaiwan.tw/business/202611260019"
+    },
+    {
+      "date": "2026-11-27",
+      "lean": "green",
+      "n": 2,
+      "outlet": "Liberty Times",
+      "title": "美301調查 對台灣建議稅率15％不疊加 鄭麗君：2232品項豁免比ART還多",
+      "title_en": "U.S. 301 probe proposes 15% non-stacking rate for Taiwan; Cheng Li-chiun: 2,232 exempt items, more than under ART",
+      "url": "https://ec.ltn.com.tw/article/paper/1780011"
+    },
+    {
+      "date": "2026-11-26",
+      "lean": "blue",
+      "n": 3,
+      "outlet": "Economic Daily News (UDN)",
+      "title": "美301報告台灣獲2232項豁免 鄭麗君：有把握維持15%不疊加",
+      "title_en": "Taiwan gets 2,232 exemptions in U.S. 301 report; Cheng Li-chiun: confident of keeping 15% without stacking",
+      "url": "https://udn.com/news/story/6656/9902738"
+    },
+    {
+      "date": "2026-11-26",
+      "lean": "independent",
+      "n": 4,
+      "outlet": "PTS",
+      "title": "美301產能調查出爐 對台關稅適用15%不疊加",
+      "title_en": "U.S. 301 capacity probe released; 15% non-stacking tariff applies to Taiwan",
+      "url": "https://news.pts.org.tw/article/837567"
+    },
+    {
+      "date": "2026-11-27",
+      "lean": "blue",
+      "n": 5,
+      "outlet": "Commercial Times",
+      "title": "台美關稅即將底定 鄭麗君：有把握15％不疊加",
+      "title_en": "Taiwan-U.S. tariff close to settled; Cheng Li-chiun: confident of 15% without stacking",
+      "url": "https://www.ctee.com.tw/news/20261127700103-439901"
+    },
+    {
+      "date": "2026-11-27",
+      "lean": "independent",
+      "n": 6,
+      "outlet": "Focus Taiwan (CNA)",
+      "title": "Taiwan machinery makers see limited impact from proposed U.S. tariffs",
+      "title_en": "Taiwan machinery makers see limited impact from proposed U.S. tariffs",
+      "url": "https://focustaiwan.tw/business/202611270007"
+    },
+    {
+      "date": "2026-11-27",
+      "lean": "international",
+      "n": 7,
+      "outlet": "Taipei Times (AFP)",
+      "title": "Fresh tariffs blitz pushes Asian nations to speed up trade deals with Washington",
+      "title_en": "Fresh tariffs blitz pushes Asian nations to speed up trade deals with Washington",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2026/11/27/2003868454"
+    }
+  ]
+}

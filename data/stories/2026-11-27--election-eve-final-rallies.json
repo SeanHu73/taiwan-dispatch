@@ -1,0 +1,180 @@
+{
+  "beat": "politics",
+  "chart": {
+    "rows": [
+      {
+        "label": "KMT",
+        "party": "kmt",
+        "value": 14
+      },
+      {
+        "label": "DPP",
+        "party": "dpp",
+        "value": 5
+      },
+      {
+        "label": "Other parties and independents",
+        "party": "ind",
+        "value": 3
+      }
+    ],
+    "source": "Reuters, Nov. 27, 2026",
+    "source_url": "https://theprint.in/world/packed-rallies-close-taiwan-election-campaign-china-sends-warplanes/3111273/",
+    "subtitle": "City and county leadership posts won in 2022, by party (number of posts)",
+    "title": "The Kuomintang won 14 of Taiwan's 22 cities and counties in the last local elections",
+    "type": "bar"
+  },
+  "context": "Taiwan votes Saturday, Nov. 28, for mayors, county magistrates, councilors and other local posts in all 22 cities and counties, plus a national referendum on nuclear power.",
+  "date": "2026-11-27",
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times, Taipei Times",
+      "text": "Stressed the size of Mr. Shen's online audience and Mr. Lai's show of support for him in New Taipei; the Liberty Times published photographs of attendees leaving Mr. Chiang's rally after his speech."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, TVBS",
+      "text": "Led with Kuomintang figures' appeals, including Mr. Han's description of the Taipei race as a 'dirty' election, and gave space to the city government's account that Mr. Shen's road closures were excessive."
+    },
+    {
+      "camp": "independent",
+      "outlets": "CNA / Focus Taiwan",
+      "text": "Ran parallel accounts of each camp's events and noted the absence of the Kuomintang chairwoman from the Taipei stage without characterizing it."
+    },
+    {
+      "camp": "international",
+      "outlets": "Reuters, AP",
+      "text": "Framed the vote as a midterm test for Mr. Lai and a preview of 2028, and placed the Taipei race in the context of Beijing's hostility to Mr. Shen."
+    }
+  ],
+  "headline": "Taiwan's parties hold final rallies before local elections, with Taipei and New Taipei in focus",
+  "headline_zh": "選前之夜拚場 九合一選舉今決勝",
+  "id": "election-eve-final-rallies",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "TAIPEI — Candidates for mayor and county magistrate across Taiwan's 22 cities and counties held their last rallies on Friday night, ending a campaign in which the governing Democratic Progressive Party is trying to take ground in the capital region from the opposition Kuomintang. Polls open at 8 a.m. Saturday and close at 4 p.m., with results expected in the early evening. [1][2][3]",
+        "In Taipei, Mayor Chiang Wan-an of the Kuomintang appeared on Ketagalan Boulevard with Han Kuo-yu, the legislative speaker; Lu Shiow-yen, the mayor of Taichung; Eric Chu, a former party chairman; and guests from the Taiwan People's Party, the Taipei Times reported. [2] Mr. Chiang told voters without a party affiliation to \"bravely stand up, just once,\" according to the Liberty Times (translated). [4] Cheng Li-wun, the Kuomintang chairwoman, was not in the lineup. \"Because of the overall timing and program, we had to make some choices,\" Mr. Chiang said, according to Focus Taiwan. [1] The United Daily News reported that Ms. Cheng campaigned in Hsinchu County that evening. [10]",
+        "His challenger, Puma Shen, a Democratic Progressive Party legislator, held no outdoor rally. Mr. Shen canceled his event on Ren'ai Road on Wednesday night after lane closures there drew complaints about congestion, and moved it online. [8] President Lai Ching-te joined the broadcast, the Central News Agency reported. [11]",
+        "Mr. Lai, who also leads the governing party, and former President Tsai Ing-wen appeared in New Taipei with Su Chiao-hui, the party's candidate there. Mr. Lai led the crowd in chanting Mr. Shen's name and asked supporters to finish the \"final mile,\" the Liberty Times reported. [5] The Kuomintang candidate, Lee Shu-chuan, held a rally in the same district with Mr. Han and the outgoing mayor, Hou Yu-ih. [2][3]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The Central Election Commission says 19,576,028 people are eligible to vote for 11,051 posts at 18,248 polling stations, the United Daily News reported. [3] Voters will also receive a referendum ballot on ending the government's nuclear-free policy, which Ms. Cheng urged supporters to approve. [3][10]",
+        "In 2022 the Kuomintang won 14 of the 22 cities and counties and the Democratic Progressive Party five, Reuters reported; other parties and independents took three. [6] Taipei has not had a mayor from the governing party in nearly 30 years. [2] The Associated Press reported that the campaign turned mainly on local issues, and quoted Liu Jia-wei of National Taipei University as saying the races in Taipei, New Taipei and Kaohsiung were roughly even. [7] Reuters noted that positioning for the 2028 presidential election will begin once the votes are counted. [6]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Crowd figures came from the campaigns. The host at Mr. Chiang's rally claimed more than 120,000 people by 9 p.m., the Taipei Times reported; the Liberty Times said the stage later announced 150,000. [2][4] Ms. Su's organizers estimated 50,000. [5] None were independently counted. Focus Taiwan put Mr. Shen's livestream at more than 330,000 concurrent YouTube viewers; Reuters said more than 500,000. [1][6]",
+        "The two Taipei camps dispute why Mr. Shen had no venue. His supporters said other sites were booked by private individuals within seconds of becoming available in October; Mr. Chiang said his campaign would look into it. [8] Yin Wei, a Taipei city official, said on a TVBS program that the city had advised against closures totaling 76.6 hours. [9]"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "date": "2026-11-27",
+      "lean": "independent",
+      "n": 1,
+      "outlet": "Focus Taiwan (CNA)",
+      "title": "Candidates across Taiwan make final push on eve of local elections",
+      "title_en": "Candidates across Taiwan make final push on eve of local elections",
+      "url": "https://focustaiwan.tw/politics/202611270020"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "green",
+      "n": 2,
+      "outlet": "Taipei Times",
+      "title": "2026 Elections: Candidates make final call for support",
+      "title_en": "2026 Elections: Candidates make final call for support",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/11/28/2003868526"
+    },
+    {
+      "date": "2026-11-27",
+      "lean": "blue",
+      "n": 3,
+      "outlet": "United Daily News",
+      "title": "選前之夜拚場 九合一選舉今決勝",
+      "title_en": "Parties compete on election eve; nine-in-one elections decided today",
+      "url": "https://udn.com/news/story/125076/9906823"
+    },
+    {
+      "date": "2026-11-27",
+      "lean": "green",
+      "n": 4,
+      "outlet": "Liberty Times",
+      "title": "蔣萬安選前之夜批政治攻防、仇恨對立 喊話中間選民：勇敢站出來一次",
+      "title_en": "On election eve Chiang Wan-an criticizes political attacks and hatred, tells swing voters: bravely stand up once",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5655916"
+    },
+    {
+      "date": "2026-11-27",
+      "lean": "green",
+      "n": 5,
+      "outlet": "Liberty Times",
+      "title": "賴清德喊「洋流慧聚」應援沈伯洋！蘇巧慧選前之夜5萬人響徹板二運動場",
+      "title_en": "Lai Ching-te cheers for Puma Shen; 50,000 at Su Chiao-hui's election-eve rally in Banqiao",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5655902"
+    },
+    {
+      "date": "2026-11-27",
+      "lean": "international",
+      "n": 6,
+      "outlet": "Reuters (as carried by ThePrint)",
+      "title": "Packed rallies close Taiwan election campaign; China sends warplanes",
+      "title_en": "Packed rallies close Taiwan election campaign; China sends warplanes",
+      "url": "https://theprint.in/world/packed-rallies-close-taiwan-election-campaign-china-sends-warplanes/3111273/"
+    },
+    {
+      "date": "2026-11-26",
+      "lean": "international",
+      "n": 7,
+      "outlet": "Associated Press (as carried by WRAL)",
+      "title": "What to know about Taiwan's local elections and why they matter to China",
+      "title_en": "What to know about Taiwan's local elections and why they matter to China",
+      "url": "https://www.wral.com/news/ap/cbfaf-what-to-know-about-taiwan-s-local-elections-and-why-they-matter-to-china/"
+    },
+    {
+      "date": "2026-11-26",
+      "lean": "independent",
+      "n": 8,
+      "outlet": "Focus Taiwan (CNA)",
+      "title": "2026 ELECTIONS / Taipei mayor candidates cancel rallies amid road use controversy",
+      "title_en": "Taipei mayor candidates cancel rallies amid road use controversy",
+      "url": "https://focustaiwan.tw/politics/202611260011"
+    },
+    {
+      "date": "2026-11-27",
+      "lean": "blue",
+      "n": 9,
+      "outlet": "TVBS",
+      "title": "殷瑋大反擊！沈伯洋選前之夜封路　證實「市府早勸過」可受公評",
+      "title_en": "Yin Wei hits back over Puma Shen's election-eve road closures, confirms 'the city had advised against it'",
+      "url": "https://news.tvbs.com.tw/politics/4056911"
+    },
+    {
+      "date": "2026-11-27",
+      "lean": "blue",
+      "n": 10,
+      "outlet": "United Daily News",
+      "title": "選前之夜感性催票 鄭麗文籲理性守護民主 明領公投票同意廢非核家園",
+      "title_en": "Cheng Li-wun makes election-eve appeal, urges voters to take the referendum ballot and back ending the nuclear-free policy",
+      "url": "https://udn.com/news/story/124652/9906837"
+    },
+    {
+      "date": "2026-11-27",
+      "lean": "independent",
+      "n": 11,
+      "outlet": "CNA",
+      "title": "賴清德選前催票　小水滴匯聚成改變洋流",
+      "title_en": "Lai Ching-te urges turnout on election eve: small droplets gather into a current of change",
+      "url": "https://www.cna.com.tw/news/aipl/202611270279.aspx"
+    }
+  ]
+}

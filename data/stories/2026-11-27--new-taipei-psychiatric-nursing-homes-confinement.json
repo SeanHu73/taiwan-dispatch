@@ -1,0 +1,146 @@
+{
+  "beat": "society",
+  "chart": null,
+  "context": "Local governments in Taiwan pay licensed nursing homes to house psychiatric patients and people with disabilities; local health bureaus inspect the homes yearly and the central government evaluates them every four years.",
+  "date": "2026-11-27",
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Liberty Times gave prominent space to Democratic Progressive Party councilors who blamed the New Taipei city government's inspections, and used the term \"concentration camp\" from investigators in its headline. It also reported the city's reply and the ministry's account."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News",
+      "text": "United Daily News led with prosecutors' description of conditions and then turned to systemic questions: central evaluations the homes had passed, the uneven distribution of psychiatric nursing homes, and expert calls for unannounced inspections. The reports reviewed did not feature the councilors' criticism of the city."
+    },
+    {
+      "camp": "independent",
+      "outlets": "CNA, Focus Taiwan, PTS",
+      "text": "CNA and PTS stayed close to prosecutors, the court and the health ministry, and PTS added disability-rights and psychiatric association voices calling for independent visits. Neither framed the case in terms of the Nov. 28 local elections."
+    }
+  ],
+  "headline": "Six detained as New Taipei closes two psychiatric nursing homes accused of confining more than 100 residents",
+  "headline_zh": "蘆洲敏金、家妘護理之家宛如集中營！病患死諫 負責人母子收押",
+  "id": "new-taipei-psychiatric-nursing-homes-confinement",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "A court in New Taipei has ordered six people detained in an investigation into two psychiatric nursing homes accused of confining more than 100 residents and collecting more than NT$100 million in public placement fees, and the city has revoked both homes' licenses, the Central News Agency reported. [1][2]",
+        "The New Taipei District Court ruled late on Nov. 26 that the operator, a 66-year-old woman surnamed Chen, her son, surnamed Wu, and four employees be held incommunicado, Focus Taiwan and Liberty Times reported. Prosecutors suspect aggravated unlawful confinement resulting in death, aggravated fraud and falsification of records. [1][3]",
+        "Prosecutors and police searched sites in the Luzhou, Wugu and Bali districts on Nov. 24. Prosecutors said they found residents held behind iron grilles, some sleeping on sofas or floor mats, in crowded and unsanitary rooms with poor food, United Daily News reported. The two homes, Minjin and Jiayun, were licensed for 22 and 38 residents. [1][4]",
+        "The inquiry intensified after a resident died on Nov. 19. Notes hidden in his shoes and underwear alleged illegal confinement and mistreatment, Focus Taiwan reported. Another resident died of pneumonia in October after allegedly receiving inadequate care. Liberty Times reported that prosecutors found both had been moved from an unlicensed site in Bali to a licensed home before the deaths were reported to the police. [1][3]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "Both homes passed their most recent evaluations, in 2024 and 2025, Chen Po-hsi, director general of the Department of Mental Health at the Ministry of Health and Welfare, told reporters. The ministry will begin unannounced inspections of psychiatric nursing homes nationwide next week, Liberty Times reported. [5][2]",
+        "Yang Shih-hao, chief secretary of the New Taipei Department of Health, said the department inspected the homes twice this year and referred the case to prosecutors in September. Mr. Yang said administrative inspections reach only licensed premises. The city said all residents had been moved to hospitals or qualified facilities. [6][9]",
+        "Two Democratic Progressive Party city councilors, Peng Chia-yun and Yen Wei-tzu, said the city had listed the homes as high-risk and failed to act. [7]",
+        "Two disability groups issued six demands, including independent human rights monitoring, United Daily News reported. Chang Chao-hsiang, chairman of the League for Persons with Disabilities, told the Public Television Service that evaluation teams include no patients' rights experts. Su Po-wen, a psychiatrist, told United Daily News that inspections should be unannounced. [8][9][10]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The number of residents is not fixed. Prosecutors said more than 100; Liberty Times cited investigators counting more than 150 against a licensed total of 60; the city later put the figure at 170 across four unlicensed sites. [3][6]",
+        "Some Liberty Times reports said seven people were detained; the Central News Agency and the Public Television Service reported that prosecutors sought seven and the court approved six. [1][6][9]",
+        "The causes of the deaths and the amount of fees claimed from the New Taipei, Taipei and Taoyuan governments have not been tested in court. No one has been indicted. The reports reviewed carried no response from the operators. [1][4]"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "date": "2026-11-27",
+      "lean": "independent",
+      "n": 1,
+      "outlet": "Focus Taiwan (CNA)",
+      "title": "6 detained, nursing homes shut down over alleged resident mistreatment",
+      "title_en": "6 detained, nursing homes shut down over alleged resident mistreatment",
+      "url": "https://focustaiwan.tw/society/202611270013"
+    },
+    {
+      "date": "2026-11-27",
+      "lean": "independent",
+      "n": 2,
+      "outlet": "CNA",
+      "title": "8縣市無精神護理之家？衛福部：早與既有體系合併",
+      "title_en": "No psychiatric nursing homes in eight counties and cities? Health ministry: long since merged into the existing system",
+      "url": "https://www.cna.com.tw/news/ahel/202611270195.aspx"
+    },
+    {
+      "date": "2026-11-27",
+      "lean": "green",
+      "n": 3,
+      "outlet": "Liberty Times",
+      "title": "蘆洲敏金、家妘護理之家宛如集中營！病患死諫 負責人母子收押",
+      "title_en": "Luzhou's Minjin and Jiayun nursing homes like a concentration camp; patient's dying protest; operator mother and son detained",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5654824"
+    },
+    {
+      "date": "2026-11-27",
+      "lean": "blue",
+      "n": 4,
+      "outlet": "United Daily News",
+      "title": "住民吃豬食、住狗籠…負責人詐領上億補助 檢曝蘆洲護理之家驚人現況",
+      "title_en": "Residents ate pig feed, lived in dog cages; operator allegedly claimed over NT$100 million in subsidies; prosecutors describe conditions at Luzhou nursing homes",
+      "url": "https://udn.com/news/story/125081/9904798"
+    },
+    {
+      "date": "2026-11-27",
+      "lean": "green",
+      "n": 5,
+      "outlet": "Liberty Times",
+      "title": "蘆洲2護理之家爆超收虐死竟評鑑合格 衛福部：疑合法掩護非法",
+      "title_en": "Two Luzhou nursing homes accused of over-admission and fatal abuse had passed evaluations; health ministry: suspected legal cover for illegal operation",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5655341"
+    },
+    {
+      "date": "2026-11-27",
+      "lean": "green",
+      "n": 6,
+      "outlet": "Liberty Times",
+      "title": "「藏遺書」才揭黑幕？蘆洲護理之家非法收容達170人 市府曝調查過程、求償方式",
+      "title_en": "Exposed only by a hidden note? Luzhou nursing homes illegally housed 170; city details its investigation and compensation routes",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5655609"
+    },
+    {
+      "date": "2026-11-27",
+      "lean": "green",
+      "n": 7,
+      "outlet": "Liberty Times",
+      "title": "「藏遺書死諫」揭凌虐黑幕 綠議員痛批新北市府稽查不力、草菅人命",
+      "title_en": "Hidden note exposes abuse; DPP councilors fault New Taipei city government's inspections",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5655269"
+    },
+    {
+      "date": "2026-11-27",
+      "lean": "blue",
+      "n": 8,
+      "outlet": "United Daily News",
+      "title": "蘆洲精神護理之家住民遭凌虐 身障團體提6訴求籲中央停止機構擴張",
+      "title_en": "Residents abused at Luzhou psychiatric nursing homes; disability groups make six demands and urge central government to stop expanding institutions",
+      "url": "https://udn.com/news/story/7266/9905783"
+    },
+    {
+      "date": "2026-11-27",
+      "lean": "independent",
+      "n": 9,
+      "outlet": "PTS",
+      "title": "蘆洲護理之家非法超收詐領上億 住民居住空間擁擠、伙食惡劣",
+      "title_en": "Luzhou nursing homes illegally over-admitted and allegedly claimed over NT$100 million; residents' quarters crowded, food poor",
+      "url": "https://news.pts.org.tw/article/837695"
+    },
+    {
+      "date": "2026-11-27",
+      "lean": "blue",
+      "n": 10,
+      "outlet": "United Daily News",
+      "title": "精神護理之家評鑑難防弊 醫師：應無預警稽查",
+      "title_en": "Evaluations of psychiatric nursing homes cannot prevent abuse; doctor: inspections should be unannounced",
+      "url": "https://udn.com/news/story/125081/9906770"
+    }
+  ]
+}

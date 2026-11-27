@@ -1,0 +1,986 @@
+{
+  "date": "2026-11-27",
+  "links": [
+    {
+      "beat": "politics",
+      "date": "2026-11-27",
+      "lean": "independent",
+      "note": "Source for: Taiwan's parties hold final rallies before local elections, with Taipei and New Taipei in focus",
+      "outlet": "Focus Taiwan (CNA)",
+      "title": "Candidates across Taiwan make final push on eve of local elections",
+      "title_en": "Candidates across Taiwan make final push on eve of local elections",
+      "url": "https://focustaiwan.tw/politics/202611270020"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-28",
+      "lean": "green",
+      "note": "Source for: Taiwan's parties hold final rallies before local elections, with Taipei and New Taipei in focus",
+      "outlet": "Taipei Times",
+      "title": "2026 Elections: Candidates make final call for support",
+      "title_en": "2026 Elections: Candidates make final call for support",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/11/28/2003868526"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-27",
+      "lean": "blue",
+      "note": "Source for: Taiwan's parties hold final rallies before local elections, with Taipei and New Taipei in focus",
+      "outlet": "United Daily News",
+      "title": "選前之夜拚場 九合一選舉今決勝",
+      "title_en": "Parties compete on election eve; nine-in-one elections decided today",
+      "url": "https://udn.com/news/story/125076/9906823"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-27",
+      "lean": "green",
+      "note": "Source for: Taiwan's parties hold final rallies before local elections, with Taipei and New Taipei in focus",
+      "outlet": "Liberty Times",
+      "title": "蔣萬安選前之夜批政治攻防、仇恨對立 喊話中間選民：勇敢站出來一次",
+      "title_en": "On election eve Chiang Wan-an criticizes political attacks and hatred, tells swing voters: bravely stand up once",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5655916"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-27",
+      "lean": "green",
+      "note": "Source for: Taiwan's parties hold final rallies before local elections, with Taipei and New Taipei in focus",
+      "outlet": "Liberty Times",
+      "title": "賴清德喊「洋流慧聚」應援沈伯洋！蘇巧慧選前之夜5萬人響徹板二運動場",
+      "title_en": "Lai Ching-te cheers for Puma Shen; 50,000 at Su Chiao-hui's election-eve rally in Banqiao",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5655902"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-27",
+      "lean": "international",
+      "note": "Source for: Taiwan's parties hold final rallies before local elections, with Taipei and New Taipei in focus",
+      "outlet": "Reuters (as carried by ThePrint)",
+      "title": "Packed rallies close Taiwan election campaign; China sends warplanes",
+      "title_en": "Packed rallies close Taiwan election campaign; China sends warplanes",
+      "url": "https://theprint.in/world/packed-rallies-close-taiwan-election-campaign-china-sends-warplanes/3111273/"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-26",
+      "lean": "international",
+      "note": "Source for: Taiwan's parties hold final rallies before local elections, with Taipei and New Taipei in focus",
+      "outlet": "Associated Press (as carried by WRAL)",
+      "title": "What to know about Taiwan's local elections and why they matter to China",
+      "title_en": "What to know about Taiwan's local elections and why they matter to China",
+      "url": "https://www.wral.com/news/ap/cbfaf-what-to-know-about-taiwan-s-local-elections-and-why-they-matter-to-china/"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-26",
+      "lean": "independent",
+      "note": "Source for: Taiwan's parties hold final rallies before local elections, with Taipei and New Taipei in focus",
+      "outlet": "Focus Taiwan (CNA)",
+      "title": "2026 ELECTIONS / Taipei mayor candidates cancel rallies amid road use controversy",
+      "title_en": "Taipei mayor candidates cancel rallies amid road use controversy",
+      "url": "https://focustaiwan.tw/politics/202611260011"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-27",
+      "lean": "blue",
+      "note": "Source for: Taiwan's parties hold final rallies before local elections, with Taipei and New Taipei in focus",
+      "outlet": "TVBS",
+      "title": "殷瑋大反擊！沈伯洋選前之夜封路　證實「市府早勸過」可受公評",
+      "title_en": "Yin Wei hits back over Puma Shen's election-eve road closures, confirms 'the city had advised against it'",
+      "url": "https://news.tvbs.com.tw/politics/4056911"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-27",
+      "lean": "blue",
+      "note": "Source for: Taiwan's parties hold final rallies before local elections, with Taipei and New Taipei in focus",
+      "outlet": "United Daily News",
+      "title": "選前之夜感性催票 鄭麗文籲理性守護民主 明領公投票同意廢非核家園",
+      "title_en": "Cheng Li-wun makes election-eve appeal, urges voters to take the referendum ballot and back ending the nuclear-free policy",
+      "url": "https://udn.com/news/story/124652/9906837"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-27",
+      "lean": "independent",
+      "note": "Source for: Taiwan's parties hold final rallies before local elections, with Taipei and New Taipei in focus",
+      "outlet": "CNA",
+      "title": "賴清德選前催票　小水滴匯聚成改變洋流",
+      "title_en": "Lai Ching-te urges turnout on election eve: small droplets gather into a current of change",
+      "url": "https://www.cna.com.tw/news/aipl/202611270279.aspx"
+    },
+    {
+      "beat": "energy",
+      "date": "2026-11-27",
+      "lean": "independent",
+      "note": "Source for: Parties and anti-nuclear groups make final appeals before Saturday's vote on ending the nuclear-free policy",
+      "outlet": "CNA",
+      "title": "廢除非核家園公投28日投票　藍籲終結錯誤能源政策",
+      "title_en": "Referendum on abolishing nuclear-free homeland to be held on the 28th; KMT calls for end to 'mistaken energy policy'",
+      "url": "https://www.cna.com.tw/news/aipl/202611270093.aspx"
+    },
+    {
+      "beat": "energy",
+      "date": "2026-11-26",
+      "lean": "independent",
+      "note": "Source for: Parties and anti-nuclear groups make final appeals before Saturday's vote on ending the nuclear-free policy",
+      "outlet": "CNA",
+      "title": "反核團體籲公投領票投不同意　守護非核家園",
+      "title_en": "Anti-nuclear groups urge voters to collect referendum ballot and vote no to protect nuclear-free homeland",
+      "url": "https://cna.com.tw/news/ahel/202611260101.aspx"
+    },
+    {
+      "beat": "energy",
+      "date": "2026-11-27",
+      "lean": "blue",
+      "note": "Source for: Parties and anti-nuclear groups make final appeals before Saturday's vote on ending the nuclear-free policy",
+      "outlet": "United Daily News",
+      "title": "駁網軍造謠公投讓藍白擴權 國民黨催票同意廢非核家園",
+      "title_en": "Rebutting online claims that referendum expands blue-white power, KMT urges yes vote to abolish nuclear-free homeland",
+      "url": "https://udn.com/news/story/125076/9905666"
+    },
+    {
+      "beat": "energy",
+      "date": "2026-11-27",
+      "lean": "blue",
+      "note": "Source for: Parties and anti-nuclear groups make final appeals before Saturday's vote on ending the nuclear-free policy",
+      "outlet": "TVBS",
+      "title": "2026九合一選舉公投懶人包》廢除非核家園主文、公投通過門檻與正反立場",
+      "title_en": "2026 local elections referendum explainer: question text, passage threshold and positions for and against",
+      "url": "https://news.tvbs.com.tw/politics/4038790"
+    },
+    {
+      "beat": "energy",
+      "date": "2026-11-26",
+      "lean": "green",
+      "note": "Source for: Parties and anti-nuclear groups make final appeals before Saturday's vote on ending the nuclear-free policy",
+      "outlet": "Liberty Times",
+      "title": "籲1128不同意「非核家園」公投 台灣基進三問國民黨：浪費8億違背民意值得嗎？",
+      "title_en": "Urging a no vote on Nov. 28, Taiwan Statebuilding Party puts three questions to KMT: is wasting NT$800 million against public opinion worth it?",
+      "url": "https://news.ltn.com.tw/news/Taipei/breakingnews/5654270"
+    },
+    {
+      "beat": "energy",
+      "date": "2026-11-27",
+      "lean": "blue",
+      "note": "Source for: Parties and anti-nuclear groups make final appeals before Saturday's vote on ending the nuclear-free policy",
+      "outlet": "China Times",
+      "title": "廢除非核家園公投若通過會落實？過去多次「技術性」不良紀錄引擔憂",
+      "title_en": "Would the referendum be carried out if it passes? Past 'technical' handling raises concern",
+      "url": "https://www.chinatimes.com/realtimenews/20261127004053-260407"
+    },
+    {
+      "beat": "energy",
+      "date": "2026-11-12",
+      "lean": "blue",
+      "note": "Source for: Parties and anti-nuclear groups make final appeals before Saturday's vote on ending the nuclear-free policy",
+      "outlet": "Economic Daily News (UDN, CNA copy)",
+      "title": "「廢除非核家園」公投案一次看",
+      "title_en": "The 'abolish nuclear-free homeland' referendum at a glance",
+      "url": "https://money.udn.com/money/story/7307/9874703"
+    },
+    {
+      "beat": "energy",
+      "date": "2026-11-21",
+      "lean": "green",
+      "note": "Source for: Parties and anti-nuclear groups make final appeals before Saturday's vote on ending the nuclear-free policy",
+      "outlet": "Taipei Times",
+      "title": "What Taiwan's nuclear referendum can change",
+      "title_en": "What Taiwan's nuclear referendum can change",
+      "url": "https://www.taipeitimes.com/News/feat/archives/2026/11/21/2003868117"
+    },
+    {
+      "beat": "energy",
+      "date": "2026-11-14",
+      "lean": "independent",
+      "note": "Source for: Parties and anti-nuclear groups make final appeals before Saturday's vote on ending the nuclear-free policy",
+      "outlet": "Focus Taiwan (CNA)",
+      "title": "Referendum reignites debate over Taiwan's 'non-nuclear homeland' policy",
+      "title_en": "Referendum reignites debate over Taiwan's 'non-nuclear homeland' policy",
+      "url": "https://focustaiwan.tw/politics/202611140014"
+    },
+    {
+      "beat": "energy",
+      "date": "2026-11-23",
+      "lean": "green",
+      "note": "Source for: Parties and anti-nuclear groups make final appeals before Saturday's vote on ending the nuclear-free policy",
+      "outlet": "Liberty Times",
+      "title": "發電量占比低 台電：核電重啟 不代表電價不漲",
+      "title_en": "Low share of generation; Taipower: nuclear restart does not mean electricity prices will not rise",
+      "url": "https://ec.ltn.com.tw/article/paper/1779530"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-11-27",
+      "lean": "independent",
+      "note": "Source for: Taiwan officials say Chinese state media singled out a Taipei candidate as 30 warplanes flew near the island",
+      "outlet": "CNA",
+      "title": "安全官員示警中國介選　選前之夜官媒集中攻擊沈伯洋",
+      "title_en": "Security officials warn of Chinese election interference; state media concentrate attacks on Puma Shen on election eve",
+      "url": "https://www.cna.com.tw/news/aipl/202611270270.aspx"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-11-27",
+      "lean": "independent",
+      "note": "Source for: Taiwan officials say Chinese state media singled out a Taipei candidate as 30 warplanes flew near the island",
+      "outlet": "CNA",
+      "title": "台灣人超愛用　華郵揭中國鎖定Threads進行資訊操作",
+      "title_en": "Taiwanese are heavy users: Washington Post reports China targets Threads for information operations",
+      "url": "https://www.cna.com.tw/news/aipl/202611270269.aspx"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-11-27",
+      "lean": "green",
+      "note": "Source for: Taiwan officials say Chinese state media singled out a Taipei candidate as 30 warplanes flew near the island",
+      "outlet": "SETN (CNA wire)",
+      "title": "資訊界人士：選前社群異常　上百帳號同秒按讚",
+      "title_en": "IT industry figure: abnormal social media activity before vote, 100-plus accounts 'like' in the same second",
+      "url": "https://www.setn.com/news/1946038"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-11-27",
+      "lean": "blue",
+      "note": "Source for: Taiwan officials say Chinese state media singled out a Taipei candidate as 30 warplanes flew near the island",
+      "outlet": "United Daily News",
+      "title": "九合一投票前夕 30架次共機聯合戰備警巡出海擾台",
+      "title_en": "On eve of nine-in-one vote, 30 PLA aircraft sorties harass Taiwan in joint combat readiness patrol",
+      "url": "https://udn.com/news/story/10930/9905702"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-11-26",
+      "lean": "green",
+      "note": "Source for: Taiwan officials say Chinese state media singled out a Taipei candidate as 30 warplanes flew near the island",
+      "outlet": "Taipei Times",
+      "title": "US report warns of Chinese AI persona tactics targeting Taiwan elections",
+      "title_en": "US report warns of Chinese AI persona tactics targeting Taiwan elections",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/11/26/2003868404"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-11-25",
+      "lean": "blue",
+      "note": "Source for: Taiwan officials say Chinese state media singled out a Taipei candidate as 30 warplanes flew near the island",
+      "outlet": "United Daily News",
+      "title": "沈伯洋認了拿索羅斯錢 「一毛沒進口袋」",
+      "title_en": "Puma Shen admits taking Soros money: 'not a cent went into my pocket'",
+      "url": "https://udn.com/news/story/124652/9899853"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-11-26",
+      "lean": "blue",
+      "note": "Source for: Taiwan officials say Chinese state media singled out a Taipei candidate as 30 warplanes flew near the island",
+      "outlet": "China Times",
+      "title": "藍營持續猛攻接受索羅斯金贊助 沈回擊：謠言講3年還有人上車",
+      "title_en": "Blue camp keeps up attacks over Soros funding; Shen hits back: a three-year-old rumor still finds takers",
+      "url": "https://www.chinatimes.com/realtimenews/20261126003306-260407"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-11-26",
+      "lean": "independent",
+      "note": "Source for: Taiwan officials say Chinese state media singled out a Taipei candidate as 30 warplanes flew near the island",
+      "outlet": "CNA",
+      "title": "提告傅崐萁索羅斯案敗訴　沈伯洋：法官認太扯沒人信",
+      "title_en": "Shen loses suit against Fu Kun-chi over Soros claim; Shen: judge found it too far-fetched to be believed",
+      "url": "https://www.cna.com.tw/news/aipl/202611260283.aspx"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-11-26",
+      "lean": "independent",
+      "note": "Source for: Taiwan officials say Chinese state media singled out a Taipei candidate as 30 warplanes flew near the island",
+      "outlet": "Focus Taiwan (CNA)",
+      "title": "Premier Cho calls for vigilance against cyberattacks ahead of elections",
+      "title_en": "Premier Cho calls for vigilance against cyberattacks ahead of elections",
+      "url": "https://focustaiwan.tw/politics/202611260009"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-11-27",
+      "lean": "official",
+      "note": "Source for: Taiwan raises 2026 growth forecast to 13.28 percent, the highest in nearly half a century",
+      "outlet": "DGBAS",
+      "title": "115年第3季經濟成長率saar為11.94％，yoy為14.39％；預測115及116年成長13.28％及6.51％",
+      "title_en": "Q3 2026 growth 11.94% saar, 14.39% yoy; 2026 and 2027 growth forecast at 13.28% and 6.51%",
+      "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3602&s=236908"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-11-27",
+      "lean": "independent",
+      "note": "Source for: Taiwan raises 2026 growth forecast to 13.28 percent, the highest in nearly half a century",
+      "outlet": "Focus Taiwan (CNA)",
+      "title": "Taiwan's 2026 GDP growth forecast raised to 13.28%, highest since 1978",
+      "title_en": "Taiwan's 2026 GDP growth forecast raised to 13.28%, highest since 1978",
+      "url": "https://focustaiwan.tw/business/202611270017"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-11-27",
+      "lean": "independent",
+      "note": "Source for: Taiwan raises 2026 growth forecast to 13.28 percent, the highest in nearly half a century",
+      "outlet": "CNA",
+      "title": "主計總處：明年經濟成長估6.51%　AI發展腳步不會停",
+      "title_en": "DGBAS: growth next year forecast at 6.51%; AI development will not stop",
+      "url": "https://www.cna.com.tw/news/afe/202611270234.aspx"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-11-27",
+      "lean": "independent",
+      "note": "Source for: Taiwan raises 2026 growth forecast to 13.28 percent, the highest in nearly half a century",
+      "outlet": "CNA",
+      "title": "AI仍供不應求　主計總處估明年出口破1兆美元創新高",
+      "title_en": "AI still in short supply; DGBAS expects exports to top $1 trillion next year, a record",
+      "url": "https://www.cna.com.tw/news/afe/202611270198.aspx"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-11-27",
+      "lean": "green",
+      "note": "Source for: Taiwan raises 2026 growth forecast to 13.28 percent, the highest in nearly half a century",
+      "outlet": "Liberty Times",
+      "title": "48年來最強！今年經濟成長率上修至13.28％、明年成長6.51％",
+      "title_en": "Strongest in 48 years: this year's growth revised up to 13.28%, next year's 6.51%",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5655453"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-11-27",
+      "lean": "blue",
+      "note": "Source for: Taiwan raises 2026 growth forecast to 13.28 percent, the highest in nearly half a century",
+      "outlet": "Economic Daily News (UDN)",
+      "title": "今年經濟成長率上修13.28%創48年新高 明年6.51%迎戰AI變數",
+      "title_en": "This year's growth revised up to 13.28%, a 48-year high; next year's 6.51% faces AI variables",
+      "url": "https://udn.com/news/story/7240/9906532"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-11-27",
+      "lean": "blue",
+      "note": "Source for: Taiwan raises 2026 growth forecast to 13.28 percent, the highest in nearly half a century",
+      "outlet": "China Times",
+      "title": "AI紅利！主計總處上修今年GDP至13.28％ 明年破5萬美元",
+      "title_en": "AI dividend: DGBAS raises this year's GDP growth to 13.28%; per capita GDP to top $50,000 next year",
+      "url": "https://www.chinatimes.com/realtimenews/20261127003870-260410"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-11-27",
+      "lean": "green",
+      "note": "Source for: Taiwan raises 2026 growth forecast to 13.28 percent, the highest in nearly half a century",
+      "outlet": "SETN (CNA copy)",
+      "title": "主計總處上修全年經濟成長13.28%　創近半世紀高點",
+      "title_en": "DGBAS raises full-year growth to 13.28%, highest in nearly half a century",
+      "url": "https://www.setn.com/news/1945912"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-11-27",
+      "lean": "independent",
+      "note": "Source for: Taiwan raises 2026 growth forecast to 13.28 percent, the highest in nearly half a century",
+      "outlet": "CNA",
+      "title": "10月景氣燈號連11紅史上最長　廠商看好比例高於看壞",
+      "title_en": "October business signal red for 11th month, longest on record; more firms optimistic than pessimistic",
+      "url": "https://www.cna.com.tw/news/afe/202611270201.aspx"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-11-26",
+      "lean": "independent",
+      "note": "Source for: Taipei says it is confident U.S. tariff will hold at 15 percent after Washington's overcapacity proposal",
+      "outlet": "Focus Taiwan (CNA)",
+      "title": "Q&A / What to know about the latest U.S. tariff proposals for Taiwan",
+      "title_en": "Q&A / What to know about the latest U.S. tariff proposals for Taiwan",
+      "url": "https://focustaiwan.tw/business/202611260019"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-11-27",
+      "lean": "green",
+      "note": "Source for: Taipei says it is confident U.S. tariff will hold at 15 percent after Washington's overcapacity proposal",
+      "outlet": "Liberty Times",
+      "title": "美301調查 對台灣建議稅率15％不疊加 鄭麗君：2232品項豁免比ART還多",
+      "title_en": "U.S. 301 probe proposes 15% non-stacking rate for Taiwan; Cheng Li-chiun: 2,232 exempt items, more than under ART",
+      "url": "https://ec.ltn.com.tw/article/paper/1780011"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-11-26",
+      "lean": "blue",
+      "note": "Source for: Taipei says it is confident U.S. tariff will hold at 15 percent after Washington's overcapacity proposal",
+      "outlet": "Economic Daily News (UDN)",
+      "title": "美301報告台灣獲2232項豁免 鄭麗君：有把握維持15%不疊加",
+      "title_en": "Taiwan gets 2,232 exemptions in U.S. 301 report; Cheng Li-chiun: confident of keeping 15% without stacking",
+      "url": "https://udn.com/news/story/6656/9902738"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-11-26",
+      "lean": "independent",
+      "note": "Source for: Taipei says it is confident U.S. tariff will hold at 15 percent after Washington's overcapacity proposal",
+      "outlet": "PTS",
+      "title": "美301產能調查出爐 對台關稅適用15%不疊加",
+      "title_en": "U.S. 301 capacity probe released; 15% non-stacking tariff applies to Taiwan",
+      "url": "https://news.pts.org.tw/article/837567"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-11-27",
+      "lean": "blue",
+      "note": "Source for: Taipei says it is confident U.S. tariff will hold at 15 percent after Washington's overcapacity proposal",
+      "outlet": "Commercial Times",
+      "title": "台美關稅即將底定 鄭麗君：有把握15％不疊加",
+      "title_en": "Taiwan-U.S. tariff close to settled; Cheng Li-chiun: confident of 15% without stacking",
+      "url": "https://www.ctee.com.tw/news/20261127700103-439901"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-11-27",
+      "lean": "independent",
+      "note": "Source for: Taipei says it is confident U.S. tariff will hold at 15 percent after Washington's overcapacity proposal",
+      "outlet": "Focus Taiwan (CNA)",
+      "title": "Taiwan machinery makers see limited impact from proposed U.S. tariffs",
+      "title_en": "Taiwan machinery makers see limited impact from proposed U.S. tariffs",
+      "url": "https://focustaiwan.tw/business/202611270007"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-11-27",
+      "lean": "international",
+      "note": "Source for: Taipei says it is confident U.S. tariff will hold at 15 percent after Washington's overcapacity proposal",
+      "outlet": "Taipei Times (AFP)",
+      "title": "Fresh tariffs blitz pushes Asian nations to speed up trade deals with Washington",
+      "title_en": "Fresh tariffs blitz pushes Asian nations to speed up trade deals with Washington",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2026/11/27/2003868454"
+    },
+    {
+      "beat": "society",
+      "date": "2026-11-27",
+      "lean": "independent",
+      "note": "Source for: Six detained as New Taipei closes two psychiatric nursing homes accused of confining more than 100 residents",
+      "outlet": "Focus Taiwan (CNA)",
+      "title": "6 detained, nursing homes shut down over alleged resident mistreatment",
+      "title_en": "6 detained, nursing homes shut down over alleged resident mistreatment",
+      "url": "https://focustaiwan.tw/society/202611270013"
+    },
+    {
+      "beat": "society",
+      "date": "2026-11-27",
+      "lean": "independent",
+      "note": "Source for: Six detained as New Taipei closes two psychiatric nursing homes accused of confining more than 100 residents",
+      "outlet": "CNA",
+      "title": "8縣市無精神護理之家？衛福部：早與既有體系合併",
+      "title_en": "No psychiatric nursing homes in eight counties and cities? Health ministry: long since merged into the existing system",
+      "url": "https://www.cna.com.tw/news/ahel/202611270195.aspx"
+    },
+    {
+      "beat": "society",
+      "date": "2026-11-27",
+      "lean": "green",
+      "note": "Source for: Six detained as New Taipei closes two psychiatric nursing homes accused of confining more than 100 residents",
+      "outlet": "Liberty Times",
+      "title": "蘆洲敏金、家妘護理之家宛如集中營！病患死諫 負責人母子收押",
+      "title_en": "Luzhou's Minjin and Jiayun nursing homes like a concentration camp; patient's dying protest; operator mother and son detained",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5654824"
+    },
+    {
+      "beat": "society",
+      "date": "2026-11-27",
+      "lean": "blue",
+      "note": "Source for: Six detained as New Taipei closes two psychiatric nursing homes accused of confining more than 100 residents",
+      "outlet": "United Daily News",
+      "title": "住民吃豬食、住狗籠…負責人詐領上億補助 檢曝蘆洲護理之家驚人現況",
+      "title_en": "Residents ate pig feed, lived in dog cages; operator allegedly claimed over NT$100 million in subsidies; prosecutors describe conditions at Luzhou nursing homes",
+      "url": "https://udn.com/news/story/125081/9904798"
+    },
+    {
+      "beat": "society",
+      "date": "2026-11-27",
+      "lean": "green",
+      "note": "Source for: Six detained as New Taipei closes two psychiatric nursing homes accused of confining more than 100 residents",
+      "outlet": "Liberty Times",
+      "title": "蘆洲2護理之家爆超收虐死竟評鑑合格 衛福部：疑合法掩護非法",
+      "title_en": "Two Luzhou nursing homes accused of over-admission and fatal abuse had passed evaluations; health ministry: suspected legal cover for illegal operation",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5655341"
+    },
+    {
+      "beat": "society",
+      "date": "2026-11-27",
+      "lean": "green",
+      "note": "Source for: Six detained as New Taipei closes two psychiatric nursing homes accused of confining more than 100 residents",
+      "outlet": "Liberty Times",
+      "title": "「藏遺書」才揭黑幕？蘆洲護理之家非法收容達170人 市府曝調查過程、求償方式",
+      "title_en": "Exposed only by a hidden note? Luzhou nursing homes illegally housed 170; city details its investigation and compensation routes",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5655609"
+    },
+    {
+      "beat": "society",
+      "date": "2026-11-27",
+      "lean": "green",
+      "note": "Source for: Six detained as New Taipei closes two psychiatric nursing homes accused of confining more than 100 residents",
+      "outlet": "Liberty Times",
+      "title": "「藏遺書死諫」揭凌虐黑幕 綠議員痛批新北市府稽查不力、草菅人命",
+      "title_en": "Hidden note exposes abuse; DPP councilors fault New Taipei city government's inspections",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5655269"
+    },
+    {
+      "beat": "society",
+      "date": "2026-11-27",
+      "lean": "blue",
+      "note": "Source for: Six detained as New Taipei closes two psychiatric nursing homes accused of confining more than 100 residents",
+      "outlet": "United Daily News",
+      "title": "蘆洲精神護理之家住民遭凌虐 身障團體提6訴求籲中央停止機構擴張",
+      "title_en": "Residents abused at Luzhou psychiatric nursing homes; disability groups make six demands and urge central government to stop expanding institutions",
+      "url": "https://udn.com/news/story/7266/9905783"
+    },
+    {
+      "beat": "society",
+      "date": "2026-11-27",
+      "lean": "independent",
+      "note": "Source for: Six detained as New Taipei closes two psychiatric nursing homes accused of confining more than 100 residents",
+      "outlet": "PTS",
+      "title": "蘆洲護理之家非法超收詐領上億 住民居住空間擁擠、伙食惡劣",
+      "title_en": "Luzhou nursing homes illegally over-admitted and allegedly claimed over NT$100 million; residents' quarters crowded, food poor",
+      "url": "https://news.pts.org.tw/article/837695"
+    },
+    {
+      "beat": "society",
+      "date": "2026-11-27",
+      "lean": "blue",
+      "note": "Source for: Six detained as New Taipei closes two psychiatric nursing homes accused of confining more than 100 residents",
+      "outlet": "United Daily News",
+      "title": "精神護理之家評鑑難防弊 醫師：應無預警稽查",
+      "title_en": "Evaluations of psychiatric nursing homes cannot prevent abuse; doctor: inspections should be unannounced",
+      "url": "https://udn.com/news/story/125081/9906770"
+    },
+    {
+      "beat": "culture",
+      "date": "2026-11-26",
+      "lean": "independent",
+      "note": "Source for: 'Taiwan Travelogue' named fiction book of the year by Britain's largest bookshop chain",
+      "outlet": "CNA",
+      "title": "「臺灣漫遊錄」再獲肯定　奪英國最大連鎖書店年度最佳虛構小說",
+      "title_en": "'Taiwan Travelogue' recognised again, named fiction book of the year by Britain's largest bookshop chain",
+      "url": "https://www.cna.com.tw/news/acul/202611260296.aspx"
+    },
+    {
+      "beat": "culture",
+      "date": "2026-11-26",
+      "lean": "blue",
+      "note": "Source for: 'Taiwan Travelogue' named fiction book of the year by Britain's largest bookshop chain",
+      "outlet": "United Daily News (CNA wire)",
+      "title": "「臺灣漫遊錄」再拔頭籌 奪英國最大連鎖書店年度最佳虛構小說",
+      "title_en": "'Taiwan Travelogue' comes first again, named fiction book of the year by Britain's largest bookshop chain",
+      "url": "https://udn.com/news/story/6812/9904446"
+    },
+    {
+      "beat": "culture",
+      "date": "2026-11-26",
+      "lean": "international",
+      "note": "Source for: 'Taiwan Travelogue' named fiction book of the year by Britain's largest bookshop chain",
+      "outlet": "The Arts Shelf",
+      "title": "Waterstones Book of the Year 2026: Winners Revealed",
+      "title_en": "Waterstones Book of the Year 2026: Winners Revealed",
+      "url": "https://theartsshelf.com/2026/11/26/waterstones-book-of-the-year-2026-winners/"
+    },
+    {
+      "beat": "culture",
+      "date": "2026-11-25",
+      "lean": "green",
+      "note": "Source for: 'Taiwan Travelogue' named fiction book of the year by Britain's largest bookshop chain",
+      "outlet": "Liberty Times",
+      "title": "（影音）楊双子將返台中投票 感性呼籲 「台中之光是因為有台中」、回來投票吧",
+      "title_en": "(Video) Yang Shuang-zi to return to Taichung to vote: 'the pride of Taichung exists because there is a Taichung'; come back and vote",
+      "url": "https://art.ltn.com.tw/article/breakingnews/5652835"
+    },
+    {
+      "beat": "world",
+      "date": "2026-11-27",
+      "lean": "independent",
+      "note": "The foreign ministry says it has no plan to rename the Taiwanese Representative Office in Vilnius after Lithuania's leaders raised revoking its status.",
+      "outlet": "Focus Taiwan (CNA)",
+      "title": "Taiwan rules out office name change amid Lithuanian warning",
+      "title_en": "Taiwan rules out office name change amid Lithuanian warning",
+      "url": "https://focustaiwan.tw/politics/202611270015"
+    },
+    {
+      "beat": "world",
+      "date": "2026-11-27",
+      "lean": "green",
+      "note": "Bloomberg account of President Nauseda's and Prime Minister Sinkevicius's remarks and Lithuanian complaints about Taiwanese investment.",
+      "outlet": "Taipei Times (Bloomberg)",
+      "title": "Lithuania threatens to revoke Taiwan office status to fix China ties",
+      "title_en": "Lithuania threatens to revoke Taiwan office status to fix China ties",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/27/2003868491"
+    },
+    {
+      "beat": "world",
+      "date": "2026-11-27",
+      "lean": "independent",
+      "note": "Defense industry associations from Taiwan and Romania sign an MOU in Bucharest on defense, aerospace and dual-use cooperation.",
+      "outlet": "CNA",
+      "title": "台灣與羅馬尼亞國防組織簽合作備忘錄　深化軍工航太交流",
+      "title_en": "Taiwan and Romanian defense industry groups sign cooperation memorandum",
+      "url": "https://www.cna.com.tw/news/aipl/202611270288.aspx"
+    },
+    {
+      "beat": "world",
+      "date": "2026-11-27",
+      "lean": "green",
+      "note": "Tokyo and Beijing each accuse the other's vessels of intruding near the Diaoyutai (Senkaku) islands on Nov. 26.",
+      "outlet": "Taipei Times (AFP)",
+      "title": "Japan and China trade accusations over ships incident",
+      "title_en": "Japan and China trade accusations over ships incident",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/11/27/2003868473"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-11-26",
+      "lean": "independent",
+      "note": "Mainland Affairs Council comments on the investigation of Shanghai party secretary Chen Jining and the unscheduled Taipei-Shanghai forum.",
+      "outlet": "Focus Taiwan (CNA)",
+      "title": "MAC monitoring Shanghai party chief probe as city forum remains pending",
+      "title_en": "MAC monitoring Shanghai party chief probe as city forum remains pending",
+      "url": "https://focustaiwan.tw/politics/202611260018"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-11-26",
+      "lean": "independent",
+      "note": "Analysts respond to a U.S. think-tank proposal to pull back from the first island chain and scale down commitments to Taiwan.",
+      "outlet": "Focus Taiwan (CNA)",
+      "title": "ANALYSIS / Experts question feasibility of U.S. 1st island chain withdrawal",
+      "title_en": "Experts question feasibility of U.S. first island chain withdrawal",
+      "url": "https://focustaiwan.tw/politics/202611260012"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-26",
+      "lean": "independent",
+      "note": "Thursday's campaign round-up, including party chairs' itineraries in Taoyuan, Hsinchu County and Tainan.",
+      "outlet": "Focus Taiwan (CNA)",
+      "title": "Candidates, party leaders step up campaigning ahead of Saturday's elections",
+      "title_en": "Candidates, party leaders step up campaigning ahead of Saturday's elections",
+      "url": "https://focustaiwan.tw/politics/202611260020"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-27",
+      "lean": "independent",
+      "note": "The Kuomintang's Hsinchu County candidate returns to the stage on the eighth day of a hunger strike.",
+      "outlet": "CNA",
+      "title": "竹縣長選前之夜　鄭朝方辦嘉年華徐欣瑩坐輪椅現身",
+      "title_en": "Hsinchu County election eve: Cheng Chao-fang holds carnival, Hsu Hsin-ying appears in wheelchair",
+      "url": "https://www.cna.com.tw/news/aipl/202611270282.aspx"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-27",
+      "lean": "blue",
+      "note": "Kuomintang legislators accuse the economics ministry of shielding a former Taisugar chairman over a six-year-old debt.",
+      "outlet": "United Daily News",
+      "title": "批吳乃仁欠台糖1.7億還債遙無期 國民黨團斥雙標：應依法管收",
+      "title_en": "KMT caucus says Wu Nai-jen's NT$170 million debt to Taisugar shows double standard, calls for detention",
+      "url": "https://udn.com/news/story/6656/9905362"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-27",
+      "lean": "international",
+      "note": "Background on the electorate, the nuclear referendum, the Taipei-Shanghai forum and implications for the 2028 presidential race.",
+      "outlet": "Voice of America",
+      "title": "Explainer: Why Beijing is watching Taiwan's local elections, and what they could mean for 2028",
+      "title_en": "Explainer: Why Beijing is watching Taiwan's local elections, and what they could mean for 2028",
+      "url": "https://www.voanews.com/a/explainer-why-beijing-is-watching-taiwan-s-local-elections-and-what-they-could-mean-for-2028-20261127/8228726.html"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-11-27",
+      "lean": "independent",
+      "note": "NDC October business-cycle signal stays red, composite score 40; manufacturing sentiment component slips to green.",
+      "outlet": "Focus Taiwan (CNA)",
+      "title": "Taiwan's economy 'booming' for 11th straight month, setting a record",
+      "title_en": "Taiwan's economy 'booming' for 11th straight month, setting a record",
+      "url": "https://focustaiwan.tw/business/202611270018"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-11-27",
+      "lean": "independent",
+      "note": "National Central University index falls to 65.91 in November; stock subindex down 3 points after Taiex swings.",
+      "outlet": "Focus Taiwan (CNA)",
+      "title": "Stock market jitters weigh on Taiwan consumer confidence: Survey",
+      "title_en": "Stock market jitters weigh on Taiwan consumer confidence: Survey",
+      "url": "https://focustaiwan.tw/business/202611270009"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-11-27",
+      "lean": "independent",
+      "note": "Taiex closes up 0.40% at 39,308.08 on reduced turnover of NT$666 billion; foreign investors net sellers.",
+      "outlet": "Focus Taiwan (CNA)",
+      "title": "Taiwan shares end slightly higher on late buying of TSMC",
+      "title_en": "Taiwan shares end slightly higher on late buying of TSMC",
+      "url": "https://focustaiwan.tw/business/202611270014"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-11-26",
+      "lean": "green",
+      "note": "Taiex falls 4.80% on Nov. 25 on renewed AI concerns and reports of coming U.S. Section 301 tariffs.",
+      "outlet": "Taipei Times",
+      "title": "Taiwanese shares plunge again after Tuesday's rally",
+      "title_en": "Taiwanese shares plunge again after Tuesday's rally",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2026/11/26/2003868387"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-11-26",
+      "lean": "green",
+      "note": "TIER manufacturing and services sentiment indexes fall in October; property expected to stay subdued under credit controls.",
+      "outlet": "Taipei Times",
+      "title": "Business sentiment cautious: TIER",
+      "title_en": "Business sentiment cautious: TIER",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2026/11/26/2003868385"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-11-26",
+      "lean": "green",
+      "note": "TSMC confirms a property tax filing for a possible $22.6 billion plant in Brazos County, Texas; says plans are still being evaluated.",
+      "outlet": "Taipei Times",
+      "title": "TSMC applies for tax abatement for Texas fab",
+      "title_en": "TSMC applies for tax abatement for Texas fab",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2026/11/26/2003868388"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-11-27",
+      "lean": "international",
+      "note": "Wire report that Nvidia told partners to stop server shipments to four Southeast Asian countries after new U.S. licensing rules.",
+      "outlet": "Taipei Times (Reuters, Bloomberg)",
+      "title": "Nvidia halts server sales to 4 SE Asian nations: 'FT'",
+      "title_en": "Nvidia halts server sales to 4 SE Asian nations: 'FT'",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2026/11/27/2003868455"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-11-27",
+      "lean": "independent",
+      "note": "Ministry of Economic Affairs approves three domestic investment plans, led by Kinsus's substrate expansion.",
+      "outlet": "CNA",
+      "title": "景碩砸逾600億擴產高階ABF載板　投資台灣再添3家企業",
+      "title_en": "Kinsus to spend over NT$60 billion expanding high-end ABF substrate capacity; three more firms join invest-in-Taiwan programs",
+      "url": "https://www.cna.com.tw/news/afe/202611270204.aspx"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-11-27",
+      "lean": "independent",
+      "note": "TrendForce outlook for memory prices, citing U.S. midterm results and data center uncertainty.",
+      "outlet": "CNA",
+      "title": "市調：明年DRAM價格漲幅估逐季收斂　2028年轉跌",
+      "title_en": "Market research: DRAM price gains to narrow each quarter next year, turning to declines in 2028",
+      "url": "https://www.cna.com.tw/news/afe/202611270150.aspx"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-11-27",
+      "lean": "independent",
+      "note": "Election-day rules; referendum publicity is allowed on voting day but may not serve as candidate campaigning.",
+      "outlet": "CNA",
+      "title": "九合一選舉11/28登場 中選會提醒28日零時起禁助選",
+      "title_en": "Local elections on Nov. 28; election commission reminds that campaigning is banned from midnight",
+      "url": "https://cna.com.tw/news/aipl/202611270090.aspx"
+    },
+    {
+      "beat": "energy",
+      "date": "2026-11-27",
+      "lean": "independent",
+      "note": "Taipower affiliate responds after the KMT's Tainan mayoral candidate filed a complaint with prosecutors over a floating solar tender.",
+      "outlet": "CNA",
+      "title": "烏山頭水庫光電案　台汽電：星曄綠能投標程序合法",
+      "title_en": "Wushantou Reservoir solar case: Taiwan Cogeneration says Hsing Yeh Green Energy's bid was lawful",
+      "url": "https://www.cna.com.tw/news/afe/202611270222.aspx"
+    },
+    {
+      "beat": "energy",
+      "date": "2026-11-04",
+      "lean": "green",
+      "note": "Ministry of Economic Affairs position statement after criticism of its vice minister representing the opposing side.",
+      "outlet": "Liberty Times",
+      "title": "「廢除非核家園」辦公投 經部：能源政策不應淪為政治操作",
+      "title_en": "On the nuclear-free homeland referendum, economics ministry says energy policy should not become political maneuvering",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5629527"
+    },
+    {
+      "beat": "energy",
+      "date": "2026-11-15",
+      "lean": "green",
+      "note": "Account of the second official referendum forum, with the vice economics minister and a pro-nuclear researcher.",
+      "outlet": "Taipei Times",
+      "title": "2026 Elections: Referendum reignites debate over 'non-nuclear homeland' policy",
+      "title_en": "2026 Elections: Referendum reignites debate over 'non-nuclear homeland' policy",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/15/2003867775"
+    },
+    {
+      "beat": "society",
+      "date": "2026-11-27",
+      "lean": "independent",
+      "note": "Ciaotou District Court citizen-judge panel hands down a death sentence in a 2025 abduction and murder; appeal possible.",
+      "outlet": "CNA",
+      "title": "男策劃「30人塚」殺人埋屍　一審判死2共犯判無期",
+      "title_en": "Man who planned '30-person grave' killing and burial sentenced to death at first instance; two accomplices get life",
+      "url": "https://www.cna.com.tw/news/asoc/202611270217.aspx"
+    },
+    {
+      "beat": "society",
+      "date": "2026-11-27",
+      "lean": "independent",
+      "note": "English account of the same ruling, including sentences in the earlier split trial on Nov. 2.",
+      "outlet": "Focus Taiwan (CNA)",
+      "title": "Man planning '30-person grave' sentenced to death for murder",
+      "title_en": "Man planning '30-person grave' sentenced to death for murder",
+      "url": "https://focustaiwan.tw/society/202611270019"
+    },
+    {
+      "beat": "society",
+      "date": "2026-11-27",
+      "lean": "blue",
+      "note": "TVBS report on the court's reasoning that the defendant showed no remorse.",
+      "outlet": "TVBS",
+      "title": "策劃「30人塚」殺人埋屍！主嫌一審遭判死　嗆：不後悔",
+      "title_en": "Planned '30-person grave' killing: main defendant sentenced to death at first instance, said he had no regrets",
+      "url": "https://news.tvbs.com.tw/local/4057199"
+    },
+    {
+      "beat": "society",
+      "date": "2026-11-26",
+      "lean": "independent",
+      "note": "Tour bus, light truck and two tractor-trailers collide on Freeway No. 1 before dawn; highway police investigating.",
+      "outlet": "Focus Taiwan (CNA)",
+      "title": "3 killed, 16 injured in 4-vehicle crash on Changhua freeway",
+      "title_en": "3 killed, 16 injured in 4-vehicle crash on Changhua freeway",
+      "url": "https://focustaiwan.tw/society/202611260006"
+    },
+    {
+      "beat": "society",
+      "date": "2026-11-27",
+      "lean": "independent",
+      "note": "Final ruling of four years eight months in the 2022 death of a 9-month-old at a New Taipei daycare center.",
+      "outlet": "Focus Taiwan (CNA)",
+      "title": "Supreme Court upholds caregiver's prison sentence in infant's death",
+      "title_en": "Supreme Court upholds caregiver's prison sentence in infant's death",
+      "url": "https://focustaiwan.tw/society/202611270011"
+    },
+    {
+      "beat": "society",
+      "date": "2026-11-27",
+      "lean": "independent",
+      "note": "Court approves preventive detention of a university student after a classroom knife threat on Nov. 24.",
+      "outlet": "PTS",
+      "title": "涉案學生稱持刀威脅老師不後悔 中教大：啟動退學審議",
+      "title_en": "Student accused of threatening teacher with knife says he has no regrets; National Taichung University of Education opens expulsion review",
+      "url": "https://news.pts.org.tw/article/837633"
+    },
+    {
+      "beat": "society",
+      "date": "2026-11-26",
+      "lean": "independent",
+      "note": "Financial regulator and police link unauthorized bank transfers to malware disguised as a short-video app.",
+      "outlet": "Focus Taiwan (CNA)",
+      "title": "8 banks report NT$1.82 million in unauthorized transfers: FSC",
+      "title_en": "8 banks report NT$1.82 million in unauthorized transfers: FSC",
+      "url": "https://focustaiwan.tw/society/202611260021"
+    },
+    {
+      "beat": "society",
+      "date": "2026-11-28",
+      "lean": "green",
+      "note": "Criminal Investigation Bureau says fake campaign-merchandise giveaways have defrauded at least 61 people since October.",
+      "outlet": "Taipei Times",
+      "title": "2026 Elections: Election goods giveaway scams claim 61 victims",
+      "title_en": "2026 Elections: Election goods giveaway scams claim 61 victims",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/28/2003868541"
+    },
+    {
+      "beat": "society",
+      "date": "2026-11-27",
+      "lean": "independent",
+      "note": "Gushan District cluster reaches 10 cases; 668 people tested.",
+      "outlet": "CNA",
+      "title": "高雄鼓山登革熱群聚再增3例　發送3千則簡訊示警",
+      "title_en": "Dengue cluster in Kaohsiung's Gushan grows by three cases; 3,000 warning texts sent",
+      "url": "https://www.cna.com.tw/news/ahel/202611270213.aspx"
+    },
+    {
+      "beat": "society",
+      "date": "2026-11-28",
+      "lean": "green",
+      "note": "Academics at a Taipei seminar recommend barring elementary pupils from unsupervised use of general-purpose AI tools.",
+      "outlet": "Taipei Times",
+      "title": "AI limits needed in schools: experts",
+      "title_en": "AI limits needed in schools: experts",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/28/2003868544"
+    },
+    {
+      "beat": "society",
+      "date": "2026-11-27",
+      "lean": "independent",
+      "note": "Forestry agency reports death of a rescued Formosan black bear; necropsy pending.",
+      "outlet": "CNA",
+      "title": "司馬限林道黑熊「芭甘」野放2週死亡　初步排除人為因素",
+      "title_en": "Black bear 'Bagan' dies two weeks after release near Sima Xian forest road; human causes tentatively ruled out",
+      "url": "https://www.cna.com.tw/news/asoc/202611270233.aspx"
+    },
+    {
+      "beat": "culture",
+      "date": "2026-11-26",
+      "lean": "independent",
+      "note": "Festival screens restored 'Millennium Mambo' and gives the cinematographer its Stella della Mole award.",
+      "outlet": "CNA",
+      "title": "義大利杜林電影節 專題致敬台灣攝影大師李屏賓",
+      "title_en": "Italy's Torino Film Festival pays tribute to Taiwanese cinematographer Mark Lee Ping-bin",
+      "url": "https://www.cna.com.tw/news/acul/202611260288.aspx"
+    },
+    {
+      "beat": "culture",
+      "date": "2026-11-26",
+      "lean": "green",
+      "note": "Taipei ceremony names 24 annual best design awards from entries across 26 countries and regions.",
+      "outlet": "Liberty Times",
+      "title": "2026金點設計獎揭曉 高雄車站、華碩雙螢幕筆電、慈濟鳳山工坊、台灣觀光品牌獲年度大獎",
+      "title_en": "2026 Golden Pin Design Award winners announced: Kaohsiung Station, Asus dual-screen laptop, Tzu Chi Fengshan workshop and Taiwan tourism brand take top prizes",
+      "url": "https://art.ltn.com.tw/article/breakingnews/5654812"
+    },
+    {
+      "beat": "culture",
+      "date": "2026-11-26",
+      "lean": "independent",
+      "note": "Singer Chang Hui-mei releases a self-produced single that is also a television drama theme song.",
+      "outlet": "CNA",
+      "title": "張惠妹新歌唱出遺憾後勇敢　預告唱進台積電壓軸登場",
+      "title_en": "A-mei's new single is about courage after regret; she will close a TSMC in-house event",
+      "url": "https://www.cna.com.tw/news/amov/202611260145.aspx"
+    }
+  ],
+  "summaries": {
+    "all": "Election-eve coverage dominates: final rallies, the nuclear referendum and official warnings about Chinese pressure. Business pages lead with the raised growth forecast and Washington's tariff proposal, and society pages with a nursing home investigation in New Taipei.",
+    "cross-strait": "Officials' accounts of Chinese state media reports aimed at a Taipei candidate, and the defence ministry's daily count of military aircraft around the island.",
+    "culture": "A British bookshop chain's award for the novel 'Taiwan Travelogue' and other arts reports.",
+    "economy": "The statistics agency's upgraded growth forecast, the tariff outlook for exporters, and market and industry reports.",
+    "energy": "The two sides' last appeals before the referendum on ending the nuclear-free policy, and reporting on electricity prices.",
+    "politics": "Final rallies and closing arguments before Saturday's vote in all 22 cities and counties, with the Taipei and New Taipei races drawing the most attention.",
+    "society": "The New Taipei nursing home investigation, court rulings and fraud warnings.",
+    "world": "Taiwan's response to Washington's Section 301 tariff proposal, and other foreign relations reports of the day."
+  },
+  "week": "2026-11-23"
+}

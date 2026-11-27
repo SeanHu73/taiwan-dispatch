@@ -1,0 +1,95 @@
+{
+  "issues": [
+    {
+      "id": "ai-supply-chain-and-export-controls",
+      "active": true,
+      "added_by": "claude",
+      "ask": false,
+      "beat": "economy",
+      "latest": "The statistics agency raised its 2026 growth forecast to 13.28 percent on export strength.",
+      "name": "AI supply chain and U.S. export controls",
+      "priority": false,
+      "status": "steady",
+      "updated": "2026-11-27",
+      "why": "AI server and chip exports are driving double-digit growth, and the statistics agency names new U.S. licensing rules as the main risk to its 2027 forecast."
+    },
+    {
+      "id": "china-pressure-and-pla-patrols",
+      "active": true,
+      "added_by": "claude",
+      "ask": false,
+      "beat": "cross-strait",
+      "latest": "The defence ministry said it tracked 30 Chinese military aircraft around the island on Friday.",
+      "name": "Chinese pressure around the elections and PLA patrols",
+      "priority": false,
+      "status": "heating",
+      "updated": "2026-11-27",
+      "why": "Officials report state media campaigns against a Taipei candidate, and joint combat readiness patrols were reported twice in one week."
+    },
+    {
+      "id": "election-results-and-party-fallout",
+      "active": true,
+      "added_by": "claude",
+      "ask": false,
+      "beat": "politics",
+      "latest": "Parties held their final rallies on Friday night; polls are open 8 a.m. to 4 p.m. Saturday.",
+      "name": "Local election results and party fallout",
+      "priority": false,
+      "status": "heating",
+      "updated": "2026-11-27",
+      "why": "Counting begins at 4 p.m. on Nov. 28, and the outcomes in Taipei, New Taipei, Taichung and Kaohsiung will shape leadership questions in both major parties ahead of 2028."
+    },
+    {
+      "id": "electricity-rate-review",
+      "active": true,
+      "added_by": "claude",
+      "ask": false,
+      "beat": "energy",
+      "latest": "The review is scheduled for December; no decision yet.",
+      "name": "December electricity rate review",
+      "priority": false,
+      "status": "steady",
+      "updated": "2026-11-27",
+      "why": "The rate committee meets in December to set prices from Jan. 1 after Taipower calculated a 12.83 percent increase and received a NT$71.1 billion subsidy."
+    },
+    {
+      "id": "luzhou-nursing-homes-investigation",
+      "active": true,
+      "added_by": "claude",
+      "ask": false,
+      "beat": "society",
+      "latest": "A court ordered six people detained and the city revoked both homes' licenses.",
+      "name": "New Taipei nursing homes investigation",
+      "priority": false,
+      "status": "new",
+      "updated": "2026-11-27",
+      "why": "Prosecutors have yet to indict, the health ministry begins unannounced inspections of psychiatric nursing homes next week, and the city says it will seek repayment of placement fees."
+    },
+    {
+      "id": "nuclear-power-referendum",
+      "active": true,
+      "added_by": "claude",
+      "ask": false,
+      "beat": "energy",
+      "latest": "Both sides made final appeals; outlets disagree on the threshold the measure needs to pass.",
+      "name": "Nuclear power referendum and restarts",
+      "priority": false,
+      "status": "heating",
+      "updated": "2026-11-27",
+      "why": "The Nov. 28 vote decides whether the government must abandon its nuclear-free policy, and any reactor restart would still need safety reviews."
+    },
+    {
+      "id": "us-section-301-tariffs",
+      "active": true,
+      "added_by": "claude",
+      "ask": false,
+      "beat": "world",
+      "latest": "Taipei says it expects the 15 percent ceiling to hold under Washington's new proposal.",
+      "name": "U.S. Section 301 tariffs on Taiwan",
+      "priority": false,
+      "status": "steady",
+      "updated": "2026-11-27",
+      "why": "Comments are due Jan. 5 and hearings start Jan. 25, 2027, before Washington fixes final rates and Taiwan sends its trade agreement to the Legislature."
+    }
+  ]
+}

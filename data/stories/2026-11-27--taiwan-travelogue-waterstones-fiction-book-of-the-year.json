@@ -1,0 +1,92 @@
+{
+  "beat": "culture",
+  "chart": null,
+  "context": "Yang Shuang-zi's 2020 novel, set in Japanese-ruled Taiwan in 1938 and translated into English by Lin King, won the International Booker Prize in May.",
+  "date": "2026-11-27",
+  "framing": [
+    {
+      "camp": "independent",
+      "outlets": "CNA; United Daily News (carrying CNA)",
+      "text": "Taiwanese coverage was a single Central News Agency dispatch, reprinted by United Daily News, that presented the award as another first for Taiwanese literature after the International Booker Prize. Coverage did not differ by political camp."
+    },
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "No separate Liberty Times report on the Waterstones award was found on its arts pages when checked. Its most recent coverage of Ms. Yang concerned her appeal to Taichung voters before the local elections."
+    },
+    {
+      "camp": "international",
+      "outlets": "The Arts Shelf (UK)",
+      "text": "British coverage led with Patrick Radden Keefe's \"London Falling\" as the overall winner and treated \"Taiwan Travelogue\" as one of three category winners, without the Taiwan-first angle."
+    }
+  ],
+  "headline": "'Taiwan Travelogue' named fiction book of the year by Britain's largest bookshop chain",
+  "headline_zh": "「臺灣漫遊錄」再獲肯定　奪英國最大連鎖書店年度最佳虛構小說",
+  "id": "taiwan-travelogue-waterstones-fiction-book-of-the-year",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Waterstones, the largest specialist bookshop chain in Britain, on Nov. 26 named \"Taiwan Travelogue,\" by the Taiwanese novelist Yang Shuang-zi, its Fiction Book of the Year, the Central News Agency reported from London. [1]",
+        "It is the first time a work of Taiwanese literature has been included in the chain's annual Book of the Year selection, the agency said. The English edition was translated by Lin King and is published in Britain by And Other Stories. [1][3]",
+        "Waterstones announced a shortlist of 20 titles in late October. The winners were chosen by the chain's booksellers. The overall Book of the Year went to \"London Falling,\" a work of nonfiction by the American journalist Patrick Radden Keefe about the 2019 death of a 19-year-old who fell from a London apartment. The Children's Book of the Year was \"Is This a Plum?\" by Dan and Finn Ojari. [1][3]",
+        "Bea Carvalho, the head of books at Waterstones, described the novel as a bittersweet love story disguised as a rediscovered classic and as a tribute to the art of translation that examines Taiwan's colonial history, according to the agency's Chinese-language account of her remarks. [1]",
+        "Waterstones said the three winning books would receive the backing of its shops and booksellers in stores and online. The chain has more than 300 shops in Britain, Ireland and parts of continental Europe, and said earlier Book of the Year titles had reached the top of British bestseller lists in the Christmas season. [1][2]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The novel presents itself as a Japanese writer's account of travelling in Taiwan in 1938 with a Taiwanese interpreter. Much of it is set in Taichung, Ms. Yang's home city. [3][4]",
+        "In May it won the International Booker Prize, the first work of Taiwanese literature and the first translated from Taiwanese Mandarin to do so. The prize money is divided equally between author and translator. The English translation also won the United States National Book Award for translated literature in 2024. [1][4]",
+        "Ms. Yang was in the news in Taiwan for another reason this week. In a video reported by Liberty Times on Nov. 25, she said she would return to Wuri, in Taichung, to vote in the Nov. 28 local elections and asked others from the city to do the same. \"Taichung people call me the pride of Taichung,\" she said. \"It is because there is a Taichung that I can write about Taichung\" (translated). Liberty Times said the footage came from the YouTube channel of Ho Hsin-chun, a candidate in the Taichung mayoral race. [4]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The reports reviewed carried no comment from Ms. Yang or Ms. King on the Waterstones award. [1][2][3]",
+        "Ms. Carvalho's remarks are available here only in the Central News Agency's Chinese translation; the original English wording was not checked because the Waterstones site and an ITV News report could not be opened. [1]",
+        "No sales figures for the English edition were given in the coverage. [1]"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "date": "2026-11-26",
+      "lean": "independent",
+      "n": 1,
+      "outlet": "CNA",
+      "title": "「臺灣漫遊錄」再獲肯定　奪英國最大連鎖書店年度最佳虛構小說",
+      "title_en": "'Taiwan Travelogue' recognised again, named fiction book of the year by Britain's largest bookshop chain",
+      "url": "https://www.cna.com.tw/news/acul/202611260296.aspx"
+    },
+    {
+      "date": "2026-11-26",
+      "lean": "blue",
+      "n": 2,
+      "outlet": "United Daily News (CNA wire)",
+      "title": "「臺灣漫遊錄」再拔頭籌 奪英國最大連鎖書店年度最佳虛構小說",
+      "title_en": "'Taiwan Travelogue' comes first again, named fiction book of the year by Britain's largest bookshop chain",
+      "url": "https://udn.com/news/story/6812/9904446"
+    },
+    {
+      "date": "2026-11-26",
+      "lean": "international",
+      "n": 3,
+      "outlet": "The Arts Shelf",
+      "title": "Waterstones Book of the Year 2026: Winners Revealed",
+      "title_en": "Waterstones Book of the Year 2026: Winners Revealed",
+      "url": "https://theartsshelf.com/2026/11/26/waterstones-book-of-the-year-2026-winners/"
+    },
+    {
+      "date": "2026-11-25",
+      "lean": "green",
+      "n": 4,
+      "outlet": "Liberty Times",
+      "title": "（影音）楊双子將返台中投票 感性呼籲 「台中之光是因為有台中」、回來投票吧",
+      "title_en": "(Video) Yang Shuang-zi to return to Taichung to vote: 'the pride of Taichung exists because there is a Taichung'; come back and vote",
+      "url": "https://art.ltn.com.tw/article/breakingnews/5652835"
+    }
+  ]
+}

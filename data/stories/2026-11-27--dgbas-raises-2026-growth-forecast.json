@@ -1,0 +1,159 @@
+{
+  "beat": "economy",
+  "chart": {
+    "rows": [
+      {
+        "label": "Q1 2026",
+        "value": 15.44
+      },
+      {
+        "label": "Q2 2026",
+        "value": 13.31
+      },
+      {
+        "label": "Q3 2026 (prelim.)",
+        "value": 14.39
+      },
+      {
+        "label": "Q4 2026 (forecast)",
+        "value": 10.42
+      }
+    ],
+    "source": "DGBAS, Nov. 27, 2026 release",
+    "source_url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3602&s=236908",
+    "subtitle": "Real GDP, year-over-year change, percent (Q4 is a forecast)",
+    "title": "Growth is forecast to stay in double digits through the fourth quarter",
+    "type": "bar"
+  },
+  "context": "Taiwan's statistics agency, the DGBAS, updates its growth forecast quarterly; demand for AI servers and chips has pushed growth into double digits since late 2025.",
+  "date": "2026-11-27",
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times, SETN",
+      "text": "Liberty Times led with 'strongest in 48 years' and carried the figures without official caveats or risk factors; SETN ran the CNA wire copy under a near-half-century-high headline."
+    },
+    {
+      "camp": "blue",
+      "outlets": "Economic Daily News (UDN), China Times",
+      "text": "Both reported the same figures. The Economic Daily News paired the record with 'AI variables' in its headline and listed risks including the budget review; China Times gave space to the cash handout and to rising service prices such as rent and dining out."
+    },
+    {
+      "camp": "independent",
+      "outlets": "CNA, Focus Taiwan",
+      "text": "CNA gave the most detail on Mr. Tsai's answers about U.S. midterm results, export controls and Southeast Asian server shipments. No Reuters, Bloomberg or Nikkei report on the release was found."
+    }
+  ],
+  "headline": "Taiwan raises 2026 growth forecast to 13.28 percent, the highest in nearly half a century",
+  "headline_zh": "48年來最強！今年經濟成長率上修至13.28％、明年成長6.51％",
+  "id": "dgbas-raises-2026-growth-forecast",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Taiwan's statistics agency on Friday raised its forecast for economic growth in 2026 to 13.28 percent, up 2.23 percentage points from its August estimate, saying exports had run far ahead of expectations and investment had also been revised upward. [1][5] The agency, the Directorate-General of Budget, Accounting and Statistics, also lifted its forecast for 2027 to 6.51 percent from 6.04 percent. [1]",
+        "The agency put third-quarter growth at 14.39 percent from a year earlier, 0.03 point above its October advance estimate, and revised the first and second quarters to 15.44 percent and 13.31 percent. It forecast growth of 10.42 percent in the fourth quarter, which would be the fifth consecutive quarter of double-digit expansion. [1][5]",
+        "Merchandise exports are forecast at $938.64 billion this year, an increase of 46.67 percent that the Central News Agency described as the largest in 50 years, and at $1.11 trillion in 2027, the first time above $1 trillion. [4] Real private investment is expected to grow 14.9 percent this year. Private consumption is forecast to grow 4.74 percent, 0.02 point lower than before, because stock market swings reduced the fourth-quarter estimate. [3]",
+        "Chen Shu-tzu, the minister who heads the agency, said, in remarks reported by the Economic Daily News and translated here, \"Exports will remain strong next year, which shows the domestic economy can be expected to keep growing strongly.\" [6]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The agency attributed the revision to exports of AI servers, tight supply of memory chips and substrates, and a recovery in traditional goods, CNA reported. [3] It expects GDP per capita of $46,767 this year and $50,779 in 2027, and consumer price increases of 2.07 percent this year and 1.96 percent next year. [1]",
+        "Tsai Yu-tai, who heads the agency's Department of Statistics, said the forecast took a slightly cautious view of exports because of possible further U.S. export controls and tighter regulation of AI after the Democratic Party's gains in the U.S. midterm elections. [2][3] Mr. Tsai said about 18 percent of Taiwan's AI server exports in the first 10 months went to four Southeast Asian countries now covered by expanded U.S. licensing requirements. [3] \"Overall the direction of AI development has not changed, and related equipment is still in short supply,\" he said, according to the Economic Daily News (translated). [6]",
+        "The National Development Council said the same day that its business-cycle signal stayed red in October for an 11th month, the longest such run on record, with the composite score down one point to 40. [9]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Outlets gave different reference years. Focus Taiwan said 13.28 percent would be the highest since 1978, when growth was 13.56 percent; CNA's Chinese-language report and the Economic Daily News cited Mr. Tsai as saying the highest since 1979; Liberty Times and China Times said 48 years. [2][3][5][6][7] China Times gave 2027 GDP per capita as $50,799; the agency's release says $50,779. [1][7]",
+        "The 2027 forecast includes a cash payment of NT$10,000 per person, which the National Development Council estimates adds 0.35 point to growth. China Times reported that a NT$20,000 payment is not in the forecast and that the agency will reassess once a budget bill is released. [3][7] The Economic Daily News listed the agency's risk factors as the pace of AI infrastructure, U.S. export controls and financing costs, geopolitics, U.S. Section 301 tariffs and the legislature's review of the 2027 central government budget. [6]"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "date": "2026-11-27",
+      "lean": "official",
+      "n": 1,
+      "outlet": "DGBAS",
+      "title": "115年第3季經濟成長率saar為11.94％，yoy為14.39％；預測115及116年成長13.28％及6.51％",
+      "title_en": "Q3 2026 growth 11.94% saar, 14.39% yoy; 2026 and 2027 growth forecast at 13.28% and 6.51%",
+      "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3602&s=236908"
+    },
+    {
+      "date": "2026-11-27",
+      "lean": "independent",
+      "n": 2,
+      "outlet": "Focus Taiwan (CNA)",
+      "title": "Taiwan's 2026 GDP growth forecast raised to 13.28%, highest since 1978",
+      "title_en": "Taiwan's 2026 GDP growth forecast raised to 13.28%, highest since 1978",
+      "url": "https://focustaiwan.tw/business/202611270017"
+    },
+    {
+      "date": "2026-11-27",
+      "lean": "independent",
+      "n": 3,
+      "outlet": "CNA",
+      "title": "主計總處：明年經濟成長估6.51%　AI發展腳步不會停",
+      "title_en": "DGBAS: growth next year forecast at 6.51%; AI development will not stop",
+      "url": "https://www.cna.com.tw/news/afe/202611270234.aspx"
+    },
+    {
+      "date": "2026-11-27",
+      "lean": "independent",
+      "n": 4,
+      "outlet": "CNA",
+      "title": "AI仍供不應求　主計總處估明年出口破1兆美元創新高",
+      "title_en": "AI still in short supply; DGBAS expects exports to top $1 trillion next year, a record",
+      "url": "https://www.cna.com.tw/news/afe/202611270198.aspx"
+    },
+    {
+      "date": "2026-11-27",
+      "lean": "green",
+      "n": 5,
+      "outlet": "Liberty Times",
+      "title": "48年來最強！今年經濟成長率上修至13.28％、明年成長6.51％",
+      "title_en": "Strongest in 48 years: this year's growth revised up to 13.28%, next year's 6.51%",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5655453"
+    },
+    {
+      "date": "2026-11-27",
+      "lean": "blue",
+      "n": 6,
+      "outlet": "Economic Daily News (UDN)",
+      "title": "今年經濟成長率上修13.28%創48年新高 明年6.51%迎戰AI變數",
+      "title_en": "This year's growth revised up to 13.28%, a 48-year high; next year's 6.51% faces AI variables",
+      "url": "https://udn.com/news/story/7240/9906532"
+    },
+    {
+      "date": "2026-11-27",
+      "lean": "blue",
+      "n": 7,
+      "outlet": "China Times",
+      "title": "AI紅利！主計總處上修今年GDP至13.28％ 明年破5萬美元",
+      "title_en": "AI dividend: DGBAS raises this year's GDP growth to 13.28%; per capita GDP to top $50,000 next year",
+      "url": "https://www.chinatimes.com/realtimenews/20261127003870-260410"
+    },
+    {
+      "date": "2026-11-27",
+      "lean": "green",
+      "n": 8,
+      "outlet": "SETN (CNA copy)",
+      "title": "主計總處上修全年經濟成長13.28%　創近半世紀高點",
+      "title_en": "DGBAS raises full-year growth to 13.28%, highest in nearly half a century",
+      "url": "https://www.setn.com/news/1945912"
+    },
+    {
+      "date": "2026-11-27",
+      "lean": "independent",
+      "n": 9,
+      "outlet": "CNA",
+      "title": "10月景氣燈號連11紅史上最長　廠商看好比例高於看壞",
+      "title_en": "October business signal red for 11th month, longest on record; more firms optimistic than pessimistic",
+      "url": "https://www.cna.com.tw/news/afe/202611270201.aspx"
+    }
+  ]
+}
