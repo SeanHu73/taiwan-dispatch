@@ -42,7 +42,8 @@
     if (!manifestP) {
       manifestP = getJSON(DATA + "index.json").then(function (m) {
         m = m && typeof m === "object" ? m : {};
-        return { editions: names(m.editions), linkdays: names(m.linkdays || m.editions), weekly: names(m.weekly) };
+        return { editions: names(m.editions), linkdays: names(m.linkdays || m.editions), weekly: names(m.weekly),
+          context: (Array.isArray(m.context) ? m.context : []).filter(function (c) { return c && typeof c.id === "string" && SAFE.test(c.id); }) };
       });
       manifestP.catch(function () { manifestP = null; });
     }
@@ -79,11 +80,12 @@
     if (!remoteP) {
       remoteP = getJSON(API).then(function (r) {
         if (!r || r.configured !== true) throw new Error("not configured");
-        return { configured: true, overrides: emptyOverrides(r.overrides) };
+        return { configured: true, overrides: emptyOverrides(r.overrides), queue: Array.isArray(r.queue) ? r.queue : [] };
       }).catch(function () {
-        return getJSON(DATA + "reader/watchlist-overrides.json").then(
-          function (o) { return { configured: false, overrides: emptyOverrides(o) }; },
-          function () { return { configured: false, overrides: emptyOverrides(null) }; });
+        var file = function (name) { return getJSON(DATA + "reader/" + name).catch(function () { return null; }); };
+        return Promise.all([file("watchlist-overrides.json"), file("queue.json")]).then(function (f) {
+          return { configured: false, overrides: emptyOverrides(f[0]), queue: f[1] && Array.isArray(f[1].questions) ? f[1].questions : [] };
+        });
       });
     }
     return remoteP;
@@ -212,6 +214,18 @@
       return ids.length ? loadMany("linkdays", ids) : [];
     });
     if (name === "watchlist") return watchlist();
+    if (name === "context") return manifest().then(function (m) {
+      return m.context.map(function (c) { var d = {}; for (var k in c) if (k !== "id") d[k] = c[k]; return { id: c.id, data: d }; });
+    }, function () { return []; });
+    if (name === "queue") return remote().then(function (st) { /* questions the editor has not answered yet, plus any still waiting on this device */
+      var seen = {}, out = [];
+      st.queue.concat(lsGet("pending", []).filter(function (op) { return op && op.op === "queue.add"; })).forEach(function (q) {
+        if (!q || typeof q.id !== "string" || seen[q.id]) return;
+        seen[q.id] = 1;
+        out.push({ id: q.id, data: { kind: q.kind === "background" ? "background" : "story", question: String(q.question || ""), status: q.status === "answered" ? "answered" : "open", created: q.created } });
+      });
+      return out;
+    });
     if (name === "saved") return Promise.resolve(lsGet("saved", []).filter(function (x) { return x && typeof x.id === "string"; }).map(function (x) {
       var d = {}; for (var k in x) if (k !== "id") d[k] = x[k];
       return { id: x.id, data: d };
@@ -250,7 +264,7 @@
       return Promise.resolve({ id: id });
     }
     if (this.n === "queue") {
-      return send({ op: "queue.add", id: id, date: String(d.date || ""), story_id: String(d.story_id || ""), headline: String(d.headline || "").slice(0, 300), question: String(d.question || "").slice(0, 500), created: new Date().toISOString() })
+      return send({ op: "queue.add", id: id, kind: d.kind === "background" ? "background" : "story", date: String(d.date || ""), story_id: String(d.story_id || ""), headline: String(d.headline || "").slice(0, 300), question: String(d.question || "").slice(0, 500), created: new Date().toISOString() })
         .then(function () { return { id: id }; });
     }
     return Promise.reject(new Error("read-only collection"));
@@ -264,7 +278,7 @@
       for (var i = 0; i < xs.length; i++) if (xs[i].id === id) return snap(xs[i]);
       return miss;
     });
-    if (!/^(editions|stories|linkdays|weekly)$/.test(c) || !SAFE.test(id)) return Promise.resolve(miss);
+    if (!/^(editions|stories|linkdays|weekly|context)$/.test(c) || !SAFE.test(id)) return Promise.resolve(miss);
     return getJSON(DATA + c + "/" + encodeURIComponent(id) + ".json").then(
       function (d) { return d && typeof d === "object" ? snap({ id: id, data: d }) : miss; },
       function (e) { if (e && e.status === 404) return miss; throw e; });

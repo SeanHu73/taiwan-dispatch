@@ -8,7 +8,7 @@ The site is unlisted: `robots.txt` disallows everything and the page carries a `
 
 | Path | Purpose |
 | --- | --- |
-| `index.html` | The page: Today, Week, Links and Watchlist tabs, plus search. |
+| `index.html` | The page: Today, Week, Links, Watchlist and Background tabs, plus search. |
 | `db.js` | Gives the page the database interface it expects, backed by `data/`, `localStorage` and `api/state`. |
 | `api/state.js` | Vercel serverless function that records the reader's watchlist choices and questions in this repository. |
 | `data/` | All content (see below). |
@@ -36,7 +36,8 @@ The page never lists a directory; it reads this file first.
   "editions": ["2026-11-27"],
   "linkdays": ["2026-11-27"],
   "weekly": [],
-  "stories": { "2026-11-27": ["election-eve-final-rallies", "..."] }
+  "stories": { "2026-11-27": ["election-eve-final-rallies", "..."] },
+  "context": [ { "id": "nuclear-power-positions", "title": "…", "summary": "One or two sentences.", "beat": "energy", "updated": "2026-11-28" } ]
 }
 ```
 
@@ -44,6 +45,7 @@ The page never lists a directory; it reads this file first.
 - `linkdays`: dates that have `data/linkdays/{date}.json`, newest first. If absent, `editions` is used.
 - `weekly`: Mondays that have `data/weekly/{week}.json`, newest first.
 - `stories`: story ids per edition date, in edition order.
+- `context`: one entry per background guide that has `data/context/{id}.json`. The Background tab lists guides from here without opening each file.
 
 ### `data/editions/{date}.json`
 
@@ -75,7 +77,24 @@ The page never lists a directory; it reads this file first.
 }
 ```
 
-`[n]` in a paragraph links to the source whose `n` matches. `chart` may be `null`; `party` is `kmt`, `dpp`, `tpp`, `ind` or omitted. The chart is drawn after the first section.
+Optional `background`: a list of guide ids (see below); the story then shows a "Background" section linking to them. `[n]` in a paragraph links to the source whose `n` matches; if `n` is left out, sources are numbered by their position. `chart` may be `null`; `party` is `kmt`, `dpp`, `tpp`, `ind` or omitted. The chart is drawn after the first section.
+
+### `data/context/{id}.json` (background guides)
+
+A standing guide to an issue that outlasts one day's news, for example what each party proposes in an election. It is separate from the short "Context" section inside a story.
+
+```json
+{
+  "id": "nuclear-power-positions", "title": "…", "title_zh": "…", "beat": "energy", "updated": "2026-11-28",
+  "summary": "One or two sentences.",
+  "positions_label": "Where each side stands",
+  "positions": [ { "name": "Kuomintang", "party": "kmt", "text": "What it proposes and why. [1]" } ],
+  "sections": [ { "label": "How we got here", "paragraphs": ["Text with numbered references. [2]"] } ],
+  "sources": [ { "n": 1, "outlet": "…", "lean": "independent", "title": "…", "title_en": "…", "url": "https://…", "date": "2026-11-27" } ]
+}
+```
+
+`positions` is optional; `party` is `kmt`, `dpp`, `tpp`, `ind` or omitted. Every claim carries a numbered source, as in stories.
 
 ### `data/linkdays/{date}.json`
 
@@ -121,7 +140,7 @@ A note from the last run. The page does not read it.
 ## Reader state
 
 - **Saved links** are kept in `localStorage` on each device and never leave it.
-- **Watchlist changes** (prioritise, stop or resume tracking, add an issue, answering "Still tracking this?") and **"Look into this" questions** are sent to `api/state`, which commits them to the two files below. If the function is not set up, the write key is missing or wrong, or the call fails, the change is kept on the device, the page says "Saved on this device only.", and it is retried on later visits.
+- **Watchlist changes** (prioritise, stop or resume tracking, add an issue, answering "Still tracking this?") **"Look into this" questions** and **guide requests** from the Background tab are sent to `api/state`, which commits them to the two files below. If the function is not set up, the write key is missing or wrong, or the call fails, the change is kept on the device, the page says "Saved on this device only.", and it is retried on later visits.
 
 The page asks for the write key the first time a change is made and remembers it on that device. To enter or replace the key later, open the site once with `#setkey` at the end of the address.
 
@@ -141,10 +160,10 @@ When rendering, the page starts from `data/watchlist.json` and applies `active`,
 ### `data/reader/queue.json`
 
 ```json
-{ "questions": [ { "id": "…", "date": "2026-11-27", "story_id": "story-slug", "headline": "…", "question": "…", "status": "open", "created": "2026-11-28T01:02:03.000Z" } ] }
+{ "questions": [ { "id": "…", "kind": "story", "date": "2026-11-27", "story_id": "story-slug", "headline": "…", "question": "…", "status": "open", "created": "2026-11-28T01:02:03.000Z" } ] }
 ```
 
-`status` is `open` until the editor answers it.
+`kind` is `story` for a question asked on an article, or `background` for a guide requested on the Background tab (then `question` is the topic and `story_id` is empty). `status` is `open` until the editor answers it. Open guide requests are shown on the Background tab as "Requested".
 
 ## Hosting on Vercel
 
@@ -189,7 +208,10 @@ Each daily run must commit, to the default branch:
    - For entries with `added_by: "reader"` not yet in the watchlist, add the issue to `data/watchlist.json` under the same id and fill in `beat`, `why` and `latest`.
 6. `data/weekly/{week}.json` on Sundays.
 7. `data/status.json`.
-8. `data/reader/queue.json`: read the `open` questions, answer them in the edition, and mark each one answered by setting `status` to `"answered"` and adding `answered_in` with the edition date. Do not remove or reword the reader's questions.
+8. `data/reader/queue.json`: read the `open` questions and mark each one answered by setting `status` to `"answered"` and adding `answered_in`. Do not remove or reword the reader's questions.
+   - `kind: "story"`: answer it in the edition; `answered_in` is the edition date.
+   - `kind: "background"`: research and write the guide as `data/context/{id}.json`, add its entry to `context` in `data/index.json`, and set `answered_in` to the guide id.
+9. Background guides: write one only when the reader has requested it. When a story touches an issue that has a guide, add the guide's id to the story's `background` list, and update the guide (and its `updated` date and manifest entry) when the facts in it change.
 
 The editor must **never change the reader's `active` and `priority` choices** in `data/reader/watchlist-overrides.json`, and must not delete entries from it. The one permitted edit there: when the editor sets `ask: true` on an issue again in `data/watchlist.json`, it removes the `ask` key from that issue's entry in the overrides file so the prompt shows again.
 

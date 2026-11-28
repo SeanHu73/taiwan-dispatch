@@ -1,3 +1,14 @@
 {
-  "questions": []
+  "questions": [
+    {
+      "id": "guide-local-elections-policies",
+      "kind": "background",
+      "date": "2026-11-28",
+      "story_id": "",
+      "headline": "",
+      "question": "Local elections: what each party's policies are, and how they differ",
+      "status": "open",
+      "created": "2026-11-28T00:00:00.000Z"
+    }
+  ]
 }

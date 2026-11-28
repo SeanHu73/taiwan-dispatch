@@ -125,9 +125,13 @@ function plan(op) {
 
   if (op.op === "queue.add") {
     const id = typeof op.id === "string" && ID.test(op.id) ? op.id : null;
+    const kind = op.kind === "background" ? "background" : "story";
     const storyId = typeof op.story_id === "string" && ID.test(op.story_id) ? op.story_id : null;
-    if (!id || !storyId || typeof op.date !== "string" || !DATE.test(op.date)) return null;
-    const entry = { id, date: op.date, story_id: storyId, headline: text(op.headline, 300), question: text(op.question, 500), status: "open",
+    const date = typeof op.date === "string" && DATE.test(op.date) ? op.date : null;
+    const question = text(op.question, 500);
+    if (!id) return null;
+    if (kind === "story" ? (!storyId || !date) : !question) return null; /* a guide request needs a topic; a story question needs its story */
+    const entry = { id, kind, date: date || "", story_id: storyId || "", headline: text(op.headline, 300), question, status: "open",
       created: typeof op.created === "string" && STAMP.test(op.created) ? op.created : now };
     return { path: QUEUE, message: "Reader: queue a question", apply(d) {
       d = queueShape(d);
@@ -165,8 +169,10 @@ module.exports = async function handler(req, res) {
     const cfg = config();
     if (req.method === "GET") {
       if (!cfg) return reply(res, 200, { configured: false });
-      const f = await readFile(cfg, OVERRIDES, {});
-      return reply(res, 200, { configured: true, overrides: overridesShape(f.data) });
+      const [f, q] = await Promise.all([readFile(cfg, OVERRIDES, {}), readFile(cfg, QUEUE, {})]);
+      const open = queueShape(q.data).questions.filter((x) => x && typeof x.id === "string" && x.status === "open").slice(-MAX_OPEN)
+        .map((x) => ({ id: x.id, kind: x.kind === "background" ? "background" : "story", question: text(x.question, 500), status: "open", created: x.created }));
+      return reply(res, 200, { configured: true, overrides: overridesShape(f.data), queue: open });
     }
     if (req.method !== "POST") { res.setHeader("Allow", "GET, POST"); return reply(res, 405, { error: "method" }); }
     if (!cfg) return reply(res, 503, { error: "not configured" });
