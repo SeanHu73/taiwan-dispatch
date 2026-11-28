@@ -135,7 +135,7 @@
   }
 
   /* Changes not yet delivered wait in device storage and are retried. */
-  var chain = Promise.resolve();
+  var chain = Promise.resolve(), results = {};
   function flush(interactive) {
     chain = chain.then(function () { return doFlush(interactive); }, function () { return doFlush(interactive); });
     return chain;
@@ -152,6 +152,7 @@
         return post(p[0], key).then(function (r) {
           if (r.status === 200 || r.status === 400) { /* 400: the server will never accept it, so drop it */
             if (r.status === 200 && r.body && r.body.overrides) st.overrides = emptyOverrides(r.body.overrides);
+            if (r.status === 200 && r.body && p[0].id) results[p[0].id] = r.body;
             var q = lsGet("pending", []); q.shift(); lsSet("pending", q);
             return next();
           }
@@ -166,7 +167,7 @@
     var p = lsGet("pending", []);
     p.push(op);
     lsSet("pending", p.slice(-200));
-    return flush(true).then(function (ok) { if (!ok) note(LOCAL_NOTE); });
+    return flush(true).then(function (ok) { if (!ok) note(LOCAL_NOTE); return ok; });
   }
 
   function watchlist() {
@@ -222,7 +223,9 @@
       st.queue.concat(lsGet("pending", []).filter(function (op) { return op && op.op === "queue.add"; })).forEach(function (q) {
         if (!q || typeof q.id !== "string" || seen[q.id]) return;
         seen[q.id] = 1;
-        out.push({ id: q.id, data: { kind: q.kind === "background" ? "background" : "story", question: String(q.question || ""), status: q.status === "answered" ? "answered" : "open", created: q.created } });
+        out.push({ id: q.id, data: { kind: q.kind === "background" ? "background" : "story", question: String(q.question || ""), status: q.status === "answered" ? "answered" : "open",
+          date: String(q.date || ""), story_id: String(q.story_id || ""), answered_in: typeof q.answered_in === "string" && SAFE.test(q.answered_in) ? q.answered_in : "",
+          run_requested: typeof q.run_requested === "string" ? q.run_requested : "", created: q.created } });
       });
       return out;
     });
@@ -264,8 +267,8 @@
       return Promise.resolve({ id: id });
     }
     if (this.n === "queue") {
-      return send({ op: "queue.add", id: id, kind: d.kind === "background" ? "background" : "story", date: String(d.date || ""), story_id: String(d.story_id || ""), headline: String(d.headline || "").slice(0, 300), question: String(d.question || "").slice(0, 500), created: new Date().toISOString() })
-        .then(function () { return { id: id }; });
+      return send({ op: "queue.add", id: id, kind: d.kind === "background" ? "background" : "story", run: d.run === true, date: String(d.date || ""), story_id: String(d.story_id || ""), headline: String(d.headline || "").slice(0, 300), question: String(d.question || "").slice(0, 500), created: new Date().toISOString() })
+        .then(function (ok) { return { id: id, synced: !!ok, fired: !!(results[id] && results[id].fired) }; });
     }
     return Promise.reject(new Error("read-only collection"));
   };
@@ -303,6 +306,7 @@
 
   var db = {
     collection: function (name) { return new Query(String(name)); },
+    refresh: function () { manifestP = null; remoteP = null; }, /* read the manifest and reader state again next time */
     doc: function (path) {
       var s = String(path), i = s.indexOf("/");
       return new Doc(i < 0 ? s : s.slice(0, i), i < 0 ? "" : s.slice(i + 1));

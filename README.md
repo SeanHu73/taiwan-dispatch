@@ -163,7 +163,7 @@ When rendering, the page starts from `data/watchlist.json` and applies `active`,
 { "questions": [ { "id": "…", "kind": "story", "date": "2026-11-27", "story_id": "story-slug", "headline": "…", "question": "…", "status": "open", "created": "2026-11-28T01:02:03.000Z" } ] }
 ```
 
-`kind` is `story` for a question asked on an article, or `background` for a guide requested on the Background tab (then `question` is the topic and `story_id` is empty). `status` is `open` until the editor answers it. Open guide requests are shown on the Background tab as "Requested".
+`kind` is `story` for a question asked on an article, or `background` for a guide request (`question` is the topic; `story_id` and `date` are set when it was asked from an article, and `run_requested` holds the time a cloud run was started for it). `status` is `open` until the editor answers it. Open guide requests are shown on the Background tab as "Requested".
 
 ## Hosting on Vercel
 
@@ -183,9 +183,26 @@ Then add three environment variables (Project → Settings → Environment Varia
 | `GITHUB_REPO` | This repository as `owner/name`, for example `your-account/taiwan-dispatch`. |
 | `WRITE_KEY` | A long passphrase you make up. Whoever knows it can change the watchlist and queue questions. |
 
+Two more variables are optional. They make the "Get background" button on an article start a cloud run straight away instead of waiting for the next edition:
+
+| Name | Value |
+| --- | --- |
+| `ROUTINE_FIRE_URL` | The Fire URL of the on-demand routine, of the form `https://api.anthropic.com/v1/claude_code/routines/trig_…/fire`. |
+| `ROUTINE_TOKEN` | The token generated for that routine's API trigger. Shown once; do not commit it. |
+
 Redeploy after adding or changing variables. Without them the site still works; reader changes just stay on each device.
 
 Every commit redeploys the site, including the small commits the function makes for reader changes.
+
+### "Get background" and the on-demand routine
+
+On an article, the floating **Get background** button asks what the reader wants explained and sends it to `api/state` with `run: true`. The function records the request in `data/reader/queue.json` (with `run_requested`) and, when the two routine variables are set, starts the cloud routine "Taiwan Dispatch guide on demand" with the request as its payload. That routine researches the topic, writes `data/context/{id}.json`, updates `data/index.json`, marks the request answered and pushes to `main`. The page checks every 40 seconds and shows the guide in the article's Background section when it lands, usually after several minutes. At most 10 runs can be started in 24 hours; further requests wait for the next edition.
+
+To set the routine up at claude.ai/code/routines, edit "Taiwan Dispatch guide on demand":
+
+1. Add this repository to the routine's repositories and allow it to push to `main` (not only `claude/` branches).
+2. In the Trigger row choose **+** → **API**, copy the Fire URL into `ROUTINE_FIRE_URL`, click **Generate token** and copy the token into `ROUTINE_TOKEN`.
+3. Redeploy the site on Vercel.
 
 ### Creating the GitHub token
 

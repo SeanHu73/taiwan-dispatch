@@ -1,7 +1,8 @@
 /* Vercel serverless function: the reader's watchlist choices and questions.
    GET  /api/state  -> { configured, overrides }
    POST /api/state  -> one change, committed to this repository through the GitHub contents API.
-   Environment: GITHUB_TOKEN, GITHUB_REPO ("owner/name"), WRITE_KEY. No dependencies. */
+   Environment: GITHUB_TOKEN, GITHUB_REPO ("owner/name"), WRITE_KEY.
+   Optional, for "Get it now": ROUTINE_FIRE_URL and ROUTINE_TOKEN start the on-demand cloud routine. No dependencies. */
 "use strict";
 
 const crypto = require("crypto");
@@ -12,6 +13,8 @@ const MAX_BODY = 4096;
 const MAX_ISSUES = 300;
 const MAX_OPEN = 100;
 const MAX_QUEUE = 300;
+const MAX_RUNS_PER_DAY = 10;
+const FIRE_URL = /^https:\/\/api\.anthropic\.com\/v1\/claude_code\/routines\/trig_[A-Za-z0-9]+\/fire$/;
 const ID = /^[a-z0-9][a-z0-9-]{0,79}$/;
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
 const STAMP = /^\d{4}-\d{2}-\d{2}T[\d:.]{5,12}Z$/;
@@ -20,6 +23,28 @@ function config() {
   const token = process.env.GITHUB_TOKEN, repo = process.env.GITHUB_REPO, key = process.env.WRITE_KEY;
   if (!token || !key || !/^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(repo || "")) return null;
   return { token, repo, key };
+}
+
+function routine() {
+  const url = process.env.ROUTINE_FIRE_URL, token = process.env.ROUTINE_TOKEN;
+  return url && token && FIRE_URL.test(url) ? { url, token } : null;
+}
+
+/* Start the on-demand routine. Returns true when a cloud session was created. */
+async function fire(rt, entry) {
+  try {
+    const r = await fetch(rt.url, {
+      method: "POST",
+      headers: {
+        "Authorization": "Bearer " + rt.token,
+        "anthropic-version": "2023-06-01",
+        "anthropic-beta": "experimental-cc-routine-2026-04-01",
+        "Content-Type": "application/json"
+      },
+      body: JSON.stringify({ text: JSON.stringify({ request_id: entry.id, topic: entry.question, date: entry.date, story_id: entry.story_id, headline: entry.headline }) })
+    });
+    return r.status === 200;
+  } catch (e) { return false; }
 }
 
 function reply(res, status, body) {
@@ -133,9 +158,15 @@ function plan(op) {
     if (kind === "story" ? (!storyId || !date) : !question) return null; /* a guide request needs a topic; a story question needs its story */
     const entry = { id, kind, date: date || "", story_id: storyId || "", headline: text(op.headline, 300), question, status: "open",
       created: typeof op.created === "string" && STAMP.test(op.created) ? op.created : now };
-    return { path: QUEUE, message: "Reader: queue a question", apply(d) {
+    const wantRun = kind === "background" && op.run === true && !!routine();
+    const p = { path: QUEUE, message: "Reader: queue a question", entry, run: false, apply(d) {
       d = queueShape(d);
+      p.run = false;
       if (d.questions.some((q) => q && q.id === id)) return false;
+      if (wantRun) { /* cap how often the reader's button can start a cloud run */
+        const dayAgo = Date.now() - 864e5;
+        if (d.questions.filter((q) => q && Date.parse(q.run_requested || "") > dayAgo).length < MAX_RUNS_PER_DAY) { entry.run_requested = now; p.run = true; }
+      }
       if (d.questions.filter((q) => q && q.status === "open").length >= MAX_OPEN) return "full";
       d.questions.push(entry);
       while (d.questions.length > MAX_QUEUE) { /* drop the oldest answered question */
@@ -145,6 +176,7 @@ function plan(op) {
       }
       return d;
     } };
+    return p;
   }
   return null;
 }
@@ -170,9 +202,11 @@ module.exports = async function handler(req, res) {
     if (req.method === "GET") {
       if (!cfg) return reply(res, 200, { configured: false });
       const [f, q] = await Promise.all([readFile(cfg, OVERRIDES, {}), readFile(cfg, QUEUE, {})]);
-      const open = queueShape(q.data).questions.filter((x) => x && typeof x.id === "string" && x.status === "open").slice(-MAX_OPEN)
-        .map((x) => ({ id: x.id, kind: x.kind === "background" ? "background" : "story", question: text(x.question, 500), status: "open", created: x.created }));
-      return reply(res, 200, { configured: true, overrides: overridesShape(f.data), queue: open });
+      const all = queueShape(q.data).questions.filter((x) => x && typeof x.id === "string");
+      const view = (x) => ({ id: x.id, kind: x.kind === "background" ? "background" : "story", question: text(x.question, 500), status: x.status === "open" ? "open" : "answered",
+        date: text(x.date, 10), story_id: text(x.story_id, 80), answered_in: text(x.answered_in, 120), run_requested: text(x.run_requested, 30), created: text(x.created, 30) });
+      const list = all.filter((x) => x.status === "open").slice(-MAX_OPEN).concat(all.filter((x) => x.status !== "open" && x.kind === "background").slice(-30)).map(view);
+      return reply(res, 200, { configured: true, overrides: overridesShape(f.data), queue: list, run_now: !!routine() });
     }
     if (req.method !== "POST") { res.setHeader("Allow", "GET, POST"); return reply(res, 405, { error: "method" }); }
     if (!cfg) return reply(res, 503, { error: "not configured" });
@@ -189,6 +223,7 @@ module.exports = async function handler(req, res) {
     const result = await commit(cfg, p);
     if (result === "full") return reply(res, 400, { error: "full" });
     const out = { ok: true };
+    if (p.run) out.fired = await fire(routine(), p.entry);
     if (p.path === OVERRIDES) out.overrides = overridesShape((await readFile(cfg, OVERRIDES, {})).data);
     return reply(res, 200, out);
   } catch (e) {
