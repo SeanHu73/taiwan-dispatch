@@ -1,0 +1,109 @@
+{
+  "beat": "cross-strait",
+  "chart": null,
+  "context": "Beijing claims Taiwan and refuses to talk with President Lai Ching-te; Taiwanese officials accused it of trying to sway these local elections, which it denies.",
+  "date": "2026-11-28",
+  "framing": [
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency",
+      "text": "Was alone among the Taiwanese outlets reviewed in reporting from Shanghai on Chinese censorship of the election and in carrying analysts on cross-strait effects."
+    },
+    {
+      "camp": "international",
+      "outlets": "Reuters, AP, AFP",
+      "text": "Put China at the center of their election stories, citing military activity before the vote and Beijing's attacks on Mr. Shen."
+    },
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "No dedicated report on China's reaction was found Saturday night; a commentary credited young voters with acting as a 'shield' against disinformation and cognitive operations."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, TVBS",
+      "text": "Election-night coverage reviewed did not address China's reaction; it concentrated on domestic results and party leadership."
+    }
+  ],
+  "headline": "Chinese platforms restrict discussion of Taiwan's vote as analysts expect little change in cross-strait ties",
+  "headline_zh": "台灣九合一選舉討論　中國社群微博相關話題內容被限流或屏蔽",
+  "id": "china-weibo-limits-taiwan-election-talk",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Chinese social media restricted discussion of Taiwan's local elections on Saturday, the Central News Agency reported from Shanghai. A Weibo hashtag on the elections returned only a few posts and a notice that the content was \"根據相關法律法規和政策…未予顯示\" (\"not displayed in accordance with relevant laws, regulations and policies,\" translated), and by about 8 p.m. the agency's reporter found no related discussion [1]. Searches on Xiaohongshu returned no relevant results, the agency reported [1].",
+        "No statement from Beijing's Taiwan Affairs Office on the results had appeared in the coverage reviewed by late Saturday. Bao Chengke, a Shanghai-based scholar of Taiwan affairs, told the Central News Agency that Taipei Mayor Chiang Wan-an's re-election meant the annual Taipei-Shanghai forum would likely continue, though he said a breakthrough in relations was unlikely [1]."
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "Before the vote, Taiwan's defense ministry reported 33 Chinese military aircraft and eight warships around the island, and Chinese state media attacked Puma Shen, the governing party's Taipei candidate, saying the United States had backed him and \"deeply interfered\" in the vote, Reuters reported [2]. The Associated Press reported that Taiwanese authorities accused Beijing of trying to undermine trust in the electoral system, an accusation China rejected [3]. Agence France-Presse reported that the government had warned of \"cognitive warfare\" and \"transnational repression\" [4].",
+        "Reuters noted that Cheng Li-wun, the Kuomintang chairwoman, met Xi Jinping in April and that her party has not chosen a candidate for the 2028 presidential election [2]. A Liberty Times commentary credited young voters with fact-checking that it called a \"台灣之盾\" (\"shield for Taiwan,\" translated) against disinformation and cognitive operations [6]."
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Analysts quoted by the Central News Agency differed on what comes next. Wang Chih-sheng of Central Police University said all three sides, blue, green and Beijing, could read the results as favorable and that Beijing might adopt a softer approach, aimed at farmers' and fishermen's associations and young people [5]. Huang Kuei-po of National Chengchi University said policy toward Beijing remained in Mr. Lai's hands and that he expected the president's rhetoric to ease [5]. Neither view could be tested Saturday night, and Beijing's official reading of the results was not yet known."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "date": "2026-11-28",
+      "lean": "independent",
+      "n": 1,
+      "outlet": "Central News Agency",
+      "title": "台灣九合一選舉討論　中國社群微博相關話題內容被限流或屏蔽",
+      "title_en": "Discussion of Taiwan's elections restricted or blocked on Chinese platform Weibo",
+      "url": "https://www.cna.com.tw/news/acn/202611280160.aspx"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "international",
+      "n": 2,
+      "outlet": "Reuters (as carried by ThePrint)",
+      "title": "Ruling party makes gains in Taiwan local elections watched by China",
+      "title_en": "Ruling party makes gains in Taiwan local elections watched by China",
+      "url": "https://theprint.in/world/ruling-party-makes-gains-in-taiwan-local-elections-watched-by-china/3111936/"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "international",
+      "n": 3,
+      "outlet": "AP (as carried by Springfield News-Sun)",
+      "title": "Candidate criticized by China concedes Taipei mayoral race in Taiwan's local elections",
+      "title_en": "Candidate criticized by China concedes Taipei mayoral race in Taiwan's local elections",
+      "url": "https://www.springfieldnewssun.com/nation-world/taiwan-awaits-local-election-results-as-china-watches/article_d36b05cb-7e17-53ca-8c4a-dced3cef540e.html"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "international",
+      "n": 4,
+      "outlet": "AFP (as carried by Free Malaysia Today)",
+      "title": "Taipei's mayor re-elected in tight election race",
+      "title_en": "Taipei's mayor re-elected in tight election race",
+      "url": "https://www.freemalaysiatoday.com/category/world/2026/11/28/taipei-s-mayor-re-elected-in-tight-election-race"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "independent",
+      "n": 5,
+      "outlet": "Central News Agency",
+      "title": "九合一選舉結果陸續出爐　分析：對兩岸關係影響有限",
+      "title_en": "As results come in, analysts see limited effect on cross-strait relations",
+      "url": "https://www.cna.com.tw/news/acn/202611280159.aspx"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "green",
+      "n": 6,
+      "outlet": "Liberty Times",
+      "title": "快評》「洋流」才是未來 藍綠都須謙卑",
+      "title_en": "Commentary: the 'Shen wave' is the future; both camps must be humble",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656661"
+    }
+  ]
+}

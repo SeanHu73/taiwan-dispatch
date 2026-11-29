@@ -6,11 +6,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "economy",
-      "latest": "The statistics agency raised its 2026 growth forecast to 13.28 percent on export strength.",
+      "latest": "Gigabyte says the GB300 rack traced to Shanghai was a sample shipped under an export license to a Malaysian customer; Nvidia's Jensen Huang faces U.S. hearings Dec. 1 to 3.",
       "name": "AI supply chain and U.S. export controls",
       "priority": false,
-      "status": "steady",
-      "updated": "2026-11-27",
+      "status": "heating",
+      "updated": "2026-11-29",
       "why": "AI server and chip exports are driving double-digit growth, and the statistics agency names new U.S. licensing rules as the main risk to its 2027 forecast."
     },
     {
@@ -19,11 +19,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "cross-strait",
-      "latest": "The defence ministry said it tracked 30 Chinese military aircraft around the island on Friday.",
+      "latest": "The Taiwan Affairs Office said the vote cannot stop unification; the Mainland Affairs Council told Beijing to respect voters' choices.",
       "name": "Chinese pressure around the elections and PLA patrols",
       "priority": false,
-      "status": "heating",
-      "updated": "2026-11-27",
+      "status": "steady",
+      "updated": "2026-11-29",
       "why": "Officials report state media campaigns against a Taipei candidate, and joint combat readiness patrols were reported twice in one week."
     },
     {
@@ -32,11 +32,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "politics",
-      "latest": "Parties held their final rallies on Friday night; polls are open 8 a.m. to 4 p.m. Saturday.",
+      "latest": "Final count: Kuomintang 11, governing party 10, independent 1; recounts filed in Yunlin and Hualien, and the KMT chairwoman canceled a U.K. trip as two deputies offered to resign.",
       "name": "Local election results and party fallout",
       "priority": false,
       "status": "heating",
-      "updated": "2026-11-27",
+      "updated": "2026-11-29",
       "why": "Counting begins at 4 p.m. on Nov. 28, and the outcomes in Taipei, New Taipei, Taichung and Kaohsiung will shape leadership questions in both major parties ahead of 2028."
     },
     {
@@ -53,16 +53,42 @@
       "why": "The rate committee meets in December to set prices from Jan. 1 after Taipower calculated a 12.83 percent increase and received a NT$71.1 billion subsidy."
     },
     {
+      "id": "legislative-by-elections-2027",
+      "active": true,
+      "added_by": "claude",
+      "ask": false,
+      "beat": "politics",
+      "latest": "Seven governing-party seats and Kinmen's Kuomintang seat will fall vacant; parties are weighing nominees.",
+      "name": "Legislative by-elections after the local vote",
+      "priority": false,
+      "status": "new",
+      "updated": "2026-11-29",
+      "why": "Eight district legislators won local posts, so by-elections are due within three months of the Dec. 25 inauguration and will test both parties' leadership before 2028."
+    },
+    {
+      "id": "lithuania-office-name-dispute",
+      "active": true,
+      "added_by": "claude",
+      "ask": false,
+      "beat": "world",
+      "latest": "Taiwan's foreign ministry said it has no plan to rename the office after Lithuania's president and prime minister raised unilateral action.",
+      "name": "Lithuania and the Taiwanese office's name",
+      "priority": false,
+      "status": "new",
+      "updated": "2026-11-28",
+      "why": "Lithuania's leaders say they could revoke the office's legal status unilaterally while Taipei refuses to rename it, and Vilnius wants to restore ties with Beijing."
+    },
+    {
       "id": "luzhou-nursing-homes-investigation",
       "active": true,
       "added_by": "claude",
       "ask": false,
       "beat": "society",
-      "latest": "A court ordered six people detained and the city revoked both homes' licenses.",
+      "latest": "New Taipei says it flagged one home in July and referred it to prosecutors in September; councilors demand past inspection records.",
       "name": "New Taipei nursing homes investigation",
       "priority": false,
-      "status": "new",
-      "updated": "2026-11-27",
+      "status": "heating",
+      "updated": "2026-11-28",
       "why": "Prosecutors have yet to indict, the health ministry begins unannounced inspections of psychiatric nursing homes next week, and the city says it will seek repayment of placement fees."
     },
     {
@@ -71,11 +97,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "energy",
-      "latest": "Both sides made final appeals; outlets disagree on the threshold the measure needs to pass.",
+      "latest": "Taipower says Maanshan's restart plan passed regulatory review with safety checks pending and a Kuosheng plan is being prepared; the cabinet keeps its three conditions.",
       "name": "Nuclear power referendum and restarts",
       "priority": false,
       "status": "heating",
-      "updated": "2026-11-27",
+      "updated": "2026-11-29",
       "why": "The Nov. 28 vote decides whether the government must abandon its nuclear-free policy, and any reactor restart would still need safety reviews."
     },
     {
@@ -84,11 +110,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "world",
-      "latest": "Taipei says it expects the 15 percent ceiling to hold under Washington's new proposal.",
+      "latest": "Taiwan's main business association welcomed the proposed 15 percent ceiling and urged the government to keep negotiating.",
       "name": "U.S. Section 301 tariffs on Taiwan",
       "priority": false,
       "status": "steady",
-      "updated": "2026-11-27",
+      "updated": "2026-11-29",
       "why": "Comments are due Jan. 5 and hearings start Jan. 25, 2027, before Washington fixes final rates and Taiwan sends its trade agreement to the Legislature."
     }
   ]

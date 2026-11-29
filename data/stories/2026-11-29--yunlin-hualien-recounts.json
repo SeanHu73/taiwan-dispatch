@@ -1,0 +1,187 @@
+{
+  "beat": "politics",
+  "chart": {
+    "rows": [
+      {
+        "label": "KMT, 2022 (Chang Li-shan)",
+        "party": "kmt",
+        "value": 56.57
+      },
+      {
+        "label": "DPP, 2022 (Liu Chien-kuo)",
+        "party": "dpp",
+        "value": 41.6
+      },
+      {
+        "label": "KMT, 2026 (Chang Chia-chun)",
+        "party": "kmt",
+        "value": 49.16
+      },
+      {
+        "label": "DPP, 2026 (Liu Chien-kuo)",
+        "party": "dpp",
+        "value": 49.21
+      }
+    ],
+    "source": "China Times, from election commission results",
+    "source_url": "https://www.chinatimes.com/realtimenews/20261129002876-260407",
+    "subtitle": "Share of the vote in Yunlin County magistrate elections, percent (2022 and 2026)",
+    "title": "Yunlin's magistrate race swung by about seven points from 2022",
+    "type": "bar"
+  },
+  "context": "Taiwan's law lets a runner-up seek a recount within seven days when the margin is 0.3 percent of valid votes or less; courts then have 20 days to finish.",
+  "date": "2026-11-29",
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Stressed the court's procedure and the Democratic Progressive Party lawyer's account that the missing bags were misfiled, and carried Ms. Yu's call for unity in Hualien."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, China Times",
+      "text": "United Daily News gave a detailed account of the search for missing items and the overnight reversal in Douliu; China Times quoted both lawyers and analysed the Kuomintang's lost votes in Yunlin."
+    },
+    {
+      "camp": "independent",
+      "outlets": "CNA, Focus Taiwan, PTS",
+      "text": "Focused on recount law, deadlines, deposits and the number of invalid ballots in each county."
+    }
+  ],
+  "headline": "Recounts sought in Yunlin and Hualien as court finds voter registers missing during ballot sealing",
+  "headline_zh": "雲林完成638個票匭查封　2選舉名冊、3袋用餘票未尋獲",
+  "id": "yunlin-hualien-recounts",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "The Yunlin District Court finished sealing all 638 ballot boxes from the county's magistrate race on Sunday evening, after the Kuomintang candidate, Chang Chia-chun, applied for a full recount of a contest she lost by 173 votes. Court staff could not find two voter registers and three bags of unused ballots during the nine-hour process, the Central News Agency reported. [1][2]",
+        "Ms. Chang's opponent, Liu Chien-kuo of the governing Democratic Progressive Party, was declared the winner late Saturday, when the Central Election Commission's final count reversed results that had shown her ahead. [5][10] In Hualien County, the independent candidate Chang Chun applied for a recount on Sunday after losing to the Kuomintang's Yu Shu-chen by 357 votes, 63,013 to 62,656. [6][7][8] In Douliu, Yunlin's county seat, the Democratic Progressive Party's Yin Ling-ying also applied for a recount after losing the mayoral race by 27 votes. [5][9]",
+        "During the sealing, staff at first also could not find two bags of magistrate ballots, which were later found inside a sack meant for council ballots, United Daily News reported. [3] Liu Po-fan, a lawyer for Mr. Liu, said election workers had apparently mixed the bags, and that torn ballot bags had been recorded in the court's notes but were unlikely to affect the recount. [2][4] The Yunlin County Election Commission said all ballots were stored safely and that workers may have put items in the wrong bags in the rush. [1][4] The judge had both sides' lawyers sign and photograph a record of the missing items. [2]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "Under the Public Officials Election and Recall Act, the runner-up may seek a recount within seven days of the vote when the margin is no more than 0.3 percent of valid votes, paying a deposit of NT$3 for each voter on the rolls of the stations to be recounted. [9] Ms. Chang paid more than NT$1 million and Mr. Chang paid NT$500,000. [1][6] The Yunlin court said it would recount more than 350,000 ballots within the 20 days the law allows and could begin this week; the Hualien court planned to seal 344 boxes on Monday afternoon and assign 20 judges. [1][6]",
+        "The final count leaves the Kuomintang with 11 of the 22 city and county posts, the Democratic Progressive Party with 10, and the independent Kao Hung-an in Hsinchu City. [2][12] In Yunlin, the Kuomintang's share fell to 49.16 percent from 56.57 percent in 2022, while Mr. Liu's rose to 49.21 percent from 41.6 percent, China Times reported. [11] The count ran until late Saturday because one polling station in Douliu added Indigenous council votes into the general council total, the county election commission said. [5][10]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Both challengers point to invalid ballots: more than 8,000 in Yunlin and more than 2,500 in Hualien. [5][7] Mr. Chang's campaign said footage showed workers counting stacks of ballots without observers seeing the marks; Ms. Yu said the number of invalid ballots did not show the count was flawed. [7][9] Whether the missing registers and unused ballots matter is for the court's panel to decide. [1] Mr. Liu's lawyer said a recount would not be affected; Ms. Chang's lawyer, Chu Chi-jen, said only that the campaign would wait for the court's findings. [2] This digest's election-night report, based on earlier counts, gave a smaller Hualien margin than the 357 votes now cited."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "date": "2026-11-29",
+      "lean": "independent",
+      "n": 1,
+      "outlet": "CNA",
+      "title": "雲林完成638個票匭查封　2選舉名冊、3袋用餘票未尋獲",
+      "title_en": "Yunlin finishes sealing 638 ballot boxes; two voter registers and three bags of unused ballots not found",
+      "url": "https://www.cna.com.tw/news/aloc/202611290172.aspx"
+    },
+    {
+      "date": "2026-11-29",
+      "lean": "green",
+      "n": 2,
+      "outlet": "Liberty Times",
+      "title": "耗時9小時封庫！雲林縣長驗票流程、用餘票名冊遺失 法官將開會認定",
+      "title_en": "Nine hours to seal the vault: judges to meet on Yunlin recount process and missing registers and unused ballots",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657760"
+    },
+    {
+      "date": "2026-11-29",
+      "lean": "blue",
+      "n": 3,
+      "outlet": "United Daily News",
+      "title": "雲林縣長驗票現場驚爆選舉名冊和空白票憑空消失 加派法官全力追查",
+      "title_en": "Voter registers and blank ballots go missing at Yunlin recount site; more judges sent to search",
+      "url": "https://udn.com/news/story/124652/9909453"
+    },
+    {
+      "date": "2026-11-29",
+      "lean": "blue",
+      "n": 4,
+      "outlet": "China Times",
+      "title": "雲林縣長驗票  部分選舉名冊、空白票不見了？選委會發聲",
+      "title_en": "Yunlin recount: some registers and blank ballots missing? Election commission responds",
+      "url": "https://www.chinatimes.com/realtimenews/20261129002997-260407"
+    },
+    {
+      "date": "2026-11-29",
+      "lean": "independent",
+      "n": 5,
+      "outlet": "PTS",
+      "title": "雲林僅差173票張嘉郡聲請驗票 地院查封票匭擬20日內完成計票",
+      "title_en": "Chang Chia-chun seeks recount after 173-vote loss; court seals boxes, plans to finish within 20 days",
+      "url": "https://news.pts.org.tw/article/837867"
+    },
+    {
+      "date": "2026-11-29",
+      "lean": "independent",
+      "n": 6,
+      "outlet": "CNA",
+      "title": "張峻聲請驗票花蓮地院將查封344個票匭　游淑貞：尊重民主機制",
+      "title_en": "Chang Chun seeks recount; Hualien court to seal 344 boxes; Yu Shu-chen says she respects the democratic process",
+      "url": "https://www.cna.com.tw/news/aloc/202611290159.aspx"
+    },
+    {
+      "date": "2026-11-29",
+      "lean": "independent",
+      "n": 7,
+      "outlet": "PTS",
+      "title": "花蓮張峻質疑廢票過多聲請驗票 游淑貞：尊重個人的權益",
+      "title_en": "Hualien's Chang Chun questions high number of invalid ballots and seeks recount; Yu Shu-chen says she respects his rights",
+      "url": "https://news.pts.org.tw/article/837830"
+    },
+    {
+      "date": "2026-11-29",
+      "lean": "green",
+      "n": 8,
+      "outlet": "Liberty Times",
+      "title": "花蓮縣長票差357票全面驗票 游淑貞：尊重民主機制",
+      "title_en": "Full recount in Hualien after 357-vote margin; Yu Shu-chen says she respects the democratic process",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657448"
+    },
+    {
+      "date": "2026-11-29",
+      "lean": "independent",
+      "n": 9,
+      "outlet": "Focus Taiwan",
+      "title": "3 election candidates to seek recounts after narrow defeats",
+      "title_en": "3 election candidates to seek recounts after narrow defeats",
+      "url": "https://focustaiwan.tw/politics/202611290014"
+    },
+    {
+      "date": "2026-11-29",
+      "lean": "blue",
+      "n": 10,
+      "outlet": "United Daily News",
+      "title": "雲林縣長選舉的關鍵票匭重新計票 使藍綠縣長、市長大逆轉",
+      "title_en": "Recount of key ballot boxes reverses Yunlin magistrate and Douliu mayor results",
+      "url": "https://udn.com/news/story/124652/9908516"
+    },
+    {
+      "date": "2026-11-29",
+      "lean": "blue",
+      "n": 11,
+      "outlet": "China Times",
+      "title": "雲林選票藍綠板塊位移 藍失3萬票綠增2.5萬票結局改寫",
+      "title_en": "Yunlin vote shifts: KMT loses 30,000 votes, DPP gains 25,000, changing the outcome",
+      "url": "https://www.chinatimes.com/realtimenews/20261129002876-260407"
+    },
+    {
+      "date": "2026-11-29",
+      "lean": "independent",
+      "n": 12,
+      "outlet": "Focus Taiwan",
+      "title": "KMT chair Cheng calls off U.K. visit after election setbacks",
+      "title_en": "KMT chair Cheng calls off U.K. visit after election setbacks",
+      "url": "https://focustaiwan.tw/politics/202611290016"
+    }
+  ]
+}

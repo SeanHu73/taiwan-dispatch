@@ -1,0 +1,132 @@
+{
+  "beat": "politics",
+  "chart": null,
+  "context": "Seven district legislators won local executive posts on Nov. 28, and the law requires by-elections within three months when more than a year of the term remains.",
+  "date": "2026-11-28",
+  "framing": [
+    {
+      "camp": "blue",
+      "outlets": "TVBS, United Daily News",
+      "text": "TVBS headlined that Ms. Cheng did not accept defeat and attacked judicial interference; United Daily News pointed out that she did not address responsibility and raised questions about her leadership."
+    },
+    {
+      "camp": "green",
+      "outlets": "SETN, Liberty Times",
+      "text": "Emphasized five counties turning from blue to green and the muted livestream, and reported the vote-buying candidates' defeats and the by-election arithmetic."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency",
+      "text": "Reported the Taiwan People's Party gains and Ms. Lu's apology without commentary."
+    }
+  ],
+  "headline": "Kuomintang chairwoman orders a review and blames prosecutors as seven legislative by-elections loom",
+  "headline_zh": "不認敗選反嗆司法介入！鄭麗文喊沒空顧影自憐　著手立委補選、2028",
+  "id": "kmt-review-tpp-gains-by-elections",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Cheng Li-wun, the Kuomintang chairwoman, ordered a review of every county and city on Saturday night and said the election had seen the harshest intervention by prosecutors since Taiwan democratized, as her party lost at least five posts it had held, TVBS and United Daily News reported [1][2].",
+        "\"司法介入最粗暴、規模最大的一次\" (\"the most brutal and largest-scale judicial intervention,\" translated), Ms. Cheng said, naming Yilan, Hsinchu County and Changhua as the places most affected [1][2]. United Daily News reported that she also said the losses were not due to judicial intervention alone, that the party chairmen in Hsinchu County and Changhua had resigned, that she did not mention Taichung and that she did not answer questions about personnel changes or a planned trip to Britain [2]. The party had \"沒有時間顧影自憐、療傷止痛\" (\"no time for self-pity or to nurse its wounds,\" translated), she said, pointing to coming by-elections and the 2028 presidential race [2]. SETN reported that the party's livestream of her remarks lost sound for about 10 seconds [3].",
+        "The Taiwan People's Party won more than 30 council seats, up from 14 in 2022, and can form caucuses in six councils, its chairman, Huang Kuo-chang, said, according to the Central News Agency [4]. \"治理國家不能只靠網軍跟媒體\" (\"Governing a country cannot rely only on online armies and media,\" translated), he said of the governing party, United Daily News reported [5]."
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "Seven district legislators won executive posts, six from the Democratic Progressive Party and one from the Kuomintang, and their seats will go to by-elections, the Liberty Times reported [6]. If Chang Chia-chun's claimed win in Yunlin is confirmed, her at-large seat will pass to the next name on the Kuomintang list [6]. The by-elections affect a legislature in which the opposition parties together hold a majority.",
+        "Prosecutors had detained vote-buying suspects across several counties in the campaign's final weeks. In Miaoli, where prosecutors said 18 people had been detained, three detained candidates all lost, the Liberty Times reported [7]. In Taichung, Mayor Lu Shiow-yen stood beside the defeated Kuomintang candidate and said, \"沒競選成功，覺得非常抱歉\" (\"We did not succeed, and I am very sorry,\" translated), the Central News Agency reported [8]."
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Ms. Cheng offered no evidence on Saturday for her claim of political use of prosecutions, and neither the Justice Ministry nor prosecutors had responded in the coverage reviewed. United Daily News reported that whether she would resign or reshuffle the party leadership was being watched, and that some party members read her planned trip abroad as a way to avoid pressure to step down [9]. Dates for the by-elections have not been set [6]."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "date": "2026-11-28",
+      "lean": "blue",
+      "n": 1,
+      "outlet": "TVBS",
+      "title": "不認敗選反嗆司法介入！鄭麗文喊沒空顧影自憐　著手立委補選、2028",
+      "title_en": "Not conceding defeat, Cheng attacks judicial interference and turns to by-elections and 2028",
+      "url": "https://news.tvbs.com.tw/politics/4057889"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "blue",
+      "n": 2,
+      "outlet": "United Daily News",
+      "title": "2026大選／九合一選舉落幕…鄭麗文二度感謝侯友宜 未談敗選責任",
+      "title_en": "Cheng thanks Hou Yu-ih twice, does not address responsibility for defeat",
+      "url": "https://udn.com/news/story/124652/9908230"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "green",
+      "n": 3,
+      "outlet": "SETN",
+      "title": "5縣市藍天變綠地！鄭麗文現身了「兩度鞠躬」　直播慘被「消音10秒」",
+      "title_en": "Five counties turn green; Cheng bows twice, livestream muted for 10 seconds",
+      "url": "https://www.setn.com/news/1946538"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "independent",
+      "n": 4,
+      "outlet": "Central News Agency",
+      "title": "黃國昌：民眾黨拿下逾30席議員　6縣市可成立黨團",
+      "title_en": "Huang Kuo-chang: TPP wins over 30 council seats, can form caucuses in six",
+      "url": "https://www.cna.com.tw/news/aipl/202611280176.aspx"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "blue",
+      "n": 5,
+      "outlet": "United Daily News",
+      "title": "2026大選／民眾黨議員席次翻倍！黃國昌：拿下30席議員、6縣市將有議會黨團",
+      "title_en": "TPP doubles council seats; Huang: 30 seats, caucuses in six",
+      "url": "https://udn.com/news/story/125080/9908203"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "green",
+      "n": 6,
+      "outlet": "Liberty Times",
+      "title": "藍綠7區域立委選上縣市長 缺額將啟動補選",
+      "title_en": "Seven district legislators win local posts; vacancies trigger by-elections",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656837"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "green",
+      "n": 7,
+      "outlet": "Liberty Times",
+      "title": "苗栗何秀綿等3候選人涉賄選羈押禁見 開票均未當選",
+      "title_en": "Three Miaoli candidates detained in vote-buying cases all lose",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656836"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "independent",
+      "n": 8,
+      "outlet": "Central News Agency",
+      "title": "盧秀燕陪江啟臣宣布敗選　抱歉未競選成功",
+      "title_en": "Lu Shiow-yen joins Chiang Chi-chen in conceding, apologizes",
+      "url": "https://www.cna.com.tw/news/aipl/202611280179.aspx"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "blue",
+      "n": 9,
+      "outlet": "United Daily News",
+      "title": "2026大選當選結果／藍營守住雙北與桃園、丟了台中 鄭麗文21時30分發表談話",
+      "title_en": "KMT holds Taipei, New Taipei and Taoyuan, loses Taichung; Cheng to speak",
+      "url": "https://udn.com/news/story/125076/9908166"
+    }
+  ]
+}

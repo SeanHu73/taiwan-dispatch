@@ -1,0 +1,160 @@
+{
+  "beat": "energy",
+  "chart": {
+    "rows": [
+      {
+        "label": "Yes",
+        "party": null,
+        "value": 7297939
+      },
+      {
+        "label": "No",
+        "party": null,
+        "value": 4482615
+      },
+      {
+        "label": "Yes votes required (one-quarter of electorate)",
+        "party": null,
+        "value": 5000959
+      }
+    ],
+    "source": "Central Election Commission, as reported by the Central News Agency",
+    "source_url": "https://www.cna.com.tw/news/aipl/202611280187.aspx",
+    "subtitle": "Referendum No. 22 votes, unofficial count at 9:28 p.m., Nov. 28, and the minimum yes vote required",
+    "title": "Yes votes cleared both the majority and the one-quarter thresholds",
+    "type": "bar"
+  },
+  "context": "Taiwan shut its last reactor in May 2025 under the governing party's 'nuclear-free homeland' policy; the Kuomintang caucus put the policy to a national vote.",
+  "date": "2026-11-28",
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Reported the passage as a count story and stressed that the question names no concrete measures, leaving its legal effect open."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, TVBS",
+      "text": "Gave room to Ms. Cheng's call to restart reactors quickly and to the record yes vote, while also carrying the anti-nuclear groups' statements in full."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Focus Taiwan",
+      "text": "Focused on the thresholds, the legal obligation under the Referendum Act and the cabinet's response."
+    },
+    {
+      "camp": "international",
+      "outlets": "AP",
+      "text": "Mentioned the vote briefly, tying it to AI-driven power demand, without reporting the outcome."
+    }
+  ],
+  "headline": "Voters approve ending Taiwan's nuclear-free policy; the cabinet says it respects the result",
+  "headline_zh": "廢除非核家園公投通過　同意票跨過1/4門檻",
+  "id": "nuclear-free-homeland-referendum-passes",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "A national referendum asking whether the government should use nuclear power to revive the economy and abandon its \"nuclear-free homeland\" policy passed on Saturday, clearing both legal thresholds, according to Central Election Commission figures reported by the Central News Agency [1][2].",
+        "At 9:28 p.m., the count stood at 7,297,939 votes in favor and 4,482,615 against, the agency reported [2]. To pass, yes votes had to outnumber no votes and reach one-quarter of the 20,003,835 eligible voters, or 5,000,959, a mark the yes side crossed during the evening, the Central News Agency and the Liberty Times reported [1][3].",
+        "Li Hui-chih, the cabinet spokeswoman, said Premier Cho Jung-tai \"尊重投票結果\" (\"respects the result,\" translated) and that the government would keep pursuing its \"second energy transition\" and expand wind, solar, geothermal and other renewables, the Central News Agency and TVBS reported [2][4]. She said nuclear power would be handled by specialist agencies under three principles: no safety concerns, a solution for nuclear waste and social consensus [2][4]."
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "Under Article 30 of the Referendum Act, when a referendum on a major policy passes, the president or the responsible authorities must take the necessary measures to carry it out, the Central News Agency reported [1]. The Liberty Times noted that the question does not say which measures, so its practical effect could be disputed [3]. United Daily News described the vote as the fourth on nuclear power in eight years [5]. The Associated Press reported that supporters cited growing electricity demand from the artificial intelligence industry [6].",
+        "Cheng Li-wun, the Kuomintang chairwoman, said Taiwan should restart nuclear power as quickly as possible and that the vote should end nearly 40 years of internal conflict over energy, United Daily News reported [7]. Huang Shih-hsiu, a pro-nuclear campaigner, said the yes vote had beaten the record set in a 2018 referendum, the paper reported [5]."
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Opponents disputed what the vote authorizes. The National Anti-Nuclear Action Platform said, \"公投不是核電重啟的空白授權，核安與核廢紅線也不容退讓\" (\"The referendum is not a blank authorization to restart nuclear power, and the red lines on safety and waste cannot be crossed,\" translated), and urged legislators not to pressure the safety review of the Maanshan plant, TVBS and United Daily News reported [9][5]. Outlets reported the threshold differently: most gave 5,000,959, while one Central News Agency report gave 5,009,590 and Focus Taiwan 5,009,095 [1][2][8]; one-quarter of the stated electorate is 5,000,959. Final totals await the commission."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "date": "2026-11-28",
+      "lean": "independent",
+      "n": 1,
+      "outlet": "Central News Agency",
+      "title": "廢除非核家園公投通過　同意票跨過1/4門檻",
+      "title_en": "Referendum to abolish nuclear-free homeland passes; yes votes cross one-quarter threshold",
+      "url": "https://www.cna.com.tw/news/aipl/202611280146.aspx"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "independent",
+      "n": 2,
+      "outlet": "Central News Agency",
+      "title": "廢除非核家園公投通過　政院：尊重並審慎因應核電議題",
+      "title_en": "Referendum passes; cabinet says it respects result and will handle nuclear issue carefully",
+      "url": "https://www.cna.com.tw/news/aipl/202611280187.aspx"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "green",
+      "n": 3,
+      "outlet": "Liberty Times",
+      "title": "「廢除非核家園」公投即將通過！雙門檻皆達成",
+      "title_en": "Referendum on abolishing nuclear-free homeland about to pass; both thresholds met",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656616"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "blue",
+      "n": 4,
+      "outlet": "TVBS",
+      "title": "同意票大勝近200萬張！廢除非核家園公投過關　政院回應了",
+      "title_en": "Yes wins by nearly 2 million votes; cabinet responds",
+      "url": "https://news.tvbs.com.tw/politics/4057877"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "blue",
+      "n": 5,
+      "outlet": "United Daily News",
+      "title": "2026公投開票結果／8年來4度核能公投「雙門檻通過」 環團：核安紅線不容退讓",
+      "title_en": "Fourth nuclear referendum in eight years passes both thresholds; environmental groups: safety red lines cannot be crossed",
+      "url": "https://udn.com/news/story/125076/9908102"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "international",
+      "n": 6,
+      "outlet": "AP (as carried by Springfield News-Sun)",
+      "title": "Candidate criticized by China concedes Taipei mayoral race in Taiwan's local elections",
+      "title_en": "Candidate criticized by China concedes Taipei mayoral race in Taiwan's local elections",
+      "url": "https://www.springfieldnewssun.com/nation-world/taiwan-awaits-local-election-results-as-china-watches/article_d36b05cb-7e17-53ca-8c4a-dced3cef540e.html"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "blue",
+      "n": 7,
+      "outlet": "United Daily News",
+      "title": "2026公投開票結果／廢除非核家園公投通過 鄭麗文：凝聚符合時代、全新的全民共識",
+      "title_en": "Referendum passes; Cheng Li-wun: build a new national consensus for the times",
+      "url": "https://udn.com/news/story/125076/9908236"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "independent",
+      "n": 8,
+      "outlet": "Focus Taiwan",
+      "title": "LIVE UPDATE/Taiwan local elections live results",
+      "title_en": "LIVE UPDATE/Taiwan local elections live results",
+      "url": "https://focustaiwan.tw/politics/202611285002"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "blue",
+      "n": 9,
+      "outlet": "TVBS",
+      "title": "核電公投通過！廢核團體發3聲明　強調「核安、核廢紅線不容退讓」",
+      "title_en": "Nuclear referendum passes; anti-nuclear groups issue three statements",
+      "url": "https://news.tvbs.com.tw/politics/4057885"
+    }
+  ]
+}

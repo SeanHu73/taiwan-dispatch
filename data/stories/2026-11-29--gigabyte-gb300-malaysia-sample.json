@@ -1,0 +1,116 @@
+{
+  "beat": "economy",
+  "chart": null,
+  "context": "Taiwanese companies assemble most of the world's AI servers, and the United States bars exports of Nvidia's most advanced chips to China without a license.",
+  "date": "2026-11-29",
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Carried Gigabyte's statement in detail and linked it to congressional pressure on Nvidia ahead of Mr. Huang's hearings."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, Economic Daily News",
+      "text": "Ran the Central News Agency's report of the statement and, separately, an industry call for stricter customer checks on server exports."
+    },
+    {
+      "camp": "independent",
+      "outlets": "CNA",
+      "text": "Reported the company's clarification and its outlook, and noted that markets are watching the U.S. hearings."
+    }
+  ],
+  "headline": "Gigabyte says Nvidia rack found in Shanghai was a licensed sample shipped to Malaysia",
+  "headline_zh": "彭博追查GB300流入中國　技嘉：流程合法合規",
+  "id": "gigabyte-gb300-malaysia-sample",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Gigabyte Technology, the Taiwanese server maker, said on Sunday that an Nvidia GB300 server rack that Bloomberg had traced to a data center in Shanghai was a sample machine it shipped to a customer in Malaysia in late 2025, and that it had applied for and received an export license before the shipment. [1][2][3]",
+        "The company said the process was \"complete, lawful and compliant\" (translated) and that it strictly follows the latest U.S. chip export rules. [1][2] It did not say how the rack reached China; the Liberty Times noted that this remained unclear. [2]",
+        "Gigabyte also said it would help customers in four Southeast Asian countries covered by new U.S. controls on imports of advanced AI chips apply for U.S. licenses, and would ship once they were approved. It said the rules would not affect its inventory or results because demand was strong and it could rearrange the order of shipments, and repeated that it expected strong growth in 2027. [1][2]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "Bloomberg reported last week that two Chinese companies had installed Nvidia Blackwell-based equipment at the Yangtze River Delta computing project in Shanghai and pledged it as collateral for loans, including a 96 million yuan loan secured on a GB300 NVL72 rack, according to Economic Daily News. Bloomberg matched the rack's serial number to Gigabyte through a public warranty database; Gigabyte builds Nvidia chips into servers and racks. [1][4]",
+        "Jason Chen, chairman of Acer and of the Taipei Computer Association, said after the election that foreign media were watching the large volume of Taiwanese AI servers going to Southeast Asia, and that \"know your customer\" checks were very important, Economic Daily News reported. \"Taiwan's industry must first stay healthy before it can seek growth,\" he said (translated). [5]",
+        "The scrutiny comes as Nvidia's chief executive, Jensen Huang, who returned to the post after a resignation of 11 days, prepares to answer questions in Washington. He is scheduled for a closed, transcribed interview with three House committees on Dec. 1 and a public hearing of the Senate Banking Committee on Dec. 3, the Liberty Times reported, citing NPR. Lawmakers are expected to focus on whether advanced Nvidia chips reached China. [6] Investment advisers told the Central News Agency that Taiwan's stock market would watch the hearings. [7]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "How the rack traveled from Malaysia to Shanghai, and whether anyone broke U.S. export rules, has not been established. Gigabyte's account of the shipment has not been confirmed by U.S. authorities or the Malaysian customer, which it did not name. [1][2]",
+        "It is also not clear which four Southeast Asian countries are covered by the new controls; the company's statement, as reported, did not name them. [1]"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "date": "2026-11-29",
+      "lean": "independent",
+      "n": 1,
+      "outlet": "CNA",
+      "title": "彭博追查GB300流入中國　技嘉：流程合法合規",
+      "title_en": "Bloomberg traces GB300 into China; Gigabyte says process was lawful and compliant",
+      "url": "https://www.cna.com.tw/news/afe/202611290171.aspx"
+    },
+    {
+      "date": "2026-11-29",
+      "lean": "green",
+      "n": 2,
+      "outlet": "Liberty Times",
+      "title": "外媒追查GB300流入中國 技嘉正式回應了",
+      "title_en": "Foreign media trace GB300 into China; Gigabyte formally responds",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5657722"
+    },
+    {
+      "date": "2026-11-29",
+      "lean": "blue",
+      "n": 3,
+      "outlet": "United Daily News (CNA wire)",
+      "title": "彭博追查GB300流入中國大陸 技嘉：相關流程完整且合法合規",
+      "title_en": "Bloomberg traces GB300 into mainland China; Gigabyte says the process was complete, lawful and compliant",
+      "url": "https://udn.com/news/story/7240/9909521"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "blue",
+      "n": 4,
+      "outlet": "Economic Daily News (UDN)",
+      "title": "彭博：輝達GB300流入中國 牽涉黃樂",
+      "title_en": "Bloomberg: Nvidia GB300 flowed into China, involving Huang Le",
+      "url": "https://udn.com/news/story/125066/9906796"
+    },
+    {
+      "date": "2026-11-29",
+      "lean": "blue",
+      "n": 5,
+      "outlet": "Economic Daily News (UDN)",
+      "title": "外媒盯上台灣AI伺服器大量流向東南亞 科技業籲強化法遵",
+      "title_en": "Foreign media watch flow of Taiwanese AI servers to Southeast Asia; tech industry urges stronger compliance",
+      "url": "https://udn.com/news/story/7240/9908437"
+    },
+    {
+      "date": "2026-11-29",
+      "lean": "green",
+      "n": 6,
+      "outlet": "Liberty Times",
+      "title": "黃仁勳回鍋惹怒美國會！點名川普持股限期交代 黃樂案簡報藏轉折",
+      "title_en": "Jensen Huang's return angers U.S. Congress; lawmakers press Trump over Nvidia shares",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5657331"
+    },
+    {
+      "date": "2026-11-29",
+      "lean": "independent",
+      "n": 7,
+      "outlet": "CNA",
+      "title": "台股選後動向　投顧：聚焦黃仁勳聽證會、美利率決策",
+      "title_en": "Taiwan stocks after the election: advisers focus on Huang hearings and U.S. rate decision",
+      "url": "https://www.cna.com.tw/news/afe/202611290035.aspx"
+    }
+  ]
+}

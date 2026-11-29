@@ -1,0 +1,175 @@
+{
+  "beat": "politics",
+  "chart": {
+    "rows": [
+      {
+        "label": "Taoyuan: Chang San-cheng",
+        "party": "kmt",
+        "value": 55.68
+      },
+      {
+        "label": "Taipei: Chiang Wan-an",
+        "party": "kmt",
+        "value": 53.73
+      },
+      {
+        "label": "Kaohsiung: Lai Jui-lung",
+        "party": "dpp",
+        "value": 52.9
+      },
+      {
+        "label": "Tainan: Chen Ting-fei",
+        "party": "dpp",
+        "value": 52.49
+      },
+      {
+        "label": "New Taipei: Lee Shu-chuan",
+        "party": "kmt",
+        "value": 51.21
+      },
+      {
+        "label": "Taichung: Ho Hsin-chun",
+        "party": "dpp",
+        "value": 50.68
+      }
+    ],
+    "source": "Central Election Commission, as reported by the Liberty Times",
+    "source_url": "https://news.ltn.com.tw/news/politics/breakingnews/5656768",
+    "subtitle": "Winner's share of the vote in each special municipality, percent, unofficial Central Election Commission count at 9:30 p.m., Nov. 28",
+    "title": "The six largest cities split three to three, with Taichung the closest race",
+    "type": "bar"
+  },
+  "context": "Taiwan elected mayors, county magistrates and councilors in all 22 cities and counties on Nov. 28; in 2022 the governing Democratic Progressive Party won only five.",
+  "date": "2026-11-28",
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Led with the Kuomintang's loss of Taichung and the D.P.P. flipping five counties and cities, and ran a commentary on Changhua calling the Kuomintang's eight-year advantage a good hand played into a loss."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, TVBS, China Times",
+      "text": "Led with the Kuomintang holding the three northern cities and quoted academics saying the D.P.P. improved but did not reach a majority of posts and that anti-China messaging worked less well in local races."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Focus Taiwan",
+      "text": "Ran race-by-race declarations with time stamps and repeated that results were unofficial; its analysis focused on limited cross-strait effects."
+    },
+    {
+      "camp": "international",
+      "outlets": "Reuters (as carried by ThePrint)",
+      "text": "Framed the result as gains for the governing party in elections watched by China and noted that the Kuomintang has not yet chosen a 2028 candidate."
+    }
+  ],
+  "headline": "Governing party rises to nine local seats as the Kuomintang keeps Taipei, New Taipei and Taoyuan",
+  "headline_zh": "九合一大選落幕！國民黨丟掉台中 六都版圖藍綠各半",
+  "id": "dpp-gains-kmt-holds-north",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "The governing Democratic Progressive Party won at least nine of Taiwan's 22 city and county executive posts in local elections on Saturday, up from five four years ago, while the opposition Kuomintang held the capital and the two other large northern cities, according to unofficial counts reported by Reuters and Taiwanese media [1][2][3].",
+        "The six largest cities split evenly. The Kuomintang kept Taipei, New Taipei and Taoyuan; the D.P.P. kept Tainan and Kaohsiung and took Taichung, the second most populous city, which the Kuomintang had governed for eight years, the Liberty Times reported, citing Central Election Commission figures at 9:30 p.m. [2]. In Taichung, Ho Hsin-chun of the D.P.P. won 50.68 percent to 48.39 percent for Chiang Chi-chen, the closest of the six races [2].",
+        "Outside the big cities, the D.P.P. also took Changhua, Yilan, Hsinchu County and Chiayi City from the Kuomintang, United Daily News reported [4], and lost Penghu, according to TVBS [5]. Focus Taiwan said Hsinchu County's result was the party's first win there since 1997 [3]. In Chiayi City, Wang Mei-hui of the D.P.P. received 69,815 votes, or 53.28 percent, against 55,364 for Chang Chi-kai, who was backed jointly by the Kuomintang and the Taiwan People's Party, the Central News Agency reported [6]. In Hsinchu City, Kao Hung-an, an independent supported by both opposition parties, was re-elected [3]."
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "Reuters reported that the campaigns centered on transport and the environment rather than relations with China [1]. President Lai Ching-te, who also chairs the D.P.P., said at party headquarters, \"雖然選舉總有勝負，但民主永遠是贏家\" (\"Although elections always have winners and losers, democracy is always the winner,\" translated), and pledged that the central government would work with every county and city government regardless of party, China Times reported [7].",
+        "Liao Ta-chi, a political scientist quoted by TVBS, said the north remained blue and the south green, with central Taiwan, and Taichung in particular, now the real swing region [5]. Wang Ching-hsing of National Cheng Kung University told TVBS that parties should not read the result as a guide to the 2028 presidential election, recalling that the D.P.P.'s heavy local defeat in 2018 was followed by the 2019 protest movement [5]. Wang Chih-sheng, a professor at Central Police University, told the Central News Agency that the effect on relations with Beijing would be \"相對有限\" (\"relatively limited,\" translated) [8]."
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The final count of executive posts depends on Hualien and Yunlin, where margins were within the 0.3 percent band that allows a recount request. United Daily News tallied 10 Kuomintang, nine D.P.P. and one independent with those two pending [9]; Focus Taiwan, counting self-declared winners at 10 p.m., listed both for the Kuomintang [3]. Results are unofficial until the Central Election Commission confirms them [3]."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "date": "2026-11-28",
+      "lean": "international",
+      "n": 1,
+      "outlet": "Reuters (as carried by ThePrint)",
+      "title": "Ruling party makes gains in Taiwan local elections watched by China",
+      "title_en": "Ruling party makes gains in Taiwan local elections watched by China",
+      "url": "https://theprint.in/world/ruling-party-makes-gains-in-taiwan-local-elections-watched-by-china/3111936/"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "green",
+      "n": 2,
+      "outlet": "Liberty Times",
+      "title": "九合一大選落幕！國民黨丟掉台中 六都版圖藍綠各半",
+      "title_en": "Local elections end: KMT loses Taichung, six municipalities split evenly between blue and green",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656768"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "independent",
+      "n": 3,
+      "outlet": "Focus Taiwan",
+      "title": "LIVE UPDATE/Taiwan local elections live results",
+      "title_en": "LIVE UPDATE/Taiwan local elections live results",
+      "url": "https://focustaiwan.tw/politics/202611285002"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "blue",
+      "n": 4,
+      "outlet": "United Daily News",
+      "title": "2026大選當選結果／藍營守住雙北與桃園、丟了台中 鄭麗文21時30分發表談話",
+      "title_en": "Results: KMT holds Taipei, New Taipei and Taoyuan, loses Taichung; Cheng Li-wun to speak at 9:30 p.m.",
+      "url": "https://udn.com/news/story/125076/9908166"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "blue",
+      "n": 5,
+      "outlet": "TVBS",
+      "title": "藍守北部三都　何欣純突破重圍「翻轉台中」創紀錄",
+      "title_en": "KMT holds three northern cities; Ho Hsin-chun breaks through to flip Taichung",
+      "url": "https://news.tvbs.com.tw/politics/4057891"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "independent",
+      "n": 6,
+      "outlet": "Central News Agency",
+      "title": "王美惠當選嘉義市長　承諾打造更幸福城市",
+      "title_en": "Wang Mei-hui elected Chiayi mayor, pledges a happier city",
+      "url": "https://www.cna.com.tw/news/aipl/202611280193.aspx"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "blue",
+      "n": 7,
+      "outlet": "China Times",
+      "title": "九合一選舉落幕 賴清德：中央政府將不分政黨 與各縣市政府團結合作",
+      "title_en": "Lai: central government will work with all county and city governments regardless of party",
+      "url": "https://www.chinatimes.com/realtimenews/20261128003851-260407"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "independent",
+      "n": 8,
+      "outlet": "Central News Agency",
+      "title": "九合一選舉結果陸續出爐　分析：對兩岸關係影響有限",
+      "title_en": "As results come in, analysts see limited effect on cross-strait relations",
+      "url": "https://www.cna.com.tw/news/acn/202611280159.aspx"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "blue",
+      "n": 9,
+      "outlet": "United Daily News",
+      "title": "九合一選舉即時開票／22縣市長開票結果曝！10藍9綠1無黨籍 花蓮雲林恐驗票(不斷更新)",
+      "title_en": "Live count: 10 blue, 9 green, 1 independent; Hualien and Yunlin may go to recounts",
+      "url": "https://udn.com/news/story/124652/9874224"
+    }
+  ]
+}

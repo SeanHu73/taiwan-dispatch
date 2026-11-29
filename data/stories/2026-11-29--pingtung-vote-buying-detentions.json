@@ -1,0 +1,116 @@
+{
+  "beat": "society",
+  "chart": null,
+  "context": "Vote buying is a crime under Taiwan's election law, and a court can void a winner's election if the campaign is found to have bought votes.",
+  "date": "2026-11-29",
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times, Taipei Times",
+      "text": "Highlighted the possibility that Pingtung results could be voided, and the defeat of two detained Taichung candidates."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News",
+      "text": "Reported the cases in similar terms, with the per-vote prices and the legal provisions cited by prosecutors."
+    },
+    {
+      "camp": "independent",
+      "outlets": "CNA, PTS",
+      "text": "CNA relied on the prosecutors' statement; PTS focused on counting procedures and public trust in manual counts."
+    }
+  ],
+  "headline": "Five detained in Pingtung vote-buying cases as police log 177 polling-day incidents",
+  "headline_zh": "屏檢嚴查賄選連辦3案　聲押5人獲准",
+  "id": "pingtung-vote-buying-detentions",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Courts in Pingtung County approved the detention of five people in three vote-buying cases that prosecutors brought on election day, the Pingtung District Prosecutors Office said on Sunday. A sixth person was released with restrictions on residence. [1][2][3]",
+        "In Hengchun township, prosecutors said two campaign workers for a candidate for township mayor and a candidate for the township council paid voters NT$1,000 to NT$2,000 a vote in October and November through two acquaintances. In Yanpu township, a candidate for the township council was detained on suspicion of paying NT$1,000 a vote, and a campaign worker was detained on suspicion of offering NT$2,000 for three votes on behalf of candidates for township chief, the council and a village chief post. [1][3] Investigators searched three locations and questioned more than a dozen people. [1]",
+        "The Liberty Times reported that some of those detained worked for candidates who won, raising the prospect of lawsuits to void the results. [2]",
+        "In Taichung, two candidates who had been detained before the vote on suspicion of vote buying both lost, the Liberty Times reported. Prosecutors had accused one, a candidate for chief of Heping District, of giving two people NT$5,000, including NT$1,000 each for their votes, and the other, a candidate for an Indigenous city council seat, of handing out NT$2,000 to NT$3,000 a person with his campaign manager as \"election work allowances\" (translated). [4]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The National Police Agency said it handled 177 suspected violations of election rules on polling day, most involving phones or cameras inside polling stations, the Taipei Times reported. Voters may not bring phones that are switched on into polling stations, and violators face fines of NT$30,000 to NT$300,000. [5]",
+        "Separately, videos posted online by observers showed some workers sorting ballots before reading them aloud, or calling out only candidates' numbers, the Public Television Service reported. Wu Shu-hui, deputy secretary-general of the Kaohsiung City Election Commission, said some workers under time pressure held a stack of ballots while reading them and were told to follow the rules. [6] Su Yen-tu, a researcher at Academia Sinica's Institute of Law, said the question was whether such lapses were serious enough to overturn a result; if not, training should be improved (translated). [6]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "None of those detained in Pingtung has been indicted, and prosecutors have not said whether any winning candidate is under investigation. [1][2]",
+        "Counting practices are also part of the recount dispute in Hualien, where the losing candidate's campaign said footage showed workers counting stacks of ballots without observers seeing the marks. [7] Election officials have not said whether the lapses filmed elsewhere changed any result. [6]"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "date": "2026-11-29",
+      "lean": "independent",
+      "n": 1,
+      "outlet": "CNA",
+      "title": "屏檢嚴查賄選連辦3案　聲押5人獲准",
+      "title_en": "Pingtung prosecutors pursue three vote-buying cases; five detained",
+      "url": "https://www.cna.com.tw/news/asoc/202611290139.aspx"
+    },
+    {
+      "date": "2026-11-29",
+      "lean": "green",
+      "n": 2,
+      "outlet": "Liberty Times",
+      "title": "當選無效？屏東賄選案滾雪球 收押5人含當選人樁腳",
+      "title_en": "Elections voided? Pingtung vote-buying cases grow; five detained, including winners' campaign workers",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657639"
+    },
+    {
+      "date": "2026-11-29",
+      "lean": "blue",
+      "n": 3,
+      "outlet": "United Daily News",
+      "title": "3票2千元、每票最高2千元…投票日屏檢連辦3賄選案 5人收押",
+      "title_en": "NT$2,000 for three votes, up to NT$2,000 a vote: Pingtung prosecutors bring three cases on polling day, five detained",
+      "url": "https://udn.com/news/story/7321/9909396"
+    },
+    {
+      "date": "2026-11-29",
+      "lean": "green",
+      "n": 4,
+      "outlet": "Liberty Times",
+      "title": "台中候選人陳茂井、黃永光涉賄選收押 雙雙落選",
+      "title_en": "Two Taichung candidates detained for alleged vote buying both lose",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657759"
+    },
+    {
+      "date": "2026-11-29",
+      "lean": "green",
+      "n": 5,
+      "outlet": "Taipei Times",
+      "title": "2026 Elections: Police investigate 177 poll incidents across the nation",
+      "title_en": "2026 Elections: Police investigate 177 poll incidents across the nation",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/29/2003868588"
+    },
+    {
+      "date": "2026-11-29",
+      "lean": "independent",
+      "n": 6,
+      "outlet": "PTS",
+      "title": "選務先整票再唱票遭質疑疏失 高市選委會：有明確規範",
+      "title_en": "Election workers questioned for sorting ballots before reading them; Kaohsiung commission says rules are clear",
+      "url": "https://news.pts.org.tw/article/837871"
+    },
+    {
+      "date": "2026-11-29",
+      "lean": "independent",
+      "n": 7,
+      "outlet": "Focus Taiwan",
+      "title": "3 election candidates to seek recounts after narrow defeats",
+      "title_en": "3 election candidates to seek recounts after narrow defeats",
+      "url": "https://focustaiwan.tw/politics/202611290014"
+    }
+  ]
+}

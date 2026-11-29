@@ -1,0 +1,94 @@
+{
+  "blocked": [
+    "FTV (https://www.ftvnews.com.tw/realtime/) - HTTP 403 to an automated request; no FTV article read",
+    "Taipei Times latest-news page (https://www.taipeitimes.com/News/latest) - HTTP 404; no Taipei Times article on the results located",
+    "BBC Taiwan topic page (bbc.com) - the fetch tool refused the domain; no BBC article read",
+    "Reuters, AP and AFP originals not opened directly; their reports were read as carried by ThePrint, the Springfield News-Sun and Free Malaysia Today",
+    "The Reporter, Storm Media, CommonWealth, The News Lens, Nikkei Asia, The Guardian, NHK and The Diplomat - no election-night article on these stories located in the time available",
+    "Taiwan Affairs Office - no statement on the results found by about 10 p.m. Taipei time",
+    "SETN article https://www.setn.com/news/1946520 - read, but its original headline was not captured, so it is not listed",
+    "Search engines had not yet indexed most Nov. 28 evening articles; outlets' own live lists were used instead"
+  ],
+  "date": "2026-11-28",
+  "sentence": "The governing party rises to nine local posts and takes Taichung as the Kuomintang holds Taipei, New Taipei and Taoyuan, and voters approve ending the nuclear-free policy.",
+  "source_count": 62,
+  "stories": [
+    {
+      "beat": "politics",
+      "camps": [
+        "international",
+        "green",
+        "independent",
+        "blue"
+      ],
+      "context": "Taiwan elected mayors, county magistrates and councilors in all 22 cities and counties on Nov. 28; in 2022 the governing Democratic Progressive Party won only five.",
+      "headline": "Governing party rises to nine local seats as the Kuomintang keeps Taipei, New Taipei and Taoyuan",
+      "headline_zh": "九合一大選落幕！國民黨丟掉台中 六都版圖藍綠各半",
+      "id": "dpp-gains-kmt-holds-north"
+    },
+    {
+      "beat": "politics",
+      "camps": [
+        "independent",
+        "green",
+        "blue",
+        "international"
+      ],
+      "context": "Taipei has elected a Democratic Progressive Party mayor only once, in 1994; China has sanctioned the party's 2026 candidate, Puma Shen, and named him a separatist.",
+      "headline": "Chiang Wan-an wins a second term in Taipei as Puma Shen concedes",
+      "headline_zh": "沈伯洋發表敗選感言 致電蔣萬安道賀、提4點勉勵支持者",
+      "id": "taipei-chiang-reelected-shen-concedes"
+    },
+    {
+      "beat": "energy",
+      "camps": [
+        "independent",
+        "green",
+        "blue",
+        "international"
+      ],
+      "context": "Taiwan shut its last reactor in May 2025 under the governing party's 'nuclear-free homeland' policy; the Kuomintang caucus put the policy to a national vote.",
+      "headline": "Voters approve ending Taiwan's nuclear-free policy; the cabinet says it respects the result",
+      "headline_zh": "廢除非核家園公投通過　同意票跨過1/4門檻",
+      "id": "nuclear-free-homeland-referendum-passes"
+    },
+    {
+      "beat": "politics",
+      "camps": [
+        "green",
+        "independent",
+        "blue"
+      ],
+      "context": "Taiwan's election law lets the runner-up in a local executive race request a ballot recount when the margin is within 0.3 percent of valid votes.",
+      "headline": "Hualien and Yunlin races end within a few hundred votes, and a recount is sought in Hualien",
+      "headline_zh": "只贏268票游淑貞笑不出來！張峻將驗票 傅崐萁：一切依法辦理",
+      "id": "hualien-yunlin-too-close-to-call"
+    },
+    {
+      "beat": "politics",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ],
+      "context": "Seven district legislators won local executive posts on Nov. 28, and the law requires by-elections within three months when more than a year of the term remains.",
+      "headline": "Kuomintang chairwoman orders a review and blames prosecutors as seven legislative by-elections loom",
+      "headline_zh": "不認敗選反嗆司法介入！鄭麗文喊沒空顧影自憐　著手立委補選、2028",
+      "id": "kmt-review-tpp-gains-by-elections"
+    },
+    {
+      "beat": "cross-strait",
+      "camps": [
+        "independent",
+        "international",
+        "green"
+      ],
+      "context": "Beijing claims Taiwan and refuses to talk with President Lai Ching-te; Taiwanese officials accused it of trying to sway these local elections, which it denies.",
+      "headline": "Chinese platforms restrict discussion of Taiwan's vote as analysts expect little change in cross-strait ties",
+      "headline_zh": "台灣九合一選舉討論　中國社群微博相關話題內容被限流或屏蔽",
+      "id": "china-weibo-limits-taiwan-election-talk"
+    }
+  ],
+  "week": "2026-11-23",
+  "written_hour": 22
+}

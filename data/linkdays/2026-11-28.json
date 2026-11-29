@@ -1,0 +1,563 @@
+{
+  "date": "2026-11-28",
+  "links": [
+    {
+      "beat": "politics",
+      "date": "2026-11-28",
+      "lean": "international",
+      "note": "Source for: Governing party rises to nine local seats as the Kuomintang keeps Taipei, New Taipei and Taoyuan",
+      "outlet": "Reuters (as carried by ThePrint)",
+      "title": "Ruling party makes gains in Taiwan local elections watched by China",
+      "title_en": "Ruling party makes gains in Taiwan local elections watched by China",
+      "url": "https://theprint.in/world/ruling-party-makes-gains-in-taiwan-local-elections-watched-by-china/3111936/"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-28",
+      "lean": "green",
+      "note": "Source for: Governing party rises to nine local seats as the Kuomintang keeps Taipei, New Taipei and Taoyuan",
+      "outlet": "Liberty Times",
+      "title": "九合一大選落幕！國民黨丟掉台中 六都版圖藍綠各半",
+      "title_en": "Local elections end: KMT loses Taichung, six municipalities split evenly between blue and green",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656768"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-28",
+      "lean": "independent",
+      "note": "Source for: Governing party rises to nine local seats as the Kuomintang keeps Taipei, New Taipei and Taoyuan",
+      "outlet": "Focus Taiwan",
+      "title": "LIVE UPDATE/Taiwan local elections live results",
+      "title_en": "LIVE UPDATE/Taiwan local elections live results",
+      "url": "https://focustaiwan.tw/politics/202611285002"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-28",
+      "lean": "blue",
+      "note": "Source for: Governing party rises to nine local seats as the Kuomintang keeps Taipei, New Taipei and Taoyuan",
+      "outlet": "United Daily News",
+      "title": "2026大選當選結果／藍營守住雙北與桃園、丟了台中 鄭麗文21時30分發表談話",
+      "title_en": "Results: KMT holds Taipei, New Taipei and Taoyuan, loses Taichung; Cheng Li-wun to speak at 9:30 p.m.",
+      "url": "https://udn.com/news/story/125076/9908166"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-28",
+      "lean": "blue",
+      "note": "Source for: Governing party rises to nine local seats as the Kuomintang keeps Taipei, New Taipei and Taoyuan",
+      "outlet": "TVBS",
+      "title": "藍守北部三都　何欣純突破重圍「翻轉台中」創紀錄",
+      "title_en": "KMT holds three northern cities; Ho Hsin-chun breaks through to flip Taichung",
+      "url": "https://news.tvbs.com.tw/politics/4057891"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-28",
+      "lean": "independent",
+      "note": "Source for: Governing party rises to nine local seats as the Kuomintang keeps Taipei, New Taipei and Taoyuan",
+      "outlet": "Central News Agency",
+      "title": "王美惠當選嘉義市長　承諾打造更幸福城市",
+      "title_en": "Wang Mei-hui elected Chiayi mayor, pledges a happier city",
+      "url": "https://www.cna.com.tw/news/aipl/202611280193.aspx"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-28",
+      "lean": "blue",
+      "note": "Source for: Governing party rises to nine local seats as the Kuomintang keeps Taipei, New Taipei and Taoyuan",
+      "outlet": "China Times",
+      "title": "九合一選舉落幕 賴清德：中央政府將不分政黨 與各縣市政府團結合作",
+      "title_en": "Lai: central government will work with all county and city governments regardless of party",
+      "url": "https://www.chinatimes.com/realtimenews/20261128003851-260407"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-28",
+      "lean": "independent",
+      "note": "Source for: Governing party rises to nine local seats as the Kuomintang keeps Taipei, New Taipei and Taoyuan",
+      "outlet": "Central News Agency",
+      "title": "九合一選舉結果陸續出爐　分析：對兩岸關係影響有限",
+      "title_en": "As results come in, analysts see limited effect on cross-strait relations",
+      "url": "https://www.cna.com.tw/news/acn/202611280159.aspx"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-28",
+      "lean": "blue",
+      "note": "Source for: Governing party rises to nine local seats as the Kuomintang keeps Taipei, New Taipei and Taoyuan",
+      "outlet": "United Daily News",
+      "title": "九合一選舉即時開票／22縣市長開票結果曝！10藍9綠1無黨籍 花蓮雲林恐驗票(不斷更新)",
+      "title_en": "Live count: 10 blue, 9 green, 1 independent; Hualien and Yunlin may go to recounts",
+      "url": "https://udn.com/news/story/124652/9874224"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-28",
+      "lean": "independent",
+      "note": "Source for: Chiang Wan-an wins a second term in Taipei as Puma Shen concedes",
+      "outlet": "Focus Taiwan",
+      "title": "Taipei Mayor Chiang wins 2nd term after weathering 'O-Shen wave' (update)",
+      "title_en": "Taipei Mayor Chiang wins 2nd term after weathering 'O-Shen wave'",
+      "url": "https://focustaiwan.tw/politics/202611280023"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-28",
+      "lean": "green",
+      "note": "Source for: Chiang Wan-an wins a second term in Taipei as Puma Shen concedes",
+      "outlet": "Liberty Times",
+      "title": "沈伯洋發表敗選感言 致電蔣萬安道賀、提4點勉勵支持者",
+      "title_en": "Shen Po-yang concedes, calls Chiang Wan-an to congratulate him, offers supporters four points",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656683"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-28",
+      "lean": "independent",
+      "note": "Source for: Chiang Wan-an wins a second term in Taipei as Puma Shen concedes",
+      "outlet": "PTS",
+      "title": "北市蔣萬安勝出謝白營相助 沈伯洋認敗選「檢討我就好」",
+      "title_en": "Chiang wins Taipei and thanks TPP; Shen concedes: 'just blame me'",
+      "url": "https://news.pts.org.tw/article/837806"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-28",
+      "lean": "blue",
+      "note": "Source for: Chiang Wan-an wins a second term in Taipei as Puma Shen concedes",
+      "outlet": "United Daily News",
+      "title": "台北市長當選結果／發表勝選感言落淚！蔣萬安：勝選不是終點 而是更大責任開始",
+      "title_en": "Chiang tearful in victory speech: winning is not the end but the start of greater responsibility",
+      "url": "https://udn.com/vote2026/story/125078/9908099"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-28",
+      "lean": "international",
+      "note": "Source for: Chiang Wan-an wins a second term in Taipei as Puma Shen concedes",
+      "outlet": "AP (as carried by Springfield News-Sun)",
+      "title": "Candidate criticized by China concedes Taipei mayoral race in Taiwan's local elections",
+      "title_en": "Candidate criticized by China concedes Taipei mayoral race in Taiwan's local elections",
+      "url": "https://www.springfieldnewssun.com/nation-world/taiwan-awaits-local-election-results-as-china-watches/article_d36b05cb-7e17-53ca-8c4a-dced3cef540e.html"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-28",
+      "lean": "international",
+      "note": "Source for: Chiang Wan-an wins a second term in Taipei as Puma Shen concedes",
+      "outlet": "AFP (as carried by Free Malaysia Today)",
+      "title": "Taipei's mayor re-elected in tight election race",
+      "title_en": "Taipei's mayor re-elected in tight election race",
+      "url": "https://www.freemalaysiatoday.com/category/world/2026/11/28/taipei-s-mayor-re-elected-in-tight-election-race"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-28",
+      "lean": "independent",
+      "note": "Source for: Chiang Wan-an wins a second term in Taipei as Puma Shen concedes",
+      "outlet": "Central News Agency",
+      "title": "沈伯洋敗選　蔡英文探望：表現很好",
+      "title_en": "Tsai Ing-wen visits Shen after defeat: 'he did very well'",
+      "url": "https://www.cna.com.tw/news/aipl/202611280177.aspx"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-28",
+      "lean": "green",
+      "note": "Source for: Chiang Wan-an wins a second term in Taipei as Puma Shen concedes",
+      "outlet": "SETN",
+      "title": "台北市／蔣萬安連任但藍議員慘輸　戴錫欽曝「2大關鍵」宣布：請辭主委",
+      "title_en": "Chiang re-elected but KMT councilors lose; Tai Hsi-chin cites two causes and resigns as party chairman",
+      "url": "https://www.setn.com/news/1946524"
+    },
+    {
+      "beat": "energy",
+      "date": "2026-11-28",
+      "lean": "independent",
+      "note": "Source for: Voters approve ending Taiwan's nuclear-free policy; the cabinet says it respects the result",
+      "outlet": "Central News Agency",
+      "title": "廢除非核家園公投通過　同意票跨過1/4門檻",
+      "title_en": "Referendum to abolish nuclear-free homeland passes; yes votes cross one-quarter threshold",
+      "url": "https://www.cna.com.tw/news/aipl/202611280146.aspx"
+    },
+    {
+      "beat": "energy",
+      "date": "2026-11-28",
+      "lean": "independent",
+      "note": "Source for: Voters approve ending Taiwan's nuclear-free policy; the cabinet says it respects the result",
+      "outlet": "Central News Agency",
+      "title": "廢除非核家園公投通過　政院：尊重並審慎因應核電議題",
+      "title_en": "Referendum passes; cabinet says it respects result and will handle nuclear issue carefully",
+      "url": "https://www.cna.com.tw/news/aipl/202611280187.aspx"
+    },
+    {
+      "beat": "energy",
+      "date": "2026-11-28",
+      "lean": "green",
+      "note": "Source for: Voters approve ending Taiwan's nuclear-free policy; the cabinet says it respects the result",
+      "outlet": "Liberty Times",
+      "title": "「廢除非核家園」公投即將通過！雙門檻皆達成",
+      "title_en": "Referendum on abolishing nuclear-free homeland about to pass; both thresholds met",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656616"
+    },
+    {
+      "beat": "energy",
+      "date": "2026-11-28",
+      "lean": "blue",
+      "note": "Source for: Voters approve ending Taiwan's nuclear-free policy; the cabinet says it respects the result",
+      "outlet": "TVBS",
+      "title": "同意票大勝近200萬張！廢除非核家園公投過關　政院回應了",
+      "title_en": "Yes wins by nearly 2 million votes; cabinet responds",
+      "url": "https://news.tvbs.com.tw/politics/4057877"
+    },
+    {
+      "beat": "energy",
+      "date": "2026-11-28",
+      "lean": "blue",
+      "note": "Source for: Voters approve ending Taiwan's nuclear-free policy; the cabinet says it respects the result",
+      "outlet": "United Daily News",
+      "title": "2026公投開票結果／8年來4度核能公投「雙門檻通過」 環團：核安紅線不容退讓",
+      "title_en": "Fourth nuclear referendum in eight years passes both thresholds; environmental groups: safety red lines cannot be crossed",
+      "url": "https://udn.com/news/story/125076/9908102"
+    },
+    {
+      "beat": "energy",
+      "date": "2026-11-28",
+      "lean": "blue",
+      "note": "Source for: Voters approve ending Taiwan's nuclear-free policy; the cabinet says it respects the result",
+      "outlet": "United Daily News",
+      "title": "2026公投開票結果／廢除非核家園公投通過 鄭麗文：凝聚符合時代、全新的全民共識",
+      "title_en": "Referendum passes; Cheng Li-wun: build a new national consensus for the times",
+      "url": "https://udn.com/news/story/125076/9908236"
+    },
+    {
+      "beat": "energy",
+      "date": "2026-11-28",
+      "lean": "blue",
+      "note": "Source for: Voters approve ending Taiwan's nuclear-free policy; the cabinet says it respects the result",
+      "outlet": "TVBS",
+      "title": "核電公投通過！廢核團體發3聲明　強調「核安、核廢紅線不容退讓」",
+      "title_en": "Nuclear referendum passes; anti-nuclear groups issue three statements",
+      "url": "https://news.tvbs.com.tw/politics/4057885"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-28",
+      "lean": "green",
+      "note": "Source for: Hualien and Yunlin races end within a few hundred votes, and a recount is sought in Hualien",
+      "outlet": "Liberty Times",
+      "title": "只贏268票游淑貞笑不出來！張峻將驗票 傅崐萁：一切依法辦理",
+      "title_en": "Winning by only 268 votes, Yu Shu-chen can't smile; Chang Chun to seek recount; Fu Kun-chi: all by law",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656814"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-28",
+      "lean": "independent",
+      "note": "Source for: Hualien and Yunlin races end within a few hundred votes, and a recount is sought in Hualien",
+      "outlet": "Central News Agency",
+      "title": "花蓮縣長選舉拉鋸　游淑貞自行宣布當選、張峻要聲請驗票",
+      "title_en": "Hualien race seesaws; Yu declares victory, Chang to seek recount",
+      "url": "https://www.cna.com.tw/news/aipl/202611280173.aspx"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-28",
+      "lean": "green",
+      "note": "Source for: Hualien and Yunlin races end within a few hundred votes, and a recount is sought in Hualien",
+      "outlet": "Liberty Times",
+      "title": "雲林縣長開票超拉鋸 劉建國、張嘉郡都不敢宣布當選",
+      "title_en": "Yunlin count seesaws; neither Liu nor Chang dares declare victory",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656721"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-28",
+      "lean": "blue",
+      "note": "Source for: Hualien and Yunlin races end within a few hundred votes, and a recount is sought in Hualien",
+      "outlet": "United Daily News",
+      "title": "2026雲林縣長開票結果／自行計票領先93票！劉建國未宣布當選 等待中選會統計結果",
+      "title_en": "Liu's own count shows 93-vote lead; he has not declared victory",
+      "url": "https://udn.com/vote2026/story/124652/9908144"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-28",
+      "lean": "independent",
+      "note": "Source for: Hualien and Yunlin races end within a few hundred votes, and a recount is sought in Hualien",
+      "outlet": "Central News Agency",
+      "title": "雲林縣長選舉　張嘉郡自行宣布當選",
+      "title_en": "Yunlin: Chang Chia-chun declares victory",
+      "url": "https://www.cna.com.tw/news/aipl/202611280185.aspx"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-28",
+      "lean": "blue",
+      "note": "Source for: Hualien and Yunlin races end within a few hundred votes, and a recount is sought in Hualien",
+      "outlet": "TVBS",
+      "title": "2026花蓮縣長開票即時結果》游淑貞自行宣布當選　張峻一路緊咬將聲請驗票",
+      "title_en": "Hualien: Yu declares victory; Chang, close behind, will seek recount",
+      "url": "https://news.tvbs.com.tw/politics/4056995"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-28",
+      "lean": "blue",
+      "note": "Source for: Kuomintang chairwoman orders a review and blames prosecutors as seven legislative by-elections loom",
+      "outlet": "TVBS",
+      "title": "不認敗選反嗆司法介入！鄭麗文喊沒空顧影自憐　著手立委補選、2028",
+      "title_en": "Not conceding defeat, Cheng attacks judicial interference and turns to by-elections and 2028",
+      "url": "https://news.tvbs.com.tw/politics/4057889"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-28",
+      "lean": "blue",
+      "note": "Source for: Kuomintang chairwoman orders a review and blames prosecutors as seven legislative by-elections loom",
+      "outlet": "United Daily News",
+      "title": "2026大選／九合一選舉落幕…鄭麗文二度感謝侯友宜 未談敗選責任",
+      "title_en": "Cheng thanks Hou Yu-ih twice, does not address responsibility for defeat",
+      "url": "https://udn.com/news/story/124652/9908230"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-28",
+      "lean": "green",
+      "note": "Source for: Kuomintang chairwoman orders a review and blames prosecutors as seven legislative by-elections loom",
+      "outlet": "SETN",
+      "title": "5縣市藍天變綠地！鄭麗文現身了「兩度鞠躬」　直播慘被「消音10秒」",
+      "title_en": "Five counties turn green; Cheng bows twice, livestream muted for 10 seconds",
+      "url": "https://www.setn.com/news/1946538"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-28",
+      "lean": "independent",
+      "note": "Source for: Kuomintang chairwoman orders a review and blames prosecutors as seven legislative by-elections loom",
+      "outlet": "Central News Agency",
+      "title": "黃國昌：民眾黨拿下逾30席議員　6縣市可成立黨團",
+      "title_en": "Huang Kuo-chang: TPP wins over 30 council seats, can form caucuses in six",
+      "url": "https://www.cna.com.tw/news/aipl/202611280176.aspx"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-28",
+      "lean": "blue",
+      "note": "Source for: Kuomintang chairwoman orders a review and blames prosecutors as seven legislative by-elections loom",
+      "outlet": "United Daily News",
+      "title": "2026大選／民眾黨議員席次翻倍！黃國昌：拿下30席議員、6縣市將有議會黨團",
+      "title_en": "TPP doubles council seats; Huang: 30 seats, caucuses in six",
+      "url": "https://udn.com/news/story/125080/9908203"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-28",
+      "lean": "green",
+      "note": "Source for: Kuomintang chairwoman orders a review and blames prosecutors as seven legislative by-elections loom",
+      "outlet": "Liberty Times",
+      "title": "藍綠7區域立委選上縣市長 缺額將啟動補選",
+      "title_en": "Seven district legislators win local posts; vacancies trigger by-elections",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656837"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-28",
+      "lean": "green",
+      "note": "Source for: Kuomintang chairwoman orders a review and blames prosecutors as seven legislative by-elections loom",
+      "outlet": "Liberty Times",
+      "title": "苗栗何秀綿等3候選人涉賄選羈押禁見 開票均未當選",
+      "title_en": "Three Miaoli candidates detained in vote-buying cases all lose",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656836"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-28",
+      "lean": "independent",
+      "note": "Source for: Kuomintang chairwoman orders a review and blames prosecutors as seven legislative by-elections loom",
+      "outlet": "Central News Agency",
+      "title": "盧秀燕陪江啟臣宣布敗選　抱歉未競選成功",
+      "title_en": "Lu Shiow-yen joins Chiang Chi-chen in conceding, apologizes",
+      "url": "https://www.cna.com.tw/news/aipl/202611280179.aspx"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-11-28",
+      "lean": "independent",
+      "note": "Source for: Chinese platforms restrict discussion of Taiwan's vote as analysts expect little change in cross-strait ties",
+      "outlet": "Central News Agency",
+      "title": "台灣九合一選舉討論　中國社群微博相關話題內容被限流或屏蔽",
+      "title_en": "Discussion of Taiwan's elections restricted or blocked on Chinese platform Weibo",
+      "url": "https://www.cna.com.tw/news/acn/202611280160.aspx"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-11-28",
+      "lean": "green",
+      "note": "Source for: Chinese platforms restrict discussion of Taiwan's vote as analysts expect little change in cross-strait ties",
+      "outlet": "Liberty Times",
+      "title": "快評》「洋流」才是未來 藍綠都須謙卑",
+      "title_en": "Commentary: the 'Shen wave' is the future; both camps must be humble",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656661"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-28",
+      "lean": "green",
+      "note": "Ho Hsin-chun's Taichung victory remarks, ending eight years of KMT rule there.",
+      "outlet": "Liberty Times",
+      "title": "翻盤逆轉勝！何欣純感動含淚宣布：我們需要一個新台中",
+      "title_en": "Comeback win: a tearful Ho Hsin-chun declares 'We need a new Taichung'",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656791"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-28",
+      "lean": "green",
+      "note": "Ho thanks supporters and addresses Shen, who campaigned for her twice.",
+      "outlet": "Liberty Times",
+      "title": "何欣純勝選感言藏洋蔥 暖心喊話「成為沈伯洋的星星」",
+      "title_en": "Ho Hsin-chun's victory speech includes a message to Puma Shen",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656808"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-28",
+      "lean": "green",
+      "note": "Township-level gains behind the Pingtung magistrate's re-election.",
+      "outlet": "Liberty Times",
+      "title": "屏東周春米施政有感橫掃恆春半島 艱困選區與原鄉同步「綠化」",
+      "title_en": "Pingtung's Chou Chun-mi sweeps the Hengchun Peninsula as tough districts and Indigenous townships turn green",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656832"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-28",
+      "lean": "green",
+      "note": "Green-leaning commentary on KMT nomination disputes behind the Changhua loss.",
+      "outlet": "Liberty Times",
+      "title": "快評》國民黨彰化縣8年執政優勢 一手好牌打到輸！",
+      "title_en": "Commentary: the KMT played a good hand in Changhua into a loss",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656802"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-28",
+      "lean": "green",
+      "note": "Hsinchu City mayor wins a three-way race with opposition backing.",
+      "outlet": "SETN",
+      "title": "高虹安順利連任！感謝「民眾黨、國民黨」：不分黨派研議候選人政見",
+      "title_en": "Kao Hung-an re-elected, thanks TPP and KMT, will study rivals' platforms",
+      "url": "https://www.setn.com/news/1946529"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-28",
+      "lean": "blue",
+      "note": "Shen's concession remarks; Lai and Tsai visit his headquarters.",
+      "outlet": "United Daily News",
+      "title": "2026台北市長當選結果／承認敗選恭喜蔣萬安 沈伯洋：今晚又多繞一條遠路但不會後悔",
+      "title_en": "Shen concedes and congratulates Chiang: another detour tonight, but no regrets",
+      "url": "https://udn.com/news/story/125078/9908215"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-28",
+      "lean": "blue",
+      "note": "Taipei council: TPP six for six, KMT at 28 seats, short of a majority on its own.",
+      "outlet": "United Daily News",
+      "title": "2026台北市議員當選結果／民眾黨台北隊6席全壘打 陳宥丞：我應該是港湖首位宣布當選",
+      "title_en": "TPP wins all six of its Taipei council races",
+      "url": "https://udn.com/news/story/125080/9908234"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-28",
+      "lean": "blue",
+      "note": "Lee pledges to build on Hou Yu-ih's record and adopt useful ideas from Su's platform.",
+      "outlet": "United Daily News",
+      "title": "2026新北市長當選結果／奪得新北百里侯 李四川：不會辜負交給我的這一棒",
+      "title_en": "New Taipei winner Lee Shu-chuan: I won't let down those who passed me the baton",
+      "url": "https://udn.com/news/story/125077/9908221"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-28",
+      "lean": "blue",
+      "note": "DPP candidate's concession in New Taipei.",
+      "outlet": "United Daily News",
+      "title": "2026新北市長當選結果／發表敗選演說 蘇巧慧：已拿出一百分的努力了",
+      "title_en": "Su Chiao-hui concedes New Taipei: 'I gave a hundred percent'",
+      "url": "https://udn.com/news/story/125077/9908206"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-28",
+      "lean": "blue",
+      "note": "Taoyuan mayor's victory remarks and requests to the central government.",
+      "outlet": "United Daily News",
+      "title": "2026桃園市長當選結果／張善政連任感謝市民支持 喊話中央加速核定可負擔住宅及龍科三期",
+      "title_en": "Chang San-cheng re-elected in Taoyuan, urges cabinet to speed affordable housing and Longtan science park phase 3",
+      "url": "https://udn.com/news/story/124652/9908213"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-28",
+      "lean": "independent",
+      "note": "New Taipei result: 51.2 percent to 48.3 percent at 9:30 p.m.",
+      "outlet": "PTS",
+      "title": "李四川獲勝謝新北市民肯定 蘇巧慧敗選歎「可能需150分努力」",
+      "title_en": "Lee wins New Taipei; Su says she may have needed '150 percent effort'",
+      "url": "https://news.pts.org.tw/article/837807"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-28",
+      "lean": "independent",
+      "note": "Taipei result and Shen's message to supporters.",
+      "outlet": "Central News Agency",
+      "title": "蔣萬安連任成功　沈伯洋安慰小水滴「你們沒有輸」",
+      "title_en": "Chiang re-elected; Shen tells supporters 'you did not lose'",
+      "url": "https://www.cna.com.tw/news/aipl/202611285006.aspx"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-11-28",
+      "lean": "independent",
+      "note": "President Lai's post-election remarks at DPP headquarters.",
+      "outlet": "Central News Agency",
+      "title": "九合一選舉結束　賴清德：中央將持續扮演地方最堅定夥伴",
+      "title_en": "Lai: central government will remain localities' firmest partner",
+      "url": "https://www.cna.com.tw/news/aipl/202611280190.aspx"
+    },
+    {
+      "beat": "society",
+      "date": "2026-11-28",
+      "lean": "independent",
+      "note": "Polling-day incidents and what police and election commissions said.",
+      "outlet": "PTS",
+      "title": "投票日多起撕毀、少領選票 花蓮疑有競選車停在投票所附近",
+      "title_en": "Ballot tearing and missing ballots on voting day; campaign vehicle reported near a Hualien polling station",
+      "url": "https://news.pts.org.tw/article/837799"
+    },
+    {
+      "beat": "energy",
+      "date": "2026-11-28",
+      "lean": "independent",
+      "note": "Wetland loss in Taoyuan's Zhonglu zone and an endangered turtle species.",
+      "outlet": "PTS",
+      "title": "桃園中路重劃區填平埤塘 居民控烏龜被迫上岸遭陸殺",
+      "title_en": "Ponds filled in Taoyuan redevelopment zone; residents say turtles are killed on roads",
+      "url": "https://news.pts.org.tw/article/837794"
+    }
+  ],
+  "summaries": {
+    "all": "Election night dominates: race-by-race results and concessions from all six special municipalities and several counties, the passing of the nuclear referendum, recount disputes in Hualien and Yunlin, and party leaders' reactions. A few non-election items cover polling-day incidents and wetland loss in Taoyuan.",
+    "cross-strait": "Censorship of election discussion on Chinese platforms and analysts on what the results mean for relations with Beijing.",
+    "energy": "The nuclear referendum's passage, the cabinet's response and anti-nuclear groups' statements, plus a report on ponds filled in Taoyuan.",
+    "politics": "Results, victory and concession speeches from Taipei, New Taipei, Taoyuan, Taichung, Chiayi City, Hsinchu City and Pingtung, plus party leaders' statements and by-election rules.",
+    "society": "Ballot tearing and other polling-day incidents and how police and election officials handled them."
+  },
+  "week": "2026-11-23"
+}

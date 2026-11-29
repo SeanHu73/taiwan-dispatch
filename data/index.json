@@ -1,12 +1,35 @@
 {
   "editions": [
+    "2026-11-29",
+    "2026-11-28",
     "2026-11-27"
   ],
   "linkdays": [
+    "2026-11-29",
+    "2026-11-28",
     "2026-11-27"
   ],
-  "weekly": [],
+  "weekly": [
+    "2026-11-23"
+  ],
   "stories": {
+    "2026-11-29": [
+      "yunlin-hualien-recounts",
+      "kmt-cheng-cancels-uk-trip-resignations",
+      "tao-unification-mac-reply",
+      "nuclear-restart-next-steps",
+      "gigabyte-gb300-malaysia-sample",
+      "pingtung-vote-buying-detentions",
+      "pingzhen-black-panther-flag-blue-jays"
+    ],
+    "2026-11-28": [
+      "dpp-gains-kmt-holds-north",
+      "taipei-chiang-reelected-shen-concedes",
+      "nuclear-free-homeland-referendum-passes",
+      "hualien-yunlin-too-close-to-call",
+      "kmt-review-tpp-gains-by-elections",
+      "china-weibo-limits-taiwan-election-talk"
+    ],
     "2026-11-27": [
       "election-eve-final-rallies",
       "nuclear-free-homeland-referendum-eve",

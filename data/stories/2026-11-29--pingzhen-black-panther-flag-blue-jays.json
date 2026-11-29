@@ -1,0 +1,92 @@
+{
+  "beat": "culture",
+  "chart": null,
+  "context": "The Black Panther Flag is Taiwan's national high school baseball tournament, held each autumn since 2013; several of its standouts have gone on to sign with U.S. clubs.",
+  "date": "2026-11-29",
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Coverage was similar across camps: inning-by-inning accounts of the comeback, with attention to the award winners' prospects abroad."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News",
+      "text": "Coverage was similar: a game report stressing the all-Taoyuan final and Pingzhen's second straight title."
+    }
+  ],
+  "headline": "Pingzhen High wins Black Panther Flag baseball title as a recent graduate signs with the Toronto Blue Jays",
+  "headline_zh": "黑豹旗青棒賽平鎮奪隊史第9冠　栽培好手向上輸送是使命",
+  "id": "pingzhen-black-panther-flag-blue-jays",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Pingzhen High School of Taoyuan won the Black Panther Flag national high school baseball tournament on Sunday, beating the vocational high school affiliated with National Taipei University of Technology, 3-2, at Xinzhuang Stadium for its second straight title and ninth overall, the Central News Agency reported. [1][2]",
+        "Pingzhen trailed, 2-0, after a pinch-hitter's two-run double in the fifth inning. In the sixth it scored once on a single, a walk, a sacrifice bunt and a ground ball, tied the game on a fielding error and went ahead on Hsing Shih-hsien's double to center field. [1][2] The starting pitcher, Fan Po-chao, threw all seven innings on 94 pitches, allowing one hit and striking out 10, with a fastest pitch of 146 kilometers an hour, about 91 miles an hour. [1][3]",
+        "Pingzhen's left-hander Liu Jen-yu was named the tournament's most valuable player. [4] The coach, Wu Po-hung, said the school's mission was to develop players and send them up to higher levels (translated). [1]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The tournament, in its 14th year, is one of the main showcases for Taiwanese players who hope to sign abroad. Earlier winners of its most valuable player award, including Lin Yu-min, went on to play overseas, the Liberty Times reported. [4] Both finalists are from Taoyuan, and the final repeated the matchup of the first tournament 13 years ago, United Daily News reported. [3]",
+        "On the same day the Central News Agency reported that Tsai Chen-lung, a pitcher who graduated from Pingzhen this year and skipped Taiwan's professional draft, had signed with the Toronto Blue Jays. The agency said the contract was understood to be worth about US$300,000, or about NT$9.9 million. [5] Mr. Tsai, whose parents died when he was a child, said he wanted to tell his late father, \"I did it\" (translated). [5]",
+        "Mr. Tsai had hoped to raise his value at the Asian under-18 championship but did not pitch against Japan or South Korea there, the agency reported. He trained with the Blue Jays for about two weeks and said the club had given him a program to follow in Taiwan; he said he would not set himself a ceiling and would go as far as he could. [5]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The value of Mr. Tsai's contract has not been announced by the club; the figure was reported by the Central News Agency as its understanding. [5] Whether Mr. Liu will sign abroad after he graduates next year is open, the Liberty Times reported. [4]"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "date": "2026-11-29",
+      "lean": "independent",
+      "n": 1,
+      "outlet": "CNA",
+      "title": "黑豹旗青棒賽平鎮奪隊史第9冠　栽培好手向上輸送是使命",
+      "title_en": "Pingzhen wins ninth Black Panther Flag title; coach says developing players is the mission",
+      "url": "https://www.cna.com.tw/news/aspt/202611290115.aspx"
+    },
+    {
+      "date": "2026-11-29",
+      "lean": "green",
+      "n": 2,
+      "outlet": "Liberty Times",
+      "title": "黑豹旗》不可思議大逆轉！  平鎮高中勇奪隊史第9冠",
+      "title_en": "Black Panther Flag: an incredible comeback as Pingzhen wins its ninth title",
+      "url": "https://sports.ltn.com.tw/news/breakingnews/5657520"
+    },
+    {
+      "date": "2026-11-29",
+      "lean": "blue",
+      "n": 3,
+      "outlet": "United Daily News",
+      "title": "黑豹旗／范博超7局完投勝 平鎮3：2逆轉北科完成二連霸、奪第9冠",
+      "title_en": "Black Panther Flag: Fan Po-chao's complete game lifts Pingzhen to 3-2 comeback, second straight and ninth title",
+      "url": "https://udn.com/news/story/7001/9909210"
+    },
+    {
+      "date": "2026-11-29",
+      "lean": "green",
+      "n": 4,
+      "outlet": "Liberty Times",
+      "title": "黑豹旗》個人獎項出爐  劉任右榮膺大會MVP",
+      "title_en": "Black Panther Flag individual awards: Liu Jen-yu named MVP",
+      "url": "https://sports.ltn.com.tw/news/breakingnews/5657649"
+    },
+    {
+      "date": "2026-11-29",
+      "lean": "independent",
+      "n": 5,
+      "outlet": "CNA",
+      "title": "蔡辰瀧加盟美職藍鳥努力拚　想對天上爸爸說：我做到了",
+      "title_en": "Tsai Chen-lung joins the Blue Jays and wants to tell his late father: I did it",
+      "url": "https://www.cna.com.tw/news/aspt/202611290099.aspx"
+    }
+  ]
+}

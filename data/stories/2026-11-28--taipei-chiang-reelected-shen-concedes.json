@@ -1,0 +1,137 @@
+{
+  "beat": "politics",
+  "chart": null,
+  "context": "Taipei has elected a Democratic Progressive Party mayor only once, in 1994; China has sanctioned the party's 2026 candidate, Puma Shen, and named him a separatist.",
+  "date": "2026-11-28",
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times, SETN",
+      "text": "Gave prominence to Mr. Shen's concession and the Kuomintang's council losses; a Liberty Times commentary said the movement around Mr. Shen was 'the future' of Taiwan politics and urged both parties to be humble."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News",
+      "text": "Focused on Mr. Chiang's emotional speech, his thanks to his wife and allies, and his pledge to treat every opposing vote as a spur to improve."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Focus Taiwan, PTS, Central News Agency",
+      "text": "Gave vote totals and both candidates' remarks, including Mr. Chiang's thanks to Taiwan People's Party leaders."
+    },
+    {
+      "camp": "international",
+      "outlets": "AP, AFP, Reuters",
+      "text": "Led with China: a candidate sanctioned by Beijing conceding, and Beijing's description of him as a separatist."
+    }
+  ],
+  "headline": "Chiang Wan-an wins a second term in Taipei as Puma Shen concedes",
+  "headline_zh": "沈伯洋發表敗選感言 致電蔣萬安道賀、提4點勉勵支持者",
+  "id": "taipei-chiang-reelected-shen-concedes",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Taipei Mayor Chiang Wan-an of the Kuomintang won re-election on Saturday, defeating Puma Shen, a Democratic Progressive Party lawmaker whom Beijing has sanctioned. With 99.5 percent of precincts reporting at 9:26 p.m., Mr. Chiang had 776,736 votes, or 53.74 percent, to 660,210, or 45.68 percent, for Mr. Shen, Focus Taiwan reported [1].",
+        "Mr. Shen conceded at 7:47 p.m. and said he had called Mr. Chiang to congratulate him, the Liberty Times reported [2]. \"可以輸掉選舉，但我們不要輸掉台灣的民主\" (\"We can lose an election, but we must not lose Taiwan's democracy,\" translated), he told supporters, and he asked them to blame only him: \"這場選舉責任在沈伯洋一人身上，不要檢討任何人\" (\"Responsibility for this election lies with Shen Po-yang alone; don't blame anyone else,\" translated) [2]. Public Television Service reported that he offered to hand his campaign's policy material to Mr. Chiang [3].",
+        "Mr. Chiang wept during his victory speech, United Daily News reported, and said, \"勝選不是終點，而是更大責任開始\" (\"Victory is not the end but the start of a greater responsibility,\" translated) [4]. He thanked Ko Wen-je and Huang Kuo-chang of the Taiwan People's Party for their support, according to Focus Taiwan and Public Television Service [1][3]."
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "Mr. Shen, a criminologist who organized civil defense courses, was seen as a long shot when he entered the race, the Associated Press and Agence France-Presse reported [5][6]. Agence France-Presse said surveys before the vote had shown him closing in on Mr. Chiang or slightly ahead [6]. Chinese police have said they want him for \"separatism,\" and Chinese state media attacked him on Friday, Reuters reported [7]. Focus Taiwan said Mr. Chiang would be the third Kuomintang mayor of Taipei re-elected since direct elections began in 1994 [1].",
+        "Former President Tsai Ing-wen visited Mr. Shen's headquarters and said it would be a pity if he left politics, the Central News Agency reported [8]. President Lai Ching-te apologized there for not securing a win, Public Television Service reported [3]."
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The Kuomintang's council results in Taipei fell short of the mayor's. Sanlih E-News (SETN) reported that about 28 of the party's 33 council nominees won and that Tai Hsi-chin, the council speaker, said he would resign as the party's Taipei chairman, citing the D.P.P.'s momentum and a squeeze from cooperation with the Taiwan People's Party, which won all six of its Taipei seats [9]. Albert Tzeng, a former Kuomintang adviser quoted by AFP, said Kuomintang voters were underestimated in polls [6]. Final figures await the Central Election Commission."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "date": "2026-11-28",
+      "lean": "independent",
+      "n": 1,
+      "outlet": "Focus Taiwan",
+      "title": "Taipei Mayor Chiang wins 2nd term after weathering 'O-Shen wave' (update)",
+      "title_en": "Taipei Mayor Chiang wins 2nd term after weathering 'O-Shen wave'",
+      "url": "https://focustaiwan.tw/politics/202611280023"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "green",
+      "n": 2,
+      "outlet": "Liberty Times",
+      "title": "沈伯洋發表敗選感言 致電蔣萬安道賀、提4點勉勵支持者",
+      "title_en": "Shen Po-yang concedes, calls Chiang Wan-an to congratulate him, offers supporters four points",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656683"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "independent",
+      "n": 3,
+      "outlet": "PTS",
+      "title": "北市蔣萬安勝出謝白營相助 沈伯洋認敗選「檢討我就好」",
+      "title_en": "Chiang wins Taipei and thanks TPP; Shen concedes: 'just blame me'",
+      "url": "https://news.pts.org.tw/article/837806"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "blue",
+      "n": 4,
+      "outlet": "United Daily News",
+      "title": "台北市長當選結果／發表勝選感言落淚！蔣萬安：勝選不是終點 而是更大責任開始",
+      "title_en": "Chiang tearful in victory speech: winning is not the end but the start of greater responsibility",
+      "url": "https://udn.com/vote2026/story/125078/9908099"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "international",
+      "n": 5,
+      "outlet": "AP (as carried by Springfield News-Sun)",
+      "title": "Candidate criticized by China concedes Taipei mayoral race in Taiwan's local elections",
+      "title_en": "Candidate criticized by China concedes Taipei mayoral race in Taiwan's local elections",
+      "url": "https://www.springfieldnewssun.com/nation-world/taiwan-awaits-local-election-results-as-china-watches/article_d36b05cb-7e17-53ca-8c4a-dced3cef540e.html"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "international",
+      "n": 6,
+      "outlet": "AFP (as carried by Free Malaysia Today)",
+      "title": "Taipei's mayor re-elected in tight election race",
+      "title_en": "Taipei's mayor re-elected in tight election race",
+      "url": "https://www.freemalaysiatoday.com/category/world/2026/11/28/taipei-s-mayor-re-elected-in-tight-election-race"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "international",
+      "n": 7,
+      "outlet": "Reuters (as carried by ThePrint)",
+      "title": "Ruling party makes gains in Taiwan local elections watched by China",
+      "title_en": "Ruling party makes gains in Taiwan local elections watched by China",
+      "url": "https://theprint.in/world/ruling-party-makes-gains-in-taiwan-local-elections-watched-by-china/3111936/"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "independent",
+      "n": 8,
+      "outlet": "Central News Agency",
+      "title": "沈伯洋敗選　蔡英文探望：表現很好",
+      "title_en": "Tsai Ing-wen visits Shen after defeat: 'he did very well'",
+      "url": "https://www.cna.com.tw/news/aipl/202611280177.aspx"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "green",
+      "n": 9,
+      "outlet": "SETN",
+      "title": "台北市／蔣萬安連任但藍議員慘輸　戴錫欽曝「2大關鍵」宣布：請辭主委",
+      "title_en": "Chiang re-elected but KMT councilors lose; Tai Hsi-chin cites two causes and resigns as party chairman",
+      "url": "https://www.setn.com/news/1946524"
+    }
+  ]
+}

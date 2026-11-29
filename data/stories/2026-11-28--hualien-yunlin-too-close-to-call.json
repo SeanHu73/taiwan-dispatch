@@ -1,0 +1,122 @@
+{
+  "beat": "politics",
+  "chart": null,
+  "context": "Taiwan's election law lets the runner-up in a local executive race request a ballot recount when the margin is within 0.3 percent of valid votes.",
+  "date": "2026-11-28",
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Stressed the narrowness of Ms. Yu's lead in a long-time Kuomintang stronghold and Mr. Liu's claimed lead in Yunlin."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, TVBS",
+      "text": "Reported Ms. Yu's self-declared win and described a counting error that led Ms. Chang's camp to celebrate early in Yunlin."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Focus Taiwan",
+      "text": "Reported both Kuomintang candidates' self-declared wins and Mr. Chang's recount plan, with reminders that the commission's figures govern."
+    }
+  ],
+  "headline": "Hualien and Yunlin races end within a few hundred votes, and a recount is sought in Hualien",
+  "headline_zh": "只贏268票游淑貞笑不出來！張峻將驗票 傅崐萁：一切依法辦理",
+  "id": "hualien-yunlin-too-close-to-call",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Two county magistrate races, in Hualien and Yunlin, ended on Saturday night with margins of a few hundred votes or fewer, and the runner-up in Hualien said he would ask for a recount, according to Taiwanese media [1][2][3].",
+        "In Hualien, Yu Shu-chen of the Kuomintang declared victory over Chang Chun, the independent speaker of the county council. The Liberty Times reported a margin of 268 votes, citing estimates of 62,443 to 62,170 from Mr. Chang's campaign [1]; United Daily News gave 329 votes at 10 p.m. [4]. Mr. Chang said the gap was under 500 votes and that more than 2,500 ballots were invalid, the Central News Agency reported, and he said he would file for a recount to preserve the ballots [2]. \"今天差一些票，是努力不足，一定會勇敢承擔\" (\"Falling a few votes short today means our effort was not enough; I will bravely take responsibility,\" translated), he said [2]. Fu Kun-chi, the Kuomintang legislator who backed Ms. Yu, said, \"一切依法辦理\" (\"Everything will be handled according to law,\" translated) [1].",
+        "In Yunlin, the lead between Chang Chia-chun of the Kuomintang and Liu Chien-kuo of the Democratic Progressive Party changed within minutes. United Daily News reported that at about 8:25 p.m. Ms. Chang was shown 863 votes ahead, and that after some townships recalculated, Mr. Liu's camp counted him 93 votes ahead [5]. The Liberty Times reported that his camp claimed a 117-vote lead at 9:50 p.m., with 10 polling stations still counting [3]. At 9:50 p.m., the Central News Agency reported that Ms. Chang had declared victory [6]."
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The Kuomintang and its allies have governed Hualien for 17 years, often by large margins; Hsu Chen-wei won 71.52 percent in 2018, the Liberty Times reported [1]. TVBS reported that the D.P.P. did not field a candidate there and instead cooperated with Mr. Chang [7]. Under the election law, a runner-up within 0.3 percent of valid votes may request a recount, United Daily News reported, a rule it said could apply to both counties [5]."
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Outlets gave different margins in both counties, and none had an official final count. In Yunlin, United Daily News said both camps were heading to the county election commission and police had increased their presence [5]; it was not clear late Saturday whether Mr. Liu would request a recount. Focus Taiwan listed both counties as Kuomintang wins based on self-declared victories, while noting that results are official only when the Central Election Commission confirms them [8]."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "date": "2026-11-28",
+      "lean": "green",
+      "n": 1,
+      "outlet": "Liberty Times",
+      "title": "只贏268票游淑貞笑不出來！張峻將驗票 傅崐萁：一切依法辦理",
+      "title_en": "Winning by only 268 votes, Yu Shu-chen can't smile; Chang Chun to seek recount; Fu Kun-chi: all by law",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656814"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "independent",
+      "n": 2,
+      "outlet": "Central News Agency",
+      "title": "花蓮縣長選舉拉鋸　游淑貞自行宣布當選、張峻要聲請驗票",
+      "title_en": "Hualien race seesaws; Yu declares victory, Chang to seek recount",
+      "url": "https://www.cna.com.tw/news/aipl/202611280173.aspx"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "green",
+      "n": 3,
+      "outlet": "Liberty Times",
+      "title": "雲林縣長開票超拉鋸 劉建國、張嘉郡都不敢宣布當選",
+      "title_en": "Yunlin count seesaws; neither Liu nor Chang dares declare victory",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656721"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "blue",
+      "n": 4,
+      "outlet": "United Daily News",
+      "title": "九合一選舉即時開票／22縣市長開票結果曝！10藍9綠1無黨籍 花蓮雲林恐驗票(不斷更新)",
+      "title_en": "Live count: 10 blue, 9 green, 1 independent; Hualien and Yunlin may go to recounts",
+      "url": "https://udn.com/news/story/124652/9874224"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "blue",
+      "n": 5,
+      "outlet": "United Daily News",
+      "title": "2026雲林縣長開票結果／自行計票領先93票！劉建國未宣布當選 等待中選會統計結果",
+      "title_en": "Liu's own count shows 93-vote lead; he has not declared victory",
+      "url": "https://udn.com/vote2026/story/124652/9908144"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "independent",
+      "n": 6,
+      "outlet": "Central News Agency",
+      "title": "雲林縣長選舉　張嘉郡自行宣布當選",
+      "title_en": "Yunlin: Chang Chia-chun declares victory",
+      "url": "https://www.cna.com.tw/news/aipl/202611280185.aspx"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "blue",
+      "n": 7,
+      "outlet": "TVBS",
+      "title": "2026花蓮縣長開票即時結果》游淑貞自行宣布當選　張峻一路緊咬將聲請驗票",
+      "title_en": "Hualien: Yu declares victory; Chang, close behind, will seek recount",
+      "url": "https://news.tvbs.com.tw/politics/4056995"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "independent",
+      "n": 8,
+      "outlet": "Focus Taiwan",
+      "title": "LIVE UPDATE/Taiwan local elections live results",
+      "title_en": "LIVE UPDATE/Taiwan local elections live results",
+      "url": "https://focustaiwan.tw/politics/202611285002"
+    }
+  ]
+}

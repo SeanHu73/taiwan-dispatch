@@ -1,0 +1,140 @@
+{
+  "beat": "cross-strait",
+  "chart": null,
+  "context": "Beijing claims Taiwan and has refused official talks with its government since 2016 because the governing party rejects the '1992 consensus.'",
+  "date": "2026-11-29",
+  "framing": [
+    {
+      "camp": "prc",
+      "outlets": "Taiwan Affairs Office",
+      "text": "Presented the vote as showing a desire for peace and exchanges, and restated the goal of unification and opposition to independence."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News",
+      "text": "Carried the statement in full and stressed the likely continuation of exchanges such as the Taipei-Shanghai forum, quoting mainland scholars."
+    },
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Framed the story around Mr. Shen's dismissal of the statement during his thank-you tour."
+    },
+    {
+      "camp": "international",
+      "outlets": "Reuters (as carried by Nikkei Asia)",
+      "text": "Called it a 'new call for reunification' and placed it alongside Chinese military activity before the vote."
+    }
+  ],
+  "headline": "Beijing says Taiwan's vote cannot stop unification, and Taipei tells it to respect voters' choices",
+  "headline_zh": "九合一選舉結束  國台辦稱繼續深化兩岸交流合作",
+  "id": "tao-unification-mac-reply",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "China's Taiwan Affairs Office said on Sunday that however Taiwan's politics change, they cannot block \"the historical trend that the motherland must and will inevitably be reunified\" (translated), in a written response to the island's local elections. Taiwan's Mainland Affairs Council replied that Beijing should respect Taiwan's democratic system and the choices of its people. [1][2][3]",
+        "The office's spokeswoman, Zhang Han, said Beijing had \"noted the relevant situation\" and that wanting \"peace, development, exchanges and cooperation\" was mainstream opinion on the island (translated). She said Beijing would keep to the one-China principle and the \"1992 consensus,\" deepen exchanges and \"integrated development,\" \"resolutely strike at 'Taiwan independence' separatist forces\" and oppose external interference (translated). [1][2]",
+        "The council called on Beijing to face the results \"pragmatically\" and to engage Taiwan's elected government \"without preconditions,\" on the basis of \"equality and dignity.\" It said the vote showed the \"maturity and resilience\" of Taiwan's democracy. [3][7]",
+        "Puma Shen, the governing party's defeated candidate for mayor of Taipei, whom the office has listed as a \"diehard\" supporter of independence, told reporters during a thank-you motorcade that people could \"just listen and leave it at that\" (translated), the Liberty Times reported. [2][5]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "Beijing suspended official dialogue after the Democratic Progressive Party returned to power in 2016. The party rejects the 1992 consensus, which the Kuomintang reads as both sides accepting that there is one China while each defines it differently. [7] In Saturday's vote the governing party doubled its city and county posts to 10, while the Kuomintang kept Taipei, New Taipei and Taoyuan and won 11. [2][7]",
+        "Reuters, in a report carried by Nikkei Asia, said China had sent dozens of warplanes and warships around Taiwan on Friday, before the vote, and that Beijing refuses to deal with President Lai Ching-te, whom it calls a separatist. [6] Bloomberg, in an analysis summarized by the Central News Agency, said the governing party's gains would make Beijing's effort to bring Taiwan under its control more difficult. [8]",
+        "Separately, China's Southern Theater Command said on Sunday that it had held a combat readiness patrol around Scarborough Shoal in the South China Sea, which China and the Philippines both claim. [9]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Beijing has not said how it will deal with local governments the governing party now leads, such as Taichung. United Daily News reported that with Mayor Chiang Wan-an's re-election in Taipei, the annual Taipei-Shanghai city forum was expected to continue, and quoted Yan Anlin of a Shanghai international strategy research association as saying the result showed most Taiwanese wanted peace and development. [4]",
+        "Reuters noted that the Kuomintang chairwoman, Cheng Li-wun, who met Xi Jinping in April, said much work lay ahead for 2028 but named no candidate. [6]"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "date": "2026-11-29",
+      "lean": "prc",
+      "n": 1,
+      "outlet": "Taiwan Affairs Office",
+      "title": "国务院台办发言人就台湾地区“九合一”选举结果表态",
+      "title_en": "Taiwan Affairs Office spokesperson comments on the results of the Taiwan region's 'nine-in-one' elections",
+      "url": "https://www.gwytb.gov.cn/xwdt/xwfb/wyly/202611/t20261129_12827288.htm"
+    },
+    {
+      "date": "2026-11-29",
+      "lean": "independent",
+      "n": 2,
+      "outlet": "CNA",
+      "title": "九合一選舉結束  國台辦稱繼續深化兩岸交流合作",
+      "title_en": "After the local elections, the TAO says it will keep deepening cross-strait exchanges",
+      "url": "https://www.cna.com.tw/news/acn/202611290033.aspx"
+    },
+    {
+      "date": "2026-11-29",
+      "lean": "independent",
+      "n": 3,
+      "outlet": "CNA",
+      "title": "回應國台辦發言  陸委會籲中共務實面對選舉結果",
+      "title_en": "Responding to the TAO, the Mainland Affairs Council urges Beijing to face the results pragmatically",
+      "url": "https://www.cna.com.tw/news/acn/202611290040.aspx"
+    },
+    {
+      "date": "2026-11-29",
+      "lean": "blue",
+      "n": 4,
+      "outlet": "United Daily News",
+      "title": "針對台灣九合一選舉結果 大陸國台辦說話了",
+      "title_en": "Mainland's Taiwan Affairs Office speaks on Taiwan's local election results",
+      "url": "https://udn.com/news/story/7331/9908668"
+    },
+    {
+      "date": "2026-11-29",
+      "lean": "green",
+      "n": 5,
+      "outlet": "Liberty Times",
+      "title": "國台辦喊「擋不住統一趨勢」 沈伯洋冷回：大家聽聽就好",
+      "title_en": "TAO says unification trend cannot be stopped; Puma Shen: just listen and leave it",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657540"
+    },
+    {
+      "date": "2026-11-29",
+      "lean": "international",
+      "n": 6,
+      "outlet": "Reuters (as carried by Nikkei Asia)",
+      "title": "China responds to Taiwan election with new call for 'reunification'",
+      "title_en": "China responds to Taiwan election with new call for 'reunification'",
+      "url": "https://asia.nikkei.com/politics/international-relations/taiwan-tensions/china-responds-to-taiwan-election-with-new-call-for-reunification"
+    },
+    {
+      "date": "2026-11-29",
+      "lean": "independent",
+      "n": 7,
+      "outlet": "Focus Taiwan",
+      "title": "Taiwan calls on Beijing to respect voters' choices after local elections",
+      "title_en": "Taiwan calls on Beijing to respect voters' choices after local elections",
+      "url": "https://focustaiwan.tw/politics/202611290008"
+    },
+    {
+      "date": "2026-11-29",
+      "lean": "independent",
+      "n": 8,
+      "outlet": "CNA",
+      "title": "民進黨地方選舉席次與得票大增　彭博：北京對台布局受挫",
+      "title_en": "DPP's local seats and votes surge; Bloomberg says Beijing's Taiwan strategy set back",
+      "url": "https://www.cna.com.tw/news/aipl/202611293002.aspx"
+    },
+    {
+      "date": "2026-11-29",
+      "lean": "independent",
+      "n": 9,
+      "outlet": "CNA",
+      "title": "共軍南海民主礁海空戰備警巡",
+      "title_en": "PLA holds air and sea combat readiness patrol at Scarborough Shoal",
+      "url": "https://www.cna.com.tw/news/acn/202611290158.aspx"
+    }
+  ]
+}

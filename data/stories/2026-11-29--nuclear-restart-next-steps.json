@@ -1,0 +1,130 @@
+{
+  "beat": "energy",
+  "chart": {
+    "rows": [
+      {
+        "label": "Yes",
+        "party": null,
+        "value": 7.43
+      },
+      {
+        "label": "No",
+        "party": null,
+        "value": 4.56
+      },
+      {
+        "label": "Legal threshold (one-quarter of eligible voters)",
+        "party": null,
+        "value": 5
+      }
+    ],
+    "source": "Central Election Commission, as reported by the Taipei Times",
+    "source_url": "https://www.taipeitimes.com/News/front/archives/2026/11/29/2003868573",
+    "subtitle": "Votes in national referendum No. 22, Nov. 28, 2026, in millions",
+    "title": "About 7.4 million voted to end the nuclear-free policy, against 4.6 million",
+    "type": "bar"
+  },
+  "context": "Taiwan shut its last reactor in May 2025; on Nov. 28 voters approved a Kuomintang-backed referendum to abandon the 'nuclear-free homeland' policy.",
+  "date": "2026-11-29",
+  "framing": [
+    {
+      "camp": "blue",
+      "outlets": "Economic Daily News (UDN)",
+      "text": "Emphasized the restart timetable and the estimated savings in generation costs."
+    },
+    {
+      "camp": "green",
+      "outlets": "Liberty Times, Taipei Times",
+      "text": "Carried business groups' calls but noted the measure failed in Gongliao and quoted activists who called it a push poll."
+    },
+    {
+      "camp": "independent",
+      "outlets": "PTS, CNA, Focus Taiwan",
+      "text": "Set Ms. Cheng's call for a full restart against the cabinet's conditions and environmental groups' doubts about the ballot's legal effect."
+    }
+  ],
+  "headline": "After the nuclear vote, Taipower outlines restart steps as the cabinet keeps its three conditions",
+  "headline_zh": "核電成主流民意！重啟核二核三 估每度電價成本可降0.33元、8%",
+  "id": "nuclear-restart-next-steps",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Taiwan Power Company said on Sunday that it would do everything required of it to restart nuclear reactors, a day after voters approved a referendum to abandon the government's \"nuclear-free homeland\" policy, Economic Daily News reported. The cabinet said any restart would still depend on three conditions it has long set. [1][2]",
+        "The measure passed with 7,434,677 votes in favor and 4,557,768 against, on a turnout of 62.79 percent, according to Central Election Commission figures reported by the Taipei Times. Yes votes exceeded one-quarter of the roughly 20 million eligible voters, the legal threshold. [6]",
+        "Taipower's plan to resume operating the Maanshan plant in the south, Nuclear Plant No. 3, has passed review by the Nuclear Safety Commission, but the company must still finish its own safety inspection and submit reports for further review, Economic Daily News reported. For the Kuosheng plant, Nuclear Plant No. 2, Taipower is preparing a restart plan to be filed \"at a suitable time\" (translated); the newspaper said it was expected by year's end. [1]",
+        "The newspaper cited an estimate that restarting the four reactors at the two plants, at full output of about 30 billion kilowatt-hours, would lower generation costs by NT$0.33 per kilowatt-hour, about 8 percent, saving Taipower about NT$81.6 billion a year. It said fuel prices driven by geopolitics would still be the main factor in electricity rates. [1]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The ballot asked whether voters supported the government \"using nuclear power to revive the economy\" by abolishing the nuclear-free policy (translated). [3] The Ministry of Economic Affairs said it respected the result but would handle nuclear power under the principles of assured nuclear safety, a solution for nuclear waste and social consensus; the cabinet repeated that position on Sunday. [2][3]",
+        "Kuomintang chairwoman Cheng Li-wun, whose legislative caucus proposed the vote, said Taiwan must \"fully restart nuclear power in the shortest possible time\" (translated). [2] The Chinese National Association of Industry and Commerce said the result reflected concern about stable supply and reasonable prices and urged the government and legislature to adjust the energy mix, citing power demand from AI computing and high-tech manufacturing. [4][5]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Environmental groups said the question did not repeal any law or explain how nuclear power would revive the economy, leaving its legal effect unclear. Huang Ching-ting, deputy executive director of Citizen of the Earth, said the link \"cannot be explained clearly\" (translated); the groups also pointed to gaps in laws on nuclear damage compensation and waste-site selection. [2] Activists quoted by the Taipei Times called the referendum \"a push poll.\" [6]",
+        "The measure failed in Gongliao, the district where the unfinished Fourth Nuclear Power Plant stands, the Liberty Times reported. [4] Published figures for the yes vote as a share of eligible voters differ: 37.17 percent in the Taipei Times and 36.87 percent in United Daily News. [1][6]"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "date": "2026-11-29",
+      "lean": "blue",
+      "n": 1,
+      "outlet": "Economic Daily News (UDN)",
+      "title": "核電成主流民意！重啟核二核三 估每度電價成本可降0.33元、8%",
+      "title_en": "Nuclear power is now majority opinion: restarting No. 2 and No. 3 plants could cut cost per kWh by NT$0.33, or 8%",
+      "url": "https://udn.com/news/story/125076/9909395"
+    },
+    {
+      "date": "2026-11-29",
+      "lean": "independent",
+      "n": 2,
+      "outlet": "PTS",
+      "title": "廢除非核家園公投案通過 政院強調遵循三原則審慎作業",
+      "title_en": "Nuclear-free homeland referendum passes; cabinet stresses it will proceed cautiously under three principles",
+      "url": "https://news.pts.org.tw/article/837834"
+    },
+    {
+      "date": "2026-11-28",
+      "lean": "independent",
+      "n": 3,
+      "outlet": "CNA",
+      "title": "廢除非核家園公投通過　經部：核電議題依3原則審慎推動",
+      "title_en": "Referendum passes; economics ministry says nuclear issue will be handled carefully under three principles",
+      "url": "https://www.cna.com.tw/news/afe/202611280198.aspx"
+    },
+    {
+      "date": "2026-11-29",
+      "lean": "green",
+      "n": 4,
+      "outlet": "Liberty Times",
+      "title": "廢除非核家園公投多數決通過 工商協進會：盼政府順應民意",
+      "title_en": "Referendum passes by majority; business association urges government to follow public opinion",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5657514"
+    },
+    {
+      "date": "2026-11-29",
+      "lean": "independent",
+      "n": 5,
+      "outlet": "Focus Taiwan",
+      "title": "Business groups urge post-election unity, energy policy shift",
+      "title_en": "Business groups urge post-election unity, energy policy shift",
+      "url": "https://focustaiwan.tw/business/202611290013"
+    },
+    {
+      "date": "2026-11-29",
+      "lean": "green",
+      "n": 6,
+      "outlet": "Taipei Times",
+      "title": "Nuclear energy referendum passes with 7 million ‘yes’ votes",
+      "title_en": "Nuclear energy referendum passes with 7 million 'yes' votes",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/11/29/2003868573"
+    }
+  ]
+}
