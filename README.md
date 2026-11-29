@@ -137,6 +137,14 @@ A note from the last run. The page does not read it.
 { "last_edition": "2026-11-27", "last_run": "2026-11-27T14:05:00Z" }
 ```
 
+### Chinese names and terms (`terms` in a story, `data/glossary.json`)
+
+A story may carry `"terms": [{"zh": "九合一", "pinyin": "jiǔ hé yī", "zhuyin": "ㄐㄧㄡˇ ㄏㄜˊ ㄧ", "en": "nine-in-one", "note": "One sentence on what it means."}]`. In the paragraphs, names are written Chinese first with the English in brackets at first mention ("蔣萬安 (Chiang Wan-an)"), and ordinary terms English first with the Chinese in parentheses ("local elections (九合一)").
+
+`data/glossary.json` is the cumulative list: `{"terms": {"<zh>": {"pinyin", "zhuyin", "en", "note", "first_seen": "YYYY-MM-DD", "stories": ["<date>--<id>"]}}}`. The daily editor adds to it and never removes entries.
+
+The page marks every known `zh` string wherever it appears in text. Tapping one shows its reading and meaning; highlighting Chinese text looks it up; each article lists its terms under "Chinese in this story"; the Words button lists the whole glossary. Stories without `terms` and a missing glossary render as before.
+
 ## Reader state
 
 - **Saved links** are kept in `localStorage` on each device and never leave it.
