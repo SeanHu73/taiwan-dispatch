@@ -27,19 +27,19 @@
     {
       "label": "What happened",
       "paragraphs": [
-        "A court in New Taipei has ordered six people detained in an investigation into two psychiatric nursing homes accused of confining more than 100 residents and collecting more than NT$100 million in public placement fees, and the city has revoked both homes' licenses, the Central News Agency reported. [1][2]",
-        "The New Taipei District Court ruled late on Nov. 26 that the operator, a 66-year-old woman surnamed Chen, her son, surnamed Wu, and four employees be held incommunicado, Focus Taiwan and Liberty Times reported. Prosecutors suspect aggravated unlawful confinement resulting in death, aggravated fraud and falsification of records. [1][3]",
-        "Prosecutors and police searched sites in the Luzhou, Wugu and Bali districts on Nov. 24. Prosecutors said they found residents held behind iron grilles, some sleeping on sofas or floor mats, in crowded and unsanitary rooms with poor food, United Daily News reported. The two homes, Minjin and Jiayun, were licensed for 22 and 38 residents. [1][4]",
+        "A court in New Taipei has ordered six people detained in an investigation into two psychiatric nursing homes (精神護理之家) accused of confining more than 100 residents and collecting more than NT$100 million in public placement fees (安置費), and the city has revoked both homes' licenses, the Central News Agency reported. [1][2]",
+        "The 新北地院 (New Taipei District Court) ruled late on Nov. 26 that the operator, a 66-year-old woman surnamed Chen, her son, surnamed Wu, and four employees be held incommunicado (收押禁見), Focus Taiwan and Liberty Times reported. Prosecutors suspect aggravated unlawful confinement resulting in death, aggravated fraud (加重詐欺) and falsification of records (偽造文書). [1][3]",
+        "Prosecutors and police searched sites in the Luzhou, Wugu and Bali districts on Nov. 24. Prosecutors said they found residents held behind iron grilles, some sleeping on sofas or floor mats, in crowded and unsanitary rooms with poor food, United Daily News reported. The two homes, 敏金 (Minjin) and 家妘 (Jiayun), were licensed for 22 and 38 residents. [1][4]",
         "The inquiry intensified after a resident died on Nov. 19. Notes hidden in his shoes and underwear alleged illegal confinement and mistreatment, Focus Taiwan reported. Another resident died of pneumonia in October after allegedly receiving inadequate care. Liberty Times reported that prosecutors found both had been moved from an unlicensed site in Bali to a licensed home before the deaths were reported to the police. [1][3]"
       ]
     },
     {
       "label": "Context",
       "paragraphs": [
-        "Both homes passed their most recent evaluations, in 2024 and 2025, Chen Po-hsi, director general of the Department of Mental Health at the Ministry of Health and Welfare, told reporters. The ministry will begin unannounced inspections of psychiatric nursing homes nationwide next week, Liberty Times reported. [5][2]",
-        "Yang Shih-hao, chief secretary of the New Taipei Department of Health, said the department inspected the homes twice this year and referred the case to prosecutors in September. Mr. Yang said administrative inspections reach only licensed premises. The city said all residents had been moved to hospitals or qualified facilities. [6][9]",
-        "Two Democratic Progressive Party city councilors, Peng Chia-yun and Yen Wei-tzu, said the city had listed the homes as high-risk and failed to act. [7]",
-        "Two disability groups issued six demands, including independent human rights monitoring, United Daily News reported. Chang Chao-hsiang, chairman of the League for Persons with Disabilities, told the Public Television Service that evaluation teams include no patients' rights experts. Su Po-wen, a psychiatrist, told United Daily News that inspections should be unannounced. [8][9][10]"
+        "Both homes passed their most recent evaluations (評鑑), in 2024 and 2025, 陳柏熹 (Chen Po-hsi), director general of the 心理健康司 (Department of Mental Health) at the 衛福部 (Ministry of Health and Welfare), told reporters. The ministry will begin unannounced inspections (無預警稽查) of psychiatric nursing homes nationwide next week, Liberty Times reported. [5][2]",
+        "楊時豪 (Yang Shih-hao), chief secretary of the 新北市衛生局 (New Taipei Department of Health), said the department inspected the homes twice this year and referred the case to prosecutors in September. Mr. Yang said administrative inspections reach only licensed premises. The city said all residents had been moved to hospitals or qualified facilities. [6][9]",
+        "Two 民進黨 (Democratic Progressive Party) city councilors (議員), 彭佳芸 (Peng Chia-yun) and 顏蔚慈 (Yen Wei-tzu), said the city had listed the homes as high-risk and failed to act. [7]",
+        "Two disability groups issued six demands, including independent human rights monitoring, United Daily News reported. Chang Chao-hsiang, chairman of the 身心障礙聯盟 (League for Persons with Disabilities), told the Public Television Service that evaluation teams include no patients' rights experts. 蘇柏文 (Su Po-wen), a psychiatrist, told United Daily News that inspections should be unannounced. [8][9][10]"
       ]
     },
     {
@@ -141,6 +141,155 @@
       "title": "精神護理之家評鑑難防弊 醫師：應無預警稽查",
       "title_en": "Evaluations of psychiatric nursing homes cannot prevent abuse; doctor: inspections should be unannounced",
       "url": "https://udn.com/news/story/125081/9906770"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "新北地院",
+      "pinyin": "xīn běi dì yuàn",
+      "zhuyin": "ㄒㄧㄣ ㄅㄟˇ ㄉㄧˋ ㄩㄢˋ",
+      "en": "New Taipei District Court",
+      "note": "New Taipei District Court."
+    },
+    {
+      "zh": "敏金",
+      "pinyin": "mǐn jīn",
+      "zhuyin": "ㄇㄧㄣˇ ㄐㄧㄣ",
+      "en": "Minjin",
+      "note": "Minjin, one of the two Luzhou psychiatric nursing homes shut down by New Taipei."
+    },
+    {
+      "zh": "家妘",
+      "pinyin": "jiā yún",
+      "zhuyin": "ㄐㄧㄚ ㄩㄣˊ",
+      "en": "Jiayun",
+      "note": "Jiayun, one of the two Luzhou psychiatric nursing homes shut down by New Taipei."
+    },
+    {
+      "zh": "陳柏熹",
+      "pinyin": "chén bó xī",
+      "zhuyin": "ㄔㄣˊ ㄅㄛˊ ㄒㄧ",
+      "en": "Chen Po-hsi",
+      "note": "Director general of the health ministry's Department of Mental Health."
+    },
+    {
+      "zh": "心理健康司",
+      "pinyin": "xīn lǐ jiàn kāng sī",
+      "zhuyin": "ㄒㄧㄣ ㄌㄧˇ ㄐㄧㄢˋ ㄎㄤ ㄙ",
+      "en": "Department of Mental Health",
+      "note": "Department of Mental Health at the Ministry of Health and Welfare."
+    },
+    {
+      "zh": "衛福部",
+      "pinyin": "wèi fú bù",
+      "zhuyin": "ㄨㄟˋ ㄈㄨˊ ㄅㄨˋ",
+      "en": "Ministry of Health and Welfare",
+      "note": "Ministry of Health and Welfare."
+    },
+    {
+      "zh": "楊時豪",
+      "pinyin": "yáng shí háo",
+      "zhuyin": "ㄧㄤˊ ㄕˊ ㄏㄠˊ",
+      "en": "Yang Shih-hao",
+      "note": "Chief secretary of the New Taipei Department of Health."
+    },
+    {
+      "zh": "新北市衛生局",
+      "pinyin": "xīn běi shì wèi shēng jú",
+      "zhuyin": "ㄒㄧㄣ ㄅㄟˇ ㄕˋ ㄨㄟˋ ㄕㄥ ㄐㄩˊ",
+      "en": "New Taipei Department of Health",
+      "note": "New Taipei City Department of Health."
+    },
+    {
+      "zh": "民進黨",
+      "pinyin": "mín jìn dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ",
+      "en": "Democratic Progressive Party",
+      "note": "Democratic Progressive Party, Taiwan's governing party (green camp)."
+    },
+    {
+      "zh": "彭佳芸",
+      "pinyin": "péng jiā yún",
+      "zhuyin": "ㄆㄥˊ ㄐㄧㄚ ㄩㄣˊ",
+      "en": "Peng Chia-yun",
+      "note": "New Taipei city councilor, Democratic Progressive Party."
+    },
+    {
+      "zh": "顏蔚慈",
+      "pinyin": "yán wèi cí",
+      "zhuyin": "ㄧㄢˊ ㄨㄟˋ ㄘˊ",
+      "en": "Yen Wei-tzu",
+      "note": "New Taipei city councilor, Democratic Progressive Party."
+    },
+    {
+      "zh": "身心障礙聯盟",
+      "pinyin": "shēn xīn zhàng ài lián méng",
+      "zhuyin": "ㄕㄣ ㄒㄧㄣ ㄓㄤˋ ㄞˋ ㄌㄧㄢˊ ㄇㄥˊ",
+      "en": "League for Persons with Disabilities",
+      "note": "League for Persons with Disabilities, a Taiwanese advocacy group."
+    },
+    {
+      "zh": "蘇柏文",
+      "pinyin": "sū bó wén",
+      "zhuyin": "ㄙㄨ ㄅㄛˊ ㄨㄣˊ",
+      "en": "Su Po-wen",
+      "note": "Psychiatrist quoted on nursing-home inspections."
+    },
+    {
+      "zh": "精神護理之家",
+      "pinyin": "jīng shén hù lǐ zhī jiā",
+      "zhuyin": "ㄐㄧㄥ ㄕㄣˊ ㄏㄨˋ ㄌㄧˇ ㄓ ㄐㄧㄚ",
+      "en": "psychiatric nursing home",
+      "note": "A licensed long-term care home for people with mental illness."
+    },
+    {
+      "zh": "安置費",
+      "pinyin": "ān zhì fèi",
+      "zhuyin": "ㄢ ㄓˋ ㄈㄟˋ",
+      "en": "placement fees",
+      "note": "Public money paid to care homes for residents placed there by local governments."
+    },
+    {
+      "zh": "收押禁見",
+      "pinyin": "shōu yā jìn jiàn",
+      "zhuyin": "ㄕㄡ ㄧㄚ ㄐㄧㄣˋ ㄐㄧㄢˋ",
+      "en": "detained incommunicado",
+      "note": "Pretrial detention with visits and communication barred."
+    },
+    {
+      "zh": "加重詐欺",
+      "pinyin": "jiā zhòng zhà qī",
+      "zhuyin": "ㄐㄧㄚ ㄓㄨㄥˋ ㄓㄚˋ ㄑㄧ",
+      "en": "aggravated fraud",
+      "note": "A fraud charge carrying heavier penalties."
+    },
+    {
+      "zh": "偽造文書",
+      "pinyin": "wèi zào wén shū",
+      "zhuyin": "ㄨㄟˋ ㄗㄠˋ ㄨㄣˊ ㄕㄨ",
+      "en": "forgery of documents",
+      "note": "The offense of falsifying documents or records."
+    },
+    {
+      "zh": "評鑑",
+      "pinyin": "píng jiàn",
+      "zhuyin": "ㄆㄧㄥˊ ㄐㄧㄢˋ",
+      "en": "evaluation",
+      "note": "A periodic official assessment of an institution."
+    },
+    {
+      "zh": "無預警稽查",
+      "pinyin": "wú yù jǐng jī chá",
+      "zhuyin": "ㄨˊ ㄩˋ ㄐㄧㄥˇ ㄐㄧ ㄔㄚˊ",
+      "en": "unannounced inspection",
+      "note": "An inspection made without advance notice."
+    },
+    {
+      "zh": "議員",
+      "pinyin": "yì yuán",
+      "zhuyin": "ㄧˋ ㄩㄢˊ",
+      "en": "councilor",
+      "note": "An elected member of a city or county council."
     }
   ]
 }

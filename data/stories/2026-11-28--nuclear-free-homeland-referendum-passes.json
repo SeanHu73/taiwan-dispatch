@@ -55,22 +55,22 @@
     {
       "label": "What happened",
       "paragraphs": [
-        "A national referendum asking whether the government should use nuclear power to revive the economy and abandon its \"nuclear-free homeland\" policy passed on Saturday, clearing both legal thresholds, according to Central Election Commission figures reported by the Central News Agency [1][2].",
-        "At 9:28 p.m., the count stood at 7,297,939 votes in favor and 4,482,615 against, the agency reported [2]. To pass, yes votes had to outnumber no votes and reach one-quarter of the 20,003,835 eligible voters, or 5,000,959, a mark the yes side crossed during the evening, the Central News Agency and the Liberty Times reported [1][3].",
-        "Li Hui-chih, the cabinet spokeswoman, said Premier Cho Jung-tai \"尊重投票結果\" (\"respects the result,\" translated) and that the government would keep pursuing its \"second energy transition\" and expand wind, solar, geothermal and other renewables, the Central News Agency and TVBS reported [2][4]. She said nuclear power would be handled by specialist agencies under three principles: no safety concerns, a solution for nuclear waste and social consensus [2][4]."
+        "A national referendum (公投) asking whether the government should use nuclear power to revive the economy and abandon its \"nuclear-free homeland\" (非核家園) policy passed on Saturday, clearing both legal thresholds (門檻), according to 中選會 (Central Election Commission) figures reported by the Central News Agency [1][2].",
+        "At 9:28 p.m., the count stood at 7,297,939 votes in favor and 4,482,615 against, the agency reported [2]. To pass, yes votes (同意票) had to outnumber no votes (不同意票) and reach one-quarter of the 20,003,835 eligible voters (投票權人), or 5,000,959, a mark the yes side crossed during the evening, the Central News Agency and the Liberty Times reported [1][3].",
+        "李慧芝 (Li Hui-chih), the 行政院 (cabinet) spokeswoman, said Premier 卓榮泰 (Cho Jung-tai) \"尊重投票結果\" (\"respects the result,\" translated) and that the government would keep pursuing its \"second energy transition\" (二次能源轉型) and expand wind, solar, geothermal and other renewables (再生能源), the Central News Agency and TVBS reported [2][4]. She said nuclear power would be handled by specialist agencies under three principles: no safety concerns, a solution for nuclear waste and social consensus [2][4]."
       ]
     },
     {
       "label": "Context",
       "paragraphs": [
         "Under Article 30 of the Referendum Act, when a referendum on a major policy passes, the president or the responsible authorities must take the necessary measures to carry it out, the Central News Agency reported [1]. The Liberty Times noted that the question does not say which measures, so its practical effect could be disputed [3]. United Daily News described the vote as the fourth on nuclear power in eight years [5]. The Associated Press reported that supporters cited growing electricity demand from the artificial intelligence industry [6].",
-        "Cheng Li-wun, the Kuomintang chairwoman, said Taiwan should restart nuclear power as quickly as possible and that the vote should end nearly 40 years of internal conflict over energy, United Daily News reported [7]. Huang Shih-hsiu, a pro-nuclear campaigner, said the yes vote had beaten the record set in a 2018 referendum, the paper reported [5]."
+        "鄭麗文 (Cheng Li-wun), the 國民黨 (Kuomintang) chairwoman, said Taiwan should restart nuclear power as quickly as possible and that the vote should end nearly 40 years of internal conflict over energy, United Daily News reported [7]. 黃士修 (Huang Shih-hsiu), a pro-nuclear campaigner, said the yes vote had beaten the record set in a 2018 referendum, the paper reported [5]."
       ]
     },
     {
       "label": "What is unsettled",
       "paragraphs": [
-        "Opponents disputed what the vote authorizes. The National Anti-Nuclear Action Platform said, \"公投不是核電重啟的空白授權，核安與核廢紅線也不容退讓\" (\"The referendum is not a blank authorization to restart nuclear power, and the red lines on safety and waste cannot be crossed,\" translated), and urged legislators not to pressure the safety review of the Maanshan plant, TVBS and United Daily News reported [9][5]. Outlets reported the threshold differently: most gave 5,000,959, while one Central News Agency report gave 5,009,590 and Focus Taiwan 5,009,095 [1][2][8]; one-quarter of the stated electorate is 5,000,959. Final totals await the commission."
+        "Opponents disputed what the vote authorizes. The 全國廢核行動平台 (National Anti-Nuclear Action Platform) said, \"公投不是核電重啟的空白授權，核安與核廢紅線也不容退讓\" (\"The referendum is not a blank authorization to restart nuclear power, and the red lines on safety and waste cannot be crossed,\" translated), and urged legislators not to pressure the safety review of the Maanshan plant, TVBS and United Daily News reported [9][5]. Outlets reported the threshold differently: most gave 5,000,959, while one Central News Agency report gave 5,009,590 and Focus Taiwan 5,009,095 [1][2][8]; one-quarter of the stated electorate is 5,000,959. Final totals await the commission."
       ]
     }
   ],
@@ -155,6 +155,141 @@
       "title": "核電公投通過！廢核團體發3聲明　強調「核安、核廢紅線不容退讓」",
       "title_en": "Nuclear referendum passes; anti-nuclear groups issue three statements",
       "url": "https://news.tvbs.com.tw/politics/4057885"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "中選會",
+      "pinyin": "zhōng xuǎn huì",
+      "zhuyin": "ㄓㄨㄥ ㄒㄩㄢˇ ㄏㄨㄟˋ",
+      "en": "Central Election Commission",
+      "note": "Central Election Commission, which runs and certifies elections and referendums."
+    },
+    {
+      "zh": "李慧芝",
+      "pinyin": "lǐ huì zhī",
+      "zhuyin": "ㄌㄧˇ ㄏㄨㄟˋ ㄓ",
+      "en": "Li Hui-chih",
+      "note": "Spokeswoman for the Executive Yuan (cabinet)."
+    },
+    {
+      "zh": "行政院",
+      "pinyin": "xíng zhèng yuàn",
+      "zhuyin": "ㄒㄧㄥˊ ㄓㄥˋ ㄩㄢˋ",
+      "en": "cabinet",
+      "note": "Executive Yuan, Taiwan's cabinet, headed by the premier."
+    },
+    {
+      "zh": "卓榮泰",
+      "pinyin": "zhuó róng tài",
+      "zhuyin": "ㄓㄨㄛˊ ㄖㄨㄥˊ ㄊㄞˋ",
+      "en": "Cho Jung-tai",
+      "note": "Premier of Taiwan, Democratic Progressive Party."
+    },
+    {
+      "zh": "鄭麗文",
+      "pinyin": "zhèng lì wén",
+      "zhuyin": "ㄓㄥˋ ㄌㄧˋ ㄨㄣˊ",
+      "en": "Cheng Li-wun",
+      "note": "Chairwoman of the Kuomintang."
+    },
+    {
+      "zh": "國民黨",
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "Kuomintang (KMT), the main opposition party (blue camp)."
+    },
+    {
+      "zh": "黃士修",
+      "pinyin": "huáng shì xiū",
+      "zhuyin": "ㄏㄨㄤˊ ㄕˋ ㄒㄧㄡ",
+      "en": "Huang Shih-hsiu",
+      "note": "Pro-nuclear campaigner, founder of Nuclear Myth Busters."
+    },
+    {
+      "zh": "全國廢核行動平台",
+      "pinyin": "quán guó fèi hé xíng dòng píng tái",
+      "zhuyin": "ㄑㄩㄢˊ ㄍㄨㄛˊ ㄈㄟˋ ㄏㄜˊ ㄒㄧㄥˊ ㄉㄨㄥˋ ㄆㄧㄥˊ ㄊㄞˊ",
+      "en": "National Anti-Nuclear Action Platform",
+      "note": "National Nuclear Abolition Action Platform, a coalition of anti-nuclear groups."
+    },
+    {
+      "zh": "公投",
+      "pinyin": "gōng tóu",
+      "zhuyin": "ㄍㄨㄥ ㄊㄡˊ",
+      "en": "referendum",
+      "note": "Short for 公民投票, a national or local vote on a question."
+    },
+    {
+      "zh": "非核家園",
+      "pinyin": "fēi hé jiā yuán",
+      "zhuyin": "ㄈㄟ ㄏㄜˊ ㄐㄧㄚ ㄩㄢˊ",
+      "en": "nuclear-free homeland",
+      "note": "The policy goal of ending nuclear power in Taiwan."
+    },
+    {
+      "zh": "門檻",
+      "pinyin": "mén kǎn",
+      "zhuyin": "ㄇㄣˊ ㄎㄢˇ",
+      "en": "threshold",
+      "note": "A minimum vote level a referendum must reach to pass."
+    },
+    {
+      "zh": "同意票",
+      "pinyin": "tóng yì piào",
+      "zhuyin": "ㄊㄨㄥˊ ㄧˋ ㄆㄧㄠˋ",
+      "en": "yes votes",
+      "note": "Votes in favor of a referendum question."
+    },
+    {
+      "zh": "不同意票",
+      "pinyin": "bù tóng yì piào",
+      "zhuyin": "ㄅㄨˋ ㄊㄨㄥˊ ㄧˋ ㄆㄧㄠˋ",
+      "en": "no votes",
+      "note": "Votes against a referendum question."
+    },
+    {
+      "zh": "投票權人",
+      "pinyin": "tóu piào quán rén",
+      "zhuyin": "ㄊㄡˊ ㄆㄧㄠˋ ㄑㄩㄢˊ ㄖㄣˊ",
+      "en": "eligible voters",
+      "note": "People entitled to vote in a referendum."
+    },
+    {
+      "zh": "二次能源轉型",
+      "pinyin": "èr cì néng yuán zhuǎn xíng",
+      "zhuyin": "ㄦˋ ㄘˋ ㄋㄥˊ ㄩㄢˊ ㄓㄨㄢˇ ㄒㄧㄥˊ",
+      "en": "second energy transition",
+      "note": "The Lai government's energy policy slogan."
+    },
+    {
+      "zh": "再生能源",
+      "pinyin": "zài shēng néng yuán",
+      "zhuyin": "ㄗㄞˋ ㄕㄥ ㄋㄥˊ ㄩㄢˊ",
+      "en": "renewable energy",
+      "note": "Wind, solar and other renewable power."
+    },
+    {
+      "zh": "尊重投票結果",
+      "pinyin": "zūn zhòng tóu piào jié guǒ",
+      "zhuyin": "ㄗㄨㄣ ㄓㄨㄥˋ ㄊㄡˊ ㄆㄧㄠˋ ㄐㄧㄝˊ ㄍㄨㄛˇ",
+      "en": "respects the result of the vote",
+      "note": "The cabinet's response to the referendum result."
+    },
+    {
+      "zh": "公投不是核電重啟的空白授權",
+      "pinyin": "gōng tóu bù shì hé diàn chóng qǐ de kòng bái shòu quán",
+      "zhuyin": "ㄍㄨㄥ ㄊㄡˊ ㄅㄨˋ ㄕˋ ㄏㄜˊ ㄉㄧㄢˋ ㄔㄨㄥˊ ㄑㄧˇ ˙ㄉㄜ ㄎㄨㄥˋ ㄅㄞˊ ㄕㄡˋ ㄑㄩㄢˊ",
+      "en": "the referendum is not a blank authorization to restart nuclear power",
+      "note": "Part of the anti-nuclear groups' statement."
+    },
+    {
+      "zh": "核安與核廢紅線也不容退讓",
+      "pinyin": "hé ān yǔ hé fèi hóng xiàn yě bù róng tuì ràng",
+      "zhuyin": "ㄏㄜˊ ㄢ ㄩˇ ㄏㄜˊ ㄈㄟˋ ㄏㄨㄥˊ ㄒㄧㄢˋ ㄧㄝˇ ㄅㄨˋ ㄖㄨㄥˊ ㄊㄨㄟˋ ㄖㄤˋ",
+      "en": "the red lines on nuclear safety and nuclear waste cannot be given up",
+      "note": "Part of the anti-nuclear groups' statement."
     }
   ]
 }

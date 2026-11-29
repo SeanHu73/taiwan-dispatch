@@ -37,17 +37,17 @@
     {
       "label": "What happened",
       "paragraphs": [
-        "TAIPEI — Taiwanese security officials said on Friday that Chinese state media ran a concentrated series of reports against Puma Shen, the Democratic Progressive Party's candidate for mayor of Taipei, on the night before Taiwan's local elections, the Central News Agency reported. The same day, the Ministry of National Defense said it had tracked 30 Chinese military aircraft around the island. [1][4]",
-        "The reports, including on China Central Television, alleged that Mr. Shen had taken money from the foundation of the financier George Soros and described this as foreign interference, the agency said. [1] Huang Chong-yen, an adviser at the National Security Council, wrote on Facebook that outlets under China's propaganda department and its Taiwan Affairs Office had attacked particular parties and candidates with matching narratives, \"like a live broadcast link\" (translated). [1]",
-        "The defense ministry said the aircraft, which included J-10 and J-16 fighters, H-6K bombers and drones, began flying at 9:25 a.m. and that 26 crossed the median line of the Taiwan Strait in what Beijing calls a joint combat readiness patrol with warships, the United Daily News reported. It was the second such patrol in a week. [4] China's Defense Ministry did not respond to a Reuters request for comment. [5]",
+        "TAIPEI — Taiwanese security officials said on Friday that Chinese state media (官媒) ran a concentrated series of reports against 沈伯洋 (Puma Shen), the Democratic Progressive Party's candidate for mayor of Taipei, on the night before Taiwan's local elections (九合一), the Central News Agency reported. The same day, the 國防部 (Ministry of National Defense) said it had tracked 30 Chinese military aircraft (共機) around the island. [1][4]",
+        "The reports, including on 央視 (China Central Television), alleged that Mr. Shen had taken money from the foundation of the financier George Soros and described this as foreign interference, the agency said. [1] 黃重諺 (Huang Chong-yen), an adviser at the 國安會 (National Security Council), wrote on Facebook that outlets under China's 中宣部 (propaganda department) and its 國台辦 (Taiwan Affairs Office) had attacked particular parties and candidates with matching narratives, \"like a live broadcast link\" (translated). [1]",
+        "The defense ministry said the aircraft, which included J-10 and J-16 fighters, H-6K bombers and drones, began flying at 9:25 a.m. and that 26 crossed the median line (中線) of the Taiwan Strait in what Beijing calls a joint combat readiness patrol (聯合戰備警巡) with warships, the United Daily News reported. It was the second such patrol in a week. [4] China's Defense Ministry did not respond to a Reuters request for comment. [5]",
         "Separately, the Central News Agency quoted an unnamed senior figure in the information technology industry as saying that nearly 300 accounts on Threads had published more than 1,100 coordinated posts in the week before the vote, and that more than 100 accounts liked one post about Mr. Soros in the same second on Nov. 25. Some accounts carried Chinese or Hong Kong phone numbers or location records, the source said. [3]"
       ]
     },
     {
       "label": "Context",
       "paragraphs": [
-        "The Washington Post, as summarized by the Central News Agency, reported that the research group Doublethink Lab had identified 549 false Threads accounts that produced more than 460,000 posts and comments before the election. [2] A Vanderbilt University study reported by The New York Times, and relayed by the Taipei Times, found Beijing-aligned accounts that posted on food or celebrities for months before turning to politics. [6]",
-        "The Soros funding is also a domestic dispute. Open Society Foundations data show Doublethink Lab, which Mr. Shen founded, applied for about $1.35 million over four years, the United Daily News reported. Mr. Shen says that as the group's unpaid chairman he received none of it. [7] Kuomintang legislators have demanded that he disclose all foreign funding, the China Times reported. [8] A Taipei court ruled against Mr. Shen in a defamation suit he brought against Fu Kun-chi, the Kuomintang caucus leader; he has appealed. [9]"
+        "The Washington Post, as summarized by the Central News Agency, reported that the research group 台灣民主實驗室 (Doublethink Lab) had identified 549 false Threads accounts that produced more than 460,000 posts and comments before the election. [2] A Vanderbilt University study reported by The New York Times, and relayed by the Taipei Times, found Beijing-aligned accounts that posted on food or celebrities for months before turning to politics. [6]",
+        "The Soros funding is also a domestic dispute. Open Society Foundations data show Doublethink Lab, which Mr. Shen founded, applied for about $1.35 million over four years, the United Daily News reported. Mr. Shen says that as the group's unpaid chairman he received none of it. [7] 國民黨 (Kuomintang) legislators have demanded that he disclose all foreign funding, the China Times reported. [8] A Taipei court ruled against Mr. Shen in a defamation suit he brought against 傅崐萁 (Fu Kun-chi), the Kuomintang caucus leader; he has appealed. [9]"
       ]
     },
     {
@@ -55,7 +55,7 @@
       "paragraphs": [
         "The account-level claims rest on an unnamed source and on research groups, and none of the outlets reviewed here verified them independently. One of those groups, Doublethink Lab, was founded by the candidate at the center of the story. [2][3][7]",
         "The two sides read the court ruling differently. Mr. Shen said the judge found the accusation too far-fetched to be believed; Mr. Fu said the judgment confirmed his statement was factual. [9]",
-        "How much the activity matters is contested. Huang Wei-hao of National Sun Yat-sen University told The Associated Press that the Chinese Communist Party's importance in Taiwan's local elections was \"not much.\" [10] The Mainland Affairs Council, citing the National Security Bureau, said cyberattacks from China recently averaged about 2.58 million a day. [11]"
+        "How much the activity matters is contested. Huang Wei-hao of 中山大學 (National Sun Yat-sen University) told The Associated Press that the Chinese Communist Party's importance in Taiwan's local elections was \"not much.\" [10] The 陸委會 (Mainland Affairs Council), citing the 國安局 (National Security Bureau), said cyberattacks from China recently averaged about 2.58 million a day. [11]"
       ]
     }
   ],
@@ -158,6 +158,134 @@
       "title": "Premier Cho calls for vigilance against cyberattacks ahead of elections",
       "title_en": "Premier Cho calls for vigilance against cyberattacks ahead of elections",
       "url": "https://focustaiwan.tw/politics/202611260009"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "沈伯洋",
+      "pinyin": "shěn bó yáng",
+      "zhuyin": "ㄕㄣˇ ㄅㄛˊ ㄧㄤˊ",
+      "en": "Puma Shen",
+      "note": "Democratic Progressive Party legislator and the party's 2026 candidate for mayor of Taipei."
+    },
+    {
+      "zh": "國防部",
+      "pinyin": "guó fáng bù",
+      "zhuyin": "ㄍㄨㄛˊ ㄈㄤˊ ㄅㄨˋ",
+      "en": "Ministry of National Defense",
+      "note": "Taiwan's Ministry of National Defense."
+    },
+    {
+      "zh": "央視",
+      "pinyin": "yāng shì",
+      "zhuyin": "ㄧㄤ ㄕˋ",
+      "en": "China Central Television",
+      "note": "China Central Television (CCTV), Chinese state broadcaster."
+    },
+    {
+      "zh": "黃重諺",
+      "pinyin": "huáng zhòng yàn",
+      "zhuyin": "ㄏㄨㄤˊ ㄓㄨㄥˋ ㄧㄢˋ",
+      "en": "Huang Chong-yen",
+      "note": "Adviser (consultant) at Taiwan's National Security Council."
+    },
+    {
+      "zh": "國安會",
+      "pinyin": "guó ān huì",
+      "zhuyin": "ㄍㄨㄛˊ ㄢ ㄏㄨㄟˋ",
+      "en": "National Security Council",
+      "note": "National Security Council, which advises Taiwan's president."
+    },
+    {
+      "zh": "中宣部",
+      "pinyin": "zhōng xuān bù",
+      "zhuyin": "ㄓㄨㄥ ㄒㄩㄢ ㄅㄨˋ",
+      "en": "propaganda department",
+      "note": "Publicity (propaganda) department of the Chinese Communist Party."
+    },
+    {
+      "zh": "國台辦",
+      "pinyin": "guó tái bàn",
+      "zhuyin": "ㄍㄨㄛˊ ㄊㄞˊ ㄅㄢˋ",
+      "en": "Taiwan Affairs Office",
+      "note": "Taiwan Affairs Office, Beijing's agency for Taiwan policy."
+    },
+    {
+      "zh": "台灣民主實驗室",
+      "pinyin": "tái wān mín zhǔ shí yàn shì",
+      "zhuyin": "ㄊㄞˊ ㄨㄢ ㄇㄧㄣˊ ㄓㄨˇ ㄕˊ ㄧㄢˋ ㄕˋ",
+      "en": "Doublethink Lab",
+      "note": "Doublethink Lab, a Taiwanese research group on disinformation founded by Puma Shen."
+    },
+    {
+      "zh": "國民黨",
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "Kuomintang (KMT), the main opposition party (blue camp)."
+    },
+    {
+      "zh": "傅崐萁",
+      "pinyin": "fù kūn qí",
+      "zhuyin": "ㄈㄨˋ ㄎㄨㄣ ㄑㄧˊ",
+      "en": "Fu Kun-chi",
+      "note": "Kuomintang legislator from Hualien and leader of the party's legislative caucus."
+    },
+    {
+      "zh": "中山大學",
+      "pinyin": "zhōng shān dà xué",
+      "zhuyin": "ㄓㄨㄥ ㄕㄢ ㄉㄚˋ ㄒㄩㄝˊ",
+      "en": "National Sun Yat-sen University",
+      "note": "National Sun Yat-sen University, in Kaohsiung."
+    },
+    {
+      "zh": "陸委會",
+      "pinyin": "lù wěi huì",
+      "zhuyin": "ㄌㄨˋ ㄨㄟˇ ㄏㄨㄟˋ",
+      "en": "Mainland Affairs Council",
+      "note": "Mainland Affairs Council, the cabinet agency for China policy."
+    },
+    {
+      "zh": "國安局",
+      "pinyin": "guó ān jú",
+      "zhuyin": "ㄍㄨㄛˊ ㄢ ㄐㄩˊ",
+      "en": "National Security Bureau",
+      "note": "National Security Bureau, Taiwan's main intelligence agency."
+    },
+    {
+      "zh": "官媒",
+      "pinyin": "guān méi",
+      "zhuyin": "ㄍㄨㄢ ㄇㄟˊ",
+      "en": "state media",
+      "note": "Government-run media, usually meaning Chinese state outlets."
+    },
+    {
+      "zh": "九合一",
+      "pinyin": "jiǔ hé yī",
+      "zhuyin": "ㄐㄧㄡˇ ㄏㄜˊ ㄧ",
+      "en": "nine-in-one",
+      "note": "The nine-in-one local elections, in which nine levels of local office are chosen on one day."
+    },
+    {
+      "zh": "共機",
+      "pinyin": "gòng jī",
+      "zhuyin": "ㄍㄨㄥˋ ㄐㄧ",
+      "en": "Chinese military aircraft",
+      "note": "Short for Chinese Communist military aircraft, used in daily defense ministry reports."
+    },
+    {
+      "zh": "聯合戰備警巡",
+      "pinyin": "lián hé zhàn bèi jǐng xún",
+      "zhuyin": "ㄌㄧㄢˊ ㄏㄜˊ ㄓㄢˋ ㄅㄟˋ ㄐㄧㄥˇ ㄒㄩㄣˊ",
+      "en": "joint combat readiness patrol",
+      "note": "Term for Chinese air and naval exercises near Taiwan reported by the defense ministry."
+    },
+    {
+      "zh": "中線",
+      "pinyin": "zhōng xiàn",
+      "zhuyin": "ㄓㄨㄥ ㄒㄧㄢˋ",
+      "en": "median line",
+      "note": "The median line of the Taiwan Strait, an informal boundary China does not recognize."
     }
   ]
 }

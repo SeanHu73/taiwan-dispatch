@@ -1,116 +1,321 @@
 {
-  "beat": "society",
-  "chart": null,
-  "context": "Vote buying is a crime under Taiwan's election law, and a court can void a winner's election if the campaign is found to have bought votes.",
-  "date": "2026-11-29",
-  "framing": [
-    {
-      "camp": "green",
-      "outlets": "Liberty Times, Taipei Times",
-      "text": "Highlighted the possibility that Pingtung results could be voided, and the defeat of two detained Taichung candidates."
-    },
-    {
-      "camp": "blue",
-      "outlets": "United Daily News",
-      "text": "Reported the cases in similar terms, with the per-vote prices and the legal provisions cited by prosecutors."
-    },
-    {
-      "camp": "independent",
-      "outlets": "CNA, PTS",
-      "text": "CNA relied on the prosecutors' statement; PTS focused on counting procedures and public trust in manual counts."
-    }
-  ],
-  "headline": "Five detained in Pingtung vote-buying cases as police log 177 polling-day incidents",
-  "headline_zh": "屏檢嚴查賄選連辦3案　聲押5人獲准",
   "id": "pingtung-vote-buying-detentions",
+  "date": "2026-11-29",
+  "beat": "society",
+  "headline": "Five detained in Pingtung vote-buying cases brought on election day",
+  "headline_zh": "屏檢嚴查賄選連辦3案　聲押5人獲准",
+  "context": "Vote buying is a crime under Taiwan's election law, and a winner found to have bought votes can lose the seat through a civil suit.",
   "sections": [
     {
       "label": "What happened",
       "paragraphs": [
-        "Courts in Pingtung County approved the detention of five people in three vote-buying cases that prosecutors brought on election day, the Pingtung District Prosecutors Office said on Sunday. A sixth person was released with restrictions on residence. [1][2][3]",
-        "In Hengchun township, prosecutors said two campaign workers for a candidate for township mayor and a candidate for the township council paid voters NT$1,000 to NT$2,000 a vote in October and November through two acquaintances. In Yanpu township, a candidate for the township council was detained on suspicion of paying NT$1,000 a vote, and a campaign worker was detained on suspicion of offering NT$2,000 for three votes on behalf of candidates for township chief, the council and a village chief post. [1][3] Investigators searched three locations and questioned more than a dozen people. [1]",
-        "The Liberty Times reported that some of those detained worked for candidates who won, raising the prospect of lawsuits to void the results. [2]",
-        "In Taichung, two candidates who had been detained before the vote on suspicion of vote buying both lost, the Liberty Times reported. Prosecutors had accused one, a candidate for chief of Heping District, of giving two people NT$5,000, including NT$1,000 each for their votes, and the other, a candidate for an Indigenous city council seat, of handing out NT$2,000 to NT$3,000 a person with his campaign manager as \"election work allowances\" (translated). [4]"
+        "Courts in Pingtung County approved the detention of five people in three vote-buying (賄選) cases that prosecutors pursued on election day, the 屏東地檢署 (Pingtung District Prosecutors Office) said on Sunday. Prosecutors had sought to detain (聲押) six people; the sixth was released with restrictions on residence (限制住居). [1][2][3]",
+        "In Hengchun township, prosecutors said two campaign agents (樁腳) for candidates for township mayor and township council were suspected of paying voters NT$1,000 to NT$2,000 a vote in October and November through two acquaintances. Investigators searched three places and questioned nine witnesses; the agents and one acquaintance were detained and held incommunicado (羈押禁見). [1][3] In Yanpu township, a candidate for the township council was detained on suspicion of paying NT$1,000 a vote in November, and a campaign agent was detained on suspicion of paying NT$2,000 for three votes on behalf of candidates for township chief, the township council and village chief. [1][3] United Daily News reported that all were accused of giving bribes to voters under Article 99 of the election law. [3]",
+        "The Liberty Times reported that the cases involved agents of several candidates who won on Saturday. [2]",
+        "In Taichung, two candidates who had been detained before the vote both lost, the Liberty Times reported. Prosecutors had accused an 86-year-old candidate for chief of Heping District of giving two people NT$5,000 in early November, NT$3,000 of it for handing out leaflets and NT$1,000 each for their votes; he was detained on Nov. 20. A 66-year-old candidate for an Indigenous council seat and his campaign manager were accused of handing out NT$2,000 to NT$3,000 a person as \"election work allowances\" (選務工作津貼, translated), and were detained on Nov. 26. [4]",
+        "In Tainan, prosecutors said they would continue the criminal case against a 國民黨 (Kuomintang) candidate who won a city council seat while in detention, the Liberty Times reported. She was detained in late October on suspicion of buying votes with cheap trips to China and of violating the 反滲透法 (Anti-Infiltration Act). Her family said on Facebook that the case was \"political persecution\" (translated). [5][6]"
       ]
     },
     {
       "label": "Context",
       "paragraphs": [
-        "The National Police Agency said it handled 177 suspected violations of election rules on polling day, most involving phones or cameras inside polling stations, the Taipei Times reported. Voters may not bring phones that are switched on into polling stations, and violators face fines of NT$30,000 to NT$300,000. [5]",
-        "Separately, videos posted online by observers showed some workers sorting ballots before reading them aloud, or calling out only candidates' numbers, the Public Television Service reported. Wu Shu-hui, deputy secretary-general of the Kaohsiung City Election Commission, said some workers under time pressure held a stack of ballots while reading them and were told to follow the rules. [6] Su Yen-tu, a researcher at Academia Sinica's Institute of Law, said the question was whether such lapses were serious enough to overturn a result; if not, training should be improved (translated). [6]"
+        "The 警政署 (National Police Agency) said that by 4 p.m. on Saturday, when polls closed, police had handled 177 suspected violations of the election law: 83 cases of phones or cameras in polling stations, 64 of tearing up or removing ballots, 13 of campaigning on polling day and 17 others. [7][8] In the 2022 local elections the agency reported 70 incidents by 4 p.m. [9] Voters who bring switched-on phones into polling stations face fines of NT$30,000 to NT$300,000. [7]",
+        "Videos posted online during the count showed some workers sorting ballots before calling them out (唱票), or calling out only candidates' numbers, PTS reported. A deputy secretary-general of the 高雄市選委會 (Kaohsiung City Election Commission) said some workers under time pressure held a stack of ballots while reading them and were told to follow the rules. [10] In Hualien, the campaign of a magistrate candidate who lost by 357 votes cited similar footage in seeking a recount. [11]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Under Article 120 of the election law, an election commission, prosecutors or a rival candidate may file a suit to void a winner's election (當選無效之訴) within 60 days of the announcement of winners, including over vote buying by the winner; such cases end after two instances, each to be decided within six months. [12][13] The green-leaning Liberty Times said the Pingtung cases could lead to such suits and reported that Tainan prosecutors would study one. [2][5] The blue-leaning United Daily News reported a statement by Miaoli prosecutors before the vote, issued during a visit by the head of the high prosecutors' Taichung branch, that such suits would be weighed within the 60 days, and cited local figures in Tainan who said detaining the councilor-elect a month before the vote without firm evidence gave the impression of a judicial attack on the opposition. [14][6]",
+        "On counting lapses, 蘇彥圖 (Su Yen-tu), a researcher at the law institute of 中研院 (Academia Sinica), told PTS the question was whether they were serious enough to overturn a result; if not, training should be strengthened. [10]"
       ]
     },
     {
       "label": "What is unsettled",
       "paragraphs": [
-        "None of those detained in Pingtung has been indicted, and prosecutors have not said whether any winning candidate is under investigation. [1][2]",
-        "Counting practices are also part of the recount dispute in Hualien, where the losing candidate's campaign said footage showed workers counting stacks of ballots without observers seeing the marks. [7] Election officials have not said whether the lapses filmed elsewhere changed any result. [6]"
+        "Prosecutors have announced detentions, not indictments, in Pingtung, and did not say whether any winning candidate is under investigation; the Liberty Times's account that winners' agents were involved does not appear in the statement as reported by CNA and United Daily News. [1][2][3] Election officials have not said whether the counting lapses shown in videos posted online changed any result. [10]"
       ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times, Taipei Times",
+      "text": "Liberty Times headlined the possibility that the Pingtung cases would void winners' elections and reported Tainan prosecutors weighing a suit against the detained winner; the Taipei Times focused on the police tally of polling-day incidents."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News",
+      "text": "United Daily News gave detailed charges and the prosecutors' tip-line appeal, and cited local figures in Tainan who said the detention of the Kuomintang winner gave the impression of a judicial attack on the opposition."
+    },
+    {
+      "camp": "independent",
+      "outlets": "CNA, PTS",
+      "text": "CNA relayed the prosecutors' statement; PTS examined counting lapses and asked scholars whether they mattered."
     }
   ],
   "sources": [
     {
-      "date": "2026-11-29",
-      "lean": "independent",
       "n": 1,
       "outlet": "CNA",
+      "lean": "independent",
       "title": "屏檢嚴查賄選連辦3案　聲押5人獲准",
-      "title_en": "Pingtung prosecutors pursue three vote-buying cases; five detained",
-      "url": "https://www.cna.com.tw/news/asoc/202611290139.aspx"
+      "title_en": "Pingtung prosecutors pursue three vote-buying cases; detention of five approved",
+      "url": "https://www.cna.com.tw/news/asoc/202611290139.aspx",
+      "date": "2026-11-29"
     },
     {
-      "date": "2026-11-29",
-      "lean": "green",
       "n": 2,
       "outlet": "Liberty Times",
+      "lean": "green",
       "title": "當選無效？屏東賄選案滾雪球 收押5人含當選人樁腳",
-      "title_en": "Elections voided? Pingtung vote-buying cases grow; five detained, including winners' campaign workers",
-      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657639"
+      "title_en": "Elections void? Pingtung vote-buying cases grow; five detained include winners' agents",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657639",
+      "date": "2026-11-29"
     },
     {
-      "date": "2026-11-29",
-      "lean": "blue",
       "n": 3,
       "outlet": "United Daily News",
+      "lean": "blue",
       "title": "3票2千元、每票最高2千元…投票日屏檢連辦3賄選案 5人收押",
-      "title_en": "NT$2,000 for three votes, up to NT$2,000 a vote: Pingtung prosecutors bring three cases on polling day, five detained",
-      "url": "https://udn.com/news/story/7321/9909396"
+      "title_en": "NT$2,000 for 3 votes, up to NT$2,000 a vote: Pingtung prosecutors bring 3 cases on polling day, 5 detained",
+      "url": "https://udn.com/news/story/7321/9909396",
+      "date": "2026-11-29"
     },
     {
-      "date": "2026-11-29",
-      "lean": "green",
       "n": 4,
       "outlet": "Liberty Times",
+      "lean": "green",
       "title": "台中候選人陳茂井、黃永光涉賄選收押 雙雙落選",
-      "title_en": "Two Taichung candidates detained for alleged vote buying both lose",
-      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657759"
+      "title_en": "Taichung candidates detained for alleged vote buying both lose",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657759",
+      "date": "2026-11-29"
     },
     {
-      "date": "2026-11-29",
-      "lean": "green",
       "n": 5,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "涉賄選 觸犯反滲透法 國民黨翁語含當選南市議員 檢擬提當選無效",
+      "title_en": "KMT's Weng, accused of vote buying and violating Anti-Infiltration Act, wins Tainan council seat; prosecutors weigh nullification suit",
+      "url": "https://news.ltn.com.tw/news/politics/paper/1780436",
+      "date": "2026-11-30"
+    },
+    {
+      "n": 6,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "2026台南市議員當選結果／帶親友大陸遊！被控賄選違反滲透法羈押月餘 翁語含仍當選成黑馬",
+      "title_en": "Tainan council results: detained a month over China trips, Weng still wins as a dark horse",
+      "url": "https://udn.com/news/story/125080/9908059",
+      "date": "2026-11-28"
+    },
+    {
+      "n": 7,
       "outlet": "Taipei Times",
+      "lean": "green",
       "title": "2026 Elections: Police investigate 177 poll incidents across the nation",
       "title_en": "2026 Elections: Police investigate 177 poll incidents across the nation",
-      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/29/2003868588"
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/29/2003868588",
+      "date": "2026-11-29"
     },
     {
-      "date": "2026-11-29",
-      "lean": "independent",
-      "n": 6,
+      "n": 8,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "2026大選／投票日涉違規全國177件 帶手機進投票所83件最多",
+      "title_en": "177 suspected violations nationwide on polling day; phones in polling stations most common at 83",
+      "url": "https://udn.com/news/story/125076/9907717",
+      "date": "2026-11-28"
+    },
+    {
+      "n": 9,
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "2022 ELECTIONS: Ripped ballots, phone use top reported irregularities",
+      "title_en": "2022 ELECTIONS: Ripped ballots, phone use top reported irregularities",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2022/11/27/2003789689",
+      "date": "2022-11-27"
+    },
+    {
+      "n": 10,
       "outlet": "PTS",
+      "lean": "independent",
       "title": "選務先整票再唱票遭質疑疏失 高市選委會：有明確規範",
-      "title_en": "Election workers questioned for sorting ballots before reading them; Kaohsiung commission says rules are clear",
-      "url": "https://news.pts.org.tw/article/837871"
+      "title_en": "Workers sorting ballots before calling them questioned as lapses; Kaohsiung election commission says rules are clear",
+      "url": "https://news.pts.org.tw/article/837871",
+      "date": "2026-11-29"
     },
     {
-      "date": "2026-11-29",
-      "lean": "independent",
-      "n": 7,
-      "outlet": "Focus Taiwan",
-      "title": "3 election candidates to seek recounts after narrow defeats",
-      "title_en": "3 election candidates to seek recounts after narrow defeats",
-      "url": "https://focustaiwan.tw/politics/202611290014"
+      "n": 11,
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "Three candidates with narrow losses seek vote recounts",
+      "title_en": "Three candidates with narrow losses seek vote recounts",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/11/30/2003868613",
+      "date": "2026-11-30"
+    },
+    {
+      "n": 12,
+      "outlet": "Laws & Regulations Database (Ministry of Justice)",
+      "lean": "official",
+      "title": "公職人員選舉罷免法§120",
+      "title_en": "Public Officials Election and Recall Act, Article 120",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020010&flno=120",
+      "date": "2026-11-29"
+    },
+    {
+      "n": 13,
+      "outlet": "Laws & Regulations Database (Ministry of Justice)",
+      "lean": "official",
+      "title": "公職人員選舉罷免法§127",
+      "title_en": "Public Officials Election and Recall Act, Article 127",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020010&flno=127",
+      "date": "2026-11-29"
+    },
+    {
+      "n": 14,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "聲請羈押禁見18人獲法院裁准16人 高分檢視察苗栗地檢肯定查賄成果",
+      "title_en": "Court approves detention of 16 of 18 sought; high prosecutors' branch chief praises Miaoli vote-buying probes",
+      "url": "https://udn.com/news/story/7321/9906314",
+      "date": "2026-11-27"
     }
-  ]
+  ],
+  "terms": [
+    {
+      "zh": "賄選",
+      "pinyin": "huìxuǎn",
+      "zhuyin": "ㄏㄨㄟˋ ㄒㄩㄢˇ",
+      "en": "vote buying",
+      "note": "Bribing voters or candidates; a crime under the election law."
+    },
+    {
+      "zh": "屏東地檢署",
+      "pinyin": "Píngdōng Dìjiǎnshǔ",
+      "zhuyin": "ㄆㄧㄥˊ ㄉㄨㄥ ㄉㄧˋ ㄐㄧㄢˇ ㄕㄨˇ",
+      "en": "Pingtung District Prosecutors Office",
+      "note": "The prosecutors' office for Pingtung County."
+    },
+    {
+      "zh": "聲押",
+      "pinyin": "shēngyā",
+      "zhuyin": "ㄕㄥ ㄧㄚ",
+      "en": "apply for detention",
+      "note": "Short for prosecutors asking a court to detain a suspect before charges."
+    },
+    {
+      "zh": "限制住居",
+      "pinyin": "xiànzhì zhùjū",
+      "zhuyin": "ㄒㄧㄢˋ ㄓˋ ㄓㄨˋ ㄐㄩ",
+      "en": "residence restriction",
+      "note": "A release condition requiring a suspect to stay at a stated address."
+    },
+    {
+      "zh": "樁腳",
+      "pinyin": "zhuāngjiǎo",
+      "zhuyin": "ㄓㄨㄤ ㄐㄧㄠˇ",
+      "en": "campaign agent; vote broker",
+      "note": "Local operatives who mobilize votes for a candidate."
+    },
+    {
+      "zh": "羈押禁見",
+      "pinyin": "jīyā jìnjiàn",
+      "zhuyin": "ㄐㄧ ㄧㄚ ㄐㄧㄣˋ ㄐㄧㄢˋ",
+      "en": "detention incommunicado",
+      "note": "Pretrial detention with visits and contact barred."
+    },
+    {
+      "zh": "選務工作津貼",
+      "pinyin": "xuǎnwù gōngzuò jīntiē",
+      "zhuyin": "ㄒㄩㄢˇ ㄨˋ ㄍㄨㄥ ㄗㄨㄛˋ ㄐㄧㄣ ㄊㄧㄝ",
+      "en": "election work allowance",
+      "note": "The label prosecutors say was used for cash handed out in a Taichung case."
+    },
+    {
+      "zh": "國民黨",
+      "pinyin": "Guómíndǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "Taiwan's main opposition party."
+    },
+    {
+      "zh": "反滲透法",
+      "pinyin": "Fǎn Shèntòu Fǎ",
+      "zhuyin": "ㄈㄢˇ ㄕㄣˋ ㄊㄡˋ ㄈㄚˇ",
+      "en": "Anti-Infiltration Act",
+      "note": "One of the laws the Tainan councilor-elect is accused of violating."
+    },
+    {
+      "zh": "警政署",
+      "pinyin": "Jǐngzhèngshǔ",
+      "zhuyin": "ㄐㄧㄥˇ ㄓㄥˋ ㄕㄨˇ",
+      "en": "National Police Agency",
+      "note": "Taiwan's national police headquarters."
+    },
+    {
+      "zh": "唱票",
+      "pinyin": "chàngpiào",
+      "zhuyin": "ㄔㄤˋ ㄆㄧㄠˋ",
+      "en": "call out ballots",
+      "note": "Reading each ballot aloud during the public count at a polling station."
+    },
+    {
+      "zh": "高雄市選委會",
+      "pinyin": "Gāoxióng Shì Xuǎnwěihuì",
+      "zhuyin": "ㄍㄠ ㄒㄩㄥˊ ㄕˋ ㄒㄩㄢˇ ㄨㄟˇ ㄏㄨㄟˋ",
+      "en": "Kaohsiung City Election Commission",
+      "note": "The body that runs elections in Kaohsiung."
+    },
+    {
+      "zh": "當選無效之訴",
+      "pinyin": "dāngxuǎn wúxiào zhī sù",
+      "zhuyin": "ㄉㄤ ㄒㄩㄢˇ ㄨˊ ㄒㄧㄠˋ ㄓ ㄙㄨˋ",
+      "en": "suit to void an election",
+      "note": "A civil suit asking a court to strip a winner of the seat."
+    },
+    {
+      "zh": "蘇彥圖",
+      "pinyin": "Sū Yàntú",
+      "zhuyin": "ㄙㄨ ㄧㄢˋ ㄊㄨˊ",
+      "en": "Su Yen-tu",
+      "note": "Researcher at the law institute of Academia Sinica."
+    },
+    {
+      "zh": "中研院",
+      "pinyin": "Zhōngyányuàn",
+      "zhuyin": "ㄓㄨㄥ ㄧㄢˊ ㄩㄢˋ",
+      "en": "Academia Sinica",
+      "note": "Taiwan's national research academy."
+    }
+  ],
+  "chart": {
+    "title": "Polling-day violations handled by police",
+    "subtitle": "National Police Agency count as of 4 p.m., Nov. 28",
+    "type": "bar",
+    "rows": [
+      {
+        "label": "Phones or cameras in polling stations",
+        "value": 83,
+        "party": null
+      },
+      {
+        "label": "Tearing up or removing ballots",
+        "value": 64,
+        "party": null
+      },
+      {
+        "label": "Campaigning on polling day",
+        "value": 13,
+        "party": null
+      },
+      {
+        "label": "Other",
+        "value": 17,
+        "party": null
+      }
+    ],
+    "source": "United Daily News, citing the National Police Agency",
+    "source_url": "https://udn.com/news/story/125076/9907717"
+  }
 }

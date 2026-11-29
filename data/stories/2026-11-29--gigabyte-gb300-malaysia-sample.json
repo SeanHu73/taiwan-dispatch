@@ -1,116 +1,378 @@
 {
-  "beat": "economy",
-  "chart": null,
-  "context": "Taiwanese companies assemble most of the world's AI servers, and the United States bars exports of Nvidia's most advanced chips to China without a license.",
+  "id": "gigabyte-gb300-malaysia-sample",
   "date": "2026-11-29",
-  "framing": [
-    {
-      "camp": "green",
-      "outlets": "Liberty Times",
-      "text": "Carried Gigabyte's statement in detail and linked it to congressional pressure on Nvidia ahead of Mr. Huang's hearings."
-    },
-    {
-      "camp": "blue",
-      "outlets": "United Daily News, Economic Daily News",
-      "text": "Ran the Central News Agency's report of the statement and, separately, an industry call for stricter customer checks on server exports."
-    },
-    {
-      "camp": "independent",
-      "outlets": "CNA",
-      "text": "Reported the company's clarification and its outlook, and noted that markets are watching the U.S. hearings."
-    }
-  ],
+  "beat": "economy",
   "headline": "Gigabyte says Nvidia rack found in Shanghai was a licensed sample shipped to Malaysia",
   "headline_zh": "彭博追查GB300流入中國　技嘉：流程合法合規",
-  "id": "gigabyte-gb300-malaysia-sample",
+  "context": "Taiwanese companies such as Gigabyte assemble Nvidia's AI chips into servers, and the United States bars exports of Nvidia's most advanced chips to China without a license.",
   "sections": [
     {
       "label": "What happened",
       "paragraphs": [
-        "Gigabyte Technology, the Taiwanese server maker, said on Sunday that an Nvidia GB300 server rack that Bloomberg had traced to a data center in Shanghai was a sample machine it shipped to a customer in Malaysia in late 2025, and that it had applied for and received an export license before the shipment. [1][2][3]",
-        "The company said the process was \"complete, lawful and compliant\" (translated) and that it strictly follows the latest U.S. chip export rules. [1][2] It did not say how the rack reached China; the Liberty Times noted that this remained unclear. [2]",
-        "Gigabyte also said it would help customers in four Southeast Asian countries covered by new U.S. controls on imports of advanced AI chips apply for U.S. licenses, and would ship once they were approved. It said the rules would not affect its inventory or results because demand was strong and it could rearrange the order of shipments, and repeated that it expected strong growth in 2027. [1][2]"
+        "技嘉 (Gigabyte Technology), a Taiwanese server maker, said on Sunday evening that an Nvidia GB300 server (伺服器) rack that Bloomberg had traced to a data center in Shanghai was a sample machine (樣本機器) it shipped to a customer in Malaysia at the end of 2025, and that it had applied for and obtained an export license (出口許可證) before the shipment. [1][2][3]",
+        "The company called the process \"complete, lawful and compliant\" (translated) and said it strictly follows U.S. chip export controls (出口管制). [1][2] How the rack reached China remained unclear, the Liberty Times noted. [2]",
+        "Gigabyte said it would help customers in the four Southeast Asian countries covered by new U.S. rules on advanced AI chips apply for U.S. licenses, and would ship once they were approved. It said the rules would not affect its inventory or results, because demand was strong and it could rearrange shipments, and repeated its forecast of strong growth in 2027. [1][2]"
       ]
     },
     {
       "label": "Context",
       "paragraphs": [
-        "Bloomberg reported last week that two Chinese companies had installed Nvidia Blackwell-based equipment at the Yangtze River Delta computing project in Shanghai and pledged it as collateral for loans, including a 96 million yuan loan secured on a GB300 NVL72 rack, according to Economic Daily News. Bloomberg matched the rack's serial number to Gigabyte through a public warranty database; Gigabyte builds Nvidia chips into servers and racks. [1][4]",
-        "Jason Chen, chairman of Acer and of the Taipei Computer Association, said after the election that foreign media were watching the large volume of Taiwanese AI servers going to Southeast Asia, and that \"know your customer\" checks were very important, Economic Daily News reported. \"Taiwan's industry must first stay healthy before it can seek growth,\" he said (translated). [5]",
-        "The scrutiny comes as Nvidia's chief executive, Jensen Huang, who returned to the post after a resignation of 11 days, prepares to answer questions in Washington. He is scheduled for a closed, transcribed interview with three House committees on Dec. 1 and a public hearing of the Senate Banking Committee on Dec. 3, the Liberty Times reported, citing NPR. Lawmakers are expected to focus on whether advanced Nvidia chips reached China. [6] Investment advisers told the Central News Agency that Taiwan's stock market would watch the hearings. [7]"
+        "Bloomberg reported on Friday, citing Chinese filings, that a Shanghai company had pledged a GB300 NVL72 rack at a data center there as collateral for a 96 million yuan loan; Bloomberg matched its serial number to Gigabyte through a public warranty database, United Daily News reported. [4][5]",
+        "On Nov. 16 the U.S. Commerce Department announced rules requiring licenses for advanced AI chip exports to some data centers in Indonesia, Malaysia, Singapore, Thailand and Brazil, and giving overseas data centers serving China-based companies 90 days to obtain U.S. permission, the Commercial Times reported. [6] Taiwan's 經濟部 (Ministry of Economic Affairs) said the next day that it would work with Washington to \"jointly block rule-breaking transshipment\" (轉運) (translated), and that because Taiwanese server makers build to order, their U.S. customers apply for the licenses, the Commercial Times reported. [7] Nvidia told server partners to stop shipping to the four Southeast Asian countries, the Liberty Times reported, citing the Financial Times, and Nikkei Asia said at least two had suspended shipments. [8][9]",
+        "陳俊聖 (Jason Chen), chairman of 宏碁 (Acer), noted foreign attention to Taiwan's AI server exports to Southeast Asia and urged \"know your customer\" checks and compliance (法遵). \"Taiwan's industry must first stay healthy before it can seek development,\" he said (translated), United Daily News reported. [10]",
+        "Nvidia's chief executive, 黃仁勳 (Jensen Huang), faces closed-door questioning by three House committees on Tuesday, Dec. 1, and a public Senate Banking Committee hearing (聽證會) on Thursday, Dec. 3, the Liberty Times and Taipei Times reported. [11][12] Kevin Hassett, who heads the White House National Economic Council, said on Sunday that controls would be tightened if the most advanced chips were confirmed to have reached China, Bloomberg reported, as relayed by the Central News Agency. [13]",
+        "In May the 基隆地檢署 (Keelung District Prosecutors Office) had three people detained on suspicion of using false export papers to send Nvidia-equipped servers to Hong Kong, the Central News Agency reported. [16] Taiwan's export blacklist includes 華為 (Huawei) and 中芯國際 (SMIC), but shipments routed through third parties could not be penalized, PTS reported in June. [17]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Investment advisers told the Central News Agency that Taiwan's stock market would watch Mr. Huang's hearings. 黃國偉 (Huang Guowei) of 兆豐國際投顧 (Mega International Investment Consulting) said tighter controls only narrowed a supply shortage and did not mean demand for AI computing was reversing. [14] 魏永祥 (Wei Yongxiang), a fund manager at 台新投信 (Taishin Investment Trust), said November's fall into a technical bear market reflected tighter U.S. export controls and Jensen Huang's departure, and had priced in the worst case, the Liberty Times reported. [15]",
+        "On enforcement, Mr. Hassett said sales of next-generation chips would face stricter review, and Representative Michael McCaul said he expected the incoming Democratic-controlled Congress to push for tighter controls. [13] 徐遵慈 (Kristy Hsu) of the 中經院 (Chung-Hua Institution for Economic Research) wrote in United Daily News that Taiwanese companies should choose Southeast Asian partners carefully, and that Vietnam and the Philippines could gain. [18]"
       ]
     },
     {
       "label": "What is unsettled",
       "paragraphs": [
-        "How the rack traveled from Malaysia to Shanghai, and whether anyone broke U.S. export rules, has not been established. Gigabyte's account of the shipment has not been confirmed by U.S. authorities or the Malaysian customer, which it did not name. [1][2]",
-        "It is also not clear which four Southeast Asian countries are covered by the new controls; the company's statement, as reported, did not name them. [1]"
+        "How the rack got from Malaysia to Shanghai, and whether any rules were broken, has not been established. Gigabyte did not name the customer, and its account has not been independently confirmed. [1][2]",
+        "The Commercial Times' Nov. 17 report on the rules said licenses were required for exports to some data centers in the five countries, while the economics ministry, in a later Commercial Times report, said all advanced chip exports to them did. [6][7] The Financial Times report on the shipment halt cited unnamed sources and said its duration was unclear. [8]"
       ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times, Taipei Times",
+      "text": "Carried Gigabyte's statement in detail, stressed that the rack's route into China was unexplained, and tied the case to congressional pressure on Nvidia and to November's market slump."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, Commercial Times",
+      "text": "Ran the Central News Agency's report of the statement, relayed Bloomberg's finding that named Gigabyte, and gave space to an industry call for stricter customer checks and to the economics ministry's position."
+    },
+    {
+      "camp": "independent",
+      "outlets": "CNA, PTS",
+      "text": "Reported the clarification, investment advisers' views and the U.S. official's warning, and earlier covered a Taiwanese smuggling case and gaps in its export rules."
+    },
+    {
+      "camp": "international",
+      "outlets": "Bloomberg (as relayed by CNA), Nikkei Asia",
+      "text": "Focused on how Blackwell hardware reached Shanghai and on server makers halting Southeast Asian shipments under the new U.S. rules."
     }
   ],
   "sources": [
     {
-      "date": "2026-11-29",
-      "lean": "independent",
       "n": 1,
       "outlet": "CNA",
+      "lean": "independent",
       "title": "彭博追查GB300流入中國　技嘉：流程合法合規",
-      "title_en": "Bloomberg traces GB300 into China; Gigabyte says process was lawful and compliant",
-      "url": "https://www.cna.com.tw/news/afe/202611290171.aspx"
+      "title_en": "Bloomberg traces GB300 into China; Gigabyte says the process was lawful and compliant",
+      "url": "https://www.cna.com.tw/news/afe/202611290171.aspx",
+      "date": "2026-11-29"
     },
     {
-      "date": "2026-11-29",
-      "lean": "green",
       "n": 2,
       "outlet": "Liberty Times",
+      "lean": "green",
       "title": "外媒追查GB300流入中國 技嘉正式回應了",
       "title_en": "Foreign media trace GB300 into China; Gigabyte formally responds",
-      "url": "https://ec.ltn.com.tw/article/breakingnews/5657722"
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5657722",
+      "date": "2026-11-29"
     },
     {
-      "date": "2026-11-29",
-      "lean": "blue",
       "n": 3,
       "outlet": "United Daily News (CNA wire)",
+      "lean": "blue",
       "title": "彭博追查GB300流入中國大陸 技嘉：相關流程完整且合法合規",
       "title_en": "Bloomberg traces GB300 into mainland China; Gigabyte says the process was complete, lawful and compliant",
-      "url": "https://udn.com/news/story/7240/9909521"
+      "url": "https://udn.com/news/story/7240/9909521",
+      "date": "2026-11-29"
     },
     {
-      "date": "2026-11-28",
-      "lean": "blue",
       "n": 4,
-      "outlet": "Economic Daily News (UDN)",
-      "title": "彭博：輝達GB300流入中國 牽涉黃樂",
-      "title_en": "Bloomberg: Nvidia GB300 flowed into China, involving Huang Le",
-      "url": "https://udn.com/news/story/125066/9906796"
-    },
-    {
-      "date": "2026-11-29",
+      "outlet": "United Daily News",
       "lean": "blue",
+      "title": "彭博：輝達GB300流入中國 牽涉黃樂",
+      "title_en": "Bloomberg: Nvidia GB300 reached China, with links to Huang Le",
+      "url": "https://udn.com/news/story/125066/9906796",
+      "date": "2026-11-28"
+    },
+    {
       "n": 5,
-      "outlet": "Economic Daily News (UDN)",
-      "title": "外媒盯上台灣AI伺服器大量流向東南亞 科技業籲強化法遵",
-      "title_en": "Foreign media watch flow of Taiwanese AI servers to Southeast Asia; tech industry urges stronger compliance",
-      "url": "https://udn.com/news/story/7240/9908437"
+      "outlet": "Bloomberg (as relayed by CNA)",
+      "lean": "international",
+      "title": "輝達Blackwell晶片現蹤上海資料中心　涉爭議人物黃樂",
+      "title_en": "Nvidia Blackwell chips found at a Shanghai data center linked to a controversial figure",
+      "url": "https://www.cna.com.tw/news/aopl/202611273002.aspx",
+      "date": "2026-11-27"
     },
     {
-      "date": "2026-11-29",
-      "lean": "green",
       "n": 6,
-      "outlet": "Liberty Times",
-      "title": "黃仁勳回鍋惹怒美國會！點名川普持股限期交代 黃樂案簡報藏轉折",
-      "title_en": "Jensen Huang's return angers U.S. Congress; lawmakers press Trump over Nvidia shares",
-      "url": "https://ec.ltn.com.tw/article/breakingnews/5657331"
+      "outlet": "Commercial Times",
+      "lean": "blue",
+      "title": "美晶片禁令新規上路！防輝達晶片流向大陸 東南亞5國納管",
+      "title_en": "New U.S. chip rules take effect to stop Nvidia chips reaching the mainland; five countries brought under control",
+      "url": "https://www.chinatimes.com/realtimenews/20261117002791-260410",
+      "date": "2026-11-17"
     },
     {
-      "date": "2026-11-29",
-      "lean": "independent",
       "n": 7,
+      "outlet": "Commercial Times (as carried by Yahoo)",
+      "lean": "blue",
+      "title": "美國將對AI晶片、伺服器輸出擴大管制 經濟部：共同防堵",
+      "title_en": "U.S. to widen controls on AI chip and server exports; economics ministry: we will block it together",
+      "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%9C%8B%E5%B0%87%E5%B0%8Dai%E6%99%B6%E7%89%87-%E4%BC%BA%E6%9C%8D%E5%99%A8%E8%BC%B8%E5%87%BA%E6%93%B4%E5%A4%A7%E7%AE%A1%E5%88%B6-%E7%B6%93%E6%BF%9F%E9%83%A8-%E5%85%B1%E5%90%8C%E9%98%B2%E5%A0%B5-130213589.html",
+      "date": "2026-11-17"
+    },
+    {
+      "n": 8,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "美加強出口管制 金融時報：輝達停止向東南亞4國出貨",
+      "title_en": "As the U.S. tightens export controls, FT says Nvidia halts shipments to four Southeast Asian countries",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5654904",
+      "date": "2026-11-27"
+    },
+    {
+      "n": 9,
+      "outlet": "Nikkei Asia",
+      "lean": "international",
+      "title": "Nvidia server suppliers halt Southeast Asia shipments over US curbs",
+      "title_en": "Nvidia server suppliers halt Southeast Asia shipments over US curbs",
+      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/nvidia-server-suppliers-halt-southeast-asia-shipments-over-us-curbs",
+      "date": "2026-11-21"
+    },
+    {
+      "n": 10,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "外媒盯上台灣AI伺服器大量流向東南亞 科技業籲強化法遵",
+      "title_en": "Foreign media watch the flow of Taiwanese AI servers to Southeast Asia; tech industry urges stronger compliance",
+      "url": "https://udn.com/news/story/7240/9908437",
+      "date": "2026-11-29"
+    },
+    {
+      "n": 11,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "黃仁勳回鍋惹怒美國會！點名川普持股限期交代 黃樂案簡報藏轉折",
+      "title_en": "Jensen Huang's return angers Congress; lawmakers press Trump over Nvidia shares",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5657331",
+      "date": "2026-11-29"
+    },
+    {
+      "n": 12,
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "US Senate to question Jensen Huang",
+      "title_en": "US Senate to question Jensen Huang",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2026/11/30/2003868598",
+      "date": "2026-11-30"
+    },
+    {
+      "n": 13,
+      "outlet": "Bloomberg (as relayed by CNA)",
+      "lean": "international",
+      "title": "白宮國家經濟會議主席：若證實最先進晶片流入中國　美將收緊管制",
+      "title_en": "White House economic adviser: U.S. will tighten controls if top chips are confirmed to have reached China",
+      "url": "https://www.cna.com.tw/news/aopl/202611303001.aspx",
+      "date": "2026-11-30"
+    },
+    {
+      "n": 14,
       "outlet": "CNA",
+      "lean": "independent",
       "title": "台股選後動向　投顧：聚焦黃仁勳聽證會、美利率決策",
       "title_en": "Taiwan stocks after the election: advisers focus on Huang hearings and U.S. rate decision",
-      "url": "https://www.cna.com.tw/news/afe/202611290035.aspx"
+      "url": "https://www.cna.com.tw/news/afe/202611290035.aspx",
+      "date": "2026-11-29"
+    },
+    {
+      "n": 15,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "選後台股》法人：年底作帳行情 上漲機率較高",
+      "title_en": "Post-election stocks: institutions see better odds of a year-end rally",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5657567",
+      "date": "2026-11-29"
+    },
+    {
+      "n": 16,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "輝達高階晶片伺服器遭違法銷香港　基檢搜索扣50台、3嫌羈押禁見",
+      "title_en": "Servers with high-end Nvidia chips illegally sold to Hong Kong; Keelung prosecutors seize 50, three detained",
+      "url": "https://www.cna.com.tw/news/asoc/202605210392.aspx",
+      "date": "2026-05-21"
+    },
+    {
+      "n": 17,
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "彭博指我擬嚴管高階晶片輸中 經濟部：與美協商共同管制出口",
+      "title_en": "Bloomberg says Taiwan plans tighter controls on high-end chips to China; ministry says it is consulting the U.S.",
+      "url": "https://news.pts.org.tw/article/812638",
+      "date": "2026-06-11"
+    },
+    {
+      "n": 18,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "徐遵慈／黃仁勳事件 對東南亞AI投發影響",
+      "title_en": "Hsu Tsun-tzu: How the Jensen Huang affair affects AI investment in Southeast Asia",
+      "url": "https://udn.com/news/story/123296/9902396",
+      "date": "2026-11-26"
     }
-  ]
+  ],
+  "terms": [
+    {
+      "zh": "技嘉",
+      "pinyin": "Jìjiā",
+      "zhuyin": "ㄐㄧˋ ㄐㄧㄚ",
+      "en": "Gigabyte Technology",
+      "note": "Taiwanese maker of motherboards and AI servers."
+    },
+    {
+      "zh": "伺服器",
+      "pinyin": "sìfúqì",
+      "zhuyin": "ㄙˋ ㄈㄨˊ ㄑㄧˋ",
+      "en": "server",
+      "note": "Taiwan's usual word for a server computer, the core product of its AI export boom."
+    },
+    {
+      "zh": "樣本機器",
+      "pinyin": "yàngběn jīqì",
+      "zhuyin": "ㄧㄤˋ ㄅㄣˇ ㄐㄧ ㄑㄧˋ",
+      "en": "sample machine",
+      "note": "A unit shipped to a customer for evaluation before volume orders."
+    },
+    {
+      "zh": "出口許可證",
+      "pinyin": "chūkǒu xǔkězhèng",
+      "zhuyin": "ㄔㄨ ㄎㄡˇ ㄒㄩˇ ㄎㄜˇ ㄓㄥˋ",
+      "en": "export license",
+      "note": "Official permission needed to ship controlled goods abroad."
+    },
+    {
+      "zh": "出口管制",
+      "pinyin": "chūkǒu guǎnzhì",
+      "zhuyin": "ㄔㄨ ㄎㄡˇ ㄍㄨㄢˇ ㄓˋ",
+      "en": "export controls",
+      "note": "Government limits on selling sensitive technology abroad."
+    },
+    {
+      "zh": "經濟部",
+      "pinyin": "Jīngjìbù",
+      "zhuyin": "ㄐㄧㄥ ㄐㄧˋ ㄅㄨˋ",
+      "en": "Ministry of Economic Affairs",
+      "note": "Taiwan's economics ministry, which oversees trade and export controls."
+    },
+    {
+      "zh": "轉運",
+      "pinyin": "zhuǎnyùn",
+      "zhuyin": "ㄓㄨㄢˇ ㄩㄣˋ",
+      "en": "transshipment",
+      "note": "Routing goods through a third country, a common way to evade export controls."
+    },
+    {
+      "zh": "陳俊聖",
+      "pinyin": "Chén Jùnshèng",
+      "zhuyin": "ㄔㄣˊ ㄐㄩㄣˋ ㄕㄥˋ",
+      "en": "Jason Chen",
+      "note": "Chairman of Acer and of the Taipei Computer Association, an industry group."
+    },
+    {
+      "zh": "宏碁",
+      "pinyin": "Hóngqí",
+      "zhuyin": "ㄏㄨㄥˊ ㄑㄧˊ",
+      "en": "Acer",
+      "note": "Taiwanese computer maker."
+    },
+    {
+      "zh": "法遵",
+      "pinyin": "fǎzūn",
+      "zhuyin": "ㄈㄚˇ ㄗㄨㄣ",
+      "en": "compliance",
+      "note": "Short for 法令遵循, following laws and regulations."
+    },
+    {
+      "zh": "黃仁勳",
+      "pinyin": "Huáng Rénxūn",
+      "zhuyin": "ㄏㄨㄤˊ ㄖㄣˊ ㄒㄩㄣ",
+      "en": "Jensen Huang",
+      "note": "Taiwan-born chief executive of Nvidia."
+    },
+    {
+      "zh": "聽證會",
+      "pinyin": "tīngzhènghuì",
+      "zhuyin": "ㄊㄧㄥ ㄓㄥˋ ㄏㄨㄟˋ",
+      "en": "hearing",
+      "note": "A formal session at which lawmakers question witnesses."
+    },
+    {
+      "zh": "基隆地檢署",
+      "pinyin": "Jīlóng Dìjiǎnshǔ",
+      "zhuyin": "ㄐㄧ ㄌㄨㄥˊ ㄉㄧˋ ㄐㄧㄢˇ ㄕㄨˇ",
+      "en": "Keelung District Prosecutors Office",
+      "note": "Prosecutors for the northern port city of Keelung."
+    },
+    {
+      "zh": "華為",
+      "pinyin": "Huáwéi",
+      "zhuyin": "ㄏㄨㄚˊ ㄨㄟˊ",
+      "en": "Huawei",
+      "note": "Chinese telecom and chip company on Taiwan's export blacklist."
+    },
+    {
+      "zh": "中芯國際",
+      "pinyin": "Zhōngxīn Guójì",
+      "zhuyin": "ㄓㄨㄥ ㄒㄧㄣ ㄍㄨㄛˊ ㄐㄧˋ",
+      "en": "SMIC",
+      "note": "China's largest contract chipmaker, on Taiwan's export blacklist."
+    },
+    {
+      "zh": "黃國偉",
+      "pinyin": "Huáng Guówěi",
+      "zhuyin": "ㄏㄨㄤˊ ㄍㄨㄛˊ ㄨㄟˇ",
+      "en": "Huang Guowei",
+      "note": "Vice president of Mega International Investment Consulting; romanized in pinyin; own spelling not confirmed."
+    },
+    {
+      "zh": "兆豐國際投顧",
+      "pinyin": "Zhàofēng Guójì Tóugù",
+      "zhuyin": "ㄓㄠˋ ㄈㄥ ㄍㄨㄛˊ ㄐㄧˋ ㄊㄡˊ ㄍㄨˋ",
+      "en": "Mega International Investment Consulting",
+      "note": "Taiwanese investment advisory firm."
+    },
+    {
+      "zh": "魏永祥",
+      "pinyin": "Wèi Yǒngxiáng",
+      "zhuyin": "ㄨㄟˋ ㄩㄥˇ ㄒㄧㄤˊ",
+      "en": "Wei Yongxiang",
+      "note": "Manager of the Taishin China fund at Taishin Investment Trust; romanized in pinyin; own spelling not confirmed."
+    },
+    {
+      "zh": "台新投信",
+      "pinyin": "Táixīn Tóuxìn",
+      "zhuyin": "ㄊㄞˊ ㄒㄧㄣ ㄊㄡˊ ㄒㄧㄣˋ",
+      "en": "Taishin Investment Trust",
+      "note": "Taiwanese fund manager."
+    },
+    {
+      "zh": "徐遵慈",
+      "pinyin": "Xú Zūncí",
+      "zhuyin": "ㄒㄩˊ ㄗㄨㄣ ㄘˊ",
+      "en": "Kristy Hsu",
+      "note": "Director of the Taiwan ASEAN Studies Center at the Chung-Hua Institution for Economic Research; uses the English name Kristy Hsu (Kristy Tsun-Tzu Hsu)."
+    },
+    {
+      "zh": "中經院",
+      "pinyin": "Zhōngjīngyuàn",
+      "zhuyin": "ㄓㄨㄥ ㄐㄧㄥ ㄩㄢˋ",
+      "en": "Chung-Hua Institution for Economic Research",
+      "note": "Taipei economic think tank."
+    }
+  ],
+  "chart": null
 }

@@ -1,0 +1,519 @@
+{
+  "id": "local-elections-party-policies",
+  "title": "Taiwan's local elections: what the parties proposed and how they differed",
+  "title_zh": "九合一選舉：三黨政見與路線差異",
+  "beat": "politics",
+  "updated": "2026-11-29",
+  "summary": "The Kuomintang ran on livelihood issues, its local record and a nuclear referendum; the governing DPP on city services led by Puma Shen's Taipei campaign; the TPP on council seats and its alliance with the KMT. The KMT won 11 posts, the DPP 10.",
+  "positions_label": "Where each party stands",
+  "positions": [
+    {
+      "name": "Kuomintang",
+      "party": "kmt",
+      "text": "The 國民黨 (Kuomintang), led by 鄭麗文 (Cheng Li-wun), stressed livelihood issues and its local record. At a party congress in July, Ms. Cheng put food safety, a dispute over the revenue-sharing law and local governance at the center, and said KMT-run local governments trying to sell fruit to China had been obstructed by the central government, the United Daily News reported. [1] The party proposed the referendum to abandon the \"nuclear-free homeland\" policy (非核家園), and after it passed Ms. Cheng called on the government to change its energy policy to meet the needs of the AI industry. [2][3]"
+    },
+    {
+      "name": "Democratic Progressive Party",
+      "party": "dpp",
+      "text": "The governing 民進黨 (Democratic Progressive Party), chaired by President 賴清德 (Lai Ching-te), sought to keep the five local governments it held and win more, using Taipei and New Taipei as its \"dual spearheads,\" a party insider told the Taipei Times. [4] Its Taipei candidate, 沈伯洋 (Puma Shen), avoided China and national security and focused on city governance, the Liberty Times wrote in an editorial; a researcher told the Central News Agency the campaign's less confrontational approach broke with the party's usual \"resisting China and defending Taiwan\" messaging. [5][6]"
+    },
+    {
+      "name": "Taiwan People's Party",
+      "party": "tpp",
+      "text": "The smaller 民眾黨 (Taiwan People's Party), led by 黃國昌 (Huang Kuo-chang), nominated few candidates for mayor or magistrate and sought to grow its council seats, under a March agreement with the KMT to coordinate candidates and policy positions. [8][9][10] Party officials said its eight legislators would help candidates bring national policies such as social welfare into local races. [8] It backed the nuclear referendum, which TVBS said both parties proposed. [11][27] KMT-TPP cooperation (藍白合) broke down in Hsinchu County in September over the Zhubei race. [10]"
+    }
+  ],
+  "sections": [
+    {
+      "label": "What was at stake",
+      "paragraphs": [
+        "Voters on Nov. 28 chose 22 mayors and magistrates, among other officials, in the nine-in-one elections (九合一), held with a national referendum (公投) on nuclear power. [12] The United Daily News described the vote as a midterm test for Mr. Lai and the first national test for both opposition party chairs. [9] In 2022 the KMT won 14 of the 22 posts and the DPP five, the Taipei Times reported; CNA counts 15 for the KMT, including a member who ran as an independent. [13][12]",
+        "The general budget (總預算) was still stalled in June, when Mr. Lai warned the delay could hamper disaster relief and the DPP accused KMT legislators of holding it up; the KMT caucus replied the government had nearly NT$3 trillion it could legally spend. [7] Ms. Cheng met China's leader, Xi Jinping, in Beijing in April. [14]"
+      ]
+    },
+    {
+      "label": "Taipei and New Taipei",
+      "paragraphs": [
+        "In Taipei, the KMT mayor, 蔣萬安 (Chiang Wan-an), proposed relocating Songshan Airport for an AI park his campaign estimated could generate NT$12 trillion in output. [15] He pledged to lower the threshold for city-led urban renewal (都更) to 50 percent of property owners from 75 percent, and proposed a NT$399 monthly bus pass for Taipei and New Taipei. [16] Mr. Shen proposed adding electric YouBikes to the T-Pass program, new housing on public land for residents of stalled renewal projects, and a city research institute using AI. [16][15] He pledged to keep cash gifts for older residents. [17] On China, Mr. Chiang said Mr. Shen wanted exchanges with Beijing; Mr. Shen replied any exchange would have to be capital to capital and that the city should engage many countries, the United Daily News reported. [18]",
+        "In New Taipei, the KMT's 李四川 (Lee Shu-chuan) pledged to speed up the Zhonghe-Guangfu metro line and urban renewal in Yonghe; the DPP's 蘇巧慧 (Su Chiao-hui) proposed North Coast tourism and AI tools to cut paperwork. [19][15]"
+      ]
+    },
+    {
+      "label": "Taoyuan, Taichung and the south",
+      "paragraphs": [
+        "In Taoyuan, the KMT mayor, 張善政 (Chang San-cheng), planned to contract out nearly 5,000 more social housing units over four years; the DPP's 黃世杰 (Huang Shih-chieh) promised to fix unreliable bus information and complete at least 20,000 social housing units by 2034. [20] In Taichung, the DPP's 何欣純 (Ho Hsin-chun) proposed bus reforms, a youth bureau and an AI training institute; the KMT's 江啟臣 (Johnny Chiang) proposed an AI-assisted public safety network. [21][22]",
+        "In Kaohsiung, the DPP's 賴瑞隆 (Lai Jui-lung) proposed an AI industrial zone; the KMT's 柯志恩 (Ko Chih-en) promised free AI learning resources for children aged 6 to 18. [22] In Tainan, the DPP's 陳亭妃 (Chen Ting-fei) campaigned on five tourism corridors and a metro network; the KMT's 謝龍介 (Hsieh Lung-chieh) campaigned on food safety and full KMT-TPP cooperation, and pledged not to seek a second term. [23][24]"
+      ]
+    },
+    {
+      "label": "How it turned out",
+      "paragraphs": [
+        "The KMT won 11 of the 22 posts and the DPP 10; the Hsinchu mayor, 高虹安 (Ann Kao), an independent backed by both opposition parties, kept her seat. [11][6] The DPP took Taichung and five other cities and counties and kept Tainan and Kaohsiung; the KMT held Taipei, New Taipei and Taoyuan and took Penghu. [11][25] Mr. Chiang won 781,312 votes, or 53.72 percent, to Mr. Shen's 664,586, or 45.69 percent, PTS reported. [26] A Central News Agency report drawing on Bloomberg said DPP candidates won about 48 percent of the vote overall to the KMT's 47 percent. [14] The TPP won no mayoral or magistrate post but more than 30 council seats. [11][3] The referendum passed with 7,434,677 votes in favor. [27]"
+      ]
+    },
+    {
+      "label": "How each camp reads it",
+      "paragraphs": [
+        "China Times editorials said the DPP's Taipei campaign had drawn Taichung's KMT mayor north and cost the party Taichung, and urged the KMT to restore cross-strait exchanges on the basis of the Republic of China Constitution. [28][29] A Liberty Times editorial said the DPP's larger vote share was not enough to overturn the KMT's dominance in the north; a Japanese scholar it quoted said the KMT's northern base had not loosened. [5][30] Analysts quoted by the Central News Agency cited voters' wish for change and, in Taipei, a wish to check the governing party. [6][31]"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "觀察站／鄭麗文拚選舉 論述更重民生",
+      "title_en": "Observer: Cheng Li-wun campaigns with more emphasis on livelihood",
+      "url": "https://udn.com/news/story/124652/9651170",
+      "date": "2026-07-26"
+    },
+    {
+      "n": 2,
+      "outlet": "The Reporter",
+      "lean": "independent",
+      "title": "8年第4次核能公投：核電振興經濟？6大爭點看「廢除非核家園」公投",
+      "title_en": "Fourth nuclear referendum in 8 years: six points of dispute in the vote to abolish the nuclear-free homeland",
+      "url": "https://www.twreporter.org/a/2026-local-elections-referendum-to-abolish-the-nuclear-free-policy",
+      "date": "2026-11-19"
+    },
+    {
+      "n": 3,
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Lai hails democratic process; KMT pledges self-review after local elections",
+      "title_en": "Lai hails democratic process; KMT pledges self-review after local elections",
+      "url": "https://focustaiwan.tw/politics/202611290002",
+      "date": "2026-11-29"
+    },
+    {
+      "n": 4,
+      "outlet": "Taipei Times (via Liberty Times)",
+      "lean": "green",
+      "title": "2026 Elections: DPP aims to widen control as elections heat up",
+      "title_en": "2026 Elections: DPP aims to widen control as elections heat up",
+      "url": "https://news.ltn.com.tw/news/focus/breakingnews/5626113",
+      "date": "2026-11-02"
+    },
+    {
+      "n": 5,
+      "outlet": "Taipei Times (Liberty Times editorial)",
+      "lean": "green",
+      "title": "The Liberty Times Editorial: Assessing the local election fallout",
+      "title_en": "The Liberty Times Editorial: Assessing the local election fallout",
+      "url": "https://www.taipeitimes.com/News/editorials/archives/2026/11/30/2003868605",
+      "date": "2026-11-30"
+    },
+    {
+      "n": 6,
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "DPP's local election gains reflect voter appetite for change: Analysts",
+      "title_en": "DPP's local election gains reflect voter appetite for change: Analysts",
+      "url": "https://focustaiwan.tw/politics/202611290007",
+      "date": "2026-11-29"
+    },
+    {
+      "n": 7,
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "總統籲速審總預算防災 藍營：政府有3兆元可動用",
+      "title_en": "President urges quick budget review for disaster relief; KMT says government has NT$3 trillion it can use",
+      "url": "https://news.pts.org.tw/article/814854",
+      "date": "2026-06-26"
+    },
+    {
+      "n": 8,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "民眾黨選戰最後一週近身肉搏　鎖定3重點選區拚突破",
+      "title_en": "TPP fights at close quarters in final week, targets three key races for a breakthrough",
+      "url": "https://www.cna.com.tw/news/aipl/202611210089.aspx",
+      "date": "2026-11-21"
+    },
+    {
+      "n": 9,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "百里侯爭霸／年底選戰 考驗藍綠白黨魁",
+      "title_en": "Battle for local office: year-end election tests the leaders of the blue, green and white parties",
+      "url": "https://udn.com/news/story/124652/9575852",
+      "date": "2026-06-19"
+    },
+    {
+      "n": 10,
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "TPP halts cooperation with KMT in Hsinchu County after Zhubei spat",
+      "title_en": "TPP halts cooperation with KMT in Hsinchu County after Zhubei spat",
+      "url": "https://focustaiwan.tw/politics/202609060007",
+      "date": "2026-09-06"
+    },
+    {
+      "n": 11,
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "DPP flips Taichung, 5 other seats in local elections; KMT holds onto Taipei",
+      "title_en": "DPP flips Taichung, 5 other seats in local elections; KMT holds onto Taipei",
+      "url": "https://focustaiwan.tw/politics/202611290003",
+      "date": "2026-11-29"
+    },
+    {
+      "n": 12,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "九合一選舉後新版圖　藍11綠10無黨1、花蓮雲林將驗票",
+      "title_en": "New map after the nine-in-one elections: KMT 11, DPP 10, independent 1; Hualien and Yunlin head for recounts",
+      "url": "https://www.cna.com.tw/news/aipl/202611290011.aspx",
+      "date": "2026-11-29"
+    },
+    {
+      "n": 13,
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "DPP gains ground as KMT holds Taipei",
+      "title_en": "DPP gains ground as KMT holds Taipei",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/11/29/2003868572",
+      "date": "2026-11-29"
+    },
+    {
+      "n": 14,
+      "outlet": "CNA (citing Bloomberg)",
+      "lean": "independent",
+      "title": "民進黨地方選舉席次與得票大增　彭博：北京對台布局受挫",
+      "title_en": "DPP's local seats and votes surge; Bloomberg says Beijing's Taiwan strategy set back",
+      "url": "https://www.cna.com.tw/news/aipl/202611293002.aspx",
+      "date": "2026-11-29"
+    },
+    {
+      "n": 15,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "AI政見成關鍵　雙北市長參選人搶攻智慧城市治理",
+      "title_en": "AI pledges take center stage as Taipei and New Taipei candidates vie on smart-city governance",
+      "url": "https://www.cna.com.tw/news/aloc/202610310046.aspx",
+      "date": "2026-10-31"
+    },
+    {
+      "n": 16,
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Shen, Chiang lay out transportation, urban renewal plans for Taipei",
+      "title_en": "Shen, Chiang lay out transportation, urban renewal plans for Taipei",
+      "url": "https://focustaiwan.tw/politics/202611140012",
+      "date": "2026-11-14"
+    },
+    {
+      "n": 17,
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Chiang touts first-term results; Shen denies cash gift rumors",
+      "title_en": "Chiang touts first-term results; Shen denies cash gift rumors",
+      "url": "https://focustaiwan.tw/politics/202610180010",
+      "date": "2026-10-18"
+    },
+    {
+      "n": 18,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "蔣萬安指關心國政不表示要選總統 沈伯洋批：不肯回歸最簡單市政議題",
+      "title_en": "Chiang says interest in national affairs does not mean a presidential run; Shen says Chiang will not return to the simplest city issues",
+      "url": "https://udn.com/news/story/124652/9580658",
+      "date": "2026-06-22"
+    },
+    {
+      "n": 19,
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "New Taipei: Su touts tourism plan; Lee pledges Yonghe urban renewal",
+      "title_en": "New Taipei: Su touts tourism plan; Lee pledges Yonghe urban renewal",
+      "url": "https://focustaiwan.tw/politics/202610200017",
+      "date": "2026-10-20"
+    },
+    {
+      "n": 20,
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Candidates address Taoyuan's bus woes at TV policy presentation",
+      "title_en": "Candidates address Taoyuan's bus woes at TV policy presentation",
+      "url": "https://focustaiwan.tw/politics/202611170007",
+      "date": "2026-11-17"
+    },
+    {
+      "n": 21,
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Ho proposes bus reforms; Chiang outlines smart safety network in Taichung",
+      "title_en": "Ho proposes bus reforms; Chiang outlines smart safety network in Taichung",
+      "url": "https://focustaiwan.tw/politics/202610190022",
+      "date": "2026-10-19"
+    },
+    {
+      "n": 22,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "台中高雄AI政見交鋒　智慧治理、全齡教育各有藍圖",
+      "title_en": "Taichung and Kaohsiung candidates clash on AI pledges: smart governance and all-ages education",
+      "url": "https://www.cna.com.tw/news/aloc/202611010013.aspx",
+      "date": "2026-11-01"
+    },
+    {
+      "n": 23,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "台南市長選戰交鋒…陳亭妃拚觀光藍圖 謝龍介聚焦食安議題",
+      "title_en": "Tainan mayoral race: Chen Ting-fei pushes tourism blueprint, Hsieh Lung-chieh focuses on food safety",
+      "url": "https://udn.com/news/story/124652/9653886",
+      "date": "2026-07-27"
+    },
+    {
+      "n": 24,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "謝龍介登記選台南市長　陳亭妃提5大觀光軸政見",
+      "title_en": "Hsieh Lung-chieh registers for Tainan mayor; Chen Ting-fei proposes five tourism corridors",
+      "url": "https://cna.com.tw/news/aipl/202609010168.aspx",
+      "date": "2026-09-01"
+    },
+    {
+      "n": 25,
+      "outlet": "Nikkei Asia",
+      "lean": "international",
+      "title": "Taiwan's KMT holds Taipei mayorships, suffers shock defeat in central city",
+      "title_en": "Taiwan's KMT holds Taipei mayorships, suffers shock defeat in central city",
+      "url": "https://asia.nikkei.com/politics/taiwan-s-kmt-holds-taipei-mayorships-suffers-shock-defeat-in-central-city",
+      "date": "2026-11-28"
+    },
+    {
+      "n": 26,
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "北市蔣萬安勝出謝白營相助 沈伯洋認敗選「檢討我就好」",
+      "title_en": "Chiang wins Taipei and thanks TPP for help; Shen concedes, says 'just review me'",
+      "url": "https://news.pts.org.tw/article/837806",
+      "date": "2026-11-28"
+    },
+    {
+      "n": 27,
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "分析／廢除非核家園過關！反讓賴政府順水推舟發展核電　能源政策獲解套",
+      "title_en": "Analysis: Passage of the referendum gives the Lai government cover to develop nuclear power",
+      "url": "https://news.tvbs.com.tw/politics/4052445",
+      "date": "2026-11-29"
+    },
+    {
+      "n": 28,
+      "outlet": "China Times (editorial)",
+      "lean": "blue",
+      "title": "中時社論》洋流攻破台中 打亂藍營2028布局",
+      "title_en": "China Times editorial: Ocean Wave breaks through in Taichung, upsetting the KMT's 2028 plans",
+      "url": "https://www.chinatimes.com/opinion/20261128004075-262101",
+      "date": "2026-11-28"
+    },
+    {
+      "n": 29,
+      "outlet": "China Times (editorial)",
+      "lean": "blue",
+      "title": "中時社論》確立路線 國民黨須生聚教訓",
+      "title_en": "China Times editorial: The KMT must settle its line and rebuild",
+      "url": "https://www.chinatimes.com/opinion/20261129002842-262101",
+      "date": "2026-11-29"
+    },
+    {
+      "n": 30,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "這次大選對2028有何影響？小笠原欣幸點名鄭麗文：恐成扣分項！",
+      "title_en": "What does this election mean for 2028? Japanese scholar names Cheng Li-wun as a likely liability",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657563",
+      "date": "2026-11-29"
+    },
+    {
+      "n": 31,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "林泉忠：台北未翻轉執政  反映選民制衡心態",
+      "title_en": "Scholar: Taipei's failure to flip reflects voters' wish for checks and balances",
+      "url": "https://www.cna.com.tw/news/aipl/202611290173.aspx",
+      "date": "2026-11-29"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "國民黨",
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "Taiwan's main opposition party; won 11 of 22 local executive posts."
+    },
+    {
+      "zh": "鄭麗文",
+      "pinyin": "zhèng lì wén",
+      "zhuyin": "ㄓㄥˋ ㄌㄧˋ ㄨㄣˊ",
+      "en": "Cheng Li-wun",
+      "note": "Chairwoman of the Kuomintang."
+    },
+    {
+      "zh": "非核家園",
+      "pinyin": "fēi hé jiā yuán",
+      "zhuyin": "ㄈㄟ ㄏㄜˊ ㄐㄧㄚ ㄩㄢˊ",
+      "en": "nuclear-free homeland",
+      "note": "The DPP's long-standing energy policy of phasing out nuclear power, targeted by the Nov. 28 referendum."
+    },
+    {
+      "zh": "民進黨",
+      "pinyin": "mín jìn dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ",
+      "en": "Democratic Progressive Party",
+      "note": "Taiwan's governing party; won 10 local executive posts."
+    },
+    {
+      "zh": "賴清德",
+      "pinyin": "lài qīng dé",
+      "zhuyin": "ㄌㄞˋ ㄑㄧㄥ ㄉㄜˊ",
+      "en": "Lai Ching-te",
+      "note": "President of Taiwan and chairman of the Democratic Progressive Party."
+    },
+    {
+      "zh": "沈伯洋",
+      "pinyin": "shěn bó yáng",
+      "zhuyin": "ㄕㄣˇ ㄅㄛˊ ㄧㄤˊ",
+      "en": "Puma Shen",
+      "note": "DPP legislator and the party's losing candidate for Taipei mayor."
+    },
+    {
+      "zh": "總預算",
+      "pinyin": "zǒng yù suàn",
+      "zhuyin": "ㄗㄨㄥˇ ㄩˋ ㄙㄨㄢˋ",
+      "en": "general budget",
+      "note": "The central government's annual budget, which must pass the Legislative Yuan."
+    },
+    {
+      "zh": "民眾黨",
+      "pinyin": "mín zhòng dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄓㄨㄥˋ ㄉㄤˇ",
+      "en": "Taiwan People's Party",
+      "note": "Smaller opposition party allied with the Kuomintang in the legislature."
+    },
+    {
+      "zh": "黃國昌",
+      "pinyin": "huáng guó chāng",
+      "zhuyin": "ㄏㄨㄤˊ ㄍㄨㄛˊ ㄔㄤ",
+      "en": "Huang Kuo-chang",
+      "note": "Chairman of the Taiwan People's Party."
+    },
+    {
+      "zh": "藍白合",
+      "pinyin": "lán bái hé",
+      "zhuyin": "ㄌㄢˊ ㄅㄞˊ ㄏㄜˊ",
+      "en": "blue-white cooperation",
+      "note": "Electoral and legislative cooperation between the Kuomintang (blue) and the Taiwan People's Party (white)."
+    },
+    {
+      "zh": "九合一",
+      "pinyin": "jiǔ hé yī",
+      "zhuyin": "ㄐㄧㄡˇ ㄏㄜˊ ㄧ",
+      "en": "nine-in-one",
+      "note": "Taiwan's local elections, in which nine kinds of local office are chosen on one day."
+    },
+    {
+      "zh": "公投",
+      "pinyin": "gōng tóu",
+      "zhuyin": "ㄍㄨㄥ ㄊㄡˊ",
+      "en": "referendum",
+      "note": "Short for 公民投票, a national or local referendum."
+    },
+    {
+      "zh": "蔣萬安",
+      "pinyin": "jiǎng wàn ān",
+      "zhuyin": "ㄐㄧㄤˇ ㄨㄢˋ ㄢ",
+      "en": "Chiang Wan-an",
+      "note": "Mayor of Taipei, Kuomintang; re-elected Nov. 28."
+    },
+    {
+      "zh": "都更",
+      "pinyin": "dū gēng",
+      "zhuyin": "ㄉㄨ ㄍㄥ",
+      "en": "urban renewal",
+      "note": "Short for 都市更新, the redevelopment of old buildings, a major issue in Taipei and New Taipei."
+    },
+    {
+      "zh": "李四川",
+      "pinyin": "lǐ sì chuān",
+      "zhuyin": "ㄌㄧˇ ㄙˋ ㄔㄨㄢ",
+      "en": "Lee Shu-chuan",
+      "note": "Kuomintang candidate elected mayor of New Taipei."
+    },
+    {
+      "zh": "蘇巧慧",
+      "pinyin": "sū qiǎo huì",
+      "zhuyin": "ㄙㄨ ㄑㄧㄠˇ ㄏㄨㄟˋ",
+      "en": "Su Chiao-hui",
+      "note": "DPP legislator and losing candidate for New Taipei mayor."
+    },
+    {
+      "zh": "張善政",
+      "pinyin": "zhāng shàn zhèng",
+      "zhuyin": "ㄓㄤ ㄕㄢˋ ㄓㄥˋ",
+      "en": "Chang San-cheng",
+      "note": "Mayor of Taoyuan, Kuomintang; re-elected Nov. 28."
+    },
+    {
+      "zh": "黃世杰",
+      "pinyin": "huáng shì jié",
+      "zhuyin": "ㄏㄨㄤˊ ㄕˋ ㄐㄧㄝˊ",
+      "en": "Huang Shih-chieh",
+      "note": "DPP candidate for Taoyuan mayor; former legislator."
+    },
+    {
+      "zh": "何欣純",
+      "pinyin": "hé xīn chún",
+      "zhuyin": "ㄏㄜˊ ㄒㄧㄣ ㄔㄨㄣˊ",
+      "en": "Ho Hsin-chun",
+      "note": "DPP legislator elected mayor of Taichung."
+    },
+    {
+      "zh": "江啟臣",
+      "pinyin": "jiāng qǐ chén",
+      "zhuyin": "ㄐㄧㄤ ㄑㄧˇ ㄔㄣˊ",
+      "en": "Johnny Chiang",
+      "note": "Deputy legislative speaker and Kuomintang candidate who lost the Taichung race."
+    },
+    {
+      "zh": "賴瑞隆",
+      "pinyin": "lài ruì lóng",
+      "zhuyin": "ㄌㄞˋ ㄖㄨㄟˋ ㄌㄨㄥˊ",
+      "en": "Lai Jui-lung",
+      "note": "DPP candidate elected mayor of Kaohsiung."
+    },
+    {
+      "zh": "柯志恩",
+      "pinyin": "kē zhì ēn",
+      "zhuyin": "ㄎㄜ ㄓˋ ㄣ",
+      "en": "Ko Chih-en",
+      "note": "Kuomintang candidate for Kaohsiung mayor."
+    },
+    {
+      "zh": "陳亭妃",
+      "pinyin": "chén tíng fēi",
+      "zhuyin": "ㄔㄣˊ ㄊㄧㄥˊ ㄈㄟ",
+      "en": "Chen Ting-fei",
+      "note": "DPP legislator elected mayor of Tainan."
+    },
+    {
+      "zh": "謝龍介",
+      "pinyin": "xiè lóng jiè",
+      "zhuyin": "ㄒㄧㄝˋ ㄌㄨㄥˊ ㄐㄧㄝˋ",
+      "en": "Hsieh Lung-chieh",
+      "note": "Kuomintang legislator and candidate for Tainan mayor."
+    },
+    {
+      "zh": "高虹安",
+      "pinyin": "gāo hóng ān",
+      "zhuyin": "ㄍㄠ ㄏㄨㄥˊ ㄢ",
+      "en": "Ann Kao",
+      "note": "Mayor of Hsinchu, independent and former TPP member; re-elected Nov. 28."
+    }
+  ]
+}

@@ -32,21 +32,21 @@
     {
       "label": "What happened",
       "paragraphs": [
-        "Chinese social media restricted discussion of Taiwan's local elections on Saturday, the Central News Agency reported from Shanghai. A Weibo hashtag on the elections returned only a few posts and a notice that the content was \"根據相關法律法規和政策…未予顯示\" (\"not displayed in accordance with relevant laws, regulations and policies,\" translated), and by about 8 p.m. the agency's reporter found no related discussion [1]. Searches on Xiaohongshu returned no relevant results, the agency reported [1].",
-        "No statement from Beijing's Taiwan Affairs Office on the results had appeared in the coverage reviewed by late Saturday. Bao Chengke, a Shanghai-based scholar of Taiwan affairs, told the Central News Agency that Taipei Mayor Chiang Wan-an's re-election meant the annual Taipei-Shanghai forum would likely continue, though he said a breakthrough in relations was unlikely [1]."
+        "Chinese social media restricted (限流) discussion of Taiwan's local elections (九合一) on Saturday, the Central News Agency reported from Shanghai. A 微博 (Weibo) hashtag on the elections returned only a few posts and a notice that the content was \"根據相關法律法規和政策…未予顯示\" (\"not displayed in accordance with relevant laws, regulations and policies,\" translated), and by about 8 p.m. the agency's reporter found no related discussion [1]. Searches on 小紅書 (Xiaohongshu) returned no relevant results, the agency reported [1].",
+        "No statement from Beijing's 國台辦 (Taiwan Affairs Office) on the results had appeared in the coverage reviewed by late Saturday. 包承柯 (Bao Chengke), a Shanghai-based scholar of Taiwan affairs, told the Central News Agency that Taipei Mayor Chiang Wan-an's re-election meant the annual Taipei-Shanghai forum (雙城論壇) would likely continue, though he said a breakthrough in relations was unlikely [1]."
       ]
     },
     {
       "label": "Context",
       "paragraphs": [
-        "Before the vote, Taiwan's defense ministry reported 33 Chinese military aircraft and eight warships around the island, and Chinese state media attacked Puma Shen, the governing party's Taipei candidate, saying the United States had backed him and \"deeply interfered\" in the vote, Reuters reported [2]. The Associated Press reported that Taiwanese authorities accused Beijing of trying to undermine trust in the electoral system, an accusation China rejected [3]. Agence France-Presse reported that the government had warned of \"cognitive warfare\" and \"transnational repression\" [4].",
-        "Reuters noted that Cheng Li-wun, the Kuomintang chairwoman, met Xi Jinping in April and that her party has not chosen a candidate for the 2028 presidential election [2]. A Liberty Times commentary credited young voters with fact-checking that it called a \"台灣之盾\" (\"shield for Taiwan,\" translated) against disinformation and cognitive operations [6]."
+        "Before the vote, Taiwan's 國防部 (defense ministry) reported 33 Chinese military aircraft and eight warships around the island, and Chinese state media attacked 沈伯洋 (Puma Shen), the governing party's Taipei candidate, saying the United States had backed him and \"deeply interfered\" in the vote, Reuters reported [2]. The Associated Press reported that Taiwanese authorities accused Beijing of trying to undermine trust in the electoral system, an accusation China rejected [3]. Agence France-Presse reported that the government had warned of \"cognitive warfare\" (認知作戰) and \"transnational repression\" [4].",
+        "Reuters noted that 鄭麗文 (Cheng Li-wun), the 國民黨 (Kuomintang) chairwoman, met 習近平 (Xi Jinping) in April and that her party has not chosen a candidate for the 2028 presidential election [2]. A Liberty Times commentary credited young voters with fact-checking (事實查核) that it called a \"台灣之盾\" (\"shield for Taiwan,\" translated) against disinformation (假訊息) and cognitive operations [6]."
       ]
     },
     {
       "label": "What is unsettled",
       "paragraphs": [
-        "Analysts quoted by the Central News Agency differed on what comes next. Wang Chih-sheng of Central Police University said all three sides, blue, green and Beijing, could read the results as favorable and that Beijing might adopt a softer approach, aimed at farmers' and fishermen's associations and young people [5]. Huang Kuei-po of National Chengchi University said policy toward Beijing remained in Mr. Lai's hands and that he expected the president's rhetoric to ease [5]. Neither view could be tested Saturday night, and Beijing's official reading of the results was not yet known."
+        "Analysts quoted by the Central News Agency differed on what comes next. 王智盛 (Wang Chih-sheng) of 中央警察大學 (Central Police University) said all three sides, blue, green and Beijing, could read the results as favorable and that Beijing might adopt a softer approach, aimed at farmers' and fishermen's associations (農漁會) and young people [5]. 黃奎博 (Huang Kuei-po) of 政治大學 (National Chengchi University) said policy toward Beijing remained in Mr. Lai's hands and that he expected the president's rhetoric to ease [5]. Neither view could be tested Saturday night, and Beijing's official reading of the results was not yet known."
       ]
     }
   ],
@@ -104,6 +104,169 @@
       "title": "快評》「洋流」才是未來 藍綠都須謙卑",
       "title_en": "Commentary: the 'Shen wave' is the future; both camps must be humble",
       "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656661"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "微博",
+      "pinyin": "wéi bó",
+      "zhuyin": "ㄨㄟˊ ㄅㄛˊ",
+      "en": "Weibo",
+      "note": "Weibo, a Chinese microblogging platform."
+    },
+    {
+      "zh": "小紅書",
+      "pinyin": "xiǎo hóng shū",
+      "zhuyin": "ㄒㄧㄠˇ ㄏㄨㄥˊ ㄕㄨ",
+      "en": "Xiaohongshu",
+      "note": "Xiaohongshu (RedNote), a Chinese social media app."
+    },
+    {
+      "zh": "國台辦",
+      "pinyin": "guó tái bàn",
+      "zhuyin": "ㄍㄨㄛˊ ㄊㄞˊ ㄅㄢˋ",
+      "en": "Taiwan Affairs Office",
+      "note": "Taiwan Affairs Office, Beijing's agency for Taiwan policy."
+    },
+    {
+      "zh": "包承柯",
+      "pinyin": "bāo chéng kē",
+      "zhuyin": "ㄅㄠ ㄔㄥˊ ㄎㄜ",
+      "en": "Bao Chengke",
+      "note": "Shanghai-based scholar of Taiwan affairs."
+    },
+    {
+      "zh": "國防部",
+      "pinyin": "guó fáng bù",
+      "zhuyin": "ㄍㄨㄛˊ ㄈㄤˊ ㄅㄨˋ",
+      "en": "defense ministry",
+      "note": "Taiwan's Ministry of National Defense."
+    },
+    {
+      "zh": "沈伯洋",
+      "pinyin": "shěn bó yáng",
+      "zhuyin": "ㄕㄣˇ ㄅㄛˊ ㄧㄤˊ",
+      "en": "Puma Shen",
+      "note": "Democratic Progressive Party legislator and the party's 2026 candidate for mayor of Taipei."
+    },
+    {
+      "zh": "鄭麗文",
+      "pinyin": "zhèng lì wén",
+      "zhuyin": "ㄓㄥˋ ㄌㄧˋ ㄨㄣˊ",
+      "en": "Cheng Li-wun",
+      "note": "Chairwoman of the Kuomintang."
+    },
+    {
+      "zh": "國民黨",
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "Kuomintang (KMT), the main opposition party (blue camp)."
+    },
+    {
+      "zh": "習近平",
+      "pinyin": "xí jìn píng",
+      "zhuyin": "ㄒㄧˊ ㄐㄧㄣˋ ㄆㄧㄥˊ",
+      "en": "Xi Jinping",
+      "note": "Leader of China and the Chinese Communist Party."
+    },
+    {
+      "zh": "王智盛",
+      "pinyin": "wáng zhì shèng",
+      "zhuyin": "ㄨㄤˊ ㄓˋ ㄕㄥˋ",
+      "en": "Wang Chih-sheng",
+      "note": "Professor at Central Police University."
+    },
+    {
+      "zh": "中央警察大學",
+      "pinyin": "zhōng yāng jǐng chá dà xué",
+      "zhuyin": "ㄓㄨㄥ ㄧㄤ ㄐㄧㄥˇ ㄔㄚˊ ㄉㄚˋ ㄒㄩㄝˊ",
+      "en": "Central Police University",
+      "note": "Central Police University."
+    },
+    {
+      "zh": "黃奎博",
+      "pinyin": "huáng kuí bó",
+      "zhuyin": "ㄏㄨㄤˊ ㄎㄨㄟˊ ㄅㄛˊ",
+      "en": "Huang Kuei-po",
+      "note": "Professor of diplomacy at National Chengchi University."
+    },
+    {
+      "zh": "政治大學",
+      "pinyin": "zhèng zhì dà xué",
+      "zhuyin": "ㄓㄥˋ ㄓˋ ㄉㄚˋ ㄒㄩㄝˊ",
+      "en": "National Chengchi University",
+      "note": "National Chengchi University, in Taipei."
+    },
+    {
+      "zh": "限流",
+      "pinyin": "xiàn liú",
+      "zhuyin": "ㄒㄧㄢˋ ㄌㄧㄡˊ",
+      "en": "throttle",
+      "note": "To limit how widely online content is shown."
+    },
+    {
+      "zh": "九合一",
+      "pinyin": "jiǔ hé yī",
+      "zhuyin": "ㄐㄧㄡˇ ㄏㄜˊ ㄧ",
+      "en": "nine-in-one",
+      "note": "The nine-in-one local elections, in which nine levels of local office are chosen on one day."
+    },
+    {
+      "zh": "雙城論壇",
+      "pinyin": "shuāng chéng lùn tán",
+      "zhuyin": "ㄕㄨㄤ ㄔㄥˊ ㄌㄨㄣˋ ㄊㄢˊ",
+      "en": "Twin City Forum",
+      "note": "The annual Taipei-Shanghai city forum."
+    },
+    {
+      "zh": "認知作戰",
+      "pinyin": "rèn zhī zuò zhàn",
+      "zhuyin": "ㄖㄣˋ ㄓ ㄗㄨㄛˋ ㄓㄢˋ",
+      "en": "cognitive warfare",
+      "note": "Efforts to shape public perception, often used for Chinese disinformation."
+    },
+    {
+      "zh": "事實查核",
+      "pinyin": "shì shí chá hé",
+      "zhuyin": "ㄕˋ ㄕˊ ㄔㄚˊ ㄏㄜˊ",
+      "en": "fact-checking",
+      "note": "Checking claims against evidence."
+    },
+    {
+      "zh": "假訊息",
+      "pinyin": "jiǎ xùn xí",
+      "zhuyin": "ㄐㄧㄚˇ ㄒㄩㄣˋ ㄒㄧˊ",
+      "en": "disinformation",
+      "note": "False information."
+    },
+    {
+      "zh": "農漁會",
+      "pinyin": "nóng yú huì",
+      "zhuyin": "ㄋㄨㄥˊ ㄩˊ ㄏㄨㄟˋ",
+      "en": "farmers' and fishermen's associations",
+      "note": "Local associations with strong ties to local politics."
+    },
+    {
+      "zh": "根據相關法律法規和政策",
+      "pinyin": "gēn jù xiāng guān fǎ lǜ fǎ guī hé zhèng cè",
+      "zhuyin": "ㄍㄣ ㄐㄩˋ ㄒㄧㄤ ㄍㄨㄢ ㄈㄚˇ ㄌㄩˋ ㄈㄚˇ ㄍㄨㄟ ㄏㄜˊ ㄓㄥˋ ㄘㄜˋ",
+      "en": "in accordance with relevant laws, regulations and policies",
+      "note": "Part of the notice Weibo showed in place of election posts."
+    },
+    {
+      "zh": "未予顯示",
+      "pinyin": "wèi yǔ xiǎn shì",
+      "zhuyin": "ㄨㄟˋ ㄩˇ ㄒㄧㄢˇ ㄕˋ",
+      "en": "not displayed",
+      "note": "End of the Weibo notice hiding election posts."
+    },
+    {
+      "zh": "台灣之盾",
+      "pinyin": "tái wān zhī dùn",
+      "zhuyin": "ㄊㄞˊ ㄨㄢ ㄓ ㄉㄨㄣˋ",
+      "en": "shield of Taiwan",
+      "note": "Liberty Times commentary phrase for young voters' fact-checking."
     }
   ]
 }

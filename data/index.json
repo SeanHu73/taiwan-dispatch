@@ -14,8 +14,8 @@
   ],
   "stories": {
     "2026-11-29": [
-      "yunlin-hualien-recounts",
       "kmt-cheng-cancels-uk-trip-resignations",
+      "yunlin-hualien-recounts",
       "tao-unification-mac-reply",
       "nuclear-restart-next-steps",
       "gigabyte-gb300-malaysia-sample",
@@ -40,5 +40,13 @@
       "taiwan-travelogue-waterstones-fiction-book-of-the-year"
     ]
   },
-  "context": []
+  "context": [
+    {
+      "id": "local-elections-party-policies",
+      "title": "Taiwan's local elections: what the parties proposed and how they differed",
+      "summary": "The Kuomintang ran on livelihood issues, its local record and a nuclear referendum; the governing DPP on city services led by Puma Shen's Taipei campaign; the TPP on council seats and its alliance with the KMT. The KMT won 11 posts, the DPP 10.",
+      "beat": "politics",
+      "updated": "2026-11-29"
+    }
+  ]
 }

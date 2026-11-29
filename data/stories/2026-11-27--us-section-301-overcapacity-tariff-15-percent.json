@@ -60,18 +60,18 @@
     {
       "label": "What happened",
       "paragraphs": [
-        "Taiwan's government said on Thursday that it was confident U.S. tariffs on Taiwanese goods would be held at 15 percent, a day after the Office of the U.S. Trade Representative proposed that rate at the end of a Section 301 investigation into manufacturing overcapacity in 14 economies. [1][3]",
-        "The proposed rate of up to 15 percent would include existing most-favored-nation duties and would not be added to a 10 percent tariff that took effect in July under a separate Section 301 investigation into forced labor, Focus Taiwan and the Economic Daily News reported. [1][3] Taiwan was placed in the lowest tier with Japan, South Korea, the European Union and Switzerland. Thailand, Indonesia and Malaysia face 18 percent, China and Singapore 20 percent and Vietnam 35 percent, in each case on top of most-favored-nation duties, according to Liberty Times and the Commercial Times. [2][5]",
-        "Cheng Li-chiun, the vice premier and Taiwan's chief trade negotiator, told a news conference that the proposal matched an investment memorandum signed in January and the Agreement on Reciprocal Trade signed in February. [1] \"The government is confident of returning to 15 percent without stacking,\" she said, according to Liberty Times (translated). [2]",
-        "Ms. Cheng said the report exempts 2,232 products, among them 322 agricultural items such as moth orchids, tea, mangoes and pineapples, and industrial goods including aircraft parts and communications equipment. [2][3]",
-        "The trade office will take written comments through Jan. 5, 2027, and begin hearings on Jan. 25. Ms. Cheng said a final report was expected in January or February, after which the two agreements would be sent to the Legislative Yuan. [1][2]"
+        "Taiwan's government said on Thursday that it was confident U.S. tariffs (關稅) on Taiwanese goods would be held at 15 percent, a day after the Office of the U.S. Trade Representative proposed that rate at the end of a Section 301 investigation into manufacturing overcapacity (產能過剩) in 14 economies. [1][3]",
+        "The proposed rate of up to 15 percent would include existing most-favored-nation (最惠國) duties and would not be added to a 10 percent tariff that took effect in July under a separate Section 301 investigation into forced labor (強迫勞動), Focus Taiwan and the Economic Daily News reported. [1][3] Taiwan was placed in the lowest tier with Japan, South Korea, the European Union and Switzerland. Thailand, Indonesia and Malaysia face 18 percent, China and Singapore 20 percent and Vietnam 35 percent, in each case on top of most-favored-nation duties, according to Liberty Times and the Commercial Times. [2][5]",
+        "鄭麗君 (Cheng Li-chiun), the vice premier (副院長) and Taiwan's chief trade negotiator, told a news conference that the proposal matched an investment memorandum signed in January and the Agreement on Reciprocal Trade (對等貿易協定) signed in February. [1] \"The government is confident of returning to 15 percent without stacking,\" she said, according to Liberty Times (translated). [2]",
+        "Ms. Cheng said the report exempts (豁免) 2,232 products, among them 322 agricultural items such as moth orchids, tea, mangoes and pineapples, and industrial goods including aircraft parts and communications equipment. [2][3]",
+        "The trade office will take written comments through Jan. 5, 2027, and begin hearings (公聽會) on Jan. 25. Ms. Cheng said a final report was expected in January or February, after which the two agreements would be sent to the 立法院 (Legislative Yuan). [1][2]"
       ]
     },
     {
       "label": "Context",
       "paragraphs": [
-        "Washington set a 32 percent rate for Taiwan in April 2025 and lowered it to 20 percent that August. [1] The goods covered by the two Section 301 actions, such as machine tools and bicycles, make up 24 percent of Taiwan's exports to the United States, according to the Ministry of Economic Affairs. The remaining 76 percent, mainly semiconductors and related products, auto parts and drones, fall under Section 232 national-security tariffs. [1]",
-        "Kung Ming-hsin, the economics minister, said companies were not afraid of competition as long as the rate stayed at 15 percent without stacking, the Public Television Service reported. Lu Jheng-hua, secretary general of the Chinese National Federation of Industries, urged that the negotiated terms be carried out and said firms should review supply chain risks and not only the rate. [4]",
+        "Washington set a 32 percent rate for Taiwan in April 2025 and lowered it to 20 percent that August. [1] The goods covered by the two Section 301 actions, such as machine tools and bicycles, make up 24 percent of Taiwan's exports to the United States, according to the 經濟部 (Ministry of Economic Affairs). The remaining 76 percent, mainly semiconductors and related products, auto parts and drones, fall under Section 232 national-security tariffs. [1]",
+        "龔明鑫 (Kung Ming-hsin), the economics minister, said companies were not afraid of competition as long as the rate stayed at 15 percent without stacking, the Public Television Service reported. 呂正華 (Lu Jheng-hua), secretary general of the 工總 (Chinese National Federation of Industries), urged that the negotiated terms be carried out and said firms should review supply chain risks and not only the rate. [4]",
         "Yang Te-hua, chairman of the machine tool maker Goodway Machine, told CNA that 15 percent would put Taiwan level with Japan and South Korea and was unlikely to weaken its position in the U.S. market. [6]"
       ]
     },
@@ -146,6 +146,106 @@
       "title": "Fresh tariffs blitz pushes Asian nations to speed up trade deals with Washington",
       "title_en": "Fresh tariffs blitz pushes Asian nations to speed up trade deals with Washington",
       "url": "https://www.taipeitimes.com/News/biz/archives/2026/11/27/2003868454"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "鄭麗君",
+      "pinyin": "zhèng lì jūn",
+      "zhuyin": "ㄓㄥˋ ㄌㄧˋ ㄐㄩㄣ",
+      "en": "Cheng Li-chiun",
+      "note": "Vice premier and Taiwan's chief trade negotiator."
+    },
+    {
+      "zh": "立法院",
+      "pinyin": "lì fǎ yuàn",
+      "zhuyin": "ㄌㄧˋ ㄈㄚˇ ㄩㄢˋ",
+      "en": "Legislative Yuan",
+      "note": "Legislative Yuan, Taiwan's parliament."
+    },
+    {
+      "zh": "經濟部",
+      "pinyin": "jīng jì bù",
+      "zhuyin": "ㄐㄧㄥ ㄐㄧˋ ㄅㄨˋ",
+      "en": "Ministry of Economic Affairs",
+      "note": "Ministry of Economic Affairs."
+    },
+    {
+      "zh": "龔明鑫",
+      "pinyin": "gōng míng xīn",
+      "zhuyin": "ㄍㄨㄥ ㄇㄧㄥˊ ㄒㄧㄣ",
+      "en": "Kung Ming-hsin",
+      "note": "Minister of economic affairs."
+    },
+    {
+      "zh": "呂正華",
+      "pinyin": "lǚ zhèng huá",
+      "zhuyin": "ㄌㄩˇ ㄓㄥˋ ㄏㄨㄚˊ",
+      "en": "Lu Jheng-hua",
+      "note": "Secretary general of the Chinese National Federation of Industries."
+    },
+    {
+      "zh": "工總",
+      "pinyin": "gōng zǒng",
+      "zhuyin": "ㄍㄨㄥ ㄗㄨㄥˇ",
+      "en": "Chinese National Federation of Industries",
+      "note": "Chinese National Federation of Industries, Taiwan's largest industry group."
+    },
+    {
+      "zh": "關稅",
+      "pinyin": "guān shuì",
+      "zhuyin": "ㄍㄨㄢ ㄕㄨㄟˋ",
+      "en": "tariff",
+      "note": "A tax on imported goods."
+    },
+    {
+      "zh": "產能過剩",
+      "pinyin": "chǎn néng guò shèng",
+      "zhuyin": "ㄔㄢˇ ㄋㄥˊ ㄍㄨㄛˋ ㄕㄥˋ",
+      "en": "overcapacity",
+      "note": "Production capacity beyond what markets can absorb."
+    },
+    {
+      "zh": "最惠國",
+      "pinyin": "zuì huì guó",
+      "zhuyin": "ㄗㄨㄟˋ ㄏㄨㄟˋ ㄍㄨㄛˊ",
+      "en": "most-favored nation",
+      "note": "The standard tariff rate a country applies to WTO members."
+    },
+    {
+      "zh": "強迫勞動",
+      "pinyin": "qiǎng pò láo dòng",
+      "zhuyin": "ㄑㄧㄤˇ ㄆㄛˋ ㄌㄠˊ ㄉㄨㄥˋ",
+      "en": "forced labor",
+      "note": "Work extracted under coercion; subject of a separate U.S. Section 301 probe."
+    },
+    {
+      "zh": "副院長",
+      "pinyin": "fù yuàn zhǎng",
+      "zhuyin": "ㄈㄨˋ ㄩㄢˋ ㄓㄤˇ",
+      "en": "vice premier",
+      "note": "Literally vice president of the Executive Yuan."
+    },
+    {
+      "zh": "對等貿易協定",
+      "pinyin": "duì děng mào yì xié dìng",
+      "zhuyin": "ㄉㄨㄟˋ ㄉㄥˇ ㄇㄠˋ ㄧˋ ㄒㄧㄝˊ ㄉㄧㄥˋ",
+      "en": "Agreement on Reciprocal Trade",
+      "note": "The Taiwan-U.S. trade agreement known as ART."
+    },
+    {
+      "zh": "豁免",
+      "pinyin": "huò miǎn",
+      "zhuyin": "ㄏㄨㄛˋ ㄇㄧㄢˇ",
+      "en": "exempt",
+      "note": "To excuse goods from a tariff."
+    },
+    {
+      "zh": "公聽會",
+      "pinyin": "gōng tīng huì",
+      "zhuyin": "ㄍㄨㄥ ㄊㄧㄥ ㄏㄨㄟˋ",
+      "en": "public hearing",
+      "note": "A hearing at which the public can comment on a proposal."
     }
   ]
 }

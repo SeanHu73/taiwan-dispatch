@@ -1,0 +1,3148 @@
+{
+  "terms": {
+    "沈伯洋": {
+      "pinyin": "shěn bó yáng",
+      "zhuyin": "ㄕㄣˇ ㄅㄛˊ ㄧㄤˊ",
+      "en": "Puma Shen",
+      "note": "Democratic Progressive Party legislator and the party's 2026 candidate for mayor of Taipei.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--china-interference-warnings-election-eve",
+        "2026-11-27--election-eve-final-rallies",
+        "2026-11-28--china-weibo-limits-taiwan-election-talk",
+        "2026-11-28--taipei-chiang-reelected-shen-concedes",
+        "2026-11-29--tao-unification-mac-reply"
+      ]
+    },
+    "國防部": {
+      "pinyin": "guó fáng bù",
+      "zhuyin": "ㄍㄨㄛˊ ㄈㄤˊ ㄅㄨˋ",
+      "en": "Ministry of National Defense",
+      "note": "Taiwan's Ministry of National Defense.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--china-interference-warnings-election-eve",
+        "2026-11-28--china-weibo-limits-taiwan-election-talk",
+        "2026-11-29--tao-unification-mac-reply"
+      ]
+    },
+    "央視": {
+      "pinyin": "yāng shì",
+      "zhuyin": "ㄧㄤ ㄕˋ",
+      "en": "China Central Television",
+      "note": "China Central Television (CCTV), Chinese state broadcaster.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--china-interference-warnings-election-eve"
+      ]
+    },
+    "黃重諺": {
+      "pinyin": "huáng zhòng yàn",
+      "zhuyin": "ㄏㄨㄤˊ ㄓㄨㄥˋ ㄧㄢˋ",
+      "en": "Huang Chong-yen",
+      "note": "Adviser (consultant) at Taiwan's National Security Council.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--china-interference-warnings-election-eve"
+      ]
+    },
+    "國安會": {
+      "pinyin": "guó ān huì",
+      "zhuyin": "ㄍㄨㄛˊ ㄢ ㄏㄨㄟˋ",
+      "en": "National Security Council",
+      "note": "National Security Council, which advises Taiwan's president.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--china-interference-warnings-election-eve"
+      ]
+    },
+    "中宣部": {
+      "pinyin": "zhōng xuān bù",
+      "zhuyin": "ㄓㄨㄥ ㄒㄩㄢ ㄅㄨˋ",
+      "en": "propaganda department",
+      "note": "Publicity (propaganda) department of the Chinese Communist Party.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--china-interference-warnings-election-eve"
+      ]
+    },
+    "國台辦": {
+      "pinyin": "guó tái bàn",
+      "zhuyin": "ㄍㄨㄛˊ ㄊㄞˊ ㄅㄢˋ",
+      "en": "Taiwan Affairs Office",
+      "note": "Taiwan Affairs Office, Beijing's agency for Taiwan policy.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--china-interference-warnings-election-eve",
+        "2026-11-28--china-weibo-limits-taiwan-election-talk",
+        "2026-11-29--tao-unification-mac-reply"
+      ]
+    },
+    "台灣民主實驗室": {
+      "pinyin": "tái wān mín zhǔ shí yàn shì",
+      "zhuyin": "ㄊㄞˊ ㄨㄢ ㄇㄧㄣˊ ㄓㄨˇ ㄕˊ ㄧㄢˋ ㄕˋ",
+      "en": "Doublethink Lab",
+      "note": "Doublethink Lab, a Taiwanese research group on disinformation founded by Puma Shen.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--china-interference-warnings-election-eve"
+      ]
+    },
+    "國民黨": {
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "Kuomintang (KMT), the main opposition party (blue camp).",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--china-interference-warnings-election-eve",
+        "2026-11-27--election-eve-final-rallies",
+        "2026-11-27--nuclear-free-homeland-referendum-eve",
+        "2026-11-28--china-weibo-limits-taiwan-election-talk",
+        "2026-11-28--dpp-gains-kmt-holds-north",
+        "2026-11-28--hualien-yunlin-too-close-to-call",
+        "2026-11-28--kmt-review-tpp-gains-by-elections",
+        "2026-11-28--nuclear-free-homeland-referendum-passes",
+        "2026-11-28--taipei-chiang-reelected-shen-concedes",
+        "2026-11-29--kmt-cheng-cancels-uk-trip-resignations",
+        "2026-11-29--nuclear-restart-next-steps",
+        "2026-11-29--pingtung-vote-buying-detentions",
+        "2026-11-29--tao-unification-mac-reply",
+        "2026-11-29--yunlin-hualien-recounts"
+      ]
+    },
+    "傅崐萁": {
+      "pinyin": "fù kūn qí",
+      "zhuyin": "ㄈㄨˋ ㄎㄨㄣ ㄑㄧˊ",
+      "en": "Fu Kun-chi",
+      "note": "Kuomintang legislator from Hualien and leader of the party's legislative caucus.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--china-interference-warnings-election-eve",
+        "2026-11-28--hualien-yunlin-too-close-to-call"
+      ]
+    },
+    "中山大學": {
+      "pinyin": "zhōng shān dà xué",
+      "zhuyin": "ㄓㄨㄥ ㄕㄢ ㄉㄚˋ ㄒㄩㄝˊ",
+      "en": "National Sun Yat-sen University",
+      "note": "National Sun Yat-sen University, in Kaohsiung.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--china-interference-warnings-election-eve"
+      ]
+    },
+    "陸委會": {
+      "pinyin": "lù wěi huì",
+      "zhuyin": "ㄌㄨˋ ㄨㄟˇ ㄏㄨㄟˋ",
+      "en": "Mainland Affairs Council",
+      "note": "Mainland Affairs Council, the cabinet agency for China policy.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--china-interference-warnings-election-eve",
+        "2026-11-29--tao-unification-mac-reply"
+      ]
+    },
+    "國安局": {
+      "pinyin": "guó ān jú",
+      "zhuyin": "ㄍㄨㄛˊ ㄢ ㄐㄩˊ",
+      "en": "National Security Bureau",
+      "note": "National Security Bureau, Taiwan's main intelligence agency.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--china-interference-warnings-election-eve"
+      ]
+    },
+    "官媒": {
+      "pinyin": "guān méi",
+      "zhuyin": "ㄍㄨㄢ ㄇㄟˊ",
+      "en": "state media",
+      "note": "Government-run media, usually meaning Chinese state outlets.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--china-interference-warnings-election-eve"
+      ]
+    },
+    "九合一": {
+      "pinyin": "jiǔ hé yī",
+      "zhuyin": "ㄐㄧㄡˇ ㄏㄜˊ ㄧ",
+      "en": "nine-in-one",
+      "note": "The nine-in-one local elections, in which nine levels of local office are chosen on one day.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--china-interference-warnings-election-eve",
+        "2026-11-27--nuclear-free-homeland-referendum-eve",
+        "2026-11-27--taiwan-travelogue-waterstones-fiction-book-of-the-year",
+        "2026-11-28--china-weibo-limits-taiwan-election-talk",
+        "2026-11-28--dpp-gains-kmt-holds-north",
+        "2026-11-29--kmt-cheng-cancels-uk-trip-resignations",
+        "2026-11-29--tao-unification-mac-reply"
+      ]
+    },
+    "共機": {
+      "pinyin": "gòng jī",
+      "zhuyin": "ㄍㄨㄥˋ ㄐㄧ",
+      "en": "Chinese military aircraft",
+      "note": "Short for Chinese Communist military aircraft, used in daily defense ministry reports.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--china-interference-warnings-election-eve"
+      ]
+    },
+    "聯合戰備警巡": {
+      "pinyin": "lián hé zhàn bèi jǐng xún",
+      "zhuyin": "ㄌㄧㄢˊ ㄏㄜˊ ㄓㄢˋ ㄅㄟˋ ㄐㄧㄥˇ ㄒㄩㄣˊ",
+      "en": "joint combat readiness patrol",
+      "note": "Term for Chinese air and naval exercises near Taiwan reported by the defense ministry.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--china-interference-warnings-election-eve"
+      ]
+    },
+    "中線": {
+      "pinyin": "zhōng xiàn",
+      "zhuyin": "ㄓㄨㄥ ㄒㄧㄢˋ",
+      "en": "median line",
+      "note": "The median line of the Taiwan Strait, an informal boundary China does not recognize.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--china-interference-warnings-election-eve",
+        "2026-11-29--tao-unification-mac-reply"
+      ]
+    },
+    "主計總處": {
+      "pinyin": "zhǔ jì zǒng chù",
+      "zhuyin": "ㄓㄨˇ ㄐㄧˋ ㄗㄨㄥˇ ㄔㄨˋ",
+      "en": "Directorate-General of Budget, Accounting and Statistics",
+      "note": "Directorate-General of Budget, Accounting and Statistics (DGBAS), the cabinet statistics agency.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--dgbas-raises-2026-growth-forecast"
+      ]
+    },
+    "陳淑姿": {
+      "pinyin": "chén shú zī",
+      "zhuyin": "ㄔㄣˊ ㄕㄨˊ ㄗ",
+      "en": "Chen Shu-tzu",
+      "note": "Minister of the Directorate-General of Budget, Accounting and Statistics.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--dgbas-raises-2026-growth-forecast"
+      ]
+    },
+    "蔡鈺泰": {
+      "pinyin": "cài yù tài",
+      "zhuyin": "ㄘㄞˋ ㄩˋ ㄊㄞˋ",
+      "en": "Tsai Yu-tai",
+      "note": "Head of the DGBAS Department of Statistics.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--dgbas-raises-2026-growth-forecast"
+      ]
+    },
+    "綜合統計處": {
+      "pinyin": "zòng hé tǒng jì chù",
+      "zhuyin": "ㄗㄨㄥˋ ㄏㄜˊ ㄊㄨㄥˇ ㄐㄧˋ ㄔㄨˋ",
+      "en": "Department of Statistics",
+      "note": "Department of Statistics at the DGBAS.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--dgbas-raises-2026-growth-forecast"
+      ]
+    },
+    "國發會": {
+      "pinyin": "guó fā huì",
+      "zhuyin": "ㄍㄨㄛˊ ㄈㄚ ㄏㄨㄟˋ",
+      "en": "National Development Council",
+      "note": "National Development Council, the cabinet planning agency.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--dgbas-raises-2026-growth-forecast"
+      ]
+    },
+    "上修": {
+      "pinyin": "shàng xiū",
+      "zhuyin": "ㄕㄤˋ ㄒㄧㄡ",
+      "en": "revise upward",
+      "note": "Raising a forecast or estimate.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--dgbas-raises-2026-growth-forecast"
+      ]
+    },
+    "經濟成長率": {
+      "pinyin": "jīng jì chéng zhǎng lǜ",
+      "zhuyin": "ㄐㄧㄥ ㄐㄧˋ ㄔㄥˊ ㄓㄤˇ ㄌㄩˋ",
+      "en": "economic growth rate",
+      "note": "The annual rate of GDP growth.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--dgbas-raises-2026-growth-forecast"
+      ]
+    },
+    "出口": {
+      "pinyin": "chū kǒu",
+      "zhuyin": "ㄔㄨ ㄎㄡˇ",
+      "en": "exports",
+      "note": "Goods sold abroad, the main driver of Taiwan's economy.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--dgbas-raises-2026-growth-forecast"
+      ]
+    },
+    "民間投資": {
+      "pinyin": "mín jiān tóu zī",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄢ ㄊㄡˊ ㄗ",
+      "en": "private investment",
+      "note": "Investment by businesses rather than government.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--dgbas-raises-2026-growth-forecast"
+      ]
+    },
+    "民間消費": {
+      "pinyin": "mín jiān xiāo fèi",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄢ ㄒㄧㄠ ㄈㄟˋ",
+      "en": "private consumption",
+      "note": "Household spending in the national accounts.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--dgbas-raises-2026-growth-forecast"
+      ]
+    },
+    "出口管制": {
+      "pinyin": "chū kǒu guǎn zhì",
+      "zhuyin": "ㄔㄨ ㄎㄡˇ ㄍㄨㄢˇ ㄓˋ",
+      "en": "export controls",
+      "note": "Government limits on selling certain goods abroad, such as U.S. rules on AI chips.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--dgbas-raises-2026-growth-forecast",
+        "2026-11-29--gigabyte-gb300-malaysia-sample"
+      ]
+    },
+    "景氣燈號": {
+      "pinyin": "jǐng qì dēng hào",
+      "zhuyin": "ㄐㄧㄥˇ ㄑㄧˋ ㄉㄥ ㄏㄠˋ",
+      "en": "business-cycle signal",
+      "note": "The National Development Council's monthly color-coded indicator; red means booming.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--dgbas-raises-2026-growth-forecast"
+      ]
+    },
+    "普發現金": {
+      "pinyin": "pǔ fā xiàn jīn",
+      "zhuyin": "ㄆㄨˇ ㄈㄚ ㄒㄧㄢˋ ㄐㄧㄣ",
+      "en": "universal cash payment",
+      "note": "A cash handout paid to every citizen.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--dgbas-raises-2026-growth-forecast"
+      ]
+    },
+    "民進黨": {
+      "pinyin": "mín jìn dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ",
+      "en": "Democratic Progressive Party",
+      "note": "Democratic Progressive Party, Taiwan's governing party (green camp).",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--election-eve-final-rallies",
+        "2026-11-27--new-taipei-psychiatric-nursing-homes-confinement",
+        "2026-11-27--nuclear-free-homeland-referendum-eve",
+        "2026-11-28--dpp-gains-kmt-holds-north",
+        "2026-11-28--hualien-yunlin-too-close-to-call",
+        "2026-11-28--kmt-review-tpp-gains-by-elections",
+        "2026-11-28--taipei-chiang-reelected-shen-concedes",
+        "2026-11-29--kmt-cheng-cancels-uk-trip-resignations",
+        "2026-11-29--nuclear-restart-next-steps",
+        "2026-11-29--tao-unification-mac-reply",
+        "2026-11-29--yunlin-hualien-recounts"
+      ]
+    },
+    "蔣萬安": {
+      "pinyin": "jiǎng wàn ān",
+      "zhuyin": "ㄐㄧㄤˇ ㄨㄢˋ ㄢ",
+      "en": "Chiang Wan-an",
+      "note": "Mayor of Taipei, Kuomintang.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--election-eve-final-rallies",
+        "2026-11-28--taipei-chiang-reelected-shen-concedes",
+        "2026-11-29--tao-unification-mac-reply"
+      ]
+    },
+    "韓國瑜": {
+      "pinyin": "hán guó yú",
+      "zhuyin": "ㄏㄢˊ ㄍㄨㄛˊ ㄩˊ",
+      "en": "Han Kuo-yu",
+      "note": "Speaker of the Legislative Yuan, Kuomintang.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--election-eve-final-rallies"
+      ]
+    },
+    "盧秀燕": {
+      "pinyin": "lú xiù yàn",
+      "zhuyin": "ㄌㄨˊ ㄒㄧㄡˋ ㄧㄢˋ",
+      "en": "Lu Shiow-yen",
+      "note": "Mayor of Taichung, Kuomintang.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--election-eve-final-rallies",
+        "2026-11-28--kmt-review-tpp-gains-by-elections",
+        "2026-11-29--kmt-cheng-cancels-uk-trip-resignations"
+      ]
+    },
+    "朱立倫": {
+      "pinyin": "zhū lì lún",
+      "zhuyin": "ㄓㄨ ㄌㄧˋ ㄌㄨㄣˊ",
+      "en": "Eric Chu",
+      "note": "Former Kuomintang chairman.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--election-eve-final-rallies"
+      ]
+    },
+    "民眾黨": {
+      "pinyin": "mín zhòng dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄓㄨㄥˋ ㄉㄤˇ",
+      "en": "Taiwan People's Party",
+      "note": "Taiwan People's Party (TPP), the smaller opposition party (white camp).",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--election-eve-final-rallies",
+        "2026-11-27--nuclear-free-homeland-referendum-eve",
+        "2026-11-28--dpp-gains-kmt-holds-north",
+        "2026-11-28--kmt-review-tpp-gains-by-elections",
+        "2026-11-28--taipei-chiang-reelected-shen-concedes",
+        "2026-11-29--kmt-cheng-cancels-uk-trip-resignations",
+        "2026-11-29--nuclear-restart-next-steps"
+      ]
+    },
+    "鄭麗文": {
+      "pinyin": "zhèng lì wén",
+      "zhuyin": "ㄓㄥˋ ㄌㄧˋ ㄨㄣˊ",
+      "en": "Cheng Li-wun",
+      "note": "Chairwoman of the Kuomintang.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--election-eve-final-rallies",
+        "2026-11-28--china-weibo-limits-taiwan-election-talk",
+        "2026-11-28--kmt-review-tpp-gains-by-elections",
+        "2026-11-28--nuclear-free-homeland-referendum-passes",
+        "2026-11-29--kmt-cheng-cancels-uk-trip-resignations",
+        "2026-11-29--nuclear-restart-next-steps",
+        "2026-11-29--tao-unification-mac-reply"
+      ]
+    },
+    "賴清德": {
+      "pinyin": "lài qīng dé",
+      "zhuyin": "ㄌㄞˋ ㄑㄧㄥ ㄉㄜˊ",
+      "en": "Lai Ching-te",
+      "note": "President of Taiwan and chairman of the Democratic Progressive Party.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--election-eve-final-rallies",
+        "2026-11-28--dpp-gains-kmt-holds-north",
+        "2026-11-28--taipei-chiang-reelected-shen-concedes",
+        "2026-11-29--kmt-cheng-cancels-uk-trip-resignations",
+        "2026-11-29--tao-unification-mac-reply"
+      ]
+    },
+    "蔡英文": {
+      "pinyin": "cài yīng wén",
+      "zhuyin": "ㄘㄞˋ ㄧㄥ ㄨㄣˊ",
+      "en": "Tsai Ing-wen",
+      "note": "Former president of Taiwan, Democratic Progressive Party.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--election-eve-final-rallies",
+        "2026-11-28--taipei-chiang-reelected-shen-concedes"
+      ]
+    },
+    "蘇巧慧": {
+      "pinyin": "sū qiǎo huì",
+      "zhuyin": "ㄙㄨ ㄑㄧㄠˇ ㄏㄨㄟˋ",
+      "en": "Su Chiao-hui",
+      "note": "Democratic Progressive Party legislator and candidate for mayor of New Taipei.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--election-eve-final-rallies"
+      ]
+    },
+    "李四川": {
+      "pinyin": "lǐ sì chuān",
+      "zhuyin": "ㄌㄧˇ ㄙˋ ㄔㄨㄢ",
+      "en": "Lee Shu-chuan",
+      "note": "Kuomintang candidate for mayor of New Taipei.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--election-eve-final-rallies"
+      ]
+    },
+    "侯友宜": {
+      "pinyin": "hóu yǒu yí",
+      "zhuyin": "ㄏㄡˊ ㄧㄡˇ ㄧˊ",
+      "en": "Hou Yu-ih",
+      "note": "Outgoing mayor of New Taipei, Kuomintang.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--election-eve-final-rallies"
+      ]
+    },
+    "中選會": {
+      "pinyin": "zhōng xuǎn huì",
+      "zhuyin": "ㄓㄨㄥ ㄒㄩㄢˇ ㄏㄨㄟˋ",
+      "en": "Central Election Commission",
+      "note": "Central Election Commission, which runs and certifies elections and referendums.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--election-eve-final-rallies",
+        "2026-11-27--nuclear-free-homeland-referendum-eve",
+        "2026-11-28--dpp-gains-kmt-holds-north",
+        "2026-11-28--hualien-yunlin-too-close-to-call",
+        "2026-11-28--nuclear-free-homeland-referendum-passes",
+        "2026-11-28--taipei-chiang-reelected-shen-concedes",
+        "2026-11-29--nuclear-restart-next-steps",
+        "2026-11-29--yunlin-hualien-recounts"
+      ]
+    },
+    "劉嘉薇": {
+      "pinyin": "liú jiā wéi",
+      "zhuyin": "ㄌㄧㄡˊ ㄐㄧㄚ ㄨㄟˊ",
+      "en": "Liu Jia-wei",
+      "note": "Professor of public administration at National Taipei University.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--election-eve-final-rallies"
+      ]
+    },
+    "台北大學": {
+      "pinyin": "tái běi dà xué",
+      "zhuyin": "ㄊㄞˊ ㄅㄟˇ ㄉㄚˋ ㄒㄩㄝˊ",
+      "en": "National Taipei University",
+      "note": "National Taipei University.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--election-eve-final-rallies"
+      ]
+    },
+    "殷瑋": {
+      "pinyin": "yīn wěi",
+      "zhuyin": "ㄧㄣ ㄨㄟˇ",
+      "en": "Yin Wei",
+      "note": "Taipei city government official.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--election-eve-final-rallies"
+      ]
+    },
+    "縣長": {
+      "pinyin": "xiàn zhǎng",
+      "zhuyin": "ㄒㄧㄢˋ ㄓㄤˇ",
+      "en": "county magistrate",
+      "note": "The elected head of a county government.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--election-eve-final-rallies",
+        "2026-11-28--hualien-yunlin-too-close-to-call"
+      ]
+    },
+    "造勢": {
+      "pinyin": "zào shì",
+      "zhuyin": "ㄗㄠˋ ㄕˋ",
+      "en": "campaign rally",
+      "note": "A rally to build momentum for a candidate.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--election-eve-final-rallies"
+      ]
+    },
+    "立法院長": {
+      "pinyin": "lì fǎ yuàn zhǎng",
+      "zhuyin": "ㄌㄧˋ ㄈㄚˇ ㄩㄢˋ ㄓㄤˇ",
+      "en": "speaker of the Legislative Yuan",
+      "note": "The presiding officer of Taiwan's parliament.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--election-eve-final-rallies"
+      ]
+    },
+    "立委": {
+      "pinyin": "lì wěi",
+      "zhuyin": "ㄌㄧˋ ㄨㄟˇ",
+      "en": "legislator",
+      "note": "Short for 立法委員, a member of the Legislative Yuan.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--election-eve-final-rallies",
+        "2026-11-28--taipei-chiang-reelected-shen-concedes"
+      ]
+    },
+    "公投": {
+      "pinyin": "gōng tóu",
+      "zhuyin": "ㄍㄨㄥ ㄊㄡˊ",
+      "en": "referendum",
+      "note": "Short for 公民投票, a national or local vote on a question.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--election-eve-final-rallies",
+        "2026-11-27--nuclear-free-homeland-referendum-eve",
+        "2026-11-28--nuclear-free-homeland-referendum-passes",
+        "2026-11-29--nuclear-restart-next-steps"
+      ]
+    },
+    "投票所": {
+      "pinyin": "tóu piào suǒ",
+      "zhuyin": "ㄊㄡˊ ㄆㄧㄠˋ ㄙㄨㄛˇ",
+      "en": "polling station",
+      "note": "Where voters cast ballots.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--election-eve-final-rallies",
+        "2026-11-28--hualien-yunlin-too-close-to-call"
+      ]
+    },
+    "直播": {
+      "pinyin": "zhí bò",
+      "zhuyin": "ㄓˊ ㄅㄛˋ",
+      "en": "livestream",
+      "note": "A live online broadcast.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--election-eve-final-rallies"
+      ]
+    },
+    "新北地院": {
+      "pinyin": "xīn běi dì yuàn",
+      "zhuyin": "ㄒㄧㄣ ㄅㄟˇ ㄉㄧˋ ㄩㄢˋ",
+      "en": "New Taipei District Court",
+      "note": "New Taipei District Court.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--new-taipei-psychiatric-nursing-homes-confinement"
+      ]
+    },
+    "敏金": {
+      "pinyin": "mǐn jīn",
+      "zhuyin": "ㄇㄧㄣˇ ㄐㄧㄣ",
+      "en": "Minjin",
+      "note": "Minjin, one of the two Luzhou psychiatric nursing homes shut down by New Taipei.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--new-taipei-psychiatric-nursing-homes-confinement"
+      ]
+    },
+    "家妘": {
+      "pinyin": "jiā yún",
+      "zhuyin": "ㄐㄧㄚ ㄩㄣˊ",
+      "en": "Jiayun",
+      "note": "Jiayun, one of the two Luzhou psychiatric nursing homes shut down by New Taipei.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--new-taipei-psychiatric-nursing-homes-confinement"
+      ]
+    },
+    "陳柏熹": {
+      "pinyin": "chén bó xī",
+      "zhuyin": "ㄔㄣˊ ㄅㄛˊ ㄒㄧ",
+      "en": "Chen Po-hsi",
+      "note": "Director general of the health ministry's Department of Mental Health.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--new-taipei-psychiatric-nursing-homes-confinement"
+      ]
+    },
+    "心理健康司": {
+      "pinyin": "xīn lǐ jiàn kāng sī",
+      "zhuyin": "ㄒㄧㄣ ㄌㄧˇ ㄐㄧㄢˋ ㄎㄤ ㄙ",
+      "en": "Department of Mental Health",
+      "note": "Department of Mental Health at the Ministry of Health and Welfare.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--new-taipei-psychiatric-nursing-homes-confinement"
+      ]
+    },
+    "衛福部": {
+      "pinyin": "wèi fú bù",
+      "zhuyin": "ㄨㄟˋ ㄈㄨˊ ㄅㄨˋ",
+      "en": "Ministry of Health and Welfare",
+      "note": "Ministry of Health and Welfare.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--new-taipei-psychiatric-nursing-homes-confinement"
+      ]
+    },
+    "楊時豪": {
+      "pinyin": "yáng shí háo",
+      "zhuyin": "ㄧㄤˊ ㄕˊ ㄏㄠˊ",
+      "en": "Yang Shih-hao",
+      "note": "Chief secretary of the New Taipei Department of Health.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--new-taipei-psychiatric-nursing-homes-confinement"
+      ]
+    },
+    "新北市衛生局": {
+      "pinyin": "xīn běi shì wèi shēng jú",
+      "zhuyin": "ㄒㄧㄣ ㄅㄟˇ ㄕˋ ㄨㄟˋ ㄕㄥ ㄐㄩˊ",
+      "en": "New Taipei Department of Health",
+      "note": "New Taipei City Department of Health.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--new-taipei-psychiatric-nursing-homes-confinement"
+      ]
+    },
+    "彭佳芸": {
+      "pinyin": "péng jiā yún",
+      "zhuyin": "ㄆㄥˊ ㄐㄧㄚ ㄩㄣˊ",
+      "en": "Peng Chia-yun",
+      "note": "New Taipei city councilor, Democratic Progressive Party.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--new-taipei-psychiatric-nursing-homes-confinement"
+      ]
+    },
+    "顏蔚慈": {
+      "pinyin": "yán wèi cí",
+      "zhuyin": "ㄧㄢˊ ㄨㄟˋ ㄘˊ",
+      "en": "Yen Wei-tzu",
+      "note": "New Taipei city councilor, Democratic Progressive Party.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--new-taipei-psychiatric-nursing-homes-confinement"
+      ]
+    },
+    "身心障礙聯盟": {
+      "pinyin": "shēn xīn zhàng ài lián méng",
+      "zhuyin": "ㄕㄣ ㄒㄧㄣ ㄓㄤˋ ㄞˋ ㄌㄧㄢˊ ㄇㄥˊ",
+      "en": "League for Persons with Disabilities",
+      "note": "League for Persons with Disabilities, a Taiwanese advocacy group.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--new-taipei-psychiatric-nursing-homes-confinement"
+      ]
+    },
+    "蘇柏文": {
+      "pinyin": "sū bó wén",
+      "zhuyin": "ㄙㄨ ㄅㄛˊ ㄨㄣˊ",
+      "en": "Su Po-wen",
+      "note": "Psychiatrist quoted on nursing-home inspections.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--new-taipei-psychiatric-nursing-homes-confinement"
+      ]
+    },
+    "精神護理之家": {
+      "pinyin": "jīng shén hù lǐ zhī jiā",
+      "zhuyin": "ㄐㄧㄥ ㄕㄣˊ ㄏㄨˋ ㄌㄧˇ ㄓ ㄐㄧㄚ",
+      "en": "psychiatric nursing home",
+      "note": "A licensed long-term care home for people with mental illness.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--new-taipei-psychiatric-nursing-homes-confinement"
+      ]
+    },
+    "安置費": {
+      "pinyin": "ān zhì fèi",
+      "zhuyin": "ㄢ ㄓˋ ㄈㄟˋ",
+      "en": "placement fees",
+      "note": "Public money paid to care homes for residents placed there by local governments.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--new-taipei-psychiatric-nursing-homes-confinement"
+      ]
+    },
+    "收押禁見": {
+      "pinyin": "shōu yā jìn jiàn",
+      "zhuyin": "ㄕㄡ ㄧㄚ ㄐㄧㄣˋ ㄐㄧㄢˋ",
+      "en": "detained incommunicado",
+      "note": "Pretrial detention with visits and communication barred.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--new-taipei-psychiatric-nursing-homes-confinement"
+      ]
+    },
+    "加重詐欺": {
+      "pinyin": "jiā zhòng zhà qī",
+      "zhuyin": "ㄐㄧㄚ ㄓㄨㄥˋ ㄓㄚˋ ㄑㄧ",
+      "en": "aggravated fraud",
+      "note": "A fraud charge carrying heavier penalties.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--new-taipei-psychiatric-nursing-homes-confinement"
+      ]
+    },
+    "偽造文書": {
+      "pinyin": "wèi zào wén shū",
+      "zhuyin": "ㄨㄟˋ ㄗㄠˋ ㄨㄣˊ ㄕㄨ",
+      "en": "forgery of documents",
+      "note": "The offense of falsifying documents or records.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--new-taipei-psychiatric-nursing-homes-confinement"
+      ]
+    },
+    "評鑑": {
+      "pinyin": "píng jiàn",
+      "zhuyin": "ㄆㄧㄥˊ ㄐㄧㄢˋ",
+      "en": "evaluation",
+      "note": "A periodic official assessment of an institution.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--new-taipei-psychiatric-nursing-homes-confinement"
+      ]
+    },
+    "無預警稽查": {
+      "pinyin": "wú yù jǐng jī chá",
+      "zhuyin": "ㄨˊ ㄩˋ ㄐㄧㄥˇ ㄐㄧ ㄔㄚˊ",
+      "en": "unannounced inspection",
+      "note": "An inspection made without advance notice.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--new-taipei-psychiatric-nursing-homes-confinement"
+      ]
+    },
+    "議員": {
+      "pinyin": "yì yuán",
+      "zhuyin": "ㄧˋ ㄩㄢˊ",
+      "en": "councilor",
+      "note": "An elected member of a city or county council.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--new-taipei-psychiatric-nursing-homes-confinement"
+      ]
+    },
+    "牛煦庭": {
+      "pinyin": "niú xù tíng",
+      "zhuyin": "ㄋㄧㄡˊ ㄒㄩˋ ㄊㄧㄥˊ",
+      "en": "Niu Hsu-ting",
+      "note": "Kuomintang legislator and party spokesman.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--nuclear-free-homeland-referendum-eve"
+      ]
+    },
+    "李敏": {
+      "pinyin": "lǐ mǐn",
+      "zhuyin": "ㄌㄧˇ ㄇㄧㄣˇ",
+      "en": "Lee Min",
+      "note": "Retired National Tsing Hua University professor who backs nuclear power.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--nuclear-free-homeland-referendum-eve"
+      ]
+    },
+    "清華大學": {
+      "pinyin": "qīng huá dà xué",
+      "zhuyin": "ㄑㄧㄥ ㄏㄨㄚˊ ㄉㄚˋ ㄒㄩㄝˊ",
+      "en": "National Tsing Hua University",
+      "note": "National Tsing Hua University, in Hsinchu.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--nuclear-free-homeland-referendum-eve"
+      ]
+    },
+    "黃士修": {
+      "pinyin": "huáng shì xiū",
+      "zhuyin": "ㄏㄨㄤˊ ㄕˋ ㄒㄧㄡ",
+      "en": "Huang Shih-hsiu",
+      "note": "Pro-nuclear campaigner, founder of Nuclear Myth Busters.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--nuclear-free-homeland-referendum-eve",
+        "2026-11-28--nuclear-free-homeland-referendum-passes"
+      ]
+    },
+    "核能流言終結者": {
+      "pinyin": "hé néng liú yán zhōng jié zhě",
+      "zhuyin": "ㄏㄜˊ ㄋㄥˊ ㄌㄧㄡˊ ㄧㄢˊ ㄓㄨㄥ ㄐㄧㄝˊ ㄓㄜˇ",
+      "en": "Nuclear Myth Busters",
+      "note": "Nuclear Myth Busters, a pro-nuclear group.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--nuclear-free-homeland-referendum-eve"
+      ]
+    },
+    "立法院": {
+      "pinyin": "lì fǎ yuàn",
+      "zhuyin": "ㄌㄧˋ ㄈㄚˇ ㄩㄢˋ",
+      "en": "Legislative Yuan",
+      "note": "Legislative Yuan, Taiwan's parliament.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--nuclear-free-homeland-referendum-eve",
+        "2026-11-27--us-section-301-overcapacity-tariff-15-percent",
+        "2026-11-29--kmt-cheng-cancels-uk-trip-resignations"
+      ]
+    },
+    "全國廢核行動平台": {
+      "pinyin": "quán guó fèi hé xíng dòng píng tái",
+      "zhuyin": "ㄑㄩㄢˊ ㄍㄨㄛˊ ㄈㄟˋ ㄏㄜˊ ㄒㄧㄥˊ ㄉㄨㄥˋ ㄆㄧㄥˊ ㄊㄞˊ",
+      "en": "National Nuclear Abolition Action Platform",
+      "note": "National Nuclear Abolition Action Platform, a coalition of anti-nuclear groups.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--nuclear-free-homeland-referendum-eve",
+        "2026-11-28--nuclear-free-homeland-referendum-passes",
+        "2026-11-29--nuclear-restart-next-steps"
+      ]
+    },
+    "林冠伶": {
+      "pinyin": "lín guàn líng",
+      "zhuyin": "ㄌㄧㄣˊ ㄍㄨㄢˋ ㄌㄧㄥˊ",
+      "en": "Lin Kuan-ling",
+      "note": "Staff member at Citizen of the Earth, Taiwan.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--nuclear-free-homeland-referendum-eve"
+      ]
+    },
+    "地球公民基金會": {
+      "pinyin": "dì qiú gōng mín jī jīn huì",
+      "zhuyin": "ㄉㄧˋ ㄑㄧㄡˊ ㄍㄨㄥ ㄇㄧㄣˊ ㄐㄧ ㄐㄧㄣ ㄏㄨㄟˋ",
+      "en": "Citizen of the Earth, Taiwan",
+      "note": "Citizen of the Earth, Taiwan, an environmental foundation.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--nuclear-free-homeland-referendum-eve",
+        "2026-11-29--nuclear-restart-next-steps"
+      ]
+    },
+    "謝志誠": {
+      "pinyin": "xiè zhì chéng",
+      "zhuyin": "ㄒㄧㄝˋ ㄓˋ ㄔㄥˊ",
+      "en": "Hsieh Chih-cheng",
+      "note": "President of the Taiwan Environmental Protection Union.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--nuclear-free-homeland-referendum-eve"
+      ]
+    },
+    "台灣環境保護聯盟": {
+      "pinyin": "tái wān huán jìng bǎo hù lián méng",
+      "zhuyin": "ㄊㄞˊ ㄨㄢ ㄏㄨㄢˊ ㄐㄧㄥˋ ㄅㄠˇ ㄏㄨˋ ㄌㄧㄢˊ ㄇㄥˊ",
+      "en": "Taiwan Environmental Protection Union",
+      "note": "Taiwan Environmental Protection Union, an anti-nuclear group.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--nuclear-free-homeland-referendum-eve"
+      ]
+    },
+    "王興煥": {
+      "pinyin": "wáng xīng huàn",
+      "zhuyin": "ㄨㄤˊ ㄒㄧㄥ ㄏㄨㄢˋ",
+      "en": "Wang Hsing-huan",
+      "note": "Chairman of the Taiwan Statebuilding Party.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--nuclear-free-homeland-referendum-eve"
+      ]
+    },
+    "台灣基進黨": {
+      "pinyin": "tái wān jī jìn dǎng",
+      "zhuyin": "ㄊㄞˊ ㄨㄢ ㄐㄧ ㄐㄧㄣˋ ㄉㄤˇ",
+      "en": "Taiwan Statebuilding Party",
+      "note": "Taiwan Statebuilding Party, a small pro-independence party.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--nuclear-free-homeland-referendum-eve"
+      ]
+    },
+    "賴建信": {
+      "pinyin": "lài jiàn xìn",
+      "zhuyin": "ㄌㄞˋ ㄐㄧㄢˋ ㄒㄧㄣˋ",
+      "en": "Lai Chien-hsin",
+      "note": "Vice minister of economic affairs.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--nuclear-free-homeland-referendum-eve"
+      ]
+    },
+    "台電": {
+      "pinyin": "tái diàn",
+      "zhuyin": "ㄊㄞˊ ㄉㄧㄢˋ",
+      "en": "Taiwan Power Company",
+      "note": "Taiwan Power Company (Taipower), the state-run electricity utility.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--nuclear-free-homeland-referendum-eve",
+        "2026-11-29--nuclear-restart-next-steps"
+      ]
+    },
+    "蘇彥圖": {
+      "pinyin": "sū yàn tú",
+      "zhuyin": "ㄙㄨ ㄧㄢˋ ㄊㄨˊ",
+      "en": "Su Yen-tu",
+      "note": "Legal scholar at Academia Sinica's Institutum Iurisprudentiae.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--nuclear-free-homeland-referendum-eve",
+        "2026-11-29--pingtung-vote-buying-detentions"
+      ]
+    },
+    "中研院": {
+      "pinyin": "zhōng yán yuàn",
+      "zhuyin": "ㄓㄨㄥ ㄧㄢˊ ㄩㄢˋ",
+      "en": "Academia Sinica",
+      "note": "Academia Sinica, Taiwan's national research academy.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--nuclear-free-homeland-referendum-eve",
+        "2026-11-29--pingtung-vote-buying-detentions"
+      ]
+    },
+    "非核家園": {
+      "pinyin": "fēi hé jiā yuán",
+      "zhuyin": "ㄈㄟ ㄏㄜˊ ㄐㄧㄚ ㄩㄢˊ",
+      "en": "nuclear-free homeland",
+      "note": "The policy goal of ending nuclear power in Taiwan.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--nuclear-free-homeland-referendum-eve",
+        "2026-11-28--nuclear-free-homeland-referendum-passes",
+        "2026-11-29--nuclear-restart-next-steps"
+      ]
+    },
+    "同意": {
+      "pinyin": "tóng yì",
+      "zhuyin": "ㄊㄨㄥˊ ㄧˋ",
+      "en": "agree (yes)",
+      "note": "The yes option on a referendum ballot.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--nuclear-free-homeland-referendum-eve"
+      ]
+    },
+    "領票": {
+      "pinyin": "lǐng piào",
+      "zhuyin": "ㄌㄧㄥˇ ㄆㄧㄠˋ",
+      "en": "collect the ballot",
+      "note": "Voters must ask for a referendum ballot separately; not collecting it lowers turnout.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--nuclear-free-homeland-referendum-eve"
+      ]
+    },
+    "不同意": {
+      "pinyin": "bù tóng yì",
+      "zhuyin": "ㄅㄨˋ ㄊㄨㄥˊ ㄧˋ",
+      "en": "disagree (no)",
+      "note": "The no option on a referendum ballot.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--nuclear-free-homeland-referendum-eve"
+      ]
+    },
+    "理由書": {
+      "pinyin": "lǐ yóu shū",
+      "zhuyin": "ㄌㄧˇ ㄧㄡˊ ㄕㄨ",
+      "en": "statement of reasons",
+      "note": "The text explaining a referendum proposal.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--nuclear-free-homeland-referendum-eve"
+      ]
+    },
+    "門檻": {
+      "pinyin": "mén kǎn",
+      "zhuyin": "ㄇㄣˊ ㄎㄢˇ",
+      "en": "threshold",
+      "note": "A minimum vote level a referendum must reach to pass.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--nuclear-free-homeland-referendum-eve",
+        "2026-11-28--nuclear-free-homeland-referendum-passes",
+        "2026-11-29--nuclear-restart-next-steps"
+      ]
+    },
+    "楊双子": {
+      "pinyin": "yáng shuāng zǐ",
+      "zhuyin": "ㄧㄤˊ ㄕㄨㄤ ㄗˇ",
+      "en": "Yang Shuang-zi",
+      "note": "Taiwanese novelist from Taichung, author of \"Taiwan Travelogue.\"",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--taiwan-travelogue-waterstones-fiction-book-of-the-year"
+      ]
+    },
+    "金翎": {
+      "pinyin": "jīn líng",
+      "zhuyin": "ㄐㄧㄣ ㄌㄧㄥˊ",
+      "en": "Lin King",
+      "note": "Writer and translator of the English edition of \"Taiwan Travelogue.\"",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--taiwan-travelogue-waterstones-fiction-book-of-the-year"
+      ]
+    },
+    "何欣純": {
+      "pinyin": "hé xīn chún",
+      "zhuyin": "ㄏㄜˊ ㄒㄧㄣ ㄔㄨㄣˊ",
+      "en": "Ho Hsin-chun",
+      "note": "Democratic Progressive Party legislator and candidate for mayor of Taichung in 2026.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--taiwan-travelogue-waterstones-fiction-book-of-the-year",
+        "2026-11-28--dpp-gains-kmt-holds-north"
+      ]
+    },
+    "連鎖書店": {
+      "pinyin": "lián suǒ shū diàn",
+      "zhuyin": "ㄌㄧㄢˊ ㄙㄨㄛˇ ㄕㄨ ㄉㄧㄢˋ",
+      "en": "bookshop chain",
+      "note": "A chain of bookstores.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--taiwan-travelogue-waterstones-fiction-book-of-the-year"
+      ]
+    },
+    "年度最佳虛構小說": {
+      "pinyin": "nián dù zuì jiā xū gòu xiǎo shuō",
+      "zhuyin": "ㄋㄧㄢˊ ㄉㄨˋ ㄗㄨㄟˋ ㄐㄧㄚ ㄒㄩ ㄍㄡˋ ㄒㄧㄠˇ ㄕㄨㄛ",
+      "en": "best fiction of the year",
+      "note": "The Chinese rendering of Waterstones' Fiction Book of the Year.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--taiwan-travelogue-waterstones-fiction-book-of-the-year"
+      ]
+    },
+    "決選名單": {
+      "pinyin": "jué xuǎn míng dān",
+      "zhuyin": "ㄐㄩㄝˊ ㄒㄩㄢˇ ㄇㄧㄥˊ ㄉㄢ",
+      "en": "shortlist",
+      "note": "The final list of candidates for a prize.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--taiwan-travelogue-waterstones-fiction-book-of-the-year"
+      ]
+    },
+    "非虛構": {
+      "pinyin": "fēi xū gòu",
+      "zhuyin": "ㄈㄟ ㄒㄩ ㄍㄡˋ",
+      "en": "nonfiction",
+      "note": "Writing based on fact.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--taiwan-travelogue-waterstones-fiction-book-of-the-year"
+      ]
+    },
+    "殖民歷史": {
+      "pinyin": "zhí mín lì shǐ",
+      "zhuyin": "ㄓˊ ㄇㄧㄣˊ ㄌㄧˋ ㄕˇ",
+      "en": "colonial history",
+      "note": "Here, Taiwan's period under Japanese rule, 1895-1945.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--taiwan-travelogue-waterstones-fiction-book-of-the-year"
+      ]
+    },
+    "國際布克獎": {
+      "pinyin": "guó jì bù kè jiǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄐㄧˋ ㄅㄨˋ ㄎㄜˋ ㄐㄧㄤˇ",
+      "en": "International Booker Prize",
+      "note": "British prize for fiction translated into English.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--taiwan-travelogue-waterstones-fiction-book-of-the-year"
+      ]
+    },
+    "台灣華語": {
+      "pinyin": "tái wān huá yǔ",
+      "zhuyin": "ㄊㄞˊ ㄨㄢ ㄏㄨㄚˊ ㄩˇ",
+      "en": "Taiwanese Mandarin",
+      "note": "The Mandarin Chinese spoken and written in Taiwan.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--taiwan-travelogue-waterstones-fiction-book-of-the-year"
+      ]
+    },
+    "鄭麗君": {
+      "pinyin": "zhèng lì jūn",
+      "zhuyin": "ㄓㄥˋ ㄌㄧˋ ㄐㄩㄣ",
+      "en": "Cheng Li-chiun",
+      "note": "Vice premier and Taiwan's chief trade negotiator.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--us-section-301-overcapacity-tariff-15-percent"
+      ]
+    },
+    "經濟部": {
+      "pinyin": "jīng jì bù",
+      "zhuyin": "ㄐㄧㄥ ㄐㄧˋ ㄅㄨˋ",
+      "en": "Ministry of Economic Affairs",
+      "note": "Ministry of Economic Affairs.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--us-section-301-overcapacity-tariff-15-percent",
+        "2026-11-29--gigabyte-gb300-malaysia-sample",
+        "2026-11-29--nuclear-restart-next-steps"
+      ]
+    },
+    "龔明鑫": {
+      "pinyin": "gōng míng xīn",
+      "zhuyin": "ㄍㄨㄥ ㄇㄧㄥˊ ㄒㄧㄣ",
+      "en": "Kung Ming-hsin",
+      "note": "Minister of economic affairs.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--us-section-301-overcapacity-tariff-15-percent",
+        "2026-11-29--nuclear-restart-next-steps"
+      ]
+    },
+    "呂正華": {
+      "pinyin": "lǚ zhèng huá",
+      "zhuyin": "ㄌㄩˇ ㄓㄥˋ ㄏㄨㄚˊ",
+      "en": "Lu Jheng-hua",
+      "note": "Secretary general of the Chinese National Federation of Industries.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--us-section-301-overcapacity-tariff-15-percent"
+      ]
+    },
+    "工總": {
+      "pinyin": "gōng zǒng",
+      "zhuyin": "ㄍㄨㄥ ㄗㄨㄥˇ",
+      "en": "Chinese National Federation of Industries",
+      "note": "Chinese National Federation of Industries, Taiwan's largest industry group.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--us-section-301-overcapacity-tariff-15-percent"
+      ]
+    },
+    "關稅": {
+      "pinyin": "guān shuì",
+      "zhuyin": "ㄍㄨㄢ ㄕㄨㄟˋ",
+      "en": "tariff",
+      "note": "A tax on imported goods.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--us-section-301-overcapacity-tariff-15-percent"
+      ]
+    },
+    "產能過剩": {
+      "pinyin": "chǎn néng guò shèng",
+      "zhuyin": "ㄔㄢˇ ㄋㄥˊ ㄍㄨㄛˋ ㄕㄥˋ",
+      "en": "overcapacity",
+      "note": "Production capacity beyond what markets can absorb.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--us-section-301-overcapacity-tariff-15-percent"
+      ]
+    },
+    "最惠國": {
+      "pinyin": "zuì huì guó",
+      "zhuyin": "ㄗㄨㄟˋ ㄏㄨㄟˋ ㄍㄨㄛˊ",
+      "en": "most-favored nation",
+      "note": "The standard tariff rate a country applies to WTO members.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--us-section-301-overcapacity-tariff-15-percent"
+      ]
+    },
+    "強迫勞動": {
+      "pinyin": "qiǎng pò láo dòng",
+      "zhuyin": "ㄑㄧㄤˇ ㄆㄛˋ ㄌㄠˊ ㄉㄨㄥˋ",
+      "en": "forced labor",
+      "note": "Work extracted under coercion; subject of a separate U.S. Section 301 probe.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--us-section-301-overcapacity-tariff-15-percent"
+      ]
+    },
+    "副院長": {
+      "pinyin": "fù yuàn zhǎng",
+      "zhuyin": "ㄈㄨˋ ㄩㄢˋ ㄓㄤˇ",
+      "en": "vice premier",
+      "note": "Literally vice president of the Executive Yuan.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--us-section-301-overcapacity-tariff-15-percent"
+      ]
+    },
+    "對等貿易協定": {
+      "pinyin": "duì děng mào yì xié dìng",
+      "zhuyin": "ㄉㄨㄟˋ ㄉㄥˇ ㄇㄠˋ ㄧˋ ㄒㄧㄝˊ ㄉㄧㄥˋ",
+      "en": "Agreement on Reciprocal Trade",
+      "note": "The Taiwan-U.S. trade agreement known as ART.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--us-section-301-overcapacity-tariff-15-percent"
+      ]
+    },
+    "豁免": {
+      "pinyin": "huò miǎn",
+      "zhuyin": "ㄏㄨㄛˋ ㄇㄧㄢˇ",
+      "en": "exempt",
+      "note": "To excuse goods from a tariff.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--us-section-301-overcapacity-tariff-15-percent"
+      ]
+    },
+    "公聽會": {
+      "pinyin": "gōng tīng huì",
+      "zhuyin": "ㄍㄨㄥ ㄊㄧㄥ ㄏㄨㄟˋ",
+      "en": "public hearing",
+      "note": "A hearing at which the public can comment on a proposal.",
+      "first_seen": "2026-11-27",
+      "stories": [
+        "2026-11-27--us-section-301-overcapacity-tariff-15-percent"
+      ]
+    },
+    "微博": {
+      "pinyin": "wéi bó",
+      "zhuyin": "ㄨㄟˊ ㄅㄛˊ",
+      "en": "Weibo",
+      "note": "Weibo, a Chinese microblogging platform.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--china-weibo-limits-taiwan-election-talk"
+      ]
+    },
+    "小紅書": {
+      "pinyin": "xiǎo hóng shū",
+      "zhuyin": "ㄒㄧㄠˇ ㄏㄨㄥˊ ㄕㄨ",
+      "en": "Xiaohongshu",
+      "note": "Xiaohongshu (RedNote), a Chinese social media app.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--china-weibo-limits-taiwan-election-talk"
+      ]
+    },
+    "包承柯": {
+      "pinyin": "bāo chéng kē",
+      "zhuyin": "ㄅㄠ ㄔㄥˊ ㄎㄜ",
+      "en": "Bao Chengke",
+      "note": "Shanghai-based scholar of Taiwan affairs.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--china-weibo-limits-taiwan-election-talk"
+      ]
+    },
+    "習近平": {
+      "pinyin": "xí jìn píng",
+      "zhuyin": "ㄒㄧˊ ㄐㄧㄣˋ ㄆㄧㄥˊ",
+      "en": "Xi Jinping",
+      "note": "Leader of China and the Chinese Communist Party.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--china-weibo-limits-taiwan-election-talk"
+      ]
+    },
+    "王智盛": {
+      "pinyin": "wáng zhì shèng",
+      "zhuyin": "ㄨㄤˊ ㄓˋ ㄕㄥˋ",
+      "en": "Wang Chih-sheng",
+      "note": "Professor at Central Police University.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--china-weibo-limits-taiwan-election-talk",
+        "2026-11-28--dpp-gains-kmt-holds-north",
+        "2026-11-29--tao-unification-mac-reply"
+      ]
+    },
+    "中央警察大學": {
+      "pinyin": "zhōng yāng jǐng chá dà xué",
+      "zhuyin": "ㄓㄨㄥ ㄧㄤ ㄐㄧㄥˇ ㄔㄚˊ ㄉㄚˋ ㄒㄩㄝˊ",
+      "en": "Central Police University",
+      "note": "Central Police University.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--china-weibo-limits-taiwan-election-talk",
+        "2026-11-28--dpp-gains-kmt-holds-north",
+        "2026-11-29--tao-unification-mac-reply"
+      ]
+    },
+    "黃奎博": {
+      "pinyin": "huáng kuí bó",
+      "zhuyin": "ㄏㄨㄤˊ ㄎㄨㄟˊ ㄅㄛˊ",
+      "en": "Huang Kuei-po",
+      "note": "Professor of diplomacy at National Chengchi University.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--china-weibo-limits-taiwan-election-talk"
+      ]
+    },
+    "政治大學": {
+      "pinyin": "zhèng zhì dà xué",
+      "zhuyin": "ㄓㄥˋ ㄓˋ ㄉㄚˋ ㄒㄩㄝˊ",
+      "en": "National Chengchi University",
+      "note": "National Chengchi University, in Taipei.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--china-weibo-limits-taiwan-election-talk"
+      ]
+    },
+    "限流": {
+      "pinyin": "xiàn liú",
+      "zhuyin": "ㄒㄧㄢˋ ㄌㄧㄡˊ",
+      "en": "throttle",
+      "note": "To limit how widely online content is shown.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--china-weibo-limits-taiwan-election-talk"
+      ]
+    },
+    "雙城論壇": {
+      "pinyin": "shuāng chéng lùn tán",
+      "zhuyin": "ㄕㄨㄤ ㄔㄥˊ ㄌㄨㄣˋ ㄊㄢˊ",
+      "en": "Twin City Forum",
+      "note": "The annual Taipei-Shanghai city forum.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--china-weibo-limits-taiwan-election-talk",
+        "2026-11-29--tao-unification-mac-reply"
+      ]
+    },
+    "認知作戰": {
+      "pinyin": "rèn zhī zuò zhàn",
+      "zhuyin": "ㄖㄣˋ ㄓ ㄗㄨㄛˋ ㄓㄢˋ",
+      "en": "cognitive warfare",
+      "note": "Efforts to shape public perception, often used for Chinese disinformation.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--china-weibo-limits-taiwan-election-talk"
+      ]
+    },
+    "事實查核": {
+      "pinyin": "shì shí chá hé",
+      "zhuyin": "ㄕˋ ㄕˊ ㄔㄚˊ ㄏㄜˊ",
+      "en": "fact-checking",
+      "note": "Checking claims against evidence.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--china-weibo-limits-taiwan-election-talk"
+      ]
+    },
+    "假訊息": {
+      "pinyin": "jiǎ xùn xí",
+      "zhuyin": "ㄐㄧㄚˇ ㄒㄩㄣˋ ㄒㄧˊ",
+      "en": "disinformation",
+      "note": "False information.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--china-weibo-limits-taiwan-election-talk"
+      ]
+    },
+    "農漁會": {
+      "pinyin": "nóng yú huì",
+      "zhuyin": "ㄋㄨㄥˊ ㄩˊ ㄏㄨㄟˋ",
+      "en": "farmers' and fishermen's associations",
+      "note": "Local associations with strong ties to local politics.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--china-weibo-limits-taiwan-election-talk"
+      ]
+    },
+    "根據相關法律法規和政策": {
+      "pinyin": "gēn jù xiāng guān fǎ lǜ fǎ guī hé zhèng cè",
+      "zhuyin": "ㄍㄣ ㄐㄩˋ ㄒㄧㄤ ㄍㄨㄢ ㄈㄚˇ ㄌㄩˋ ㄈㄚˇ ㄍㄨㄟ ㄏㄜˊ ㄓㄥˋ ㄘㄜˋ",
+      "en": "in accordance with relevant laws, regulations and policies",
+      "note": "Part of the notice Weibo showed in place of election posts.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--china-weibo-limits-taiwan-election-talk"
+      ]
+    },
+    "未予顯示": {
+      "pinyin": "wèi yǔ xiǎn shì",
+      "zhuyin": "ㄨㄟˋ ㄩˇ ㄒㄧㄢˇ ㄕˋ",
+      "en": "not displayed",
+      "note": "End of the Weibo notice hiding election posts.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--china-weibo-limits-taiwan-election-talk"
+      ]
+    },
+    "台灣之盾": {
+      "pinyin": "tái wān zhī dùn",
+      "zhuyin": "ㄊㄞˊ ㄨㄢ ㄓ ㄉㄨㄣˋ",
+      "en": "shield of Taiwan",
+      "note": "Liberty Times commentary phrase for young voters' fact-checking.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--china-weibo-limits-taiwan-election-talk"
+      ]
+    },
+    "江啟臣": {
+      "pinyin": "jiāng qǐ chén",
+      "zhuyin": "ㄐㄧㄤ ㄑㄧˇ ㄔㄣˊ",
+      "en": "Chiang Chi-chen",
+      "note": "Kuomintang candidate for mayor of Taichung in 2026.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--dpp-gains-kmt-holds-north"
+      ]
+    },
+    "王美惠": {
+      "pinyin": "wáng měi huì",
+      "zhuyin": "ㄨㄤˊ ㄇㄟˇ ㄏㄨㄟˋ",
+      "en": "Wang Mei-hui",
+      "note": "Democratic Progressive Party, elected mayor of Chiayi City in 2026.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--dpp-gains-kmt-holds-north"
+      ]
+    },
+    "張啟楷": {
+      "pinyin": "zhāng qǐ kǎi",
+      "zhuyin": "ㄓㄤ ㄑㄧˇ ㄎㄞˇ",
+      "en": "Chang Chi-kai",
+      "note": "Taiwan People's Party legislator, joint opposition candidate for mayor of Chiayi City.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--dpp-gains-kmt-holds-north"
+      ]
+    },
+    "高虹安": {
+      "pinyin": "gāo hóng ān",
+      "zhuyin": "ㄍㄠ ㄏㄨㄥˊ ㄢ",
+      "en": "Kao Hung-an",
+      "note": "Mayor of Hsinchu City, independent.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--dpp-gains-kmt-holds-north",
+        "2026-11-29--kmt-cheng-cancels-uk-trip-resignations",
+        "2026-11-29--yunlin-hualien-recounts"
+      ]
+    },
+    "廖達琪": {
+      "pinyin": "liào dá qí",
+      "zhuyin": "ㄌㄧㄠˋ ㄉㄚˊ ㄑㄧˊ",
+      "en": "Liao Ta-chi",
+      "note": "Political scientist, professor emerita, quoted by TVBS.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--dpp-gains-kmt-holds-north"
+      ]
+    },
+    "王靖興": {
+      "pinyin": "wáng jìng xīng",
+      "zhuyin": "ㄨㄤˊ ㄐㄧㄥˋ ㄒㄧㄥ",
+      "en": "Wang Ching-hsing",
+      "note": "Head of the political science department at National Cheng Kung University.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--dpp-gains-kmt-holds-north"
+      ]
+    },
+    "成功大學": {
+      "pinyin": "chéng gōng dà xué",
+      "zhuyin": "ㄔㄥˊ ㄍㄨㄥ ㄉㄚˋ ㄒㄩㄝˊ",
+      "en": "National Cheng Kung University",
+      "note": "National Cheng Kung University, in Tainan.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--dpp-gains-kmt-holds-north"
+      ]
+    },
+    "縣市長": {
+      "pinyin": "xiàn shì zhǎng",
+      "zhuyin": "ㄒㄧㄢˋ ㄕˋ ㄓㄤˇ",
+      "en": "county magistrates and mayors",
+      "note": "The elected heads of Taiwan's 22 counties and cities.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--dpp-gains-kmt-holds-north"
+      ]
+    },
+    "六都": {
+      "pinyin": "liù dū",
+      "zhuyin": "ㄌㄧㄡˋ ㄉㄨ",
+      "en": "six special municipalities",
+      "note": "Taipei, New Taipei, Taoyuan, Taichung, Tainan and Kaohsiung.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--dpp-gains-kmt-holds-north"
+      ]
+    },
+    "無黨籍": {
+      "pinyin": "wú dǎng jí",
+      "zhuyin": "ㄨˊ ㄉㄤˇ ㄐㄧˊ",
+      "en": "independent",
+      "note": "Having no party affiliation.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--dpp-gains-kmt-holds-north",
+        "2026-11-28--hualien-yunlin-too-close-to-call"
+      ]
+    },
+    "北藍南綠": {
+      "pinyin": "běi lán nán lǜ",
+      "zhuyin": "ㄅㄟˇ ㄌㄢˊ ㄋㄢˊ ㄌㄩˋ",
+      "en": "north blue, south green",
+      "note": "Shorthand for the Kuomintang's strength in the north and the DPP's in the south.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--dpp-gains-kmt-holds-north"
+      ]
+    },
+    "驗票": {
+      "pinyin": "yàn piào",
+      "zhuyin": "ㄧㄢˋ ㄆㄧㄠˋ",
+      "en": "recount",
+      "note": "Inspection and recount of ballots, which a close runner-up can request.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--dpp-gains-kmt-holds-north",
+        "2026-11-28--hualien-yunlin-too-close-to-call",
+        "2026-11-29--yunlin-hualien-recounts"
+      ]
+    },
+    "自行宣布當選": {
+      "pinyin": "zì xíng xuān bù dāng xuǎn",
+      "zhuyin": "ㄗˋ ㄒㄧㄥˊ ㄒㄩㄢ ㄅㄨˋ ㄉㄤ ㄒㄩㄢˇ",
+      "en": "self-declared victory",
+      "note": "A candidate declaring victory from the campaign's own count before official results.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--dpp-gains-kmt-holds-north",
+        "2026-11-28--hualien-yunlin-too-close-to-call"
+      ]
+    },
+    "中央政府": {
+      "pinyin": "zhōng yāng zhèng fǔ",
+      "zhuyin": "ㄓㄨㄥ ㄧㄤ ㄓㄥˋ ㄈㄨˇ",
+      "en": "central government",
+      "note": "The national government in Taipei, as opposed to city and county governments.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--dpp-gains-kmt-holds-north"
+      ]
+    },
+    "雖然選舉總有勝負": {
+      "pinyin": "suī rán xuǎn jǔ zǒng yǒu shèng fù",
+      "zhuyin": "ㄙㄨㄟ ㄖㄢˊ ㄒㄩㄢˇ ㄐㄩˇ ㄗㄨㄥˇ ㄧㄡˇ ㄕㄥˋ ㄈㄨˋ",
+      "en": "although elections always have winners and losers",
+      "note": "Part of President Lai's election-night remark.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--dpp-gains-kmt-holds-north"
+      ]
+    },
+    "但民主永遠是贏家": {
+      "pinyin": "dàn mín zhǔ yǒng yuǎn shì yíng jiā",
+      "zhuyin": "ㄉㄢˋ ㄇㄧㄣˊ ㄓㄨˇ ㄩㄥˇ ㄩㄢˇ ㄕˋ ㄧㄥˊ ㄐㄧㄚ",
+      "en": "but democracy is always the winner",
+      "note": "Part of President Lai's election-night remark.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--dpp-gains-kmt-holds-north"
+      ]
+    },
+    "相對有限": {
+      "pinyin": "xiāng duì yǒu xiàn",
+      "zhuyin": "ㄒㄧㄤ ㄉㄨㄟˋ ㄧㄡˇ ㄒㄧㄢˋ",
+      "en": "relatively limited",
+      "note": "Wang Chih-sheng's description of the effect on cross-strait relations.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--dpp-gains-kmt-holds-north"
+      ]
+    },
+    "游淑貞": {
+      "pinyin": "yóu shú zhēn",
+      "zhuyin": "ㄧㄡˊ ㄕㄨˊ ㄓㄣ",
+      "en": "Yu Shu-chen",
+      "note": "Kuomintang candidate for Hualien County magistrate in 2026.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--hualien-yunlin-too-close-to-call",
+        "2026-11-29--yunlin-hualien-recounts"
+      ]
+    },
+    "張峻": {
+      "pinyin": "zhāng jùn",
+      "zhuyin": "ㄓㄤ ㄐㄩㄣˋ",
+      "en": "Chang Chun",
+      "note": "Speaker of the Hualien County Council, independent candidate for magistrate.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--hualien-yunlin-too-close-to-call",
+        "2026-11-29--yunlin-hualien-recounts"
+      ]
+    },
+    "張嘉郡": {
+      "pinyin": "zhāng jiā jùn",
+      "zhuyin": "ㄓㄤ ㄐㄧㄚ ㄐㄩㄣˋ",
+      "en": "Chang Chia-chun",
+      "note": "Kuomintang candidate for Yunlin County magistrate in 2026.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--hualien-yunlin-too-close-to-call",
+        "2026-11-29--yunlin-hualien-recounts"
+      ]
+    },
+    "劉建國": {
+      "pinyin": "liú jiàn guó",
+      "zhuyin": "ㄌㄧㄡˊ ㄐㄧㄢˋ ㄍㄨㄛˊ",
+      "en": "Liu Chien-kuo",
+      "note": "Democratic Progressive Party legislator and candidate for Yunlin County magistrate in 2026.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--hualien-yunlin-too-close-to-call",
+        "2026-11-29--yunlin-hualien-recounts"
+      ]
+    },
+    "徐榛蔚": {
+      "pinyin": "xú zhēn wèi",
+      "zhuyin": "ㄒㄩˊ ㄓㄣ ㄨㄟˋ",
+      "en": "Hsu Chen-wei",
+      "note": "Outgoing magistrate of Hualien County, Kuomintang.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--hualien-yunlin-too-close-to-call"
+      ]
+    },
+    "議長": {
+      "pinyin": "yì zhǎng",
+      "zhuyin": "ㄧˋ ㄓㄤˇ",
+      "en": "council speaker",
+      "note": "The presiding officer of a city or county council.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--hualien-yunlin-too-close-to-call",
+        "2026-11-28--taipei-chiang-reelected-shen-concedes"
+      ]
+    },
+    "千分之三": {
+      "pinyin": "qiān fēn zhī sān",
+      "zhuyin": "ㄑㄧㄢ ㄈㄣ ㄓ ㄙㄢ",
+      "en": "three per thousand",
+      "note": "The 0.3 percent margin within which a runner-up may request a recount.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--hualien-yunlin-too-close-to-call"
+      ]
+    },
+    "選委會": {
+      "pinyin": "xuǎn wěi huì",
+      "zhuyin": "ㄒㄩㄢˇ ㄨㄟˇ ㄏㄨㄟˋ",
+      "en": "election commission",
+      "note": "A local election commission under the Central Election Commission.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--hualien-yunlin-too-close-to-call"
+      ]
+    },
+    "今天差一些票": {
+      "pinyin": "jīn tiān chà yī xiē piào",
+      "zhuyin": "ㄐㄧㄣ ㄊㄧㄢ ㄔㄚˋ ㄧ ㄒㄧㄝ ㄆㄧㄠˋ",
+      "en": "today we fell a few votes short",
+      "note": "Part of Chang Chun's election-night remark.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--hualien-yunlin-too-close-to-call"
+      ]
+    },
+    "是努力不足": {
+      "pinyin": "shì nǔ lì bù zú",
+      "zhuyin": "ㄕˋ ㄋㄨˇ ㄌㄧˋ ㄅㄨˋ ㄗㄨˊ",
+      "en": "our effort was not enough",
+      "note": "Part of Chang Chun's election-night remark.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--hualien-yunlin-too-close-to-call"
+      ]
+    },
+    "一定會勇敢承擔": {
+      "pinyin": "yī dìng huì yǒng gǎn chéng dān",
+      "zhuyin": "ㄧ ㄉㄧㄥˋ ㄏㄨㄟˋ ㄩㄥˇ ㄍㄢˇ ㄔㄥˊ ㄉㄢ",
+      "en": "I will certainly bravely take responsibility",
+      "note": "Part of Chang Chun's election-night remark.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--hualien-yunlin-too-close-to-call"
+      ]
+    },
+    "一切依法辦理": {
+      "pinyin": "yī qiè yī fǎ bàn lǐ",
+      "zhuyin": "ㄧ ㄑㄧㄝˋ ㄧ ㄈㄚˇ ㄅㄢˋ ㄌㄧˇ",
+      "en": "everything will be handled according to law",
+      "note": "Fu Kun-chi's response to the Hualien recount request.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--hualien-yunlin-too-close-to-call"
+      ]
+    },
+    "黃國昌": {
+      "pinyin": "huáng guó chāng",
+      "zhuyin": "ㄏㄨㄤˊ ㄍㄨㄛˊ ㄔㄤ",
+      "en": "Huang Kuo-chang",
+      "note": "Chairman of the Taiwan People's Party.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--kmt-review-tpp-gains-by-elections",
+        "2026-11-28--taipei-chiang-reelected-shen-concedes"
+      ]
+    },
+    "法務部": {
+      "pinyin": "fǎ wù bù",
+      "zhuyin": "ㄈㄚˇ ㄨˋ ㄅㄨˋ",
+      "en": "Justice Ministry",
+      "note": "Ministry of Justice.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--kmt-review-tpp-gains-by-elections"
+      ]
+    },
+    "黨主席": {
+      "pinyin": "dǎng zhǔ xí",
+      "zhuyin": "ㄉㄤˇ ㄓㄨˇ ㄒㄧˊ",
+      "en": "party chair",
+      "note": "The leader of a political party.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--kmt-review-tpp-gains-by-elections"
+      ]
+    },
+    "檢討": {
+      "pinyin": "jiǎn tǎo",
+      "zhuyin": "ㄐㄧㄢˇ ㄊㄠˇ",
+      "en": "review",
+      "note": "A post-defeat review of what went wrong.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--kmt-review-tpp-gains-by-elections"
+      ]
+    },
+    "補選": {
+      "pinyin": "bǔ xuǎn",
+      "zhuyin": "ㄅㄨˇ ㄒㄩㄢˇ",
+      "en": "by-election",
+      "note": "An election to fill a vacant seat.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--kmt-review-tpp-gains-by-elections",
+        "2026-11-29--kmt-cheng-cancels-uk-trip-resignations"
+      ]
+    },
+    "議員席次": {
+      "pinyin": "yì yuán xí cì",
+      "zhuyin": "ㄧˋ ㄩㄢˊ ㄒㄧˊ ㄘˋ",
+      "en": "council seats",
+      "note": "The number of city and county council seats a party holds.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--kmt-review-tpp-gains-by-elections"
+      ]
+    },
+    "黨團": {
+      "pinyin": "dǎng tuán",
+      "zhuyin": "ㄉㄤˇ ㄊㄨㄢˊ",
+      "en": "caucus",
+      "note": "A party's organized group in a legislature or council.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--kmt-review-tpp-gains-by-elections"
+      ]
+    },
+    "區域立委": {
+      "pinyin": "qū yù lì wěi",
+      "zhuyin": "ㄑㄩ ㄩˋ ㄌㄧˋ ㄨㄟˇ",
+      "en": "district legislator",
+      "note": "A legislator elected from a geographic constituency.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--kmt-review-tpp-gains-by-elections"
+      ]
+    },
+    "不分區": {
+      "pinyin": "bù fēn qū",
+      "zhuyin": "ㄅㄨˋ ㄈㄣ ㄑㄩ",
+      "en": "at-large",
+      "note": "Legislative seats filled from party lists rather than districts.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--kmt-review-tpp-gains-by-elections"
+      ]
+    },
+    "賄選": {
+      "pinyin": "huì xuǎn",
+      "zhuyin": "ㄏㄨㄟˋ ㄒㄩㄢˇ",
+      "en": "vote-buying",
+      "note": "Buying votes, a criminal offense.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--kmt-review-tpp-gains-by-elections",
+        "2026-11-29--pingtung-vote-buying-detentions"
+      ]
+    },
+    "司法介入最粗暴": {
+      "pinyin": "sī fǎ jiè rù zuì cū bào",
+      "zhuyin": "ㄙ ㄈㄚˇ ㄐㄧㄝˋ ㄖㄨˋ ㄗㄨㄟˋ ㄘㄨ ㄅㄠˋ",
+      "en": "the most brutal judicial intervention",
+      "note": "Part of Cheng Li-wun's election-night remark.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--kmt-review-tpp-gains-by-elections"
+      ]
+    },
+    "規模最大的一次": {
+      "pinyin": "guī mó zuì dà de yī cì",
+      "zhuyin": "ㄍㄨㄟ ㄇㄛˊ ㄗㄨㄟˋ ㄉㄚˋ ˙ㄉㄜ ㄧ ㄘˋ",
+      "en": "the largest in scale",
+      "note": "Part of Cheng Li-wun's election-night remark.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--kmt-review-tpp-gains-by-elections"
+      ]
+    },
+    "沒有時間顧影自憐": {
+      "pinyin": "méi yǒu shí jiān gù yǐng zì lián",
+      "zhuyin": "ㄇㄟˊ ㄧㄡˇ ㄕˊ ㄐㄧㄢ ㄍㄨˋ ㄧㄥˇ ㄗˋ ㄌㄧㄢˊ",
+      "en": "no time for self-pity",
+      "note": "Part of Cheng Li-wun's election-night remark; 顧影自憐 is an idiom for self-pity.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--kmt-review-tpp-gains-by-elections"
+      ]
+    },
+    "療傷止痛": {
+      "pinyin": "liáo shāng zhǐ tòng",
+      "zhuyin": "ㄌㄧㄠˊ ㄕㄤ ㄓˇ ㄊㄨㄥˋ",
+      "en": "nurse wounds and ease pain",
+      "note": "Part of Cheng Li-wun's election-night remark.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--kmt-review-tpp-gains-by-elections"
+      ]
+    },
+    "治理國家不能只靠網軍跟媒體": {
+      "pinyin": "zhì lǐ guó jiā bù néng zhǐ kào wǎng jūn gēn méi tǐ",
+      "zhuyin": "ㄓˋ ㄌㄧˇ ㄍㄨㄛˊ ㄐㄧㄚ ㄅㄨˋ ㄋㄥˊ ㄓˇ ㄎㄠˋ ㄨㄤˇ ㄐㄩㄣ ㄍㄣ ㄇㄟˊ ㄊㄧˇ",
+      "en": "governing a country cannot rely only on online armies and media",
+      "note": "Huang Kuo-chang's remark about the governing party; 網軍 means online troll armies.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--kmt-review-tpp-gains-by-elections"
+      ]
+    },
+    "沒競選成功": {
+      "pinyin": "méi jìng xuǎn chéng gōng",
+      "zhuyin": "ㄇㄟˊ ㄐㄧㄥˋ ㄒㄩㄢˇ ㄔㄥˊ ㄍㄨㄥ",
+      "en": "did not succeed in the campaign",
+      "note": "Part of Lu Shiow-yen's remark in Taichung.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--kmt-review-tpp-gains-by-elections"
+      ]
+    },
+    "覺得非常抱歉": {
+      "pinyin": "jué de fēi cháng bào qiàn",
+      "zhuyin": "ㄐㄩㄝˊ ˙ㄉㄜ ㄈㄟ ㄔㄤˊ ㄅㄠˋ ㄑㄧㄢˋ",
+      "en": "feel very sorry",
+      "note": "Part of Lu Shiow-yen's remark in Taichung.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--kmt-review-tpp-gains-by-elections"
+      ]
+    },
+    "李慧芝": {
+      "pinyin": "lǐ huì zhī",
+      "zhuyin": "ㄌㄧˇ ㄏㄨㄟˋ ㄓ",
+      "en": "Li Hui-chih",
+      "note": "Spokeswoman for the Executive Yuan (cabinet).",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--nuclear-free-homeland-referendum-passes",
+        "2026-11-29--nuclear-restart-next-steps"
+      ]
+    },
+    "行政院": {
+      "pinyin": "xíng zhèng yuàn",
+      "zhuyin": "ㄒㄧㄥˊ ㄓㄥˋ ㄩㄢˋ",
+      "en": "cabinet",
+      "note": "Executive Yuan, Taiwan's cabinet, headed by the premier.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--nuclear-free-homeland-referendum-passes",
+        "2026-11-29--nuclear-restart-next-steps"
+      ]
+    },
+    "卓榮泰": {
+      "pinyin": "zhuó róng tài",
+      "zhuyin": "ㄓㄨㄛˊ ㄖㄨㄥˊ ㄊㄞˋ",
+      "en": "Cho Jung-tai",
+      "note": "Premier of Taiwan, Democratic Progressive Party.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--nuclear-free-homeland-referendum-passes"
+      ]
+    },
+    "同意票": {
+      "pinyin": "tóng yì piào",
+      "zhuyin": "ㄊㄨㄥˊ ㄧˋ ㄆㄧㄠˋ",
+      "en": "yes votes",
+      "note": "Votes in favor of a referendum question.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--nuclear-free-homeland-referendum-passes"
+      ]
+    },
+    "不同意票": {
+      "pinyin": "bù tóng yì piào",
+      "zhuyin": "ㄅㄨˋ ㄊㄨㄥˊ ㄧˋ ㄆㄧㄠˋ",
+      "en": "no votes",
+      "note": "Votes against a referendum question.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--nuclear-free-homeland-referendum-passes"
+      ]
+    },
+    "投票權人": {
+      "pinyin": "tóu piào quán rén",
+      "zhuyin": "ㄊㄡˊ ㄆㄧㄠˋ ㄑㄩㄢˊ ㄖㄣˊ",
+      "en": "eligible voters",
+      "note": "People entitled to vote in a referendum.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--nuclear-free-homeland-referendum-passes"
+      ]
+    },
+    "二次能源轉型": {
+      "pinyin": "èr cì néng yuán zhuǎn xíng",
+      "zhuyin": "ㄦˋ ㄘˋ ㄋㄥˊ ㄩㄢˊ ㄓㄨㄢˇ ㄒㄧㄥˊ",
+      "en": "second energy transition",
+      "note": "The Lai government's energy policy slogan.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--nuclear-free-homeland-referendum-passes"
+      ]
+    },
+    "再生能源": {
+      "pinyin": "zài shēng néng yuán",
+      "zhuyin": "ㄗㄞˋ ㄕㄥ ㄋㄥˊ ㄩㄢˊ",
+      "en": "renewable energy",
+      "note": "Wind, solar and other renewable power.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--nuclear-free-homeland-referendum-passes"
+      ]
+    },
+    "尊重投票結果": {
+      "pinyin": "zūn zhòng tóu piào jié guǒ",
+      "zhuyin": "ㄗㄨㄣ ㄓㄨㄥˋ ㄊㄡˊ ㄆㄧㄠˋ ㄐㄧㄝˊ ㄍㄨㄛˇ",
+      "en": "respects the result of the vote",
+      "note": "The cabinet's response to the referendum result.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--nuclear-free-homeland-referendum-passes"
+      ]
+    },
+    "公投不是核電重啟的空白授權": {
+      "pinyin": "gōng tóu bù shì hé diàn chóng qǐ de kòng bái shòu quán",
+      "zhuyin": "ㄍㄨㄥ ㄊㄡˊ ㄅㄨˋ ㄕˋ ㄏㄜˊ ㄉㄧㄢˋ ㄔㄨㄥˊ ㄑㄧˇ ˙ㄉㄜ ㄎㄨㄥˋ ㄅㄞˊ ㄕㄡˋ ㄑㄩㄢˊ",
+      "en": "the referendum is not a blank authorization to restart nuclear power",
+      "note": "Part of the anti-nuclear groups' statement.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--nuclear-free-homeland-referendum-passes"
+      ]
+    },
+    "核安與核廢紅線也不容退讓": {
+      "pinyin": "hé ān yǔ hé fèi hóng xiàn yě bù róng tuì ràng",
+      "zhuyin": "ㄏㄜˊ ㄢ ㄩˇ ㄏㄜˊ ㄈㄟˋ ㄏㄨㄥˊ ㄒㄧㄢˋ ㄧㄝˇ ㄅㄨˋ ㄖㄨㄥˊ ㄊㄨㄟˋ ㄖㄤˋ",
+      "en": "the red lines on nuclear safety and nuclear waste cannot be given up",
+      "note": "Part of the anti-nuclear groups' statement.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--nuclear-free-homeland-referendum-passes"
+      ]
+    },
+    "柯文哲": {
+      "pinyin": "kē wén zhé",
+      "zhuyin": "ㄎㄜ ㄨㄣˊ ㄓㄜˊ",
+      "en": "Ko Wen-je",
+      "note": "Former Taipei mayor and founder of the Taiwan People's Party.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--taipei-chiang-reelected-shen-concedes",
+        "2026-11-29--yunlin-hualien-recounts"
+      ]
+    },
+    "戴錫欽": {
+      "pinyin": "dài xí qīn",
+      "zhuyin": "ㄉㄞˋ ㄒㄧˊ ㄑㄧㄣ",
+      "en": "Tai Hsi-chin",
+      "note": "Speaker of the Taipei City Council and Kuomintang Taipei chairman.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--taipei-chiang-reelected-shen-concedes"
+      ]
+    },
+    "連任": {
+      "pinyin": "lián rèn",
+      "zhuyin": "ㄌㄧㄢˊ ㄖㄣˋ",
+      "en": "re-election",
+      "note": "Winning another term in the same office.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--taipei-chiang-reelected-shen-concedes"
+      ]
+    },
+    "道賀": {
+      "pinyin": "dào hè",
+      "zhuyin": "ㄉㄠˋ ㄏㄜˋ",
+      "en": "congratulate",
+      "note": "To offer congratulations.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--taipei-chiang-reelected-shen-concedes"
+      ]
+    },
+    "勝選感言": {
+      "pinyin": "shèng xuǎn gǎn yán",
+      "zhuyin": "ㄕㄥˋ ㄒㄩㄢˇ ㄍㄢˇ ㄧㄢˊ",
+      "en": "victory speech",
+      "note": "A winning candidate's election-night speech.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--taipei-chiang-reelected-shen-concedes"
+      ]
+    },
+    "競選總部": {
+      "pinyin": "jìng xuǎn zǒng bù",
+      "zhuyin": "ㄐㄧㄥˋ ㄒㄩㄢˇ ㄗㄨㄥˇ ㄅㄨˋ",
+      "en": "campaign headquarters",
+      "note": "Often shortened to 競總.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--taipei-chiang-reelected-shen-concedes"
+      ]
+    },
+    "主委": {
+      "pinyin": "zhǔ wěi",
+      "zhuyin": "ㄓㄨˇ ㄨㄟˇ",
+      "en": "chairman",
+      "note": "Head of a party's local branch or of a committee.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--taipei-chiang-reelected-shen-concedes"
+      ]
+    },
+    "可以輸掉選舉": {
+      "pinyin": "kě yǐ shū diào xuǎn jǔ",
+      "zhuyin": "ㄎㄜˇ ㄧˇ ㄕㄨ ㄉㄧㄠˋ ㄒㄩㄢˇ ㄐㄩˇ",
+      "en": "we can lose an election",
+      "note": "Part of Puma Shen's concession remark.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--taipei-chiang-reelected-shen-concedes"
+      ]
+    },
+    "但我們不要輸掉台灣的民主": {
+      "pinyin": "dàn wǒ men bù yào shū diào tái wān de mín zhǔ",
+      "zhuyin": "ㄉㄢˋ ㄨㄛˇ ˙ㄇㄣ ㄅㄨˋ ㄧㄠˋ ㄕㄨ ㄉㄧㄠˋ ㄊㄞˊ ㄨㄢ ˙ㄉㄜ ㄇㄧㄣˊ ㄓㄨˇ",
+      "en": "but we must not lose Taiwan's democracy",
+      "note": "Part of Puma Shen's concession remark.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--taipei-chiang-reelected-shen-concedes"
+      ]
+    },
+    "這場選舉責任在沈伯洋一人身上": {
+      "pinyin": "zhè chǎng xuǎn jǔ zé rèn zài shěn bó yáng yī rén shēn shàng",
+      "zhuyin": "ㄓㄜˋ ㄔㄤˇ ㄒㄩㄢˇ ㄐㄩˇ ㄗㄜˊ ㄖㄣˋ ㄗㄞˋ ㄕㄣˇ ㄅㄛˊ ㄧㄤˊ ㄧ ㄖㄣˊ ㄕㄣ ㄕㄤˋ",
+      "en": "responsibility for this election lies with Shen Po-yang alone",
+      "note": "Part of Puma Shen's concession remark.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--taipei-chiang-reelected-shen-concedes"
+      ]
+    },
+    "不要檢討任何人": {
+      "pinyin": "bù yào jiǎn tǎo rèn hé rén",
+      "zhuyin": "ㄅㄨˋ ㄧㄠˋ ㄐㄧㄢˇ ㄊㄠˇ ㄖㄣˋ ㄏㄜˊ ㄖㄣˊ",
+      "en": "don't blame anyone",
+      "note": "Part of Puma Shen's concession remark.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--taipei-chiang-reelected-shen-concedes"
+      ]
+    },
+    "勝選不是終點": {
+      "pinyin": "shèng xuǎn bù shì zhōng diǎn",
+      "zhuyin": "ㄕㄥˋ ㄒㄩㄢˇ ㄅㄨˋ ㄕˋ ㄓㄨㄥ ㄉㄧㄢˇ",
+      "en": "victory is not the end",
+      "note": "Part of Chiang Wan-an's victory speech.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--taipei-chiang-reelected-shen-concedes"
+      ]
+    },
+    "而是更大責任開始": {
+      "pinyin": "ér shì gèng dà zé rèn kāi shǐ",
+      "zhuyin": "ㄦˊ ㄕˋ ㄍㄥˋ ㄉㄚˋ ㄗㄜˊ ㄖㄣˋ ㄎㄞ ㄕˇ",
+      "en": "but the start of a greater responsibility",
+      "note": "Part of Chiang Wan-an's victory speech.",
+      "first_seen": "2026-11-28",
+      "stories": [
+        "2026-11-28--taipei-chiang-reelected-shen-concedes"
+      ]
+    },
+    "技嘉": {
+      "pinyin": "Jìjiā",
+      "zhuyin": "ㄐㄧˋ ㄐㄧㄚ",
+      "en": "Gigabyte Technology",
+      "note": "Taiwanese maker of motherboards and AI servers.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--gigabyte-gb300-malaysia-sample"
+      ]
+    },
+    "伺服器": {
+      "pinyin": "sìfúqì",
+      "zhuyin": "ㄙˋ ㄈㄨˊ ㄑㄧˋ",
+      "en": "server",
+      "note": "Taiwan's usual word for a server computer, the core product of its AI export boom.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--gigabyte-gb300-malaysia-sample"
+      ]
+    },
+    "樣本機器": {
+      "pinyin": "yàngběn jīqì",
+      "zhuyin": "ㄧㄤˋ ㄅㄣˇ ㄐㄧ ㄑㄧˋ",
+      "en": "sample machine",
+      "note": "A unit shipped to a customer for evaluation before volume orders.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--gigabyte-gb300-malaysia-sample"
+      ]
+    },
+    "出口許可證": {
+      "pinyin": "chūkǒu xǔkězhèng",
+      "zhuyin": "ㄔㄨ ㄎㄡˇ ㄒㄩˇ ㄎㄜˇ ㄓㄥˋ",
+      "en": "export license",
+      "note": "Official permission needed to ship controlled goods abroad.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--gigabyte-gb300-malaysia-sample"
+      ]
+    },
+    "轉運": {
+      "pinyin": "zhuǎnyùn",
+      "zhuyin": "ㄓㄨㄢˇ ㄩㄣˋ",
+      "en": "transshipment",
+      "note": "Routing goods through a third country, a common way to evade export controls.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--gigabyte-gb300-malaysia-sample"
+      ]
+    },
+    "陳俊聖": {
+      "pinyin": "Chén Jùnshèng",
+      "zhuyin": "ㄔㄣˊ ㄐㄩㄣˋ ㄕㄥˋ",
+      "en": "Jason Chen",
+      "note": "Chairman of Acer and of the Taipei Computer Association, an industry group.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--gigabyte-gb300-malaysia-sample"
+      ]
+    },
+    "宏碁": {
+      "pinyin": "Hóngqí",
+      "zhuyin": "ㄏㄨㄥˊ ㄑㄧˊ",
+      "en": "Acer",
+      "note": "Taiwanese computer maker.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--gigabyte-gb300-malaysia-sample"
+      ]
+    },
+    "法遵": {
+      "pinyin": "fǎzūn",
+      "zhuyin": "ㄈㄚˇ ㄗㄨㄣ",
+      "en": "compliance",
+      "note": "Short for 法令遵循, following laws and regulations.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--gigabyte-gb300-malaysia-sample"
+      ]
+    },
+    "黃仁勳": {
+      "pinyin": "Huáng Rénxūn",
+      "zhuyin": "ㄏㄨㄤˊ ㄖㄣˊ ㄒㄩㄣ",
+      "en": "Jensen Huang",
+      "note": "Taiwan-born chief executive of Nvidia.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--gigabyte-gb300-malaysia-sample"
+      ]
+    },
+    "聽證會": {
+      "pinyin": "tīngzhènghuì",
+      "zhuyin": "ㄊㄧㄥ ㄓㄥˋ ㄏㄨㄟˋ",
+      "en": "hearing",
+      "note": "A formal session at which lawmakers question witnesses.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--gigabyte-gb300-malaysia-sample"
+      ]
+    },
+    "基隆地檢署": {
+      "pinyin": "Jīlóng Dìjiǎnshǔ",
+      "zhuyin": "ㄐㄧ ㄌㄨㄥˊ ㄉㄧˋ ㄐㄧㄢˇ ㄕㄨˇ",
+      "en": "Keelung District Prosecutors Office",
+      "note": "Prosecutors for the northern port city of Keelung.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--gigabyte-gb300-malaysia-sample"
+      ]
+    },
+    "華為": {
+      "pinyin": "Huáwéi",
+      "zhuyin": "ㄏㄨㄚˊ ㄨㄟˊ",
+      "en": "Huawei",
+      "note": "Chinese telecom and chip company on Taiwan's export blacklist.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--gigabyte-gb300-malaysia-sample"
+      ]
+    },
+    "中芯國際": {
+      "pinyin": "Zhōngxīn Guójì",
+      "zhuyin": "ㄓㄨㄥ ㄒㄧㄣ ㄍㄨㄛˊ ㄐㄧˋ",
+      "en": "SMIC",
+      "note": "China's largest contract chipmaker, on Taiwan's export blacklist.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--gigabyte-gb300-malaysia-sample"
+      ]
+    },
+    "黃國偉": {
+      "pinyin": "Huáng Guówěi",
+      "zhuyin": "ㄏㄨㄤˊ ㄍㄨㄛˊ ㄨㄟˇ",
+      "en": "Huang Guowei",
+      "note": "Vice president of Mega International Investment Consulting; romanized in pinyin; own spelling not confirmed.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--gigabyte-gb300-malaysia-sample"
+      ]
+    },
+    "兆豐國際投顧": {
+      "pinyin": "Zhàofēng Guójì Tóugù",
+      "zhuyin": "ㄓㄠˋ ㄈㄥ ㄍㄨㄛˊ ㄐㄧˋ ㄊㄡˊ ㄍㄨˋ",
+      "en": "Mega International Investment Consulting",
+      "note": "Taiwanese investment advisory firm.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--gigabyte-gb300-malaysia-sample"
+      ]
+    },
+    "魏永祥": {
+      "pinyin": "Wèi Yǒngxiáng",
+      "zhuyin": "ㄨㄟˋ ㄩㄥˇ ㄒㄧㄤˊ",
+      "en": "Wei Yongxiang",
+      "note": "Manager of the Taishin China fund at Taishin Investment Trust; romanized in pinyin; own spelling not confirmed.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--gigabyte-gb300-malaysia-sample"
+      ]
+    },
+    "台新投信": {
+      "pinyin": "Táixīn Tóuxìn",
+      "zhuyin": "ㄊㄞˊ ㄒㄧㄣ ㄊㄡˊ ㄒㄧㄣˋ",
+      "en": "Taishin Investment Trust",
+      "note": "Taiwanese fund manager.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--gigabyte-gb300-malaysia-sample"
+      ]
+    },
+    "徐遵慈": {
+      "pinyin": "Xú Zūncí",
+      "zhuyin": "ㄒㄩˊ ㄗㄨㄣ ㄘˊ",
+      "en": "Kristy Hsu",
+      "note": "Director of the Taiwan ASEAN Studies Center at the Chung-Hua Institution for Economic Research; uses the English name Kristy Hsu (Kristy Tsun-Tzu Hsu).",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--gigabyte-gb300-malaysia-sample"
+      ]
+    },
+    "中經院": {
+      "pinyin": "Zhōngjīngyuàn",
+      "zhuyin": "ㄓㄨㄥ ㄐㄧㄥ ㄩㄢˋ",
+      "en": "Chung-Hua Institution for Economic Research",
+      "note": "Taipei economic think tank.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--gigabyte-gb300-malaysia-sample"
+      ]
+    },
+    "陳以信": {
+      "pinyin": "Chén Yǐxìn",
+      "zhuyin": "ㄔㄣˊ ㄧˇ ㄒㄧㄣˋ",
+      "en": "Chen Yi-hsin",
+      "note": "Director of the Kuomintang's Culture and Communications Committee.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--kmt-cheng-cancels-uk-trip-resignations"
+      ]
+    },
+    "逼宮": {
+      "pinyin": "bī gōng",
+      "zhuyin": "ㄅㄧ ㄍㄨㄥ",
+      "en": "forcing (a ruler) to abdicate",
+      "note": "Used in Taiwan's press for pressure from within a party on its leader to resign.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--kmt-cheng-cancels-uk-trip-resignations"
+      ]
+    },
+    "李乾龍": {
+      "pinyin": "Lǐ Qiánlóng",
+      "zhuyin": "ㄌㄧˇ ㄑㄧㄢˊ ㄌㄨㄥˊ",
+      "en": "Lee Chien-lung",
+      "note": "Vice chairman and secretary-general of the Kuomintang.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--kmt-cheng-cancels-uk-trip-resignations"
+      ]
+    },
+    "辭呈": {
+      "pinyin": "cí chéng",
+      "zhuyin": "ㄘˊ ㄔㄥˊ",
+      "en": "letter of resignation",
+      "note": "The formal written resignation an official hands in.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--kmt-cheng-cancels-uk-trip-resignations"
+      ]
+    },
+    "李哲華": {
+      "pinyin": "Lǐ Zhéhuá",
+      "zhuyin": "ㄌㄧˇ ㄓㄜˊ ㄏㄨㄚˊ",
+      "en": "Lee Che-hua",
+      "note": "Kuomintang deputy secretary-general and head of its Organizational Development Committee.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--kmt-cheng-cancels-uk-trip-resignations"
+      ]
+    },
+    "鍾東錦": {
+      "pinyin": "Zhōng Dōngjǐn",
+      "zhuyin": "ㄓㄨㄥ ㄉㄨㄥ ㄐㄧㄣˇ",
+      "en": "Chung Tung-chin",
+      "note": "Magistrate of Miaoli County, Kuomintang; re-elected Nov. 28.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--kmt-cheng-cancels-uk-trip-resignations"
+      ]
+    },
+    "期中考": {
+      "pinyin": "qí zhōng kǎo",
+      "zhuyin": "ㄑㄧˊ ㄓㄨㄥ ㄎㄠˇ",
+      "en": "midterm exam",
+      "note": "Common press term for local elections held midway through a president's term.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--kmt-cheng-cancels-uk-trip-resignations"
+      ]
+    },
+    "陳玉珍": {
+      "pinyin": "Chén Yùzhēn",
+      "zhuyin": "ㄔㄣˊ ㄩˋ ㄓㄣ",
+      "en": "Chen Yu-jen",
+      "note": "Kuomintang legislator for Kinmen, elected Kinmen County magistrate Nov. 28.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--kmt-cheng-cancels-uk-trip-resignations"
+      ]
+    },
+    "羅友志": {
+      "pinyin": "Luó Yǒuzhì",
+      "zhuyin": "ㄌㄨㄛˊ ㄧㄡˇ ㄓˋ",
+      "en": "Luo You-zhi",
+      "note": "Veteran media commentator quoted by China Times; English spelling as used by the Taipei Times.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--kmt-cheng-cancels-uk-trip-resignations"
+      ]
+    },
+    "林泉忠": {
+      "pinyin": "Lín Quánzhōng",
+      "zhuyin": "ㄌㄧㄣˊ ㄑㄩㄢˊ ㄓㄨㄥ",
+      "en": "Lim Chuan-tiong",
+      "note": "Research fellow at the University of Tokyo, interviewed by CNA in Tokyo; English spelling as used by Focus Taiwan.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--kmt-cheng-cancels-uk-trip-resignations"
+      ]
+    },
+    "藍白合": {
+      "pinyin": "lán bái hé",
+      "zhuyin": "ㄌㄢˊ ㄅㄞˊ ㄏㄜˊ",
+      "en": "blue-white cooperation",
+      "note": "Alliance of the Kuomintang (blue) and the Taiwan People's Party (white).",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--kmt-cheng-cancels-uk-trip-resignations"
+      ]
+    },
+    "核三廠": {
+      "pinyin": "hé sān chǎng",
+      "zhuyin": "ㄏㄜˊ ㄙㄢ ㄔㄤˇ",
+      "en": "Third Nuclear Power Plant (Ma-anshan)",
+      "note": "The plant in Pingtung County whose last reactor shut in May 2025.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--nuclear-restart-next-steps"
+      ]
+    },
+    "核安會": {
+      "pinyin": "hé ān huì",
+      "zhuyin": "ㄏㄜˊ ㄢ ㄏㄨㄟˋ",
+      "en": "Nuclear Safety Commission",
+      "note": "The nuclear regulator that reviews restart plans and issues licenses.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--nuclear-restart-next-steps"
+      ]
+    },
+    "再運轉計畫": {
+      "pinyin": "zài yùn zhuǎn jì huà",
+      "zhuyin": "ㄗㄞˋ ㄩㄣˋ ㄓㄨㄢˇ ㄐㄧˋ ㄏㄨㄚˋ",
+      "en": "restart plan (re-operation plan)",
+      "note": "The plan Taipower must file with the regulator to bring a shut reactor back into operation.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--nuclear-restart-next-steps"
+      ]
+    },
+    "自主安全檢查": {
+      "pinyin": "zì zhǔ ān quán jiǎn chá",
+      "zhuyin": "ㄗˋ ㄓㄨˇ ㄢ ㄑㄩㄢˊ ㄐㄧㄢˇ ㄔㄚˊ",
+      "en": "self-conducted safety inspection",
+      "note": "Taipower's own checks on ageing, radiation and seismic safety before a restart.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--nuclear-restart-next-steps"
+      ]
+    },
+    "核二廠": {
+      "pinyin": "hé èr chǎng",
+      "zhuyin": "ㄏㄜˊ ㄦˋ ㄔㄤˇ",
+      "en": "Second Nuclear Power Plant (Kuosheng)",
+      "note": "The plant in New Taipei's Wanli District, shut since 2023.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--nuclear-restart-next-steps"
+      ]
+    },
+    "電價": {
+      "pinyin": "diàn jià",
+      "zhuyin": "ㄉㄧㄢˋ ㄐㄧㄚˋ",
+      "en": "electricity price",
+      "note": "Set by the economics ministry at periodic rate reviews.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--nuclear-restart-next-steps"
+      ]
+    },
+    "公民投票法": {
+      "pinyin": "gōng mín tóu piào fǎ",
+      "zhuyin": "ㄍㄨㄥ ㄇㄧㄣˊ ㄊㄡˊ ㄆㄧㄠˋ ㄈㄚˇ",
+      "en": "Referendum Act",
+      "note": "The law setting referendum thresholds and what the government must do after a vote.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--nuclear-restart-next-steps"
+      ]
+    },
+    "工商協進會": {
+      "pinyin": "gōng shāng xié jìn huì",
+      "zhuyin": "ㄍㄨㄥ ㄕㄤ ㄒㄧㄝˊ ㄐㄧㄣˋ ㄏㄨㄟˋ",
+      "en": "Chinese National Association of Industry and Commerce",
+      "note": "A major business lobby group.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--nuclear-restart-next-steps"
+      ]
+    },
+    "黃靖庭": {
+      "pinyin": "huáng jìng tíng",
+      "zhuyin": "ㄏㄨㄤˊ ㄐㄧㄥˋ ㄊㄧㄥˊ",
+      "en": "Huang Ching-ting",
+      "note": "Deputy executive director of the Citizen of the Earth Foundation.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--nuclear-restart-next-steps"
+      ]
+    },
+    "貢寮": {
+      "pinyin": "gòng liáo",
+      "zhuyin": "ㄍㄨㄥˋ ㄌㄧㄠˊ",
+      "en": "Gongliao",
+      "note": "A district of New Taipei where the sealed, never-operated Fourth Nuclear Power Plant stands.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--nuclear-restart-next-steps"
+      ]
+    },
+    "環境基本法": {
+      "pinyin": "huán jìng jī běn fǎ",
+      "zhuyin": "ㄏㄨㄢˊ ㄐㄧㄥˋ ㄐㄧ ㄅㄣˇ ㄈㄚˇ",
+      "en": "Environment Basic Act",
+      "note": "The law whose Article 23 contains the nuclear-free homeland goal.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--nuclear-restart-next-steps"
+      ]
+    },
+    "屏東地檢署": {
+      "pinyin": "Píngdōng Dìjiǎnshǔ",
+      "zhuyin": "ㄆㄧㄥˊ ㄉㄨㄥ ㄉㄧˋ ㄐㄧㄢˇ ㄕㄨˇ",
+      "en": "Pingtung District Prosecutors Office",
+      "note": "The prosecutors' office for Pingtung County.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--pingtung-vote-buying-detentions"
+      ]
+    },
+    "聲押": {
+      "pinyin": "shēngyā",
+      "zhuyin": "ㄕㄥ ㄧㄚ",
+      "en": "apply for detention",
+      "note": "Short for prosecutors asking a court to detain a suspect before charges.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--pingtung-vote-buying-detentions"
+      ]
+    },
+    "限制住居": {
+      "pinyin": "xiànzhì zhùjū",
+      "zhuyin": "ㄒㄧㄢˋ ㄓˋ ㄓㄨˋ ㄐㄩ",
+      "en": "residence restriction",
+      "note": "A release condition requiring a suspect to stay at a stated address.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--pingtung-vote-buying-detentions"
+      ]
+    },
+    "樁腳": {
+      "pinyin": "zhuāngjiǎo",
+      "zhuyin": "ㄓㄨㄤ ㄐㄧㄠˇ",
+      "en": "campaign agent; vote broker",
+      "note": "Local operatives who mobilize votes for a candidate.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--pingtung-vote-buying-detentions"
+      ]
+    },
+    "羈押禁見": {
+      "pinyin": "jīyā jìnjiàn",
+      "zhuyin": "ㄐㄧ ㄧㄚ ㄐㄧㄣˋ ㄐㄧㄢˋ",
+      "en": "detention incommunicado",
+      "note": "Pretrial detention with visits and contact barred.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--pingtung-vote-buying-detentions"
+      ]
+    },
+    "選務工作津貼": {
+      "pinyin": "xuǎnwù gōngzuò jīntiē",
+      "zhuyin": "ㄒㄩㄢˇ ㄨˋ ㄍㄨㄥ ㄗㄨㄛˋ ㄐㄧㄣ ㄊㄧㄝ",
+      "en": "election work allowance",
+      "note": "The label prosecutors say was used for cash handed out in a Taichung case.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--pingtung-vote-buying-detentions"
+      ]
+    },
+    "反滲透法": {
+      "pinyin": "Fǎn Shèntòu Fǎ",
+      "zhuyin": "ㄈㄢˇ ㄕㄣˋ ㄊㄡˋ ㄈㄚˇ",
+      "en": "Anti-Infiltration Act",
+      "note": "One of the laws the Tainan councilor-elect is accused of violating.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--pingtung-vote-buying-detentions"
+      ]
+    },
+    "警政署": {
+      "pinyin": "Jǐngzhèngshǔ",
+      "zhuyin": "ㄐㄧㄥˇ ㄓㄥˋ ㄕㄨˇ",
+      "en": "National Police Agency",
+      "note": "Taiwan's national police headquarters.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--pingtung-vote-buying-detentions"
+      ]
+    },
+    "唱票": {
+      "pinyin": "chàngpiào",
+      "zhuyin": "ㄔㄤˋ ㄆㄧㄠˋ",
+      "en": "call out ballots",
+      "note": "Reading each ballot aloud during the public count at a polling station.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--pingtung-vote-buying-detentions"
+      ]
+    },
+    "高雄市選委會": {
+      "pinyin": "Gāoxióng Shì Xuǎnwěihuì",
+      "zhuyin": "ㄍㄠ ㄒㄩㄥˊ ㄕˋ ㄒㄩㄢˇ ㄨㄟˇ ㄏㄨㄟˋ",
+      "en": "Kaohsiung City Election Commission",
+      "note": "The body that runs elections in Kaohsiung.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--pingtung-vote-buying-detentions"
+      ]
+    },
+    "當選無效之訴": {
+      "pinyin": "dāngxuǎn wúxiào zhī sù",
+      "zhuyin": "ㄉㄤ ㄒㄩㄢˇ ㄨˊ ㄒㄧㄠˋ ㄓ ㄙㄨˋ",
+      "en": "suit to void an election",
+      "note": "A civil suit asking a court to strip a winner of the seat.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--pingtung-vote-buying-detentions"
+      ]
+    },
+    "平鎮高中": {
+      "pinyin": "píng zhèn gāo zhōng",
+      "zhuyin": "ㄆㄧㄥˊ ㄓㄣˋ ㄍㄠ ㄓㄨㄥ",
+      "en": "Pingzhen High School",
+      "note": "A public high school in Taoyuan with one of Taiwan's strongest baseball programs.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--pingzhen-black-panther-flag-blue-jays"
+      ]
+    },
+    "黑豹旗": {
+      "pinyin": "hēi bào qí",
+      "zhuyin": "ㄏㄟ ㄅㄠˋ ㄑㄧˊ",
+      "en": "Black Panther Flag",
+      "note": "Taiwan's largest national high school baseball tournament, sponsored by CTBC.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--pingzhen-black-panther-flag-blue-jays"
+      ]
+    },
+    "青棒": {
+      "pinyin": "qīng bàng",
+      "zhuyin": "ㄑㄧㄥ ㄅㄤˋ",
+      "en": "high school (youth) baseball",
+      "note": "The senior-high level in Taiwan's youth baseball ladder, above junior-high baseball.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--pingzhen-black-panther-flag-blue-jays"
+      ]
+    },
+    "北科附工": {
+      "pinyin": "běi kē fù gōng",
+      "zhuyin": "ㄅㄟˇ ㄎㄜ ㄈㄨˋ ㄍㄨㄥ",
+      "en": "the vocational high school affiliated with National Taipei University of Technology",
+      "note": "A Taoyuan school, formerly Taoyuan Agricultural and Industrial, that lost the final.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--pingzhen-black-panther-flag-blue-jays"
+      ]
+    },
+    "二連霸": {
+      "pinyin": "èr lián bà",
+      "zhuyin": "ㄦˋ ㄌㄧㄢˊ ㄅㄚˋ",
+      "en": "second straight title",
+      "note": "Sports term for winning a title two years running.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--pingzhen-black-panther-flag-blue-jays"
+      ]
+    },
+    "范博超": {
+      "pinyin": "fàn bó chāo",
+      "zhuyin": "ㄈㄢˋ ㄅㄛˊ ㄔㄠ",
+      "en": "Fan Po-chao",
+      "note": "Pingzhen senior left-handed pitcher who threw a complete game in the final.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--pingzhen-black-panther-flag-blue-jays"
+      ]
+    },
+    "幸世賢": {
+      "pinyin": "xìng shì xián",
+      "zhuyin": "ㄒㄧㄥˋ ㄕˋ ㄒㄧㄢˊ",
+      "en": "Hsing Shih-hsien",
+      "note": "Pingzhen batter whose sixth-inning double won the final.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--pingzhen-black-panther-flag-blue-jays"
+      ]
+    },
+    "吳柏宏": {
+      "pinyin": "wú bó hóng",
+      "zhuyin": "ㄨˊ ㄅㄛˊ ㄏㄨㄥˊ",
+      "en": "Wu Po-hung",
+      "note": "Head coach of Pingzhen High's baseball team.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--pingzhen-black-panther-flag-blue-jays"
+      ]
+    },
+    "劉任右": {
+      "pinyin": "liú rèn yòu",
+      "zhuyin": "ㄌㄧㄡˊ ㄖㄣˋ ㄧㄡˋ",
+      "en": "Liu Jen-yu",
+      "note": "Pingzhen senior left-handed pitcher, the tournament's most valuable player.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--pingzhen-black-panther-flag-blue-jays"
+      ]
+    },
+    "林昱珉": {
+      "pinyin": "lín yù mín",
+      "zhuyin": "ㄌㄧㄣˊ ㄩˋ ㄇㄧㄣˊ",
+      "en": "Lin Yu-min",
+      "note": "A past Black Panther Flag MVP who went on to play abroad.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--pingzhen-black-panther-flag-blue-jays"
+      ]
+    },
+    "蔡辰瀧": {
+      "pinyin": "cài chén lóng",
+      "zhuyin": "ㄘㄞˋ ㄔㄣˊ ㄌㄨㄥˊ",
+      "en": "Tsai Chen-lung",
+      "note": "Pitcher who graduated from Pingzhen in 2026 and signed with the Toronto Blue Jays.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--pingzhen-black-panther-flag-blue-jays"
+      ]
+    },
+    "藍鳥": {
+      "pinyin": "lán niǎo",
+      "zhuyin": "ㄌㄢˊ ㄋㄧㄠˇ",
+      "en": "Blue Jays",
+      "note": "Taiwanese press name for the Toronto Blue Jays.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--pingzhen-black-panther-flag-blue-jays"
+      ]
+    },
+    "亞青": {
+      "pinyin": "yà qīng",
+      "zhuyin": "ㄧㄚˋ ㄑㄧㄥ",
+      "en": "Asian youth (under-18) championship",
+      "note": "Short for the Asian under-18 baseball championship.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--pingzhen-black-panther-flag-blue-jays"
+      ]
+    },
+    "吳丞顥": {
+      "pinyin": "wú chéng hào",
+      "zhuyin": "ㄨˊ ㄔㄥˊ ㄏㄠˋ",
+      "en": "Wu Cheng-hao",
+      "note": "Left-handed pitcher from Pingzhen, now at Kainan University, who signed with the Blue Jays.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--pingzhen-black-panther-flag-blue-jays"
+      ]
+    },
+    "開南大學": {
+      "pinyin": "kāi nán dà xué",
+      "zhuyin": "ㄎㄞ ㄋㄢˊ ㄉㄚˋ ㄒㄩㄝˊ",
+      "en": "Kainan University",
+      "note": "The university where Wu Cheng-hao now plays.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--pingzhen-black-panther-flag-blue-jays"
+      ]
+    },
+    "張晗": {
+      "pinyin": "Zhāng Hán",
+      "zhuyin": "ㄓㄤ ㄏㄢˊ",
+      "en": "Zhang Han",
+      "note": "Spokeswoman of China's Taiwan Affairs Office.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--tao-unification-mac-reply"
+      ]
+    },
+    "九二共識": {
+      "pinyin": "jiǔ èr gòngshì",
+      "zhuyin": "ㄐㄧㄡˇ ㄦˋ ㄍㄨㄥˋ ㄕˋ",
+      "en": "1992 consensus",
+      "note": "A disputed understanding on 'one China' that Beijing and the Kuomintang accept and the Democratic Progressive Party rejects.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--tao-unification-mac-reply"
+      ]
+    },
+    "融合發展": {
+      "pinyin": "rónghé fāzhǎn",
+      "zhuyin": "ㄖㄨㄥˊ ㄏㄜˊ ㄈㄚ ㄓㄢˇ",
+      "en": "integrated development",
+      "note": "Beijing's term for drawing Taiwanese people and businesses into China's economy and society.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--tao-unification-mac-reply"
+      ]
+    },
+    "台獨頑固分子": {
+      "pinyin": "Táidú wángù fènzǐ",
+      "zhuyin": "ㄊㄞˊ ㄉㄨˊ ㄨㄢˊ ㄍㄨˋ ㄈㄣˋ ㄗˇ",
+      "en": "diehard Taiwan independence supporter",
+      "note": "Label Beijing gives to Taiwanese politicians it sanctions.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--tao-unification-mac-reply"
+      ]
+    },
+    "張競": {
+      "pinyin": "Zhāng Jìng",
+      "zhuyin": "ㄓㄤ ㄐㄧㄥˋ",
+      "en": "Chang Ching",
+      "note": "Taiwanese military analyst, a senior researcher at the 中華戰略學會 (a strategy society) and a retired navy captain.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--tao-unification-mac-reply"
+      ]
+    },
+    "嚴安林": {
+      "pinyin": "Yán Ānlín",
+      "zhuyin": "ㄧㄢˊ ㄢ ㄌㄧㄣˊ",
+      "en": "Yan Anlin",
+      "note": "Shanghai scholar who heads an international strategy research association.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--tao-unification-mac-reply"
+      ]
+    },
+    "黃介正": {
+      "pinyin": "Huáng Jièzhèng",
+      "zhuyin": "ㄏㄨㄤˊ ㄐㄧㄝˋ ㄓㄥˋ",
+      "en": "Alexander Huang",
+      "note": "Associate professor of international affairs and strategic studies at Tamkang University; uses the English name Alexander Huang (Alexander Chieh-cheng Huang).",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--tao-unification-mac-reply"
+      ]
+    },
+    "淡江大學": {
+      "pinyin": "Dànjiāng Dàxué",
+      "zhuyin": "ㄉㄢˋ ㄐㄧㄤ ㄉㄚˋ ㄒㄩㄝˊ",
+      "en": "Tamkang University",
+      "note": "Private university in New Taipei.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--tao-unification-mac-reply"
+      ]
+    },
+    "精準統戰": {
+      "pinyin": "jīngzhǔn tǒngzhàn",
+      "zhuyin": "ㄐㄧㄥ ㄓㄨㄣˇ ㄊㄨㄥˇ ㄓㄢˋ",
+      "en": "precision united front",
+      "note": "Targeted Chinese influence work aimed at specific groups in Taiwan.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--tao-unification-mac-reply"
+      ]
+    },
+    "張峻豪": {
+      "pinyin": "Zhāng Jùnháo",
+      "zhuyin": "ㄓㄤ ㄐㄩㄣˋ ㄏㄠˊ",
+      "en": "Chang Chun-hao",
+      "note": "Professor of political science at Tunghai University; spelling as on the university's faculty page.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--tao-unification-mac-reply"
+      ]
+    },
+    "東海大學": {
+      "pinyin": "Dōnghǎi Dàxué",
+      "zhuyin": "ㄉㄨㄥ ㄏㄞˇ ㄉㄚˋ ㄒㄩㄝˊ",
+      "en": "Tunghai University",
+      "note": "Private university in Taichung.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--tao-unification-mac-reply"
+      ]
+    },
+    "郭育仁": {
+      "pinyin": "Guō Yùrén",
+      "zhuyin": "ㄍㄨㄛ ㄩˋ ㄖㄣˊ",
+      "en": "Yujen Kuo",
+      "note": "Vice president of the Institute for National Policy Research and director of the Institute of China and Asia-Pacific Studies at National Sun Yat-sen University; uses the English name Yujen Kuo.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--tao-unification-mac-reply"
+      ]
+    },
+    "國策研究院": {
+      "pinyin": "Guócè Yánjiùyuàn",
+      "zhuyin": "ㄍㄨㄛˊ ㄘㄜˋ ㄧㄢˊ ㄐㄧㄡˋ ㄩㄢˋ",
+      "en": "Institute for National Policy Research",
+      "note": "Taipei think tank that held a post-election panel on Nov. 29.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--tao-unification-mac-reply"
+      ]
+    },
+    "雲林地方法院": {
+      "pinyin": "Yúnlín Dìfāng Fǎyuàn",
+      "zhuyin": "ㄩㄣˊ ㄌㄧㄣˊ ㄉㄧˋ ㄈㄤ ㄈㄚˇ ㄩㄢˋ",
+      "en": "Yunlin District Court",
+      "note": "The district court handling the Yunlin magistrate recount.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--yunlin-hualien-recounts"
+      ]
+    },
+    "查封": {
+      "pinyin": "cháfēng",
+      "zhuyin": "ㄔㄚˊ ㄈㄥ",
+      "en": "seal; impound",
+      "note": "Courts seal ballots and registers to preserve them before a recount.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--yunlin-hualien-recounts"
+      ]
+    },
+    "票匭": {
+      "pinyin": "piàoguǐ",
+      "zhuyin": "ㄆㄧㄠˋ ㄍㄨㄟˇ",
+      "en": "ballot box",
+      "note": "Used for the boxes or sets of ballots from each polling station.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--yunlin-hualien-recounts"
+      ]
+    },
+    "選舉人名冊": {
+      "pinyin": "xuǎnjǔrén míngcè",
+      "zhuyin": "ㄒㄩㄢˇ ㄐㄩˇ ㄖㄣˊ ㄇㄧㄥˊ ㄘㄜˋ",
+      "en": "voter register",
+      "note": "The roll of eligible voters kept at each polling station.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--yunlin-hualien-recounts"
+      ]
+    },
+    "用餘票": {
+      "pinyin": "yòngyúpiào",
+      "zhuyin": "ㄩㄥˋ ㄩˊ ㄆㄧㄠˋ",
+      "en": "unused ballots",
+      "note": "Blank ballots left over at a polling station, bagged and stored after the count.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--yunlin-hualien-recounts"
+      ]
+    },
+    "雲林縣選委會": {
+      "pinyin": "Yúnlín Xiàn Xuǎnwěihuì",
+      "zhuyin": "ㄩㄣˊ ㄌㄧㄣˊ ㄒㄧㄢˋ ㄒㄩㄢˇ ㄨㄟˇ ㄏㄨㄟˋ",
+      "en": "Yunlin County Election Commission",
+      "note": "The county body that runs and stores ballots for elections in Yunlin.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--yunlin-hualien-recounts"
+      ]
+    },
+    "保證金": {
+      "pinyin": "bǎozhèngjīn",
+      "zhuyin": "ㄅㄠˇ ㄓㄥˋ ㄐㄧㄣ",
+      "en": "deposit",
+      "note": "Money a candidate pays to seek a recount, kept by the state if the result stands.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--yunlin-hualien-recounts"
+      ]
+    },
+    "廢票": {
+      "pinyin": "fèipiào",
+      "zhuyin": "ㄈㄟˋ ㄆㄧㄠˋ",
+      "en": "invalid ballot",
+      "note": "A ballot not counted for any candidate.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--yunlin-hualien-recounts"
+      ]
+    },
+    "胡慧君": {
+      "pinyin": "Hú Huìjūn",
+      "zhuyin": "ㄏㄨˊ ㄏㄨㄟˋ ㄐㄩㄣ",
+      "en": "Hu Hui-chun",
+      "note": "Director of Chang Chun's campaign office.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--yunlin-hualien-recounts"
+      ]
+    },
+    "花蓮地方法院": {
+      "pinyin": "Huālián Dìfāng Fǎyuàn",
+      "zhuyin": "ㄏㄨㄚ ㄌㄧㄢˊ ㄉㄧˋ ㄈㄤ ㄈㄚˇ ㄩㄢˋ",
+      "en": "Hualien District Court",
+      "note": "The court handling the Hualien recount.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--yunlin-hualien-recounts"
+      ]
+    },
+    "尹令瑛": {
+      "pinyin": "Yǐn Lìngyīng",
+      "zhuyin": "ㄧㄣˇ ㄌㄧㄥˋ ㄧㄥ",
+      "en": "Yin Ling-ying",
+      "note": "Democratic Progressive Party candidate for mayor of Douliu.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--yunlin-hualien-recounts"
+      ]
+    },
+    "黃尤美": {
+      "pinyin": "Huáng Yóuměi",
+      "zhuyin": "ㄏㄨㄤˊ ㄧㄡˊ ㄇㄟˇ",
+      "en": "Huang Yu-mei",
+      "note": "Kuomintang winner of the Douliu mayoral race.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--yunlin-hualien-recounts"
+      ]
+    },
+    "公職人員選舉罷免法": {
+      "pinyin": "Gōngzhí Rényuán Xuǎnjǔ Bàmiǎn Fǎ",
+      "zhuyin": "ㄍㄨㄥ ㄓˊ ㄖㄣˊ ㄩㄢˊ ㄒㄩㄢˇ ㄐㄩˇ ㄅㄚˋ ㄇㄧㄢˇ ㄈㄚˇ",
+      "en": "Public Officials Election and Recall Act",
+      "note": "The main law governing local and legislative elections.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--yunlin-hualien-recounts"
+      ]
+    },
+    "憲法法庭": {
+      "pinyin": "Xiànfǎ Fǎtíng",
+      "zhuyin": "ㄒㄧㄢˋ ㄈㄚˇ ㄈㄚˇ ㄊㄧㄥˊ",
+      "en": "Constitutional Court",
+      "note": "Taiwan's constitutional tribunal, made up of the grand justices.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--yunlin-hualien-recounts"
+      ]
+    },
+    "丁守中": {
+      "pinyin": "Dīng Shǒuzhōng",
+      "zhuyin": "ㄉㄧㄥ ㄕㄡˇ ㄓㄨㄥ",
+      "en": "Ting Shou-chung",
+      "note": "Kuomintang candidate who lost the 2018 Taipei mayoral race and sought the recount.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--yunlin-hualien-recounts"
+      ]
+    },
+    "黃信介": {
+      "pinyin": "Huáng Xìnjiè",
+      "zhuyin": "ㄏㄨㄤˊ ㄒㄧㄣˋ ㄐㄧㄝˋ",
+      "en": "Huang Hsin-chieh",
+      "note": "Former Democratic Progressive Party chairman, declared a Hualien legislator in 1993 after the 1992 result was corrected.",
+      "first_seen": "2026-11-29",
+      "stories": [
+        "2026-11-29--yunlin-hualien-recounts"
+      ]
+    }
+  }
+}

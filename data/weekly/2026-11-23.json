@@ -1,115 +1,139 @@
 {
-  "changed": [
-    "The governing party went from five local executive posts to 10, while the Kuomintang fell from 14 to 11.",
-    "The nuclear-free homeland policy lost its mandate at the ballot box, shifting the debate to whether and how fast Taipower can restart the Maanshan and Kuosheng reactors.",
-    "Leadership pressure moved from the governing party, which entered the week fearing a midterm loss, to the Kuomintang, whose chairwoman faces open criticism and two offered resignations.",
-    "The election focus is now on recounts in Yunlin and Hualien and on eight legislative by-elections expected in the first quarter of 2027.",
-    "Questions about Taiwanese AI servers reaching China, previously a U.S. policy matter, now involve a named Taiwanese manufacturer."
-  ],
-  "next": [
-    "Nov. 30: Kuomintang leadership review meeting on the election; the Legislative Yuan's interior committee takes up unfreezing parts of the cabinet budget.",
-    "Nov. 30: Hualien District Court seals 344 ballot boxes; recounts in Yunlin and Hualien must be completed within 20 days of filing, by mid-December.",
-    "Dec. 1 to 3: Nvidia's Jensen Huang faces U.S. House interviews (Dec. 1) and a Senate Banking Committee hearing (Dec. 3), with questions on chips reaching China.",
-    "December: the electricity rate review committee meets to set prices from Jan. 1, with nuclear restarts now part of the discussion.",
-    "Dec. 25: newly elected local leaders take office, starting the three-month clock for legislative by-elections; U.S. Section 301 comments are due Jan. 5."
-  ],
+  "week": "2026-11-23",
   "range": "Week of Nov. 23 to 29",
   "takeaways": [
     {
+      "title": "The governing party doubles its local posts but the Kuomintang keeps the north",
       "beat": "politics",
+      "text": "In the Nov. 28 local elections the Democratic Progressive Party won 10 of 22 city and county posts, up from five in 2022, taking Taichung, Changhua, Hsinchu County, Yilan, Chiayi City and Yunlin. The Kuomintang won 11, down from 14 by its own nominees' count, and held Taipei, New Taipei and Taoyuan; Mayor Chiang Wan-an was re-elected in Taipei over Puma Shen. The independent Kao Hung-an kept Hsinchu City. The Central News Agency reported that the governing party took 48 percent of the vote to the Kuomintang's 46.9 percent, while governing-party campaign aides quoted by the Liberty Times warned that the Kuomintang and Taiwan People's Party combined still ran even with them nationwide.",
       "sources": [
-        {
-          "outlet": "Focus Taiwan",
-          "url": "https://focustaiwan.tw/politics/202611290008"
-        },
-        {
-          "outlet": "Liberty Times",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657673"
-        },
-        {
-          "outlet": "United Daily News",
-          "url": "https://udn.com/news/story/125076/9908166"
-        }
-      ],
-      "text": "In the Nov. 28 local elections the Democratic Progressive Party won 10 of 22 city and county posts, up from five in 2022, taking Taichung, Changhua, Hsinchu County, Yilan, Chiayi City and Yunlin. The Kuomintang won 11, down from 14, holding Taipei, New Taipei and Taoyuan; Mayor Chiang Wan-an was re-elected in Taipei over Puma Shen. The independent Kao Hung-an kept Hsinchu City. Governing-party strategists called it a victory that still calls for caution, because the combined Kuomintang and Taiwan People's Party vote roughly matched theirs nationwide.",
-      "title": "The governing party doubles its local posts but the Kuomintang keeps the north"
-    },
-    {
-      "beat": "energy",
-      "sources": [
-        {
-          "outlet": "Taipei Times",
-          "url": "https://www.taipeitimes.com/News/front/archives/2026/11/29/2003868573"
-        },
-        {
-          "outlet": "PTS",
-          "url": "https://news.pts.org.tw/article/837834"
-        },
-        {
-          "outlet": "Economic Daily News (UDN)",
-          "url": "https://udn.com/news/story/125076/9909395"
-        }
-      ],
-      "text": "A Kuomintang-backed referendum to abandon the 'nuclear-free homeland' policy passed with about 7.43 million votes to 4.56 million on a turnout of 62.79 percent, clearing the one-quarter threshold. The cabinet said it respected the result but would handle nuclear power only under its conditions of nuclear safety, a waste solution and social consensus. Taipower said the Maanshan plant's restart plan had passed regulatory review, with further safety checks still required, and that a Kuosheng plan was being prepared. Environmental groups said the ballot's legal effect was unclear.",
-      "title": "Voters approve ending the nuclear-free policy"
-    },
-    {
-      "beat": "politics",
-      "sources": [
-        {
-          "outlet": "CNA",
-          "url": "https://www.cna.com.tw/news/aloc/202611290172.aspx"
-        },
         {
           "outlet": "Focus Taiwan",
           "url": "https://focustaiwan.tw/politics/202611290016"
         },
         {
-          "outlet": "PTS",
-          "url": "https://news.pts.org.tw/article/837869"
+          "outlet": "Central News Agency",
+          "url": "https://www.cna.com.tw/news/aipl/202611295001.aspx"
+        },
+        {
+          "outlet": "Liberty Times",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657673"
         }
-      ],
-      "text": "The Yunlin magistrate race ended with a 173-vote win for the governing party's Liu Chien-kuo after an overnight reversal, and Hualien's with a 357-vote win for the Kuomintang's Yu Shu-chen; both runners-up filed for recounts, which courts must finish within 20 days. Court staff in Yunlin could not find two voter registers and three bags of unused ballots while sealing boxes. Kuomintang chairwoman Cheng Li-wun canceled a trip to Britain as two senior deputies offered to resign, and eight legislative by-elections are due within three months of the Dec. 25 inauguration.",
-      "title": "Two counties go to recounts, and the Kuomintang turns on itself"
+      ]
     },
     {
-      "beat": "cross-strait",
+      "title": "Recounts, and pressure on the Kuomintang's leadership",
+      "beat": "politics",
+      "text": "Losing candidates applied for recounts in Yunlin, where the governing party's Liu Chien-kuo won by 173 votes, and in Hualien, where the Kuomintang's Yu Shu-chen won by 357; courts must finish within 20 days. Kuomintang chairwoman Cheng Li-wun canceled a Dec. 2 trip to Britain as her secretary-general, Lee Chien-lung, and the party's organization chief offered to resign, and she moved a campaign review forward to Nov. 30. Eight district legislators won local posts, and their seats must be filled within three months of the Dec. 25 inauguration; United Daily News said four wins would give the Kuomintang an outright majority in the Legislative Yuan. Analysts quoted in the Taipei Times and by Bloomberg, via the Central News Agency, said the results set back Ms. Cheng and Taichung's outgoing mayor, Lu Shiow-yen.",
       "sources": [
         {
-          "outlet": "CNA",
+          "outlet": "Central News Agency",
+          "url": "https://www.cna.com.tw/news/aloc/202611290172.aspx"
+        },
+        {
+          "outlet": "Public Television Service",
+          "url": "https://news.pts.org.tw/article/837830"
+        },
+        {
+          "outlet": "Central News Agency",
+          "url": "https://www.cna.com.tw/news/aipl/202611290157.aspx"
+        },
+        {
+          "outlet": "Public Television Service",
+          "url": "https://news.pts.org.tw/article/837869"
+        },
+        {
+          "outlet": "United Daily News",
+          "url": "https://udn.com/news/story/6656/9909731"
+        },
+        {
+          "outlet": "Taipei Times",
+          "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/30/2003868625"
+        }
+      ]
+    },
+    {
+      "title": "Voters approve ending the nuclear-free policy",
+      "beat": "energy",
+      "text": "A Kuomintang-initiated referendum to abandon the 'nuclear-free homeland' policy passed with 7,434,677 votes to 4,557,768 on a turnout of 62.79 percent, clearing the threshold of one-quarter of eligible voters, according to Central Election Commission figures reported by the Central News Agency. The cabinet said it respected the result but would act only under its principles of nuclear safety, a waste solution and social consensus. Taipower said Maanshan's restart plan had been approved by the Nuclear Safety Commission, with its own safety checks still to be done, and that a Kuosheng plan was being prepared. TVBS called the result policy guidance that leaves the cabinet in control of the pace.",
+      "sources": [
+        {
+          "outlet": "Central News Agency",
+          "url": "https://www.cna.com.tw/news/aipl/202611290009.aspx"
+        },
+        {
+          "outlet": "Public Television Service",
+          "url": "https://news.pts.org.tw/article/837834"
+        },
+        {
+          "outlet": "Economic Daily News",
+          "url": "https://udn.com/news/story/125076/9909395"
+        },
+        {
+          "outlet": "TVBS",
+          "url": "https://news.tvbs.com.tw/politics/4052445"
+        }
+      ]
+    },
+    {
+      "title": "Beijing pressed before the vote and restated unification after it",
+      "beat": "cross-strait",
+      "text": "On the eve of the vote, Taiwanese security officials said Chinese state media, including CCTV, ran a concentrated series of reports against Mr. Shen, and the defense ministry detected 30 Chinese military aircraft, 26 of which crossed the median line. On polling day the Weibo platform restricted or blocked discussion of the election, the Central News Agency reported. Afterward, the Taiwan Affairs Office said no change in Taiwan's politics could stop the trend toward unification; the Mainland Affairs Council told Beijing to respect voters' choices and deal with Taiwan's elected government without preconditions.",
+      "sources": [
+        {
+          "outlet": "Central News Agency",
           "url": "https://www.cna.com.tw/news/aipl/202611270270.aspx"
+        },
+        {
+          "outlet": "United Daily News",
+          "url": "https://udn.com/news/story/10930/9905702"
+        },
+        {
+          "outlet": "Central News Agency",
+          "url": "https://www.cna.com.tw/news/acn/202611280160.aspx"
         },
         {
           "outlet": "Taiwan Affairs Office",
           "url": "https://www.gwytb.gov.cn/xwdt/xwfb/wyly/202611/t20261129_12827288.htm"
         },
         {
-          "outlet": "Reuters (as carried by Nikkei Asia)",
-          "url": "https://asia.nikkei.com/politics/international-relations/taiwan-tensions/china-responds-to-taiwan-election-with-new-call-for-reunification"
+          "outlet": "Focus Taiwan",
+          "url": "https://focustaiwan.tw/politics/202611290008"
         }
-      ],
-      "text": "On the eve of the vote, Taiwanese security officials said Chinese state media ran a concentrated series of reports against Mr. Shen, whom Beijing has sanctioned, and the defense ministry tracked 30 Chinese military aircraft around the island. Chinese platforms restricted discussion of the election on polling day. Afterward, the Taiwan Affairs Office said no change in Taiwan's politics could stop unification; the Mainland Affairs Council told Beijing to respect voters' choices and talk to Taiwan's elected government without preconditions.",
-      "title": "Beijing pressed before the vote and restated unification after it"
+      ]
     },
     {
+      "title": "Record growth forecast as AI exports draw export-control scrutiny",
       "beat": "economy",
+      "text": "The statistics agency raised its 2026 growth forecast to 13.28 percent, the fastest pace in 48 years, on demand for AI servers and chips. The same supply chain drew scrutiny: Bloomberg traced an Nvidia GB300 rack in a Shanghai data center to Gigabyte, which said it was a sample shipped under an export license to a Malaysian customer. Washington proposed tariffs of up to 15 percent on Taiwanese goods after its Section 301 investigation, and Taipei said it was confident the agreed 15 percent rate would hold. Nvidia's chief executive, Jensen Huang, faces questions in Congress from Dec. 1.",
       "sources": [
         {
           "outlet": "Focus Taiwan",
           "url": "https://focustaiwan.tw/business/202611270017"
         },
         {
-          "outlet": "CNA",
+          "outlet": "Central News Agency",
           "url": "https://www.cna.com.tw/news/afe/202611290171.aspx"
         },
         {
           "outlet": "Focus Taiwan",
           "url": "https://focustaiwan.tw/business/202611260019"
         }
-      ],
-      "text": "The statistics agency raised its 2026 growth forecast to 13.28 percent, the highest in nearly half a century, on AI server and chip exports. The same supply chain drew scrutiny: Bloomberg traced an Nvidia GB300 rack in a Shanghai data center to Gigabyte, which said it was a licensed sample shipped to a Malaysian customer in late 2025. Washington proposed a 15 percent Section 301 tariff for Taiwan, which Taipei said it expected to hold, and Nvidia's Jensen Huang faces U.S. congressional questioning from Dec. 1.",
-      "title": "Record growth forecast as AI exports draw export-control scrutiny"
+      ]
     }
   ],
-  "week": "2026-11-23"
+  "changed": [
+    "The governing party went from five local executive posts to 10, while the Kuomintang fell from 14 to 11.",
+    "The nuclear-free homeland policy lost at the ballot box, shifting the debate to whether and how fast Taipower can restart the Maanshan and Kuosheng reactors.",
+    "Leadership pressure moved from the governing party, which entered the week facing a midterm test, to the Kuomintang, whose chairwoman faces open criticism and two offered resignations.",
+    "The election focus is now on recounts in Yunlin, Hualien and Douliu and on eight legislative by-elections.",
+    "Questions about Taiwanese AI servers reaching China, previously a U.S. policy matter, now involve a named Taiwanese manufacturer."
+  ],
+  "next": [
+    "Nov. 30: the Kuomintang's leadership meets to review the campaign; the Hualien District Court seals 344 ballot boxes.",
+    "Mid-December: recounts in Yunlin and Hualien must be finished within 20 days of filing.",
+    "Dec. 1 to 3: Nvidia's Jensen Huang faces U.S. congressional questioning, with chips reaching China expected to come up.",
+    "December: the electricity rate review sets prices from Jan. 1; Taipei plans to apply this week for a Taipei-Shanghai forum that could be held in mid- to late December.",
+    "Dec. 25: newly elected local leaders take office, starting the three-month clock for legislative by-elections; U.S. Section 301 comments are due Jan. 5."
+  ]
 }

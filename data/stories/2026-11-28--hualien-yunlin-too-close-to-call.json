@@ -27,21 +27,21 @@
     {
       "label": "What happened",
       "paragraphs": [
-        "Two county magistrate races, in Hualien and Yunlin, ended on Saturday night with margins of a few hundred votes or fewer, and the runner-up in Hualien said he would ask for a recount, according to Taiwanese media [1][2][3].",
-        "In Hualien, Yu Shu-chen of the Kuomintang declared victory over Chang Chun, the independent speaker of the county council. The Liberty Times reported a margin of 268 votes, citing estimates of 62,443 to 62,170 from Mr. Chang's campaign [1]; United Daily News gave 329 votes at 10 p.m. [4]. Mr. Chang said the gap was under 500 votes and that more than 2,500 ballots were invalid, the Central News Agency reported, and he said he would file for a recount to preserve the ballots [2]. \"今天差一些票，是努力不足，一定會勇敢承擔\" (\"Falling a few votes short today means our effort was not enough; I will bravely take responsibility,\" translated), he said [2]. Fu Kun-chi, the Kuomintang legislator who backed Ms. Yu, said, \"一切依法辦理\" (\"Everything will be handled according to law,\" translated) [1].",
-        "In Yunlin, the lead between Chang Chia-chun of the Kuomintang and Liu Chien-kuo of the Democratic Progressive Party changed within minutes. United Daily News reported that at about 8:25 p.m. Ms. Chang was shown 863 votes ahead, and that after some townships recalculated, Mr. Liu's camp counted him 93 votes ahead [5]. The Liberty Times reported that his camp claimed a 117-vote lead at 9:50 p.m., with 10 polling stations still counting [3]. At 9:50 p.m., the Central News Agency reported that Ms. Chang had declared victory [6]."
+        "Two county magistrate (縣長) races, in Hualien and Yunlin, ended on Saturday night with margins of a few hundred votes or fewer, and the runner-up in Hualien said he would ask for a recount (驗票), according to Taiwanese media [1][2][3].",
+        "In Hualien, 游淑貞 (Yu Shu-chen) of the 國民黨 (Kuomintang) declared victory (自行宣布當選) over 張峻 (Chang Chun), the independent (無黨籍) speaker (議長) of the county council. The Liberty Times reported a margin of 268 votes, citing estimates of 62,443 to 62,170 from Mr. Chang's campaign [1]; United Daily News gave 329 votes at 10 p.m. [4]. Mr. Chang said the gap was under 500 votes and that more than 2,500 ballots were invalid, the Central News Agency reported, and he said he would file for a recount to preserve the ballots [2]. \"今天差一些票，是努力不足，一定會勇敢承擔\" (\"Falling a few votes short today means our effort was not enough; I will bravely take responsibility,\" translated), he said [2]. 傅崐萁 (Fu Kun-chi), the Kuomintang legislator who backed Ms. Yu, said, \"一切依法辦理\" (\"Everything will be handled according to law,\" translated) [1].",
+        "In Yunlin, the lead between 張嘉郡 (Chang Chia-chun) of the Kuomintang and 劉建國 (Liu Chien-kuo) of the 民進黨 (Democratic Progressive Party) changed within minutes. United Daily News reported that at about 8:25 p.m. Ms. Chang was shown 863 votes ahead, and that after some townships recalculated, Mr. Liu's camp counted him 93 votes ahead [5]. The Liberty Times reported that his camp claimed a 117-vote lead at 9:50 p.m., with 10 polling stations (投票所) still counting [3]. At 9:50 p.m., the Central News Agency reported that Ms. Chang had declared victory [6]."
       ]
     },
     {
       "label": "Context",
       "paragraphs": [
-        "The Kuomintang and its allies have governed Hualien for 17 years, often by large margins; Hsu Chen-wei won 71.52 percent in 2018, the Liberty Times reported [1]. TVBS reported that the D.P.P. did not field a candidate there and instead cooperated with Mr. Chang [7]. Under the election law, a runner-up within 0.3 percent of valid votes may request a recount, United Daily News reported, a rule it said could apply to both counties [5]."
+        "The Kuomintang and its allies have governed Hualien for 17 years, often by large margins; 徐榛蔚 (Hsu Chen-wei) won 71.52 percent in 2018, the Liberty Times reported [1]. TVBS reported that the D.P.P. did not field a candidate there and instead cooperated with Mr. Chang [7]. Under the election law, a runner-up within 0.3 percent (千分之三) of valid votes may request a recount, United Daily News reported, a rule it said could apply to both counties [5]."
       ]
     },
     {
       "label": "What is unsettled",
       "paragraphs": [
-        "Outlets gave different margins in both counties, and none had an official final count. In Yunlin, United Daily News said both camps were heading to the county election commission and police had increased their presence [5]; it was not clear late Saturday whether Mr. Liu would request a recount. Focus Taiwan listed both counties as Kuomintang wins based on self-declared victories, while noting that results are official only when the Central Election Commission confirms them [8]."
+        "Outlets gave different margins in both counties, and none had an official final count. In Yunlin, United Daily News said both camps were heading to the county election commission (選委會) and police had increased their presence [5]; it was not clear late Saturday whether Mr. Liu would request a recount. Focus Taiwan listed both counties as Kuomintang wins based on self-declared victories, while noting that results are official only when the 中選會 (Central Election Commission) confirms them [8]."
       ]
     }
   ],
@@ -117,6 +117,155 @@
       "title": "LIVE UPDATE/Taiwan local elections live results",
       "title_en": "LIVE UPDATE/Taiwan local elections live results",
       "url": "https://focustaiwan.tw/politics/202611285002"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "游淑貞",
+      "pinyin": "yóu shú zhēn",
+      "zhuyin": "ㄧㄡˊ ㄕㄨˊ ㄓㄣ",
+      "en": "Yu Shu-chen",
+      "note": "Kuomintang candidate for Hualien County magistrate in 2026."
+    },
+    {
+      "zh": "國民黨",
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "Kuomintang (KMT), the main opposition party (blue camp)."
+    },
+    {
+      "zh": "張峻",
+      "pinyin": "zhāng jùn",
+      "zhuyin": "ㄓㄤ ㄐㄩㄣˋ",
+      "en": "Chang Chun",
+      "note": "Speaker of the Hualien County Council, independent candidate for magistrate."
+    },
+    {
+      "zh": "傅崐萁",
+      "pinyin": "fù kūn qí",
+      "zhuyin": "ㄈㄨˋ ㄎㄨㄣ ㄑㄧˊ",
+      "en": "Fu Kun-chi",
+      "note": "Kuomintang legislator from Hualien and leader of the party's legislative caucus."
+    },
+    {
+      "zh": "張嘉郡",
+      "pinyin": "zhāng jiā jùn",
+      "zhuyin": "ㄓㄤ ㄐㄧㄚ ㄐㄩㄣˋ",
+      "en": "Chang Chia-chun",
+      "note": "Kuomintang candidate for Yunlin County magistrate in 2026."
+    },
+    {
+      "zh": "劉建國",
+      "pinyin": "liú jiàn guó",
+      "zhuyin": "ㄌㄧㄡˊ ㄐㄧㄢˋ ㄍㄨㄛˊ",
+      "en": "Liu Chien-kuo",
+      "note": "Democratic Progressive Party legislator and candidate for Yunlin County magistrate in 2026."
+    },
+    {
+      "zh": "民進黨",
+      "pinyin": "mín jìn dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ",
+      "en": "Democratic Progressive Party",
+      "note": "Democratic Progressive Party, Taiwan's governing party (green camp)."
+    },
+    {
+      "zh": "徐榛蔚",
+      "pinyin": "xú zhēn wèi",
+      "zhuyin": "ㄒㄩˊ ㄓㄣ ㄨㄟˋ",
+      "en": "Hsu Chen-wei",
+      "note": "Outgoing magistrate of Hualien County, Kuomintang."
+    },
+    {
+      "zh": "中選會",
+      "pinyin": "zhōng xuǎn huì",
+      "zhuyin": "ㄓㄨㄥ ㄒㄩㄢˇ ㄏㄨㄟˋ",
+      "en": "Central Election Commission",
+      "note": "Central Election Commission, which runs and certifies elections and referendums."
+    },
+    {
+      "zh": "縣長",
+      "pinyin": "xiàn zhǎng",
+      "zhuyin": "ㄒㄧㄢˋ ㄓㄤˇ",
+      "en": "county magistrate",
+      "note": "The elected head of a county government."
+    },
+    {
+      "zh": "驗票",
+      "pinyin": "yàn piào",
+      "zhuyin": "ㄧㄢˋ ㄆㄧㄠˋ",
+      "en": "recount",
+      "note": "Inspection and recount of ballots, which a close runner-up can request."
+    },
+    {
+      "zh": "無黨籍",
+      "pinyin": "wú dǎng jí",
+      "zhuyin": "ㄨˊ ㄉㄤˇ ㄐㄧˊ",
+      "en": "independent",
+      "note": "Having no party affiliation."
+    },
+    {
+      "zh": "議長",
+      "pinyin": "yì zhǎng",
+      "zhuyin": "ㄧˋ ㄓㄤˇ",
+      "en": "council speaker",
+      "note": "The presiding officer of a city or county council."
+    },
+    {
+      "zh": "自行宣布當選",
+      "pinyin": "zì xíng xuān bù dāng xuǎn",
+      "zhuyin": "ㄗˋ ㄒㄧㄥˊ ㄒㄩㄢ ㄅㄨˋ ㄉㄤ ㄒㄩㄢˇ",
+      "en": "self-declared victory",
+      "note": "A candidate declaring victory from the campaign's own count before official results."
+    },
+    {
+      "zh": "投票所",
+      "pinyin": "tóu piào suǒ",
+      "zhuyin": "ㄊㄡˊ ㄆㄧㄠˋ ㄙㄨㄛˇ",
+      "en": "polling station",
+      "note": "Where voters cast ballots."
+    },
+    {
+      "zh": "千分之三",
+      "pinyin": "qiān fēn zhī sān",
+      "zhuyin": "ㄑㄧㄢ ㄈㄣ ㄓ ㄙㄢ",
+      "en": "three per thousand",
+      "note": "The 0.3 percent margin within which a runner-up may request a recount."
+    },
+    {
+      "zh": "選委會",
+      "pinyin": "xuǎn wěi huì",
+      "zhuyin": "ㄒㄩㄢˇ ㄨㄟˇ ㄏㄨㄟˋ",
+      "en": "election commission",
+      "note": "A local election commission under the Central Election Commission."
+    },
+    {
+      "zh": "今天差一些票",
+      "pinyin": "jīn tiān chà yī xiē piào",
+      "zhuyin": "ㄐㄧㄣ ㄊㄧㄢ ㄔㄚˋ ㄧ ㄒㄧㄝ ㄆㄧㄠˋ",
+      "en": "today we fell a few votes short",
+      "note": "Part of Chang Chun's election-night remark."
+    },
+    {
+      "zh": "是努力不足",
+      "pinyin": "shì nǔ lì bù zú",
+      "zhuyin": "ㄕˋ ㄋㄨˇ ㄌㄧˋ ㄅㄨˋ ㄗㄨˊ",
+      "en": "our effort was not enough",
+      "note": "Part of Chang Chun's election-night remark."
+    },
+    {
+      "zh": "一定會勇敢承擔",
+      "pinyin": "yī dìng huì yǒng gǎn chéng dān",
+      "zhuyin": "ㄧ ㄉㄧㄥˋ ㄏㄨㄟˋ ㄩㄥˇ ㄍㄢˇ ㄔㄥˊ ㄉㄢ",
+      "en": "I will certainly bravely take responsibility",
+      "note": "Part of Chang Chun's election-night remark."
+    },
+    {
+      "zh": "一切依法辦理",
+      "pinyin": "yī qiè yī fǎ bàn lǐ",
+      "zhuyin": "ㄧ ㄑㄧㄝˋ ㄧ ㄈㄚˇ ㄅㄢˋ ㄌㄧˇ",
+      "en": "everything will be handled according to law",
+      "note": "Fu Kun-chi's response to the Hualien recount request."
     }
   ]
 }

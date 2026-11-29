@@ -51,25 +51,25 @@
     {
       "label": "What happened",
       "paragraphs": [
-        "Taiwan's statistics agency on Friday raised its forecast for economic growth in 2026 to 13.28 percent, up 2.23 percentage points from its August estimate, saying exports had run far ahead of expectations and investment had also been revised upward. [1][5] The agency, the Directorate-General of Budget, Accounting and Statistics, also lifted its forecast for 2027 to 6.51 percent from 6.04 percent. [1]",
+        "Taiwan's statistics agency on Friday raised (上修) its forecast for economic growth (經濟成長率) in 2026 to 13.28 percent, up 2.23 percentage points from its August estimate, saying exports (出口) had run far ahead of expectations and investment had also been revised upward. [1][5] The agency, the 主計總處 (Directorate-General of Budget, Accounting and Statistics), also lifted its forecast for 2027 to 6.51 percent from 6.04 percent. [1]",
         "The agency put third-quarter growth at 14.39 percent from a year earlier, 0.03 point above its October advance estimate, and revised the first and second quarters to 15.44 percent and 13.31 percent. It forecast growth of 10.42 percent in the fourth quarter, which would be the fifth consecutive quarter of double-digit expansion. [1][5]",
-        "Merchandise exports are forecast at $938.64 billion this year, an increase of 46.67 percent that the Central News Agency described as the largest in 50 years, and at $1.11 trillion in 2027, the first time above $1 trillion. [4] Real private investment is expected to grow 14.9 percent this year. Private consumption is forecast to grow 4.74 percent, 0.02 point lower than before, because stock market swings reduced the fourth-quarter estimate. [3]",
-        "Chen Shu-tzu, the minister who heads the agency, said, in remarks reported by the Economic Daily News and translated here, \"Exports will remain strong next year, which shows the domestic economy can be expected to keep growing strongly.\" [6]"
+        "Merchandise exports are forecast at $938.64 billion this year, an increase of 46.67 percent that the Central News Agency described as the largest in 50 years, and at $1.11 trillion in 2027, the first time above $1 trillion. [4] Real private investment (民間投資) is expected to grow 14.9 percent this year. Private consumption (民間消費) is forecast to grow 4.74 percent, 0.02 point lower than before, because stock market swings reduced the fourth-quarter estimate. [3]",
+        "陳淑姿 (Chen Shu-tzu), the minister who heads the agency, said, in remarks reported by the Economic Daily News and translated here, \"Exports will remain strong next year, which shows the domestic economy can be expected to keep growing strongly.\" [6]"
       ]
     },
     {
       "label": "Context",
       "paragraphs": [
         "The agency attributed the revision to exports of AI servers, tight supply of memory chips and substrates, and a recovery in traditional goods, CNA reported. [3] It expects GDP per capita of $46,767 this year and $50,779 in 2027, and consumer price increases of 2.07 percent this year and 1.96 percent next year. [1]",
-        "Tsai Yu-tai, who heads the agency's Department of Statistics, said the forecast took a slightly cautious view of exports because of possible further U.S. export controls and tighter regulation of AI after the Democratic Party's gains in the U.S. midterm elections. [2][3] Mr. Tsai said about 18 percent of Taiwan's AI server exports in the first 10 months went to four Southeast Asian countries now covered by expanded U.S. licensing requirements. [3] \"Overall the direction of AI development has not changed, and related equipment is still in short supply,\" he said, according to the Economic Daily News (translated). [6]",
-        "The National Development Council said the same day that its business-cycle signal stayed red in October for an 11th month, the longest such run on record, with the composite score down one point to 40. [9]"
+        "蔡鈺泰 (Tsai Yu-tai), who heads the agency's 綜合統計處 (Department of Statistics), said the forecast took a slightly cautious view of exports because of possible further U.S. export controls (出口管制) and tighter regulation of AI after the Democratic Party's gains in the U.S. midterm elections. [2][3] Mr. Tsai said about 18 percent of Taiwan's AI server exports in the first 10 months went to four Southeast Asian countries now covered by expanded U.S. licensing requirements. [3] \"Overall the direction of AI development has not changed, and related equipment is still in short supply,\" he said, according to the Economic Daily News (translated). [6]",
+        "The 國發會 (National Development Council) said the same day that its business-cycle signal (景氣燈號) stayed red in October for an 11th month, the longest such run on record, with the composite score down one point to 40. [9]"
       ]
     },
     {
       "label": "What is unsettled",
       "paragraphs": [
         "Outlets gave different reference years. Focus Taiwan said 13.28 percent would be the highest since 1978, when growth was 13.56 percent; CNA's Chinese-language report and the Economic Daily News cited Mr. Tsai as saying the highest since 1979; Liberty Times and China Times said 48 years. [2][3][5][6][7] China Times gave 2027 GDP per capita as $50,799; the agency's release says $50,779. [1][7]",
-        "The 2027 forecast includes a cash payment of NT$10,000 per person, which the National Development Council estimates adds 0.35 point to growth. China Times reported that a NT$20,000 payment is not in the forecast and that the agency will reassess once a budget bill is released. [3][7] The Economic Daily News listed the agency's risk factors as the pace of AI infrastructure, U.S. export controls and financing costs, geopolitics, U.S. Section 301 tariffs and the legislature's review of the 2027 central government budget. [6]"
+        "The 2027 forecast includes a cash payment (普發現金) of NT$10,000 per person, which the National Development Council estimates adds 0.35 point to growth. China Times reported that a NT$20,000 payment is not in the forecast and that the agency will reassess once a budget bill is released. [3][7] The Economic Daily News listed the agency's risk factors as the pace of AI infrastructure, U.S. export controls and financing costs, geopolitics, U.S. Section 301 tariffs and the legislature's review of the 2027 central government budget. [6]"
       ]
     }
   ],
@@ -154,6 +154,99 @@
       "title": "10月景氣燈號連11紅史上最長　廠商看好比例高於看壞",
       "title_en": "October business signal red for 11th month, longest on record; more firms optimistic than pessimistic",
       "url": "https://www.cna.com.tw/news/afe/202611270201.aspx"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "主計總處",
+      "pinyin": "zhǔ jì zǒng chù",
+      "zhuyin": "ㄓㄨˇ ㄐㄧˋ ㄗㄨㄥˇ ㄔㄨˋ",
+      "en": "Directorate-General of Budget, Accounting and Statistics",
+      "note": "Directorate-General of Budget, Accounting and Statistics (DGBAS), the cabinet statistics agency."
+    },
+    {
+      "zh": "陳淑姿",
+      "pinyin": "chén shú zī",
+      "zhuyin": "ㄔㄣˊ ㄕㄨˊ ㄗ",
+      "en": "Chen Shu-tzu",
+      "note": "Minister of the Directorate-General of Budget, Accounting and Statistics."
+    },
+    {
+      "zh": "蔡鈺泰",
+      "pinyin": "cài yù tài",
+      "zhuyin": "ㄘㄞˋ ㄩˋ ㄊㄞˋ",
+      "en": "Tsai Yu-tai",
+      "note": "Head of the DGBAS Department of Statistics."
+    },
+    {
+      "zh": "綜合統計處",
+      "pinyin": "zòng hé tǒng jì chù",
+      "zhuyin": "ㄗㄨㄥˋ ㄏㄜˊ ㄊㄨㄥˇ ㄐㄧˋ ㄔㄨˋ",
+      "en": "Department of Statistics",
+      "note": "Department of Statistics at the DGBAS."
+    },
+    {
+      "zh": "國發會",
+      "pinyin": "guó fā huì",
+      "zhuyin": "ㄍㄨㄛˊ ㄈㄚ ㄏㄨㄟˋ",
+      "en": "National Development Council",
+      "note": "National Development Council, the cabinet planning agency."
+    },
+    {
+      "zh": "上修",
+      "pinyin": "shàng xiū",
+      "zhuyin": "ㄕㄤˋ ㄒㄧㄡ",
+      "en": "revise upward",
+      "note": "Raising a forecast or estimate."
+    },
+    {
+      "zh": "經濟成長率",
+      "pinyin": "jīng jì chéng zhǎng lǜ",
+      "zhuyin": "ㄐㄧㄥ ㄐㄧˋ ㄔㄥˊ ㄓㄤˇ ㄌㄩˋ",
+      "en": "economic growth rate",
+      "note": "The annual rate of GDP growth."
+    },
+    {
+      "zh": "出口",
+      "pinyin": "chū kǒu",
+      "zhuyin": "ㄔㄨ ㄎㄡˇ",
+      "en": "exports",
+      "note": "Goods sold abroad, the main driver of Taiwan's economy."
+    },
+    {
+      "zh": "民間投資",
+      "pinyin": "mín jiān tóu zī",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄢ ㄊㄡˊ ㄗ",
+      "en": "private investment",
+      "note": "Investment by businesses rather than government."
+    },
+    {
+      "zh": "民間消費",
+      "pinyin": "mín jiān xiāo fèi",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄢ ㄒㄧㄠ ㄈㄟˋ",
+      "en": "private consumption",
+      "note": "Household spending in the national accounts."
+    },
+    {
+      "zh": "出口管制",
+      "pinyin": "chū kǒu guǎn zhì",
+      "zhuyin": "ㄔㄨ ㄎㄡˇ ㄍㄨㄢˇ ㄓˋ",
+      "en": "export controls",
+      "note": "Government limits on selling certain goods abroad, such as U.S. rules on AI chips."
+    },
+    {
+      "zh": "景氣燈號",
+      "pinyin": "jǐng qì dēng hào",
+      "zhuyin": "ㄐㄧㄥˇ ㄑㄧˋ ㄉㄥ ㄏㄠˋ",
+      "en": "business-cycle signal",
+      "note": "The National Development Council's monthly color-coded indicator; red means booming."
+    },
+    {
+      "zh": "普發現金",
+      "pinyin": "pǔ fā xiàn jīn",
+      "zhuyin": "ㄆㄨˇ ㄈㄚ ㄒㄧㄢˋ ㄐㄧㄣ",
+      "en": "universal cash payment",
+      "note": "A cash handout paid to every citizen."
     }
   ]
 }

@@ -1,140 +1,415 @@
 {
-  "beat": "cross-strait",
-  "chart": null,
-  "context": "Beijing claims Taiwan and has refused official talks with its government since 2016 because the governing party rejects the '1992 consensus.'",
+  "id": "tao-unification-mac-reply",
   "date": "2026-11-29",
-  "framing": [
-    {
-      "camp": "prc",
-      "outlets": "Taiwan Affairs Office",
-      "text": "Presented the vote as showing a desire for peace and exchanges, and restated the goal of unification and opposition to independence."
-    },
-    {
-      "camp": "blue",
-      "outlets": "United Daily News",
-      "text": "Carried the statement in full and stressed the likely continuation of exchanges such as the Taipei-Shanghai forum, quoting mainland scholars."
-    },
-    {
-      "camp": "green",
-      "outlets": "Liberty Times",
-      "text": "Framed the story around Mr. Shen's dismissal of the statement during his thank-you tour."
-    },
-    {
-      "camp": "international",
-      "outlets": "Reuters (as carried by Nikkei Asia)",
-      "text": "Called it a 'new call for reunification' and placed it alongside Chinese military activity before the vote."
-    }
-  ],
+  "beat": "cross-strait",
   "headline": "Beijing says Taiwan's vote cannot stop unification, and Taipei tells it to respect voters' choices",
   "headline_zh": "九合一選舉結束  國台辦稱繼續深化兩岸交流合作",
-  "id": "tao-unification-mac-reply",
+  "context": "Beijing claims Taiwan and has refused official talks with its government since 2016, when the Democratic Progressive Party, which rejects the '1992 consensus,' returned to power.",
   "sections": [
     {
       "label": "What happened",
       "paragraphs": [
-        "China's Taiwan Affairs Office said on Sunday that however Taiwan's politics change, they cannot block \"the historical trend that the motherland must and will inevitably be reunified\" (translated), in a written response to the island's local elections. Taiwan's Mainland Affairs Council replied that Beijing should respect Taiwan's democratic system and the choices of its people. [1][2][3]",
-        "The office's spokeswoman, Zhang Han, said Beijing had \"noted the relevant situation\" and that wanting \"peace, development, exchanges and cooperation\" was mainstream opinion on the island (translated). She said Beijing would keep to the one-China principle and the \"1992 consensus,\" deepen exchanges and \"integrated development,\" \"resolutely strike at 'Taiwan independence' separatist forces\" and oppose external interference (translated). [1][2]",
-        "The council called on Beijing to face the results \"pragmatically\" and to engage Taiwan's elected government \"without preconditions,\" on the basis of \"equality and dignity.\" It said the vote showed the \"maturity and resilience\" of Taiwan's democracy. [3][7]",
-        "Puma Shen, the governing party's defeated candidate for mayor of Taipei, whom the office has listed as a \"diehard\" supporter of independence, told reporters during a thank-you motorcade that people could \"just listen and leave it at that\" (translated), the Liberty Times reported. [2][5]"
+        "China's 國台辦 (Taiwan Affairs Office) said on Sunday that no change in Taiwan's politics could stop \"the historical trend that the motherland must and will inevitably be reunified\" (translated), responding to Saturday's nine-in-one local elections (九合一). Taiwan's 陸委會 (Mainland Affairs Council) replied that Beijing should face the results pragmatically and respect the choices of Taiwan's people. [1][2][3]",
+        "The office's spokeswoman, 張晗 (Zhang Han), said in a written reply to reporters that Beijing had \"noted the relevant situation\" and that wanting peace, development, exchanges and cooperation was mainstream opinion on the island (translated). She said Beijing would keep to the one-China principle and the \"1992 consensus\" (九二共識), deepen exchanges and \"integrated development\" (融合發展), \"resolutely strike at 'Taiwan independence' separatist forces\" and oppose external interference (translated). [1][2][4]",
+        "In a written statement, the council called on Beijing to engage Taiwan's democratically elected government \"without preconditions\" and on the principles of \"equality and dignity,\" and said the vote showed the \"maturity and resilience\" of Taiwan's democracy. [3][7][8]",
+        "沈伯洋 (Puma Shen), the 民進黨 (Democratic Progressive Party) legislator who lost the Taipei mayoral race and whom the office has listed as a \"diehard\" supporter of independence (台獨頑固分子), said during a thank-you motorcade that people could \"just listen\" to what the office says \"and leave it at that\" (translated), the Liberty Times reported. [2][5]",
+        "Before the vote, Taiwan's 國防部 (Ministry of National Defense) reported 33 sorties by Chinese military aircraft, eight navy ships and four other government ships around Taiwan in the 24 hours to Saturday morning, 27 of the sorties crossing the median line (中線), China Times reported. [9] In the following 24 hours the ministry detected no Chinese military aircraft, and nine navy ships and four government ships, the Liberty Times reported. [10]"
       ]
     },
     {
       "label": "Context",
       "paragraphs": [
-        "Beijing suspended official dialogue after the Democratic Progressive Party returned to power in 2016. The party rejects the 1992 consensus, which the Kuomintang reads as both sides accepting that there is one China while each defines it differently. [7] In Saturday's vote the governing party doubled its city and county posts to 10, while the Kuomintang kept Taipei, New Taipei and Taoyuan and won 11. [2][7]",
-        "Reuters, in a report carried by Nikkei Asia, said China had sent dozens of warplanes and warships around Taiwan on Friday, before the vote, and that Beijing refuses to deal with President Lai Ching-te, whom it calls a separatist. [6] Bloomberg, in an analysis summarized by the Central News Agency, said the governing party's gains would make Beijing's effort to bring Taiwan under its control more difficult. [8]",
-        "Separately, China's Southern Theater Command said on Sunday that it had held a combat readiness patrol around Scarborough Shoal in the South China Sea, which China and the Philippines both claim. [9]"
+        "Beijing suspended official dialogue after the Democratic Progressive Party returned to power in 2016. The party has never accepted the 1992 consensus, which the 國民黨 (Kuomintang) reads as both sides acknowledging that there is one China, with each free to interpret what that means. [8] On Saturday the governing party doubled the cities and counties it runs to 10, including Taichung, while the Kuomintang held Taipei, where Mayor 蔣萬安 (Chiang Wan-an) was re-elected, and won 11. [2][8]",
+        "Bloomberg, in an analysis relayed by the Central News Agency, said the result would make Beijing's effort to bring Taiwan under its control more difficult and set back its plan to pursue closer ties through the Kuomintang. [11] Reuters, in a report carried by Nikkei Asia, said China sent dozens of warplanes and warships around Taiwan on Friday and refuses to deal with President 賴清德 (Lai Ching-te), whom it calls a separatist. [6] 張競 (Chang Ching), a military analyst and retired navy captain, told China Times on Saturday that the activity did not look designed to intimidate Taiwan, because Beijing usually pairs pressure with official statements and none had been made. [9]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "United Daily News, a blue-camp paper, stressed the Taipei-Shanghai forum (雙城論壇). It reported, citing China Review News, that 嚴安林 (Yan Anlin), a Shanghai scholar, said Mr. Chiang's re-election meant the forum could continue, and quoted 黃介正 (Alexander Huang) of 淡江大學 (Tamkang University) as urging Mr. Lai to let it proceed to ease tensions. [12][13] 王智盛 (Wang Zhisheng) of 中央警察大學 (Central Police University) told the Central News Agency that Beijing might soften its stance while pursuing \"precision united front\" (精準統戰) work with groups like farmers' associations. [14]",
+        "Others pointed to pressure and to the Kuomintang's line. 張峻豪 (Chang Chun-hao) of 東海大學 (Tunghai University) told Bloomberg that Beijing might step up efforts to influence Taiwan's elections through cognitive warfare and military exercises. [11] 郭育仁 (Yujen Kuo) of the 國策研究院 (Institute for National Policy Research) said Mr. Shen had limited the Kuomintang's tilt toward China, Storm Media reported. [15] The Liberty Times, relaying an Asahi Shimbun interview, cited Yoshiyuki Ogasawara, a Japanese scholar, as saying the pro-China stance of 鄭麗文 (Cheng Li-wun), the Kuomintang chairwoman, could be a liability in 2028. [16]"
       ]
     },
     {
       "label": "What is unsettled",
       "paragraphs": [
-        "Beijing has not said how it will deal with local governments the governing party now leads, such as Taichung. United Daily News reported that with Mayor Chiang Wan-an's re-election in Taipei, the annual Taipei-Shanghai city forum was expected to continue, and quoted Yan Anlin of a Shanghai international strategy research association as saying the result showed most Taiwanese wanted peace and development. [4]",
-        "Reuters noted that the Kuomintang chairwoman, Cheng Li-wun, who met Xi Jinping in April, said much work lay ahead for 2028 but named no candidate. [6]"
+        "The office's statement did not say how Beijing would deal with local governments the Democratic Progressive Party now leads, such as Taichung. [1] Taipei's city government plans to apply this week to host a Shanghai delegation, possibly in mid- to late December; whether the council approves is open, and United Daily News noted that in September the council twice rejected the officials proposed for a Shanghai advance team. [13]",
+        "Reports differ on the Kuomintang's losses: the Central News Agency and Focus Taiwan compared its 11 seats with the 14 it won in 2022, while the Commercial Times said it fell from 15 before the vote. [8][11][17]"
       ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "prc",
+      "outlets": "Taiwan Affairs Office",
+      "text": "Presented the vote as showing that most Taiwanese want peace and exchanges, and restated the goals of unification and of striking at independence forces."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, China Times, Commercial Times",
+      "text": "Led with the unification line but stressed the expected continuation of the Taipei-Shanghai forum, quoted a mainland scholar, and carried Kuomintang calls for the Lai government not to block it; China Times quoted an analyst who played down the PLA activity."
+    },
+    {
+      "camp": "green",
+      "outlets": "Liberty Times, Taipei Times",
+      "text": "Built the story around Mr. Shen's dismissal of the statement and the council's call for respect for voters; the Taipei Times added that a former council chairman admitted in 2006 to making up the term '1992 consensus' in 2000, and the Liberty Times highlighted that no Chinese aircraft were detected on election day."
+    },
+    {
+      "camp": "independent",
+      "outlets": "CNA, Focus Taiwan, Storm Media",
+      "text": "Carried both statements and a range of scholars, from those expecting a softer Beijing to those describing large-scale Chinese interference."
+    },
+    {
+      "camp": "international",
+      "outlets": "Reuters (as carried by Nikkei Asia), Bloomberg (as relayed by CNA)",
+      "text": "Called it a 'new call for reunification' and tied it to Chinese military activity before the vote; Bloomberg framed the result as a setback for Beijing's strategy."
     }
   ],
   "sources": [
     {
-      "date": "2026-11-29",
-      "lean": "prc",
       "n": 1,
       "outlet": "Taiwan Affairs Office",
+      "lean": "prc",
       "title": "国务院台办发言人就台湾地区“九合一”选举结果表态",
       "title_en": "Taiwan Affairs Office spokesperson comments on the results of the Taiwan region's 'nine-in-one' elections",
-      "url": "https://www.gwytb.gov.cn/xwdt/xwfb/wyly/202611/t20261129_12827288.htm"
+      "url": "https://www.gwytb.gov.cn/xwdt/xwfb/wyly/202611/t20261129_12827288.htm",
+      "date": "2026-11-29"
     },
     {
-      "date": "2026-11-29",
-      "lean": "independent",
       "n": 2,
       "outlet": "CNA",
+      "lean": "independent",
       "title": "九合一選舉結束  國台辦稱繼續深化兩岸交流合作",
       "title_en": "After the local elections, the TAO says it will keep deepening cross-strait exchanges",
-      "url": "https://www.cna.com.tw/news/acn/202611290033.aspx"
+      "url": "https://www.cna.com.tw/news/acn/202611290033.aspx",
+      "date": "2026-11-29"
     },
     {
-      "date": "2026-11-29",
-      "lean": "independent",
       "n": 3,
       "outlet": "CNA",
+      "lean": "independent",
       "title": "回應國台辦發言  陸委會籲中共務實面對選舉結果",
       "title_en": "Responding to the TAO, the Mainland Affairs Council urges Beijing to face the results pragmatically",
-      "url": "https://www.cna.com.tw/news/acn/202611290040.aspx"
+      "url": "https://www.cna.com.tw/news/acn/202611290040.aspx",
+      "date": "2026-11-29"
     },
     {
-      "date": "2026-11-29",
-      "lean": "blue",
       "n": 4,
       "outlet": "United Daily News",
+      "lean": "blue",
       "title": "針對台灣九合一選舉結果 大陸國台辦說話了",
       "title_en": "Mainland's Taiwan Affairs Office speaks on Taiwan's local election results",
-      "url": "https://udn.com/news/story/7331/9908668"
+      "url": "https://udn.com/news/story/7331/9908668",
+      "date": "2026-11-29"
     },
     {
-      "date": "2026-11-29",
-      "lean": "green",
       "n": 5,
       "outlet": "Liberty Times",
+      "lean": "green",
       "title": "國台辦喊「擋不住統一趨勢」 沈伯洋冷回：大家聽聽就好",
-      "title_en": "TAO says unification trend cannot be stopped; Puma Shen: just listen and leave it",
-      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657540"
+      "title_en": "TAO says the unification trend cannot be stopped; Puma Shen: just listen and leave it",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657540",
+      "date": "2026-11-29"
     },
     {
-      "date": "2026-11-29",
-      "lean": "international",
       "n": 6,
       "outlet": "Reuters (as carried by Nikkei Asia)",
+      "lean": "international",
       "title": "China responds to Taiwan election with new call for 'reunification'",
       "title_en": "China responds to Taiwan election with new call for 'reunification'",
-      "url": "https://asia.nikkei.com/politics/international-relations/taiwan-tensions/china-responds-to-taiwan-election-with-new-call-for-reunification"
+      "url": "https://asia.nikkei.com/politics/international-relations/taiwan-tensions/china-responds-to-taiwan-election-with-new-call-for-reunification",
+      "date": "2026-11-29"
     },
     {
-      "date": "2026-11-29",
-      "lean": "independent",
       "n": 7,
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "MAC urges China to respect elections",
+      "title_en": "MAC urges China to respect elections",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/11/30/2003868612",
+      "date": "2026-11-30"
+    },
+    {
+      "n": 8,
       "outlet": "Focus Taiwan",
+      "lean": "independent",
       "title": "Taiwan calls on Beijing to respect voters' choices after local elections",
       "title_en": "Taiwan calls on Beijing to respect voters' choices after local elections",
-      "url": "https://focustaiwan.tw/politics/202611290008"
+      "url": "https://focustaiwan.tw/politics/202611290008",
+      "date": "2026-11-29"
     },
     {
-      "date": "2026-11-29",
-      "lean": "independent",
-      "n": 8,
-      "outlet": "CNA",
+      "n": 9,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "選舉期間中共45機艦繞台 張競：對台施壓官方必喊話 莫杞人憂天",
+      "title_en": "45 Chinese aircraft and ships around Taiwan during the election; Chang Ching: real pressure would come with official statements, no need to worry",
+      "url": "https://www.chinatimes.com/realtimenews/20261128002496-260417",
+      "date": "2026-11-28"
+    },
+    {
+      "n": 10,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "選舉日共機休息！昨9艘共艦在台海周邊活動 未偵獲共機擾台",
+      "title_en": "No Chinese aircraft on election day; nine Chinese warships active around the Strait",
+      "url": "https://def.ltn.com.tw/article/breakingnews/5657211",
+      "date": "2026-11-29"
+    },
+    {
+      "n": 11,
+      "outlet": "Bloomberg (as relayed by CNA)",
+      "lean": "international",
       "title": "民進黨地方選舉席次與得票大增　彭博：北京對台布局受挫",
       "title_en": "DPP's local seats and votes surge; Bloomberg says Beijing's Taiwan strategy set back",
-      "url": "https://www.cna.com.tw/news/aipl/202611293002.aspx"
+      "url": "https://www.cna.com.tw/news/aipl/202611293002.aspx",
+      "date": "2026-11-29"
     },
     {
-      "date": "2026-11-29",
-      "lean": "independent",
-      "n": 9,
+      "n": 12,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "蔣萬安突破「洋流」 陸學者嚴安林：台北市民選擇了雙城論壇",
+      "title_en": "Chiang breaks the 'Shen wave'; mainland scholar Yan Anlin: Taipei voters chose the twin-city forum",
+      "url": "https://udn.com/news/story/7331/9909296",
+      "date": "2026-11-29"
+    },
+    {
+      "n": 13,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "雙城論壇選後啟動申請！本周送件陸委會 藍籲綠勿抵制",
+      "title_en": "Twin-city forum application starts after the vote; papers go to the MAC this week as KMT urges DPP not to block it",
+      "url": "https://udn.com/news/story/7331/9909592",
+      "date": "2026-11-30"
+    },
+    {
+      "n": 14,
       "outlet": "CNA",
-      "title": "共軍南海民主礁海空戰備警巡",
-      "title_en": "PLA holds air and sea combat readiness patrol at Scarborough Shoal",
-      "url": "https://www.cna.com.tw/news/acn/202611290158.aspx"
+      "lean": "independent",
+      "title": "九合一選舉結果陸續出爐　分析：對兩岸關係影響有限",
+      "title_en": "As local results come in, analysts see limited effect on cross-strait relations",
+      "url": "https://www.cna.com.tw/news/acn/202611280159.aspx",
+      "date": "2026-11-28"
+    },
+    {
+      "n": 15,
+      "outlet": "Storm Media",
+      "lean": "independent",
+      "title": "中共介選規模史上最大？258萬次網攻、858億不法金流　學者揭北京「3大戰略」：2028有新一波攻勢",
+      "title_en": "Largest Chinese interference ever? Scholars describe Beijing's three strategies and expect a new push before 2028",
+      "url": "https://www.storm.mg/article/11186192",
+      "date": "2026-11-29"
+    },
+    {
+      "n": 16,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "這次大選對2028有何影響？小笠原欣幸點名鄭麗文：恐成扣分項！",
+      "title_en": "What the vote means for 2028: Ogasawara says Cheng Li-wun may be a liability",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657563",
+      "date": "2026-11-29"
+    },
+    {
+      "n": 17,
+      "outlet": "Commercial Times",
+      "lean": "blue",
+      "title": "學者憂中共介選 加強灰色地帶操作",
+      "title_en": "Scholars worry about Chinese election interference and more gray-zone operations",
+      "url": "https://www.chinatimes.com/newspapers/20261130000266-260203",
+      "date": "2026-11-30"
     }
-  ]
+  ],
+  "terms": [
+    {
+      "zh": "國台辦",
+      "pinyin": "Guótáibàn",
+      "zhuyin": "ㄍㄨㄛˊ ㄊㄞˊ ㄅㄢˋ",
+      "en": "Taiwan Affairs Office",
+      "note": "Beijing's cabinet-level office for Taiwan policy, short for 國務院台灣事務辦公室."
+    },
+    {
+      "zh": "陸委會",
+      "pinyin": "Lùwěihuì",
+      "zhuyin": "ㄌㄨˋ ㄨㄟˇ ㄏㄨㄟˋ",
+      "en": "Mainland Affairs Council",
+      "note": "Taiwan's cabinet agency in charge of China policy."
+    },
+    {
+      "zh": "九合一",
+      "pinyin": "jiǔ hé yī",
+      "zhuyin": "ㄐㄧㄡˇ ㄏㄜˊ ㄧ",
+      "en": "nine-in-one",
+      "note": "Taiwan's combined local elections, in which nine levels of local office are chosen on one day."
+    },
+    {
+      "zh": "張晗",
+      "pinyin": "Zhāng Hán",
+      "zhuyin": "ㄓㄤ ㄏㄢˊ",
+      "en": "Zhang Han",
+      "note": "Spokeswoman of China's Taiwan Affairs Office."
+    },
+    {
+      "zh": "九二共識",
+      "pinyin": "jiǔ èr gòngshì",
+      "zhuyin": "ㄐㄧㄡˇ ㄦˋ ㄍㄨㄥˋ ㄕˋ",
+      "en": "1992 consensus",
+      "note": "A disputed understanding on 'one China' that Beijing and the Kuomintang accept and the Democratic Progressive Party rejects."
+    },
+    {
+      "zh": "融合發展",
+      "pinyin": "rónghé fāzhǎn",
+      "zhuyin": "ㄖㄨㄥˊ ㄏㄜˊ ㄈㄚ ㄓㄢˇ",
+      "en": "integrated development",
+      "note": "Beijing's term for drawing Taiwanese people and businesses into China's economy and society."
+    },
+    {
+      "zh": "沈伯洋",
+      "pinyin": "Shěn Bóyáng",
+      "zhuyin": "ㄕㄣˇ ㄅㄛˊ ㄧㄤˊ",
+      "en": "Puma Shen",
+      "note": "Legislator and defeated Taipei mayoral candidate, Democratic Progressive Party."
+    },
+    {
+      "zh": "民進黨",
+      "pinyin": "Mínjìndǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ",
+      "en": "Democratic Progressive Party",
+      "note": "Taiwan's governing party."
+    },
+    {
+      "zh": "台獨頑固分子",
+      "pinyin": "Táidú wángù fènzǐ",
+      "zhuyin": "ㄊㄞˊ ㄉㄨˊ ㄨㄢˊ ㄍㄨˋ ㄈㄣˋ ㄗˇ",
+      "en": "diehard Taiwan independence supporter",
+      "note": "Label Beijing gives to Taiwanese politicians it sanctions."
+    },
+    {
+      "zh": "國防部",
+      "pinyin": "Guófángbù",
+      "zhuyin": "ㄍㄨㄛˊ ㄈㄤˊ ㄅㄨˋ",
+      "en": "Ministry of National Defense",
+      "note": "Taiwan's defense ministry, which publishes daily counts of Chinese military activity."
+    },
+    {
+      "zh": "中線",
+      "pinyin": "zhōngxiàn",
+      "zhuyin": "ㄓㄨㄥ ㄒㄧㄢˋ",
+      "en": "median line",
+      "note": "The informal dividing line down the Taiwan Strait."
+    },
+    {
+      "zh": "國民黨",
+      "pinyin": "Guómíndǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "Taiwan's main opposition party, which favors closer ties with China."
+    },
+    {
+      "zh": "蔣萬安",
+      "pinyin": "Jiǎng Wàn'ān",
+      "zhuyin": "ㄐㄧㄤˇ ㄨㄢˋ ㄢ",
+      "en": "Chiang Wan-an",
+      "note": "Mayor of Taipei, Kuomintang, re-elected on Nov. 28."
+    },
+    {
+      "zh": "賴清德",
+      "pinyin": "Lài Qīngdé",
+      "zhuyin": "ㄌㄞˋ ㄑㄧㄥ ㄉㄜˊ",
+      "en": "Lai Ching-te",
+      "note": "President of Taiwan and chairman of the Democratic Progressive Party."
+    },
+    {
+      "zh": "張競",
+      "pinyin": "Zhāng Jìng",
+      "zhuyin": "ㄓㄤ ㄐㄧㄥˋ",
+      "en": "Chang Ching",
+      "note": "Taiwanese military analyst, a senior researcher at the 中華戰略學會 (a strategy society) and a retired navy captain."
+    },
+    {
+      "zh": "雙城論壇",
+      "pinyin": "Shuāngchéng lùntán",
+      "zhuyin": "ㄕㄨㄤ ㄔㄥˊ ㄌㄨㄣˋ ㄊㄢˊ",
+      "en": "twin-city forum",
+      "note": "The annual Taipei-Shanghai city forum; this year it is Taipei's turn to host."
+    },
+    {
+      "zh": "嚴安林",
+      "pinyin": "Yán Ānlín",
+      "zhuyin": "ㄧㄢˊ ㄢ ㄌㄧㄣˊ",
+      "en": "Yan Anlin",
+      "note": "Shanghai scholar who heads an international strategy research association."
+    },
+    {
+      "zh": "黃介正",
+      "pinyin": "Huáng Jièzhèng",
+      "zhuyin": "ㄏㄨㄤˊ ㄐㄧㄝˋ ㄓㄥˋ",
+      "en": "Alexander Huang",
+      "note": "Associate professor of international affairs and strategic studies at Tamkang University; uses the English name Alexander Huang (Alexander Chieh-cheng Huang)."
+    },
+    {
+      "zh": "淡江大學",
+      "pinyin": "Dànjiāng Dàxué",
+      "zhuyin": "ㄉㄢˋ ㄐㄧㄤ ㄉㄚˋ ㄒㄩㄝˊ",
+      "en": "Tamkang University",
+      "note": "Private university in New Taipei."
+    },
+    {
+      "zh": "王智盛",
+      "pinyin": "Wáng Zhìshèng",
+      "zhuyin": "ㄨㄤˊ ㄓˋ ㄕㄥˋ",
+      "en": "Wang Zhisheng",
+      "note": "Professor of border police studies at Central Police University; romanized in pinyin; own spelling not confirmed."
+    },
+    {
+      "zh": "中央警察大學",
+      "pinyin": "Zhōngyāng Jǐngchá Dàxué",
+      "zhuyin": "ㄓㄨㄥ ㄧㄤ ㄐㄧㄥˇ ㄔㄚˊ ㄉㄚˋ ㄒㄩㄝˊ",
+      "en": "Central Police University",
+      "note": "Taiwan's national police academy."
+    },
+    {
+      "zh": "精準統戰",
+      "pinyin": "jīngzhǔn tǒngzhàn",
+      "zhuyin": "ㄐㄧㄥ ㄓㄨㄣˇ ㄊㄨㄥˇ ㄓㄢˋ",
+      "en": "precision united front",
+      "note": "Targeted Chinese influence work aimed at specific groups in Taiwan."
+    },
+    {
+      "zh": "張峻豪",
+      "pinyin": "Zhāng Jùnháo",
+      "zhuyin": "ㄓㄤ ㄐㄩㄣˋ ㄏㄠˊ",
+      "en": "Chang Chun-hao",
+      "note": "Professor of political science at Tunghai University; spelling as on the university's faculty page."
+    },
+    {
+      "zh": "東海大學",
+      "pinyin": "Dōnghǎi Dàxué",
+      "zhuyin": "ㄉㄨㄥ ㄏㄞˇ ㄉㄚˋ ㄒㄩㄝˊ",
+      "en": "Tunghai University",
+      "note": "Private university in Taichung."
+    },
+    {
+      "zh": "郭育仁",
+      "pinyin": "Guō Yùrén",
+      "zhuyin": "ㄍㄨㄛ ㄩˋ ㄖㄣˊ",
+      "en": "Yujen Kuo",
+      "note": "Vice president of the Institute for National Policy Research and director of the Institute of China and Asia-Pacific Studies at National Sun Yat-sen University; uses the English name Yujen Kuo."
+    },
+    {
+      "zh": "國策研究院",
+      "pinyin": "Guócè Yánjiùyuàn",
+      "zhuyin": "ㄍㄨㄛˊ ㄘㄜˋ ㄧㄢˊ ㄐㄧㄡˋ ㄩㄢˋ",
+      "en": "Institute for National Policy Research",
+      "note": "Taipei think tank that held a post-election panel on Nov. 29."
+    },
+    {
+      "zh": "鄭麗文",
+      "pinyin": "Zhèng Lìwén",
+      "zhuyin": "ㄓㄥˋ ㄌㄧˋ ㄨㄣˊ",
+      "en": "Cheng Li-wun",
+      "note": "Chairwoman of the Kuomintang."
+    }
+  ],
+  "chart": null
 }

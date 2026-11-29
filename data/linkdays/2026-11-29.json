@@ -1,786 +1,1495 @@
 {
   "date": "2026-11-29",
+  "week": "2026-11-23",
+  "summaries": {
+    "all": "The day's links follow the aftermath of the Nov. 28 local elections: the Kuomintang's leadership turmoil and by-elections, recounts in Yunlin, Hualien and Douliu, Beijing's response and Taipower's next steps after the nuclear referendum. They also cover Gigabyte's account of an Nvidia rack found in Shanghai, vote-buying detentions and a high school baseball final.",
+    "politics": "The Kuomintang's resignations and review meeting, the eight legislative by-elections, analysts' readings for 2028, and the recount filings and their precedents.",
+    "cross-strait": "The Taiwan Affairs Office statement on the vote, the Mainland Affairs Council's reply, PLA activity around polling day and the outlook for the Taipei-Shanghai forum.",
+    "economy": "Gigabyte's statement on the GB300 rack, new U.S. controls on AI chips to Southeast Asia, Nvidia's U.S. hearings and the stock market's outlook.",
+    "energy": "Taipower's restart steps after the nuclear referendum, the cabinet's conditions, the Referendum Act and electricity prices.",
+    "society": "Vote-buying detentions in Pingtung and elsewhere, polling-day violations, election-nullification suits and ballot-counting practice.",
+    "culture": "Pingzhen High's Black Panther Flag title and a recent graduate's Blue Jays contract."
+  },
   "links": [
     {
       "beat": "politics",
-      "date": "2026-11-29",
-      "lean": "independent",
-      "note": "Source for: Recounts sought in Yunlin and Hualien as court finds voter registers missing during ballot sealing",
       "outlet": "CNA",
-      "title": "雲林完成638個票匭查封　2選舉名冊、3袋用餘票未尋獲",
-      "title_en": "Yunlin finishes sealing 638 ballot boxes; two voter registers and three bags of unused ballots not found",
-      "url": "https://www.cna.com.tw/news/aloc/202611290172.aspx"
-    },
-    {
-      "beat": "politics",
-      "date": "2026-11-29",
-      "lean": "green",
-      "note": "Source for: Recounts sought in Yunlin and Hualien as court finds voter registers missing during ballot sealing",
-      "outlet": "Liberty Times",
-      "title": "耗時9小時封庫！雲林縣長驗票流程、用餘票名冊遺失 法官將開會認定",
-      "title_en": "Nine hours to seal the vault: judges to meet on Yunlin recount process and missing registers and unused ballots",
-      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657760"
-    },
-    {
-      "beat": "politics",
-      "date": "2026-11-29",
-      "lean": "blue",
-      "note": "Source for: Recounts sought in Yunlin and Hualien as court finds voter registers missing during ballot sealing",
-      "outlet": "United Daily News",
-      "title": "雲林縣長驗票現場驚爆選舉名冊和空白票憑空消失 加派法官全力追查",
-      "title_en": "Voter registers and blank ballots go missing at Yunlin recount site; more judges sent to search",
-      "url": "https://udn.com/news/story/124652/9909453"
-    },
-    {
-      "beat": "politics",
-      "date": "2026-11-29",
-      "lean": "blue",
-      "note": "Source for: Recounts sought in Yunlin and Hualien as court finds voter registers missing during ballot sealing",
-      "outlet": "China Times",
-      "title": "雲林縣長驗票  部分選舉名冊、空白票不見了？選委會發聲",
-      "title_en": "Yunlin recount: some registers and blank ballots missing? Election commission responds",
-      "url": "https://www.chinatimes.com/realtimenews/20261129002997-260407"
-    },
-    {
-      "beat": "politics",
-      "date": "2026-11-29",
       "lean": "independent",
-      "note": "Source for: Recounts sought in Yunlin and Hualien as court finds voter registers missing during ballot sealing",
-      "outlet": "PTS",
-      "title": "雲林僅差173票張嘉郡聲請驗票 地院查封票匭擬20日內完成計票",
-      "title_en": "Chang Chia-chun seeks recount after 173-vote loss; court seals boxes, plans to finish within 20 days",
-      "url": "https://news.pts.org.tw/article/837867"
-    },
-    {
-      "beat": "politics",
-      "date": "2026-11-29",
-      "lean": "independent",
-      "note": "Source for: Recounts sought in Yunlin and Hualien as court finds voter registers missing during ballot sealing",
-      "outlet": "CNA",
-      "title": "張峻聲請驗票花蓮地院將查封344個票匭　游淑貞：尊重民主機制",
-      "title_en": "Chang Chun seeks recount; Hualien court to seal 344 boxes; Yu Shu-chen says she respects the democratic process",
-      "url": "https://www.cna.com.tw/news/aloc/202611290159.aspx"
-    },
-    {
-      "beat": "politics",
-      "date": "2026-11-29",
-      "lean": "independent",
-      "note": "Source for: Recounts sought in Yunlin and Hualien as court finds voter registers missing during ballot sealing",
-      "outlet": "PTS",
-      "title": "花蓮張峻質疑廢票過多聲請驗票 游淑貞：尊重個人的權益",
-      "title_en": "Hualien's Chang Chun questions high number of invalid ballots and seeks recount; Yu Shu-chen says she respects his rights",
-      "url": "https://news.pts.org.tw/article/837830"
-    },
-    {
-      "beat": "politics",
-      "date": "2026-11-29",
-      "lean": "green",
-      "note": "Source for: Recounts sought in Yunlin and Hualien as court finds voter registers missing during ballot sealing",
-      "outlet": "Liberty Times",
-      "title": "花蓮縣長票差357票全面驗票 游淑貞：尊重民主機制",
-      "title_en": "Full recount in Hualien after 357-vote margin; Yu Shu-chen says she respects the democratic process",
-      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657448"
-    },
-    {
-      "beat": "politics",
-      "date": "2026-11-29",
-      "lean": "independent",
-      "note": "Source for: Recounts sought in Yunlin and Hualien as court finds voter registers missing during ballot sealing",
-      "outlet": "Focus Taiwan",
-      "title": "3 election candidates to seek recounts after narrow defeats",
-      "title_en": "3 election candidates to seek recounts after narrow defeats",
-      "url": "https://focustaiwan.tw/politics/202611290014"
-    },
-    {
-      "beat": "politics",
-      "date": "2026-11-29",
-      "lean": "blue",
-      "note": "Source for: Recounts sought in Yunlin and Hualien as court finds voter registers missing during ballot sealing",
-      "outlet": "United Daily News",
-      "title": "雲林縣長選舉的關鍵票匭重新計票 使藍綠縣長、市長大逆轉",
-      "title_en": "Recount of key ballot boxes reverses Yunlin magistrate and Douliu mayor results",
-      "url": "https://udn.com/news/story/124652/9908516"
-    },
-    {
-      "beat": "politics",
-      "date": "2026-11-29",
-      "lean": "blue",
-      "note": "Source for: Recounts sought in Yunlin and Hualien as court finds voter registers missing during ballot sealing",
-      "outlet": "China Times",
-      "title": "雲林選票藍綠板塊位移 藍失3萬票綠增2.5萬票結局改寫",
-      "title_en": "Yunlin vote shifts: KMT loses 30,000 votes, DPP gains 25,000, changing the outcome",
-      "url": "https://www.chinatimes.com/realtimenews/20261129002876-260407"
-    },
-    {
-      "beat": "politics",
-      "date": "2026-11-29",
-      "lean": "independent",
-      "note": "Source for: Recounts sought in Yunlin and Hualien as court finds voter registers missing during ballot sealing",
-      "outlet": "Focus Taiwan",
-      "title": "KMT chair Cheng calls off U.K. visit after election setbacks",
-      "title_en": "KMT chair Cheng calls off U.K. visit after election setbacks",
-      "url": "https://focustaiwan.tw/politics/202611290016"
-    },
-    {
-      "beat": "politics",
-      "date": "2026-11-29",
-      "lean": "independent",
-      "note": "Source for: Kuomintang chairwoman cancels U.K. trip as two deputies offer to resign and by-elections near",
-      "outlet": "CNA",
       "title": "九合一選舉結果揭曉　鄭麗文以選後工作為重、取消赴英訪問",
       "title_en": "After election results, Cheng Li-wun puts post-election work first and cancels U.K. visit",
-      "url": "https://www.cna.com.tw/news/aipl/202611290149.aspx"
+      "url": "https://www.cna.com.tw/news/aipl/202611290149.aspx",
+      "date": "2026-11-29",
+      "note": "Source for: Kuomintang chairwoman cancels U.K. trip as deputies offer to resign after local losses"
     },
     {
       "beat": "politics",
-      "date": "2026-11-29",
+      "outlet": "Focus Taiwan",
       "lean": "independent",
-      "note": "Source for: Kuomintang chairwoman cancels U.K. trip as two deputies offer to resign and by-elections near",
-      "outlet": "CNA",
-      "title": "國民黨30日開輔選檢討會議　李乾龍：需面對現實與全黨團結",
-      "title_en": "KMT to hold campaign review on Nov. 30; Lee Chien-lung says party must face reality and unite",
-      "url": "https://www.cna.com.tw/news/aipl/202611290157.aspx"
+      "title": "KMT chair Cheng calls off U.K. visit after election setbacks",
+      "title_en": "KMT chair Cheng calls off U.K. visit after election setbacks",
+      "url": "https://focustaiwan.tw/politics/202611290016",
+      "date": "2026-11-29",
+      "note": "Source for: Kuomintang chairwoman cancels U.K. trip as deputies offer to resign after local losses"
     },
     {
       "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "國民黨30日開輔選檢討會議　李乾龍：需面對現實與全黨團結",
+      "title_en": "KMT to hold campaign review on the 30th; Lee Chien-lung: party must face reality and unite",
+      "url": "https://www.cna.com.tw/news/aipl/202611290157.aspx",
       "date": "2026-11-29",
-      "lean": "green",
-      "note": "Source for: Kuomintang chairwoman cancels U.K. trip as two deputies offer to resign and by-elections near",
+      "note": "Source for: Kuomintang chairwoman cancels U.K. trip as deputies offer to resign after local losses"
+    },
+    {
+      "beat": "politics",
       "outlet": "SETN",
+      "lean": "green",
       "title": "國民黨丟4席縣市！祕書長李乾龍遞辭呈　鄭麗文尚未批准",
       "title_en": "KMT loses four counties and cities; Secretary-General Lee Chien-lung resigns, Cheng Li-wun has not approved",
-      "url": "https://www.setn.com/news/1946957"
+      "url": "https://www.setn.com/news/1946957",
+      "date": "2026-11-29",
+      "note": "Source for: Kuomintang chairwoman cancels U.K. trip as deputies offer to resign after local losses"
     },
     {
       "beat": "politics",
-      "date": "2026-11-29",
-      "lean": "green",
-      "note": "Source for: Kuomintang chairwoman cancels U.K. trip as two deputies offer to resign and by-elections near",
       "outlet": "Liberty Times",
+      "lean": "green",
       "title": "鄭麗文緊急取消訪英！黨內人士：去了就倒台 逼宮海嘯來了",
-      "title_en": "Cheng Li-wun abruptly cancels U.K. trip; party insiders say going would have toppled her",
-      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657651"
+      "title_en": "Cheng Li-wun abruptly cancels U.K. trip; party insiders: going would topple her, a tsunami of pressure is coming",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657651",
+      "date": "2026-11-29",
+      "note": "Source for: Kuomintang chairwoman cancels U.K. trip as deputies offer to resign after local losses"
     },
     {
       "beat": "politics",
-      "date": "2026-11-29",
-      "lean": "blue",
-      "note": "Source for: Kuomintang chairwoman cancels U.K. trip as two deputies offer to resign and by-elections near",
       "outlet": "United Daily News",
-      "title": "盼選戰檢討到他為止 李乾龍：黨內切割鄭麗文又說她輔選不力有欠公允",
-      "title_en": "Lee Chien-lung hopes review stops with him: unfair to cut Cheng off and then blame her campaigning",
-      "url": "https://udn.com/news/story/125082/9909219"
-    },
-    {
-      "beat": "politics",
-      "date": "2026-11-29",
       "lean": "blue",
-      "note": "Source for: Kuomintang chairwoman cancels U.K. trip as two deputies offer to resign and by-elections near",
-      "outlet": "China Times",
-      "title": "鄭麗文遭逼宮 羅友志曝國民黨「當務之急」：她下台幹嘛？",
-      "title_en": "As Cheng Li-wun faces calls to quit, Lo Yu-chih names the KMT's priority: why should she step down?",
-      "url": "https://www.chinatimes.com/realtimenews/20261129002786-260407"
+      "title": "盼選戰檢討到他為止 李乾龍：黨內切割鄭麗文又說她輔選不力有欠公允",
+      "title_en": "Lee Chien-lung hopes the review stops with him: unfair to cut Cheng off and then say she campaigned poorly",
+      "url": "https://udn.com/news/story/125082/9909219",
+      "date": "2026-11-29",
+      "note": "Source for: Kuomintang chairwoman cancels U.K. trip as deputies offer to resign after local losses"
     },
     {
       "beat": "politics",
-      "date": "2026-11-29",
-      "lean": "independent",
-      "note": "Source for: Kuomintang chairwoman cancels U.K. trip as two deputies offer to resign and by-elections near",
       "outlet": "PTS",
+      "lean": "independent",
       "title": "藍綠立委成功轉戰縣市長 就職後3個月內需完成補選",
       "title_en": "Legislators from both camps win local posts; by-elections due within three months of inauguration",
-      "url": "https://news.pts.org.tw/article/837869"
+      "url": "https://news.pts.org.tw/article/837869",
+      "date": "2026-11-29",
+      "note": "Source for: Kuomintang chairwoman cancels U.K. trip as deputies offer to resign after local losses"
     },
     {
       "beat": "politics",
-      "date": "2026-11-29",
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "2026 Elections: KMT leadership rocked by Taichung mayoral loss",
+      "title_en": "2026 Elections: KMT leadership rocked by Taichung mayoral loss",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/30/2003868625",
+      "date": "2026-11-30",
+      "note": "Source for: Kuomintang chairwoman cancels U.K. trip as deputies offer to resign after local losses"
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
       "lean": "independent",
-      "note": "Source for: Kuomintang chairwoman cancels U.K. trip as two deputies offer to resign and by-elections near",
-      "outlet": "Storm Media",
-      "title": "鄭麗文遭逼宮！李乾龍緩頰喊「她苦在心裡面」：六都選前把她切割得很乾淨",
-      "title_en": "As Cheng faces pressure, Lee Chien-lung says 'she is suffering inside' and the six cities cut her off before the vote",
-      "url": "https://www.storm.mg/article/11186204"
+      "title": "九合一選舉後新版圖　藍11綠10無黨1、花蓮雲林將驗票",
+      "title_en": "New map after the nine-in-one elections: KMT 11, DPP 10, independent 1; recounts in Hualien and Yunlin",
+      "url": "https://www.cna.com.tw/news/aipl/202611290011.aspx",
+      "date": "2026-11-29",
+      "note": "Source for: Kuomintang chairwoman cancels U.K. trip as deputies offer to resign after local losses"
     },
     {
       "beat": "politics",
+      "outlet": "CNA (relaying Bloomberg)",
+      "lean": "international",
+      "title": "民進黨地方選舉席次與得票大增　彭博：北京對台布局受挫",
+      "title_en": "DPP's local seats and votes surge; Bloomberg: Beijing's Taiwan strategy set back",
+      "url": "https://www.cna.com.tw/news/aipl/202611293002.aspx",
       "date": "2026-11-29",
-      "lean": "green",
-      "note": "Source for: Kuomintang chairwoman cancels U.K. trip as two deputies offer to resign and by-elections near",
-      "outlet": "Liberty Times",
-      "title": "幕後》縣市長倍增「只贏一點點」 綠營點破2028隱憂：藍白合+仇恨值",
-      "title_en": "Behind the scenes: DPP doubled its posts but 'won only a little,' strategists see 2028 risks in KMT-TPP cooperation",
-      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657673"
+      "note": "Source for: Kuomintang chairwoman cancels U.K. trip as deputies offer to resign after local losses"
     },
     {
       "beat": "politics",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Lai hails democratic process; KMT pledges self-review after local elections",
+      "title_en": "Lai hails democratic process; KMT pledges self-review after local elections",
+      "url": "https://focustaiwan.tw/politics/202611290002",
       "date": "2026-11-29",
-      "lean": "green",
-      "note": "Source for: Kuomintang chairwoman cancels U.K. trip as two deputies offer to resign and by-elections near",
-      "outlet": "Liberty Times",
-      "title": "這次大選對2028有何影響？小笠原欣幸點名鄭麗文：恐成扣分項！",
-      "title_en": "What does the vote mean for 2028? Ogasawara says Cheng Li-wun may be a liability",
-      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657563"
+      "note": "Source for: Kuomintang chairwoman cancels U.K. trip as deputies offer to resign after local losses"
     },
     {
       "beat": "politics",
-      "date": "2026-11-29",
-      "lean": "green",
-      "note": "Source for: Kuomintang chairwoman cancels U.K. trip as two deputies offer to resign and by-elections near",
-      "outlet": "SETN",
-      "title": "7席立委將補選！沈伯洋表態「需要我輔選就會出現」 自比坦克吸砲火",
-      "title_en": "Seven legislative seats face by-elections; Puma Shen says he will campaign wherever needed",
-      "url": "https://www.setn.com/news/1946989"
-    },
-    {
-      "beat": "politics",
-      "date": "2026-11-29",
-      "lean": "blue",
-      "note": "Source for: Kuomintang chairwoman cancels U.K. trip as two deputies offer to resign and by-elections near",
       "outlet": "United Daily News",
-      "title": "金門立委補選布局受矚...楊鎮浯、李文良被點名 8年前政治角色恐再互換",
-      "title_en": "Kinmen legislative by-election draws attention as Yang Chen-wu and Lee Wen-liang are named",
-      "url": "https://udn.com/news/story/124652/9909427"
+      "lean": "blue",
+      "title": "九合一延長賽…8席立委補選 國民黨贏4席即單獨過半",
+      "title_en": "Nine-in-one overtime: eight legislative by-elections; KMT needs four for an outright majority",
+      "url": "https://udn.com/news/story/6656/9909731",
+      "date": "2026-11-30",
+      "note": "Source for: Kuomintang chairwoman cancels U.K. trip as deputies offer to resign after local losses"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "新聞眼／宮鬥不停 藍再不團結 2028提前打包",
+      "title_en": "News eye: endless palace intrigue; if the KMT does not unite, it can pack up early for 2028",
+      "url": "https://udn.com/news/story/125082/9909738",
+      "date": "2026-11-30",
+      "note": "Source for: Kuomintang chairwoman cancels U.K. trip as deputies offer to resign after local losses"
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "鄭麗文遭逼宮 羅友志曝國民黨「當務之急」：她下台幹嘛？",
+      "title_en": "As Cheng Li-wun faces pressure to quit, Luo You-zhi names the KMT's priority: why should she step down?",
+      "url": "https://www.chinatimes.com/realtimenews/20261129002786-260407",
+      "date": "2026-11-29",
+      "note": "Source for: Kuomintang chairwoman cancels U.K. trip as deputies offer to resign after local losses"
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "林泉忠：台北未翻轉執政  反映選民制衡心態",
+      "title_en": "Lim Chuan-tiong: Taipei not flipping reflects voters' wish for checks and balances",
+      "url": "https://www.cna.com.tw/news/aipl/202611290173.aspx",
+      "date": "2026-11-29",
+      "note": "Source for: Kuomintang chairwoman cancels U.K. trip as deputies offer to resign after local losses"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "這次大選對2028有何影響？小笠原欣幸點名鄭麗文：恐成扣分項！",
+      "title_en": "What does this election mean for 2028? Ogasawara names Cheng Li-wun as a possible liability",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657563",
+      "date": "2026-11-29",
+      "note": "Source for: Kuomintang chairwoman cancels U.K. trip as deputies offer to resign after local losses"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Nikkei Asia",
+      "lean": "international",
+      "title": "Taiwan's party chairs are the big local election winners",
+      "title_en": "Taiwan's party chairs are the big local election winners",
+      "url": "https://asia.nikkei.com/opinion/taiwan-s-party-chairs-are-the-big-local-election-winners",
+      "date": "2026-11-30",
+      "note": "Source for: Kuomintang chairwoman cancels U.K. trip as deputies offer to resign after local losses"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "幕後》縣市長倍增「只贏一點點」 綠營點破2028隱憂：藍白合+仇恨值",
+      "title_en": "Behind the scenes: DPP doubles its local posts but 'won only a little'; green camp names 2028 worries: blue-white alliance and hostility",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657673",
+      "date": "2026-11-29",
+      "note": "Source for: Kuomintang chairwoman cancels U.K. trip as deputies offer to resign after local losses"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "2026 Elections: Elected TPP presence grows broader",
+      "title_en": "2026 Elections: Elected TPP presence grows broader",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/30/2003868628",
+      "date": "2026-11-30",
+      "note": "Source for: Kuomintang chairwoman cancels U.K. trip as deputies offer to resign after local losses"
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "圖解2026九合一選舉結果　綠翻轉竹縣台中、藍守北北基桃",
+      "title_en": "Graphics: 2026 nine-in-one results; DPP flips Hsinchu County and Taichung, KMT holds Taipei, New Taipei, Keelung and Taoyuan",
+      "url": "https://www.cna.com.tw/news/aipl/202611295001.aspx",
+      "date": "2026-11-29",
+      "note": "Source for: Kuomintang chairwoman cancels U.K. trip as deputies offer to resign after local losses"
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "雲林完成638個票匭查封　2選舉名冊、3袋用餘票未尋獲",
+      "title_en": "Yunlin finishes sealing 638 ballot boxes; 2 voter registers, 3 bags of unused ballots not found",
+      "url": "https://www.cna.com.tw/news/aloc/202611290172.aspx",
+      "date": "2026-11-29",
+      "note": "Source for: Recounts sought in Yunlin and Hualien as court finds voter registers missing"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "耗時9小時封庫！雲林縣長驗票流程、用餘票名冊遺失 法官將開會認定",
+      "title_en": "Nine hours to seal the vault: Yunlin recount process, missing unused ballots and registers to be ruled on by judges",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657760",
+      "date": "2026-11-29",
+      "note": "Source for: Recounts sought in Yunlin and Hualien as court finds voter registers missing"
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "張嘉郡聲請全面驗票 法院查封638票匭最快本週開驗",
+      "title_en": "Chang Chia-chun seeks full recount; court seals 638 ballot boxes, counting could start this week",
+      "url": "https://www.cna.com.tw/news/aloc/202611290104.aspx",
+      "date": "2026-11-29",
+      "note": "Source for: Recounts sought in Yunlin and Hualien as court finds voter registers missing"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "雲林縣長驗票現場驚爆選舉名冊和空白票憑空消失 加派法官全力追查",
+      "title_en": "Voter registers and blank ballots vanish at Yunlin recount site; more judges sent to search",
+      "url": "https://udn.com/news/story/124652/9909453",
+      "date": "2026-11-29",
+      "note": "Source for: Recounts sought in Yunlin and Hualien as court finds voter registers missing"
+    },
+    {
+      "beat": "politics",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "雲林法院查封選票 估20天內完成重新計票",
+      "title_en": "Yunlin court seals ballots, expects recount within 20 days",
+      "url": "https://news.pts.org.tw/article/837835",
+      "date": "2026-11-29",
+      "note": "Source for: Recounts sought in Yunlin and Hualien as court finds voter registers missing"
+    },
+    {
+      "beat": "politics",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "雲林僅差173票張嘉郡聲請驗票 地院查封票匭擬20日內完成計票",
+      "title_en": "Chang Chia-chun seeks recount after 173-vote loss; court seals boxes, plans count within 20 days",
+      "url": "https://news.pts.org.tw/article/837867",
+      "date": "2026-11-29",
+      "note": "Source for: Recounts sought in Yunlin and Hualien as court finds voter registers missing"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "雲林驗票驚魂！2袋縣長票一度「消失」 部分選舉名冊、空白票沒找到",
+      "title_en": "Scare at Yunlin recount: two bags of magistrate ballots briefly 'disappear'; some registers and blank ballots not found",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657729",
+      "date": "2026-11-29",
+      "note": "Source for: Recounts sought in Yunlin and Hualien as court finds voter registers missing"
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "雲林縣長驗票  部分選舉名冊、空白票不見了？選委會發聲",
+      "title_en": "Yunlin magistrate recount: some registers and blank ballots missing? Election commission responds",
+      "url": "https://www.chinatimes.com/realtimenews/20261129002997-260407",
+      "date": "2026-11-29",
+      "note": "Source for: Recounts sought in Yunlin and Hualien as court finds voter registers missing"
+    },
+    {
+      "beat": "politics",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "花蓮張峻質疑廢票過多聲請驗票 游淑貞：尊重個人的權益",
+      "title_en": "Hualien's Chang Chun questions high invalid-ballot count, seeks recount; Yu Shu-chen: I respect individual rights",
+      "url": "https://news.pts.org.tw/article/837830",
+      "date": "2026-11-29",
+      "note": "Source for: Recounts sought in Yunlin and Hualien as court finds voter registers missing"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "3 election candidates to seek recounts after narrow defeats",
+      "title_en": "3 election candidates to seek recounts after narrow defeats",
+      "url": "https://focustaiwan.tw/politics/202611290014",
+      "date": "2026-11-29",
+      "note": "Source for: Recounts sought in Yunlin and Hualien as court finds voter registers missing"
+    },
+    {
+      "beat": "politics",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "花蓮查封344個票匭！張峻聲請驗票　游淑貞首度回應",
+      "title_en": "Hualien to seal 344 ballot boxes as Chang Chun seeks recount; Yu Shu-chen responds for the first time",
+      "url": "https://news.tvbs.com.tw/politics/4058262",
+      "date": "2026-11-29",
+      "note": "Source for: Recounts sought in Yunlin and Hualien as court finds voter registers missing"
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "控蓋2號卻算廢票！張峻陣營今聲請驗票  縣選委會封存票匭待法院裁定",
+      "title_en": "Ballots stamped for No. 2 counted as invalid, camp alleges; Chang Chun seeks recount as commission holds sealed boxes for court",
+      "url": "https://www.chinatimes.com/realtimenews/20261129001624-260407",
+      "date": "2026-11-29",
+      "note": "Source for: Recounts sought in Yunlin and Hualien as court finds voter registers missing"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "小輸游淑貞三五七票》張峻聲請驗票 花蓮地院今查封選票",
+      "title_en": "After 357-vote loss to Yu Shu-chen, Chang Chun seeks recount; Hualien court seals ballots today",
+      "url": "https://news.ltn.com.tw/news/politics/paper/1780444",
+      "date": "2026-11-30",
+      "note": "Source for: Recounts sought in Yunlin and Hualien as court finds voter registers missing"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Laws & Regulations Database (Ministry of Justice)",
+      "lean": "official",
+      "title": "公職人員選舉罷免法§69",
+      "title_en": "Public Officials Election and Recall Act, Article 69",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020010&flno=69",
+      "date": "2026-11-29",
+      "note": "Source for: Recounts sought in Yunlin and Hualien as court finds voter registers missing"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "差2票落選鄉代不能驗票違憲！公職人員選舉未來均可「非訟驗票」",
+      "title_en": "Barring recount for township councilor who lost by 2 votes unconstitutional; all public-office races may now seek recounts",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/4493299",
+      "date": "2023-11-17",
+      "note": "Source for: Recounts sought in Yunlin and Hualien as court finds voter registers missing"
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "最低差2票 斗六、新埔、大同聲請驗票",
+      "title_en": "Margins as small as 2 votes: Douliu, Xinpu and Datong losers seek recounts",
+      "url": "https://www.chinatimes.com/newspapers/20261130000523-260118",
+      "date": "2026-11-30",
+      "note": "Source for: Recounts sought in Yunlin and Hualien as court finds voter registers missing"
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "雲林僅差173票！張嘉郡驗票有望翻盤？8年前經典案例曝光",
+      "title_en": "Only 173 votes in Yunlin: could Chang Chia-chun's recount reverse it? A classic case from 8 years ago",
+      "url": "https://www.chinatimes.com/realtimenews/20261129000998-260407",
+      "date": "2026-11-29",
+      "note": "Source for: Recounts sought in Yunlin and Hualien as court finds voter registers missing"
+    },
+    {
+      "beat": "politics",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "北市重計票 法院判定柯以3567票勝選",
+      "title_en": "Taipei recount: court finds Ko won by 3,567 votes",
+      "url": "https://news.pts.org.tw/article/416100",
+      "date": "2018-12-13",
+      "note": "Source for: Recounts sought in Yunlin and Hualien as court finds voter registers missing"
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "張峻輸357票還能逆轉？花蓮34年前曾上演「驗票翻盤大戲」",
+      "title_en": "Can Chang Chun reverse a 357-vote loss? Hualien saw a recount reversal 34 years ago",
+      "url": "https://www.chinatimes.com/realtimenews/20261129001868-260407",
+      "date": "2026-11-29",
+      "note": "Source for: Recounts sought in Yunlin and Hualien as court finds voter registers missing"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "2票之差落選新豐鄉代！葉高潔拚到釋憲通過 驗票結果出爐",
+      "title_en": "Lost Xinfeng township council seat by 2 votes: recount result out after constitutional win",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/4570770",
+      "date": "2024-02-02",
+      "note": "Source for: Recounts sought in Yunlin and Hualien as court finds voter registers missing"
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "雲林選票藍綠板塊位移 藍失3萬票綠增2.5萬票結局改寫",
+      "title_en": "Shift in Yunlin's vote: KMT loses 30,000, DPP gains 25,000, outcome rewritten",
+      "url": "https://www.chinatimes.com/realtimenews/20261129002876-260407",
+      "date": "2026-11-29",
+      "note": "Source for: Recounts sought in Yunlin and Hualien as court finds voter registers missing"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "雲林縣長選舉張嘉郡只差173票落敗 今將聲請驗票法院說明法定SOP",
+      "title_en": "Chang Chia-chun loses Yunlin by 173 votes, to seek recount today; court explains legal procedure",
+      "url": "https://udn.com/news/story/124652/9908697",
+      "date": "2026-11-29",
+      "note": "Source for: Recounts sought in Yunlin and Hualien as court finds voter registers missing"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "雲林今驗票 票袋、名冊疑短少",
+      "title_en": "Yunlin recount today; ballot bags and registers appear to be missing",
+      "url": "https://udn.com/news/story/124652/9909735",
+      "date": "2026-11-30",
+      "note": "Source for: Recounts sought in Yunlin and Hualien as court finds voter registers missing"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "獨家》新竹縣新埔鎮長選戰激戰落幕 僅差19票擬聲請重新計票",
+      "title_en": "Exclusive: Xinpu township chief race decided by 19 votes; loser plans recount",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657252",
+      "date": "2026-11-29",
+      "note": "Source for: Recounts sought in Yunlin and Hualien as court finds voter registers missing"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "宜蘭大同鄉長選戰賴正蘭2票之差險勝 胡文聰將聲請驗票",
+      "title_en": "Datong township chief race won by 2 votes in Yilan; loser to seek recount",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657320",
+      "date": "2026-11-29",
+      "note": "Source for: Recounts sought in Yunlin and Hualien as court finds voter registers missing"
     },
     {
       "beat": "cross-strait",
-      "date": "2026-11-29",
-      "lean": "prc",
-      "note": "Source for: Beijing says Taiwan's vote cannot stop unification, and Taipei tells it to respect voters' choices",
       "outlet": "Taiwan Affairs Office",
+      "lean": "prc",
       "title": "国务院台办发言人就台湾地区“九合一”选举结果表态",
       "title_en": "Taiwan Affairs Office spokesperson comments on the results of the Taiwan region's 'nine-in-one' elections",
-      "url": "https://www.gwytb.gov.cn/xwdt/xwfb/wyly/202611/t20261129_12827288.htm"
+      "url": "https://www.gwytb.gov.cn/xwdt/xwfb/wyly/202611/t20261129_12827288.htm",
+      "date": "2026-11-29",
+      "note": "Source for: Beijing says Taiwan's vote cannot stop unification, and Taipei tells it to respect voters' choices"
     },
     {
       "beat": "cross-strait",
-      "date": "2026-11-29",
-      "lean": "independent",
-      "note": "Source for: Beijing says Taiwan's vote cannot stop unification, and Taipei tells it to respect voters' choices",
       "outlet": "CNA",
+      "lean": "independent",
       "title": "九合一選舉結束  國台辦稱繼續深化兩岸交流合作",
       "title_en": "After the local elections, the TAO says it will keep deepening cross-strait exchanges",
-      "url": "https://www.cna.com.tw/news/acn/202611290033.aspx"
+      "url": "https://www.cna.com.tw/news/acn/202611290033.aspx",
+      "date": "2026-11-29",
+      "note": "Source for: Beijing says Taiwan's vote cannot stop unification, and Taipei tells it to respect voters' choices"
     },
     {
       "beat": "cross-strait",
-      "date": "2026-11-29",
-      "lean": "independent",
-      "note": "Source for: Beijing says Taiwan's vote cannot stop unification, and Taipei tells it to respect voters' choices",
       "outlet": "CNA",
+      "lean": "independent",
       "title": "回應國台辦發言  陸委會籲中共務實面對選舉結果",
       "title_en": "Responding to the TAO, the Mainland Affairs Council urges Beijing to face the results pragmatically",
-      "url": "https://www.cna.com.tw/news/acn/202611290040.aspx"
+      "url": "https://www.cna.com.tw/news/acn/202611290040.aspx",
+      "date": "2026-11-29",
+      "note": "Source for: Beijing says Taiwan's vote cannot stop unification, and Taipei tells it to respect voters' choices"
     },
     {
       "beat": "cross-strait",
-      "date": "2026-11-29",
-      "lean": "blue",
-      "note": "Source for: Beijing says Taiwan's vote cannot stop unification, and Taipei tells it to respect voters' choices",
       "outlet": "United Daily News",
+      "lean": "blue",
       "title": "針對台灣九合一選舉結果 大陸國台辦說話了",
       "title_en": "Mainland's Taiwan Affairs Office speaks on Taiwan's local election results",
-      "url": "https://udn.com/news/story/7331/9908668"
+      "url": "https://udn.com/news/story/7331/9908668",
+      "date": "2026-11-29",
+      "note": "Source for: Beijing says Taiwan's vote cannot stop unification, and Taipei tells it to respect voters' choices"
     },
     {
       "beat": "cross-strait",
-      "date": "2026-11-29",
-      "lean": "green",
-      "note": "Source for: Beijing says Taiwan's vote cannot stop unification, and Taipei tells it to respect voters' choices",
       "outlet": "Liberty Times",
+      "lean": "green",
       "title": "國台辦喊「擋不住統一趨勢」 沈伯洋冷回：大家聽聽就好",
-      "title_en": "TAO says unification trend cannot be stopped; Puma Shen: just listen and leave it",
-      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657540"
+      "title_en": "TAO says the unification trend cannot be stopped; Puma Shen: just listen and leave it",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657540",
+      "date": "2026-11-29",
+      "note": "Source for: Beijing says Taiwan's vote cannot stop unification, and Taipei tells it to respect voters' choices"
     },
     {
       "beat": "cross-strait",
-      "date": "2026-11-29",
-      "lean": "international",
-      "note": "Source for: Beijing says Taiwan's vote cannot stop unification, and Taipei tells it to respect voters' choices",
       "outlet": "Reuters (as carried by Nikkei Asia)",
+      "lean": "international",
       "title": "China responds to Taiwan election with new call for 'reunification'",
       "title_en": "China responds to Taiwan election with new call for 'reunification'",
-      "url": "https://asia.nikkei.com/politics/international-relations/taiwan-tensions/china-responds-to-taiwan-election-with-new-call-for-reunification"
+      "url": "https://asia.nikkei.com/politics/international-relations/taiwan-tensions/china-responds-to-taiwan-election-with-new-call-for-reunification",
+      "date": "2026-11-29",
+      "note": "Source for: Beijing says Taiwan's vote cannot stop unification, and Taipei tells it to respect voters' choices"
     },
     {
       "beat": "cross-strait",
-      "date": "2026-11-29",
-      "lean": "independent",
-      "note": "Source for: Beijing says Taiwan's vote cannot stop unification, and Taipei tells it to respect voters' choices",
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "MAC urges China to respect elections",
+      "title_en": "MAC urges China to respect elections",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/11/30/2003868612",
+      "date": "2026-11-30",
+      "note": "Source for: Beijing says Taiwan's vote cannot stop unification, and Taipei tells it to respect voters' choices"
+    },
+    {
+      "beat": "cross-strait",
       "outlet": "Focus Taiwan",
+      "lean": "independent",
       "title": "Taiwan calls on Beijing to respect voters' choices after local elections",
       "title_en": "Taiwan calls on Beijing to respect voters' choices after local elections",
-      "url": "https://focustaiwan.tw/politics/202611290008"
+      "url": "https://focustaiwan.tw/politics/202611290008",
+      "date": "2026-11-29",
+      "note": "Source for: Beijing says Taiwan's vote cannot stop unification, and Taipei tells it to respect voters' choices"
     },
     {
       "beat": "cross-strait",
-      "date": "2026-11-29",
-      "lean": "independent",
-      "note": "Source for: Beijing says Taiwan's vote cannot stop unification, and Taipei tells it to respect voters' choices",
-      "outlet": "CNA",
-      "title": "民進黨地方選舉席次與得票大增　彭博：北京對台布局受挫",
-      "title_en": "DPP's local seats and votes surge; Bloomberg says Beijing's Taiwan strategy set back",
-      "url": "https://www.cna.com.tw/news/aipl/202611293002.aspx"
-    },
-    {
-      "beat": "cross-strait",
-      "date": "2026-11-29",
-      "lean": "independent",
-      "note": "Source for: Beijing says Taiwan's vote cannot stop unification, and Taipei tells it to respect voters' choices",
-      "outlet": "CNA",
-      "title": "共軍南海民主礁海空戰備警巡",
-      "title_en": "PLA holds air and sea combat readiness patrol at Scarborough Shoal",
-      "url": "https://www.cna.com.tw/news/acn/202611290158.aspx"
-    },
-    {
-      "beat": "energy",
-      "date": "2026-11-29",
+      "outlet": "China Times",
       "lean": "blue",
-      "note": "Source for: After the nuclear vote, Taipower outlines restart steps as the cabinet keeps its three conditions",
-      "outlet": "Economic Daily News (UDN)",
-      "title": "核電成主流民意！重啟核二核三 估每度電價成本可降0.33元、8%",
-      "title_en": "Nuclear power is now majority opinion: restarting No. 2 and No. 3 plants could cut cost per kWh by NT$0.33, or 8%",
-      "url": "https://udn.com/news/story/125076/9909395"
-    },
-    {
-      "beat": "energy",
-      "date": "2026-11-29",
-      "lean": "independent",
-      "note": "Source for: After the nuclear vote, Taipower outlines restart steps as the cabinet keeps its three conditions",
-      "outlet": "PTS",
-      "title": "廢除非核家園公投案通過 政院強調遵循三原則審慎作業",
-      "title_en": "Nuclear-free homeland referendum passes; cabinet stresses it will proceed cautiously under three principles",
-      "url": "https://news.pts.org.tw/article/837834"
-    },
-    {
-      "beat": "energy",
+      "title": "選舉期間中共45機艦繞台 張競：對台施壓官方必喊話 莫杞人憂天",
+      "title_en": "45 Chinese aircraft and ships around Taiwan during the election; Chang Ching: real pressure would come with official statements, no need to worry",
+      "url": "https://www.chinatimes.com/realtimenews/20261128002496-260417",
       "date": "2026-11-28",
-      "lean": "independent",
-      "note": "Source for: After the nuclear vote, Taipower outlines restart steps as the cabinet keeps its three conditions",
-      "outlet": "CNA",
-      "title": "廢除非核家園公投通過　經部：核電議題依3原則審慎推動",
-      "title_en": "Referendum passes; economics ministry says nuclear issue will be handled carefully under three principles",
-      "url": "https://www.cna.com.tw/news/afe/202611280198.aspx"
+      "note": "Source for: Beijing says Taiwan's vote cannot stop unification, and Taipei tells it to respect voters' choices"
     },
     {
-      "beat": "energy",
-      "date": "2026-11-29",
-      "lean": "green",
-      "note": "Source for: After the nuclear vote, Taipower outlines restart steps as the cabinet keeps its three conditions",
+      "beat": "cross-strait",
       "outlet": "Liberty Times",
-      "title": "廢除非核家園公投多數決通過 工商協進會：盼政府順應民意",
-      "title_en": "Referendum passes by majority; business association urges government to follow public opinion",
-      "url": "https://ec.ltn.com.tw/article/breakingnews/5657514"
-    },
-    {
-      "beat": "energy",
-      "date": "2026-11-29",
-      "lean": "independent",
-      "note": "Source for: After the nuclear vote, Taipower outlines restart steps as the cabinet keeps its three conditions",
-      "outlet": "Focus Taiwan",
-      "title": "Business groups urge post-election unity, energy policy shift",
-      "title_en": "Business groups urge post-election unity, energy policy shift",
-      "url": "https://focustaiwan.tw/business/202611290013"
-    },
-    {
-      "beat": "energy",
-      "date": "2026-11-29",
       "lean": "green",
-      "note": "Source for: After the nuclear vote, Taipower outlines restart steps as the cabinet keeps its three conditions",
+      "title": "選舉日共機休息！昨9艘共艦在台海周邊活動 未偵獲共機擾台",
+      "title_en": "No Chinese aircraft on election day; nine Chinese warships active around the Strait",
+      "url": "https://def.ltn.com.tw/article/breakingnews/5657211",
+      "date": "2026-11-29",
+      "note": "Source for: Beijing says Taiwan's vote cannot stop unification, and Taipei tells it to respect voters' choices"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "蔣萬安突破「洋流」 陸學者嚴安林：台北市民選擇了雙城論壇",
+      "title_en": "Chiang breaks the 'Shen wave'; mainland scholar Yan Anlin: Taipei voters chose the twin-city forum",
+      "url": "https://udn.com/news/story/7331/9909296",
+      "date": "2026-11-29",
+      "note": "Source for: Beijing says Taiwan's vote cannot stop unification, and Taipei tells it to respect voters' choices"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "雙城論壇選後啟動申請！本周送件陸委會 藍籲綠勿抵制",
+      "title_en": "Twin-city forum application starts after the vote; papers go to the MAC this week as KMT urges DPP not to block it",
+      "url": "https://udn.com/news/story/7331/9909592",
+      "date": "2026-11-30",
+      "note": "Source for: Beijing says Taiwan's vote cannot stop unification, and Taipei tells it to respect voters' choices"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "九合一選舉結果陸續出爐　分析：對兩岸關係影響有限",
+      "title_en": "As local results come in, analysts see limited effect on cross-strait relations",
+      "url": "https://www.cna.com.tw/news/acn/202611280159.aspx",
+      "date": "2026-11-28",
+      "note": "Source for: Beijing says Taiwan's vote cannot stop unification, and Taipei tells it to respect voters' choices"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Storm Media",
+      "lean": "independent",
+      "title": "中共介選規模史上最大？258萬次網攻、858億不法金流　學者揭北京「3大戰略」：2028有新一波攻勢",
+      "title_en": "Largest Chinese interference ever? Scholars describe Beijing's three strategies and expect a new push before 2028",
+      "url": "https://www.storm.mg/article/11186192",
+      "date": "2026-11-29",
+      "note": "Source for: Beijing says Taiwan's vote cannot stop unification, and Taipei tells it to respect voters' choices"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Commercial Times",
+      "lean": "blue",
+      "title": "學者憂中共介選 加強灰色地帶操作",
+      "title_en": "Scholars worry about Chinese election interference and more gray-zone operations",
+      "url": "https://www.chinatimes.com/newspapers/20261130000266-260203",
+      "date": "2026-11-30",
+      "note": "Source for: Beijing says Taiwan's vote cannot stop unification, and Taipei tells it to respect voters' choices"
+    },
+    {
+      "beat": "energy",
+      "outlet": "Economic Daily News (UDN)",
+      "lean": "blue",
+      "title": "核電成主流民意！重啟核二核三 估每度電價成本可降0.33元、8%",
+      "title_en": "Nuclear power is majority opinion: restarting No. 2 and No. 3 plants could cut cost per kWh by NT$0.33, or 8%",
+      "url": "https://udn.com/news/story/125076/9909395",
+      "date": "2026-11-29",
+      "note": "Source for: After the nuclear referendum passes, Taipower lists restart steps and the cabinet keeps its three conditions"
+    },
+    {
+      "beat": "energy",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "廢除非核家園公投案通過 政院強調遵循三原則審慎作業",
+      "title_en": "Referendum to abolish nuclear-free homeland passes; cabinet stresses careful work under three principles",
+      "url": "https://news.pts.org.tw/article/837834",
+      "date": "2026-11-29",
+      "note": "Source for: After the nuclear referendum passes, Taipower lists restart steps and the cabinet keeps its three conditions"
+    },
+    {
+      "beat": "energy",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "廢除非核家園公投通過　同意票743萬4677票",
+      "title_en": "Referendum to abolish nuclear-free homeland passes with 7,434,677 yes votes",
+      "url": "https://www.cna.com.tw/news/aipl/202611290009.aspx",
+      "date": "2026-11-29",
+      "note": "Source for: After the nuclear referendum passes, Taipower lists restart steps and the cabinet keeps its three conditions"
+    },
+    {
+      "beat": "energy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "廢除非核家園公投 通過",
+      "title_en": "Referendum to abolish nuclear-free homeland passes",
+      "url": "https://udn.com/news/story/125076/9908414",
+      "date": "2026-11-29",
+      "note": "Source for: After the nuclear referendum passes, Taipower lists restart steps and the cabinet keeps its three conditions"
+    },
+    {
+      "beat": "energy",
       "outlet": "Taipei Times",
+      "lean": "green",
       "title": "Nuclear energy referendum passes with 7 million ‘yes’ votes",
       "title_en": "Nuclear energy referendum passes with 7 million 'yes' votes",
-      "url": "https://www.taipeitimes.com/News/front/archives/2026/11/29/2003868573"
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/11/29/2003868573",
+      "date": "2026-11-29",
+      "note": "Source for: After the nuclear referendum passes, Taipower lists restart steps and the cabinet keeps its three conditions"
     },
     {
-      "beat": "economy",
+      "beat": "energy",
+      "outlet": "Ministry of Justice, Laws & Regulations Database",
+      "lean": "official",
+      "title": "公民投票法",
+      "title_en": "Referendum Act",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020050",
       "date": "2026-11-29",
-      "lean": "independent",
-      "note": "Source for: Gigabyte says Nvidia rack found in Shanghai was a licensed sample shipped to Malaysia",
+      "note": "Source for: After the nuclear referendum passes, Taipower lists restart steps and the cabinet keeps its three conditions"
+    },
+    {
+      "beat": "energy",
       "outlet": "CNA",
-      "title": "彭博追查GB300流入中國　技嘉：流程合法合規",
-      "title_en": "Bloomberg traces GB300 into China; Gigabyte says process was lawful and compliant",
-      "url": "https://www.cna.com.tw/news/afe/202611290171.aspx"
+      "lean": "independent",
+      "title": "廢除非核家園公投通過　經部：核電議題依3原則審慎推動",
+      "title_en": "Referendum passes; economics ministry says nuclear issue will be handled carefully under three principles",
+      "url": "https://www.cna.com.tw/news/afe/202611280198.aspx",
+      "date": "2026-11-28",
+      "note": "Source for: After the nuclear referendum passes, Taipower lists restart steps and the cabinet keeps its three conditions"
+    },
+    {
+      "beat": "energy",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Business groups urge post-election unity, energy policy shift",
+      "title_en": "Business groups urge post-election unity, energy policy shift",
+      "url": "https://focustaiwan.tw/business/202611290013",
+      "date": "2026-11-29",
+      "note": "Source for: After the nuclear referendum passes, Taipower lists restart steps and the cabinet keeps its three conditions"
+    },
+    {
+      "beat": "energy",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "廢除非核家園公投新北過關 核四廠所在地貢寮未通過",
+      "title_en": "Referendum passes in New Taipei but fails in Gongliao, site of the Fourth Nuclear Power Plant",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657309",
+      "date": "2026-11-28",
+      "note": "Source for: After the nuclear referendum passes, Taipower lists restart steps and the cabinet keeps its three conditions"
+    },
+    {
+      "beat": "energy",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "分析／廢除非核家園過關！反讓賴政府順水推舟發展核電　能源政策獲解套",
+      "title_en": "Analysis: referendum's passage lets the Lai government go with the flow on nuclear power, an energy-policy way out",
+      "url": "https://news.tvbs.com.tw/politics/4052445",
+      "date": "2026-11-29",
+      "note": "Source for: After the nuclear referendum passes, Taipower lists restart steps and the cabinet keeps its three conditions"
+    },
+    {
+      "beat": "energy",
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "Taiwan’s nuclear restart faces an environmental review dispute",
+      "title_en": "Taiwan's nuclear restart faces an environmental review dispute",
+      "url": "https://www.taipeitimes.com/News/feat/archives/2026/10/13/2003865856",
+      "date": "2026-10-13",
+      "note": "Source for: After the nuclear referendum passes, Taipower lists restart steps and the cabinet keeps its three conditions"
+    },
+    {
+      "beat": "energy",
+      "outlet": "Bloomberg (as carried by United Daily News)",
+      "lean": "international",
+      "title": "廢除非核家園公投743萬人力挺！彭博：晶片重鎮台灣迎核能政策轉折",
+      "title_en": "7.43 million back abolishing nuclear-free homeland; Bloomberg: chip hub Taiwan reaches a nuclear policy turning point",
+      "url": "https://udn.com/news/story/125076/9909045",
+      "date": "2026-11-29",
+      "note": "Source for: After the nuclear referendum passes, Taipower lists restart steps and the cabinet keeps its three conditions"
+    },
+    {
+      "beat": "energy",
+      "outlet": "Economic Daily News (UDN)",
+      "lean": "blue",
+      "title": "台電711億撥補到手…12月民生電價凍漲 半導體及AIDC電價還漲嗎？",
+      "title_en": "Taipower gets NT$71.1 billion subsidy; household rates frozen in December — will chip and AI data center rates still rise?",
+      "url": "https://udn.com/news/story/7238/9909393",
+      "date": "2026-11-29",
+      "note": "Source for: After the nuclear referendum passes, Taipower lists restart steps and the cabinet keeps its three conditions"
+    },
+    {
+      "beat": "energy",
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "2026 Elections: Referendum still leaves issues remaining: groups",
+      "title_en": "2026 Elections: Referendum still leaves issues remaining: groups",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/30/2003868630",
+      "date": "2026-11-30",
+      "note": "Source for: After the nuclear referendum passes, Taipower lists restart steps and the cabinet keeps its three conditions"
+    },
+    {
+      "beat": "energy",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "KMT demands Lai apologize as nuclear power restart nears approval",
+      "title_en": "KMT demands Lai apologize as nuclear power restart nears approval",
+      "url": "https://focustaiwan.tw/politics/202609030007",
+      "date": "2026-09-03",
+      "note": "Source for: After the nuclear referendum passes, Taipower lists restart steps and the cabinet keeps its three conditions"
     },
     {
       "beat": "economy",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "彭博追查GB300流入中國　技嘉：流程合法合規",
+      "title_en": "Bloomberg traces GB300 into China; Gigabyte says the process was lawful and compliant",
+      "url": "https://www.cna.com.tw/news/afe/202611290171.aspx",
       "date": "2026-11-29",
-      "lean": "green",
-      "note": "Source for: Gigabyte says Nvidia rack found in Shanghai was a licensed sample shipped to Malaysia",
+      "note": "Source for: Gigabyte says Nvidia rack found in Shanghai was a licensed sample shipped to Malaysia"
+    },
+    {
+      "beat": "economy",
       "outlet": "Liberty Times",
+      "lean": "green",
       "title": "外媒追查GB300流入中國 技嘉正式回應了",
       "title_en": "Foreign media trace GB300 into China; Gigabyte formally responds",
-      "url": "https://ec.ltn.com.tw/article/breakingnews/5657722"
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5657722",
+      "date": "2026-11-29",
+      "note": "Source for: Gigabyte says Nvidia rack found in Shanghai was a licensed sample shipped to Malaysia"
     },
     {
       "beat": "economy",
-      "date": "2026-11-29",
-      "lean": "blue",
-      "note": "Source for: Gigabyte says Nvidia rack found in Shanghai was a licensed sample shipped to Malaysia",
       "outlet": "United Daily News (CNA wire)",
+      "lean": "blue",
       "title": "彭博追查GB300流入中國大陸 技嘉：相關流程完整且合法合規",
       "title_en": "Bloomberg traces GB300 into mainland China; Gigabyte says the process was complete, lawful and compliant",
-      "url": "https://udn.com/news/story/7240/9909521"
+      "url": "https://udn.com/news/story/7240/9909521",
+      "date": "2026-11-29",
+      "note": "Source for: Gigabyte says Nvidia rack found in Shanghai was a licensed sample shipped to Malaysia"
     },
     {
       "beat": "economy",
-      "date": "2026-11-28",
+      "outlet": "United Daily News",
       "lean": "blue",
-      "note": "Source for: Gigabyte says Nvidia rack found in Shanghai was a licensed sample shipped to Malaysia",
-      "outlet": "Economic Daily News (UDN)",
       "title": "彭博：輝達GB300流入中國 牽涉黃樂",
-      "title_en": "Bloomberg: Nvidia GB300 flowed into China, involving Huang Le",
-      "url": "https://udn.com/news/story/125066/9906796"
+      "title_en": "Bloomberg: Nvidia GB300 reached China, with links to Huang Le",
+      "url": "https://udn.com/news/story/125066/9906796",
+      "date": "2026-11-28",
+      "note": "Source for: Gigabyte says Nvidia rack found in Shanghai was a licensed sample shipped to Malaysia"
     },
     {
       "beat": "economy",
-      "date": "2026-11-29",
+      "outlet": "Bloomberg (as relayed by CNA)",
+      "lean": "international",
+      "title": "輝達Blackwell晶片現蹤上海資料中心　涉爭議人物黃樂",
+      "title_en": "Nvidia Blackwell chips found at a Shanghai data center linked to a controversial figure",
+      "url": "https://www.cna.com.tw/news/aopl/202611273002.aspx",
+      "date": "2026-11-27",
+      "note": "Source for: Gigabyte says Nvidia rack found in Shanghai was a licensed sample shipped to Malaysia"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Commercial Times",
       "lean": "blue",
-      "note": "Source for: Gigabyte says Nvidia rack found in Shanghai was a licensed sample shipped to Malaysia",
-      "outlet": "Economic Daily News (UDN)",
-      "title": "外媒盯上台灣AI伺服器大量流向東南亞 科技業籲強化法遵",
-      "title_en": "Foreign media watch flow of Taiwanese AI servers to Southeast Asia; tech industry urges stronger compliance",
-      "url": "https://udn.com/news/story/7240/9908437"
+      "title": "美晶片禁令新規上路！防輝達晶片流向大陸 東南亞5國納管",
+      "title_en": "New U.S. chip rules take effect to stop Nvidia chips reaching the mainland; five countries brought under control",
+      "url": "https://www.chinatimes.com/realtimenews/20261117002791-260410",
+      "date": "2026-11-17",
+      "note": "Source for: Gigabyte says Nvidia rack found in Shanghai was a licensed sample shipped to Malaysia"
     },
     {
       "beat": "economy",
-      "date": "2026-11-29",
-      "lean": "green",
-      "note": "Source for: Gigabyte says Nvidia rack found in Shanghai was a licensed sample shipped to Malaysia",
+      "outlet": "Commercial Times (as carried by Yahoo)",
+      "lean": "blue",
+      "title": "美國將對AI晶片、伺服器輸出擴大管制 經濟部：共同防堵",
+      "title_en": "U.S. to widen controls on AI chip and server exports; economics ministry: we will block it together",
+      "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%9C%8B%E5%B0%87%E5%B0%8Dai%E6%99%B6%E7%89%87-%E4%BC%BA%E6%9C%8D%E5%99%A8%E8%BC%B8%E5%87%BA%E6%93%B4%E5%A4%A7%E7%AE%A1%E5%88%B6-%E7%B6%93%E6%BF%9F%E9%83%A8-%E5%85%B1%E5%90%8C%E9%98%B2%E5%A0%B5-130213589.html",
+      "date": "2026-11-17",
+      "note": "Source for: Gigabyte says Nvidia rack found in Shanghai was a licensed sample shipped to Malaysia"
+    },
+    {
+      "beat": "economy",
       "outlet": "Liberty Times",
-      "title": "黃仁勳回鍋惹怒美國會！點名川普持股限期交代 黃樂案簡報藏轉折",
-      "title_en": "Jensen Huang's return angers U.S. Congress; lawmakers press Trump over Nvidia shares",
-      "url": "https://ec.ltn.com.tw/article/breakingnews/5657331"
+      "lean": "green",
+      "title": "美加強出口管制 金融時報：輝達停止向東南亞4國出貨",
+      "title_en": "As the U.S. tightens export controls, FT says Nvidia halts shipments to four Southeast Asian countries",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5654904",
+      "date": "2026-11-27",
+      "note": "Source for: Gigabyte says Nvidia rack found in Shanghai was a licensed sample shipped to Malaysia"
     },
     {
       "beat": "economy",
+      "outlet": "Nikkei Asia",
+      "lean": "international",
+      "title": "Nvidia server suppliers halt Southeast Asia shipments over US curbs",
+      "title_en": "Nvidia server suppliers halt Southeast Asia shipments over US curbs",
+      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/nvidia-server-suppliers-halt-southeast-asia-shipments-over-us-curbs",
+      "date": "2026-11-21",
+      "note": "Source for: Gigabyte says Nvidia rack found in Shanghai was a licensed sample shipped to Malaysia"
+    },
+    {
+      "beat": "economy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "外媒盯上台灣AI伺服器大量流向東南亞 科技業籲強化法遵",
+      "title_en": "Foreign media watch the flow of Taiwanese AI servers to Southeast Asia; tech industry urges stronger compliance",
+      "url": "https://udn.com/news/story/7240/9908437",
       "date": "2026-11-29",
-      "lean": "independent",
-      "note": "Source for: Gigabyte says Nvidia rack found in Shanghai was a licensed sample shipped to Malaysia",
+      "note": "Source for: Gigabyte says Nvidia rack found in Shanghai was a licensed sample shipped to Malaysia"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "黃仁勳回鍋惹怒美國會！點名川普持股限期交代 黃樂案簡報藏轉折",
+      "title_en": "Jensen Huang's return angers Congress; lawmakers press Trump over Nvidia shares",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5657331",
+      "date": "2026-11-29",
+      "note": "Source for: Gigabyte says Nvidia rack found in Shanghai was a licensed sample shipped to Malaysia"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "US Senate to question Jensen Huang",
+      "title_en": "US Senate to question Jensen Huang",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2026/11/30/2003868598",
+      "date": "2026-11-30",
+      "note": "Source for: Gigabyte says Nvidia rack found in Shanghai was a licensed sample shipped to Malaysia"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Bloomberg (as relayed by CNA)",
+      "lean": "international",
+      "title": "白宮國家經濟會議主席：若證實最先進晶片流入中國　美將收緊管制",
+      "title_en": "White House economic adviser: U.S. will tighten controls if top chips are confirmed to have reached China",
+      "url": "https://www.cna.com.tw/news/aopl/202611303001.aspx",
+      "date": "2026-11-30",
+      "note": "Source for: Gigabyte says Nvidia rack found in Shanghai was a licensed sample shipped to Malaysia"
+    },
+    {
+      "beat": "economy",
       "outlet": "CNA",
+      "lean": "independent",
       "title": "台股選後動向　投顧：聚焦黃仁勳聽證會、美利率決策",
       "title_en": "Taiwan stocks after the election: advisers focus on Huang hearings and U.S. rate decision",
-      "url": "https://www.cna.com.tw/news/afe/202611290035.aspx"
+      "url": "https://www.cna.com.tw/news/afe/202611290035.aspx",
+      "date": "2026-11-29",
+      "note": "Source for: Gigabyte says Nvidia rack found in Shanghai was a licensed sample shipped to Malaysia"
     },
     {
-      "beat": "society",
+      "beat": "economy",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "選後台股》法人：年底作帳行情 上漲機率較高",
+      "title_en": "Post-election stocks: institutions see better odds of a year-end rally",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5657567",
       "date": "2026-11-29",
-      "lean": "independent",
-      "note": "Source for: Five detained in Pingtung vote-buying cases as police log 177 polling-day incidents",
+      "note": "Source for: Gigabyte says Nvidia rack found in Shanghai was a licensed sample shipped to Malaysia"
+    },
+    {
+      "beat": "economy",
       "outlet": "CNA",
-      "title": "屏檢嚴查賄選連辦3案　聲押5人獲准",
-      "title_en": "Pingtung prosecutors pursue three vote-buying cases; five detained",
-      "url": "https://www.cna.com.tw/news/asoc/202611290139.aspx"
+      "lean": "independent",
+      "title": "輝達高階晶片伺服器遭違法銷香港　基檢搜索扣50台、3嫌羈押禁見",
+      "title_en": "Servers with high-end Nvidia chips illegally sold to Hong Kong; Keelung prosecutors seize 50, three detained",
+      "url": "https://www.cna.com.tw/news/asoc/202605210392.aspx",
+      "date": "2026-05-21",
+      "note": "Source for: Gigabyte says Nvidia rack found in Shanghai was a licensed sample shipped to Malaysia"
     },
     {
-      "beat": "society",
-      "date": "2026-11-29",
-      "lean": "green",
-      "note": "Source for: Five detained in Pingtung vote-buying cases as police log 177 polling-day incidents",
-      "outlet": "Liberty Times",
-      "title": "當選無效？屏東賄選案滾雪球 收押5人含當選人樁腳",
-      "title_en": "Elections voided? Pingtung vote-buying cases grow; five detained, including winners' campaign workers",
-      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657639"
+      "beat": "economy",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "彭博指我擬嚴管高階晶片輸中 經濟部：與美協商共同管制出口",
+      "title_en": "Bloomberg says Taiwan plans tighter controls on high-end chips to China; ministry says it is consulting the U.S.",
+      "url": "https://news.pts.org.tw/article/812638",
+      "date": "2026-06-11",
+      "note": "Source for: Gigabyte says Nvidia rack found in Shanghai was a licensed sample shipped to Malaysia"
     },
     {
-      "beat": "society",
-      "date": "2026-11-29",
-      "lean": "blue",
-      "note": "Source for: Five detained in Pingtung vote-buying cases as police log 177 polling-day incidents",
+      "beat": "economy",
       "outlet": "United Daily News",
-      "title": "3票2千元、每票最高2千元…投票日屏檢連辦3賄選案 5人收押",
-      "title_en": "NT$2,000 for three votes, up to NT$2,000 a vote: Pingtung prosecutors bring three cases on polling day, five detained",
-      "url": "https://udn.com/news/story/7321/9909396"
+      "lean": "blue",
+      "title": "徐遵慈／黃仁勳事件 對東南亞AI投發影響",
+      "title_en": "Hsu Tsun-tzu: How the Jensen Huang affair affects AI investment in Southeast Asia",
+      "url": "https://udn.com/news/story/123296/9902396",
+      "date": "2026-11-26",
+      "note": "Source for: Gigabyte says Nvidia rack found in Shanghai was a licensed sample shipped to Malaysia"
     },
     {
       "beat": "society",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "屏檢嚴查賄選連辦3案　聲押5人獲准",
+      "title_en": "Pingtung prosecutors pursue three vote-buying cases; detention of five approved",
+      "url": "https://www.cna.com.tw/news/asoc/202611290139.aspx",
       "date": "2026-11-29",
-      "lean": "green",
-      "note": "Source for: Five detained in Pingtung vote-buying cases as police log 177 polling-day incidents",
+      "note": "Source for: Five detained in Pingtung vote-buying cases brought on election day"
+    },
+    {
+      "beat": "society",
       "outlet": "Liberty Times",
-      "title": "台中候選人陳茂井、黃永光涉賄選收押 雙雙落選",
-      "title_en": "Two Taichung candidates detained for alleged vote buying both lose",
-      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657759"
+      "lean": "green",
+      "title": "當選無效？屏東賄選案滾雪球 收押5人含當選人樁腳",
+      "title_en": "Elections void? Pingtung vote-buying cases grow; five detained include winners' agents",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657639",
+      "date": "2026-11-29",
+      "note": "Source for: Five detained in Pingtung vote-buying cases brought on election day"
     },
     {
       "beat": "society",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "3票2千元、每票最高2千元…投票日屏檢連辦3賄選案 5人收押",
+      "title_en": "NT$2,000 for 3 votes, up to NT$2,000 a vote: Pingtung prosecutors bring 3 cases on polling day, 5 detained",
+      "url": "https://udn.com/news/story/7321/9909396",
       "date": "2026-11-29",
+      "note": "Source for: Five detained in Pingtung vote-buying cases brought on election day"
+    },
+    {
+      "beat": "society",
+      "outlet": "Liberty Times",
       "lean": "green",
-      "note": "Source for: Five detained in Pingtung vote-buying cases as police log 177 polling-day incidents",
+      "title": "台中候選人陳茂井、黃永光涉賄選收押 雙雙落選",
+      "title_en": "Taichung candidates detained for alleged vote buying both lose",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657759",
+      "date": "2026-11-29",
+      "note": "Source for: Five detained in Pingtung vote-buying cases brought on election day"
+    },
+    {
+      "beat": "society",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "涉賄選 觸犯反滲透法 國民黨翁語含當選南市議員 檢擬提當選無效",
+      "title_en": "KMT's Weng, accused of vote buying and violating Anti-Infiltration Act, wins Tainan council seat; prosecutors weigh nullification suit",
+      "url": "https://news.ltn.com.tw/news/politics/paper/1780436",
+      "date": "2026-11-30",
+      "note": "Source for: Five detained in Pingtung vote-buying cases brought on election day"
+    },
+    {
+      "beat": "society",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "2026台南市議員當選結果／帶親友大陸遊！被控賄選違反滲透法羈押月餘 翁語含仍當選成黑馬",
+      "title_en": "Tainan council results: detained a month over China trips, Weng still wins as a dark horse",
+      "url": "https://udn.com/news/story/125080/9908059",
+      "date": "2026-11-28",
+      "note": "Source for: Five detained in Pingtung vote-buying cases brought on election day"
+    },
+    {
+      "beat": "society",
       "outlet": "Taipei Times",
+      "lean": "green",
       "title": "2026 Elections: Police investigate 177 poll incidents across the nation",
       "title_en": "2026 Elections: Police investigate 177 poll incidents across the nation",
-      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/29/2003868588"
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/29/2003868588",
+      "date": "2026-11-29",
+      "note": "Source for: Five detained in Pingtung vote-buying cases brought on election day"
     },
     {
       "beat": "society",
-      "date": "2026-11-29",
-      "lean": "independent",
-      "note": "Source for: Five detained in Pingtung vote-buying cases as police log 177 polling-day incidents",
-      "outlet": "PTS",
-      "title": "選務先整票再唱票遭質疑疏失 高市選委會：有明確規範",
-      "title_en": "Election workers questioned for sorting ballots before reading them; Kaohsiung commission says rules are clear",
-      "url": "https://news.pts.org.tw/article/837871"
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "2026大選／投票日涉違規全國177件 帶手機進投票所83件最多",
+      "title_en": "177 suspected violations nationwide on polling day; phones in polling stations most common at 83",
+      "url": "https://udn.com/news/story/125076/9907717",
+      "date": "2026-11-28",
+      "note": "Source for: Five detained in Pingtung vote-buying cases brought on election day"
     },
     {
-      "beat": "culture",
-      "date": "2026-11-29",
-      "lean": "independent",
-      "note": "Source for: Pingzhen High wins Black Panther Flag baseball title as a recent graduate signs with the Toronto Blue Jays",
-      "outlet": "CNA",
-      "title": "黑豹旗青棒賽平鎮奪隊史第9冠　栽培好手向上輸送是使命",
-      "title_en": "Pingzhen wins ninth Black Panther Flag title; coach says developing players is the mission",
-      "url": "https://www.cna.com.tw/news/aspt/202611290115.aspx"
-    },
-    {
-      "beat": "culture",
-      "date": "2026-11-29",
+      "beat": "society",
+      "outlet": "Taipei Times",
       "lean": "green",
-      "note": "Source for: Pingzhen High wins Black Panther Flag baseball title as a recent graduate signs with the Toronto Blue Jays",
+      "title": "2022 ELECTIONS: Ripped ballots, phone use top reported irregularities",
+      "title_en": "2022 ELECTIONS: Ripped ballots, phone use top reported irregularities",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2022/11/27/2003789689",
+      "date": "2022-11-27",
+      "note": "Source for: Five detained in Pingtung vote-buying cases brought on election day"
+    },
+    {
+      "beat": "society",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "選務先整票再唱票遭質疑疏失 高市選委會：有明確規範",
+      "title_en": "Workers sorting ballots before calling them questioned as lapses; Kaohsiung election commission says rules are clear",
+      "url": "https://news.pts.org.tw/article/837871",
+      "date": "2026-11-29",
+      "note": "Source for: Five detained in Pingtung vote-buying cases brought on election day"
+    },
+    {
+      "beat": "society",
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "Three candidates with narrow losses seek vote recounts",
+      "title_en": "Three candidates with narrow losses seek vote recounts",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/11/30/2003868613",
+      "date": "2026-11-30",
+      "note": "Source for: Five detained in Pingtung vote-buying cases brought on election day"
+    },
+    {
+      "beat": "society",
+      "outlet": "Laws & Regulations Database (Ministry of Justice)",
+      "lean": "official",
+      "title": "公職人員選舉罷免法§120",
+      "title_en": "Public Officials Election and Recall Act, Article 120",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020010&flno=120",
+      "date": "2026-11-29",
+      "note": "Source for: Five detained in Pingtung vote-buying cases brought on election day"
+    },
+    {
+      "beat": "society",
+      "outlet": "Laws & Regulations Database (Ministry of Justice)",
+      "lean": "official",
+      "title": "公職人員選舉罷免法§127",
+      "title_en": "Public Officials Election and Recall Act, Article 127",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020010&flno=127",
+      "date": "2026-11-29",
+      "note": "Source for: Five detained in Pingtung vote-buying cases brought on election day"
+    },
+    {
+      "beat": "society",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "聲請羈押禁見18人獲法院裁准16人 高分檢視察苗栗地檢肯定查賄成果",
+      "title_en": "Court approves detention of 16 of 18 sought; high prosecutors' branch chief praises Miaoli vote-buying probes",
+      "url": "https://udn.com/news/story/7321/9906314",
+      "date": "2026-11-27",
+      "note": "Source for: Five detained in Pingtung vote-buying cases brought on election day"
+    },
+    {
+      "beat": "culture",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "黑豹旗青棒賽平鎮奪隊史第9冠　栽培好手向上輸送是使命",
+      "title_en": "Pingzhen wins ninth Black Panther Flag title; coach says developing players and sending them up is the mission",
+      "url": "https://www.cna.com.tw/news/aspt/202611290115.aspx",
+      "date": "2026-11-29",
+      "note": "Source for: Pingzhen High wins the Black Panther Flag baseball title as a recent graduate confirms a Blue Jays deal"
+    },
+    {
+      "beat": "culture",
       "outlet": "Liberty Times",
+      "lean": "green",
       "title": "黑豹旗》不可思議大逆轉！  平鎮高中勇奪隊史第9冠",
       "title_en": "Black Panther Flag: an incredible comeback as Pingzhen wins its ninth title",
-      "url": "https://sports.ltn.com.tw/news/breakingnews/5657520"
+      "url": "https://sports.ltn.com.tw/news/breakingnews/5657520",
+      "date": "2026-11-29",
+      "note": "Source for: Pingzhen High wins the Black Panther Flag baseball title as a recent graduate confirms a Blue Jays deal"
     },
     {
       "beat": "culture",
-      "date": "2026-11-29",
-      "lean": "blue",
-      "note": "Source for: Pingzhen High wins Black Panther Flag baseball title as a recent graduate signs with the Toronto Blue Jays",
       "outlet": "United Daily News",
+      "lean": "blue",
       "title": "黑豹旗／范博超7局完投勝 平鎮3：2逆轉北科完成二連霸、奪第9冠",
-      "title_en": "Black Panther Flag: Fan Po-chao's complete game lifts Pingzhen to 3-2 comeback, second straight and ninth title",
-      "url": "https://udn.com/news/story/7001/9909210"
+      "title_en": "Black Panther Flag: Fan Po-chao's complete game lifts Pingzhen to 3-2 comeback over North Tech for a second straight and ninth title",
+      "url": "https://udn.com/news/story/7001/9909210",
+      "date": "2026-11-29",
+      "note": "Source for: Pingzhen High wins the Black Panther Flag baseball title as a recent graduate confirms a Blue Jays deal"
     },
     {
       "beat": "culture",
-      "date": "2026-11-29",
-      "lean": "green",
-      "note": "Source for: Pingzhen High wins Black Panther Flag baseball title as a recent graduate signs with the Toronto Blue Jays",
       "outlet": "Liberty Times",
+      "lean": "green",
       "title": "黑豹旗》個人獎項出爐  劉任右榮膺大會MVP",
       "title_en": "Black Panther Flag individual awards: Liu Jen-yu named MVP",
-      "url": "https://sports.ltn.com.tw/news/breakingnews/5657649"
+      "url": "https://sports.ltn.com.tw/news/breakingnews/5657649",
+      "date": "2026-11-29",
+      "note": "Source for: Pingzhen High wins the Black Panther Flag baseball title as a recent graduate confirms a Blue Jays deal"
     },
     {
       "beat": "culture",
-      "date": "2026-11-29",
-      "lean": "independent",
-      "note": "Source for: Pingzhen High wins Black Panther Flag baseball title as a recent graduate signs with the Toronto Blue Jays",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "中信盃黑豹旗 平鎮高中9度奪冠",
+      "title_en": "CTBC Cup Black Panther Flag: Pingzhen High wins for the ninth time",
+      "url": "https://udn.com/news/story/7001/9909715",
+      "date": "2026-11-30",
+      "note": "Source for: Pingzhen High wins the Black Panther Flag baseball title as a recent graduate confirms a Blue Jays deal"
+    },
+    {
+      "beat": "culture",
       "outlet": "CNA",
+      "lean": "independent",
       "title": "蔡辰瀧加盟美職藍鳥努力拚　想對天上爸爸說：我做到了",
       "title_en": "Tsai Chen-lung joins the Blue Jays and wants to tell his late father: I did it",
-      "url": "https://www.cna.com.tw/news/aspt/202611290099.aspx"
+      "url": "https://www.cna.com.tw/news/aspt/202611290099.aspx",
+      "date": "2026-11-29",
+      "note": "Source for: Pingzhen High wins the Black Panther Flag baseball title as a recent graduate confirms a Blue Jays deal"
     },
     {
-      "beat": "politics",
-      "date": "2026-11-29",
-      "lean": "independent",
-      "note": "A scholar on why swing voters in Taipei stayed with the Kuomintang.",
-      "outlet": "CNA",
-      "title": "林泉忠：台北未翻轉執政  反映選民制衡心態",
-      "title_en": "Lim Chuan-tiong: Taipei's failure to flip reflects voters' wish for checks and balances",
-      "url": "https://www.cna.com.tw/news/aipl/202611290173.aspx"
-    },
-    {
-      "beat": "politics",
-      "date": "2026-11-29",
-      "lean": "independent",
-      "note": "Governing-party insiders credit President Lai's campaign strategy for doubling its posts.",
-      "outlet": "CNA",
-      "title": "黨政人士：賴清德地方選戰3大布局　打破期中考魔咒",
-      "title_en": "Party officials: Lai Ching-te's three campaign moves broke the midterm curse",
-      "url": "https://www.cna.com.tw/news/aipl/202611290109.aspx"
-    },
-    {
-      "beat": "politics",
-      "date": "2026-11-29",
-      "lean": "independent",
-      "note": "Analysis of the governing party's record vote and defeat in New Taipei.",
-      "outlet": "CNA",
-      "title": "蘇巧慧新北得票創新高惜敗　民進黨突圍北台灣仍存結構考驗",
-      "title_en": "Su Chiao-hui sets DPP vote record in New Taipei but loses; structural hurdles remain in the north",
-      "url": "https://www.cna.com.tw/news/aipl/202611290112.aspx"
-    },
-    {
-      "beat": "politics",
-      "date": "2026-11-29",
-      "lean": "green",
-      "note": "How the governing party says it won Yunlin and central Taiwan.",
+      "beat": "culture",
       "outlet": "Liberty Times",
-      "title": "幕後》化解雲林心結、「洋流」外溢中台灣 賴清德三力布局促席次翻倍",
-      "title_en": "Behind the scenes: easing Yunlin rifts and the 'Shen wave' in central Taiwan helped Lai double seats",
-      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657541"
-    },
-    {
-      "beat": "politics",
-      "date": "2026-11-29",
-      "lean": "blue",
-      "note": "Examines how newly elected local leaders will fund campaign pledges.",
-      "outlet": "TVBS",
-      "title": "選前承諾百億建設！選後財源從哪來？新任地方首長面臨考驗",
-      "title_en": "Campaign promises worth billions: where will new local leaders find the money?",
-      "url": "https://news.tvbs.com.tw/politics/4057848"
-    },
-    {
-      "beat": "politics",
-      "date": "2026-11-29",
-      "lean": "blue",
-      "note": "Round-up of foreign media treating the vote as a prelude to 2028.",
-      "outlet": "TVBS",
-      "title": "外媒聚焦台灣選舉！沈伯洋「洋流」登國際版面　掀2028前哨戰熱議",
-      "title_en": "Foreign media focus on Taiwan's election as Puma Shen's 'wave' draws coverage",
-      "url": "https://news.tvbs.com.tw/politics/4057859"
-    },
-    {
-      "beat": "politics",
-      "date": "2026-11-29",
-      "lean": "blue",
-      "note": "Interior committee to consider unfreezing parts of the cabinet budget, including the premier's pay, on Nov. 30.",
-      "outlet": "United Daily News",
-      "title": "卓榮泰薪資解凍案明審查...翁曉玲轟：未完成解凍條件就想闖關 荒謬至極",
-      "title_en": "Legislature to review release of Premier Cho's frozen salary; KMT lawmaker objects",
-      "url": "https://udn.com/news/story/6656/9909482"
-    },
-    {
-      "beat": "politics",
-      "date": "2026-11-29",
       "lean": "green",
-      "note": "How the governing party won Yilan and Chiayi City against joint KMT-TPP candidates.",
+      "title": "MLB》U23國手吳丞顥與藍鳥隊簽約！與高中同窗蔡辰瀧再當隊友",
+      "title_en": "MLB: U23 national team pitcher Wu Cheng-hao signs with the Blue Jays, rejoining high school classmate Tsai Chen-lung",
+      "url": "https://sports.ltn.com.tw/news/breakingnews/5645270",
+      "date": "2026-11-18",
+      "note": "Source for: Pingzhen High wins the Black Panther Flag baseball title as a recent graduate confirms a Blue Jays deal"
+    },
+    {
+      "beat": "culture",
+      "outlet": "United Daily News (carrying CNA)",
+      "lean": "independent",
+      "title": "棒球／吳丞顥U23世界盃收穫多 加盟美職藍鳥盼證明不輸人",
+      "title_en": "Baseball: Wu Cheng-hao gained much at the U23 World Cup, hopes to prove himself with the Blue Jays",
+      "url": "https://udn.com/news/story/7001/9901251",
+      "date": "2026-11-25",
+      "note": "Source for: Pingzhen High wins the Black Panther Flag baseball title as a recent graduate confirms a Blue Jays deal"
+    },
+    {
+      "beat": "culture",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "黑豹旗 》飆速146公里！范博超封王戰奪勝投  未來目標旅外",
+      "title_en": "Black Panther Flag: Fan Po-chao hits 146 km/h, wins the title game and aims to play abroad",
+      "url": "https://sports.ltn.com.tw/news/breakingnews/5657646",
+      "date": "2026-11-29",
+      "note": "Source for: Pingzhen High wins the Black Panther Flag baseball title as a recent graduate confirms a Blue Jays deal"
+    },
+    {
+      "beat": "culture",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "中職若加碼 平鎮強投蔡辰瀧留台？",
+      "title_en": "Would Pingzhen ace Tsai Chen-lung stay in Taiwan if the CPBL paid more?",
+      "url": "https://sports.ltn.com.tw/news/paper/1737754",
+      "date": "2025-12-29",
+      "note": "Source for: Pingzhen High wins the Black Panther Flag baseball title as a recent graduate confirms a Blue Jays deal"
+    },
+    {
+      "beat": "culture",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "黑豹旗／第14屆賽事落幕個人獎項揭曉 平鎮劉任右奪大會MVP",
+      "title_en": "Black Panther Flag: 14th tournament ends with awards; Pingzhen's Liu Jen-yu named MVP",
+      "url": "https://udn.com/news/story/7001/9909370",
+      "date": "2026-11-29",
+      "note": "Source for: Pingzhen High wins the Black Panther Flag baseball title as a recent graduate confirms a Blue Jays deal"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Storm Media",
+      "lean": "independent",
+      "title": "鄭麗文遭逼宮！李乾龍緩頰喊「她苦在心裡面」：六都選前把她切割得很乾淨",
+      "title_en": "As Cheng faces pressure to quit, Lee Chien-lung says 'she is suffering inside' and the six cities cut her off",
+      "url": "https://www.storm.mg/article/11186204",
+      "date": "2026-11-29",
+      "note": "Fuller account of Lee Chien-lung's defense of Cheng and his rebuttal of the Miaoli magistrate's criticism."
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "藍選後第1槍 鍾東錦砲轟黨中央",
+      "title_en": "First shot after the vote: Chung Tung-chin blasts KMT headquarters",
+      "url": "https://udn.com/news/story/125082/9909685",
+      "date": "2026-11-30",
+      "note": "Chung Tung-chin's criticism plus KMT legislator 牛煦庭's view that the KMT was the biggest loser."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "DPP's local election gains reflect voter appetite for change: Analysts",
+      "title_en": "DPP's local election gains reflect voter appetite for change: Analysts",
+      "url": "https://focustaiwan.tw/politics/202611290007",
+      "date": "2026-11-29",
+      "note": "Scholars on the 'O-Shen wave', Taichung's flip and what the result suggests for 2028."
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "藍綠地方版圖拉近  菲學者：2028年料聚焦兩岸政策",
+      "title_en": "Blue and green local maps draw closer; Philippine scholars expect 2028 to focus on cross-strait policy",
+      "url": "https://www.cna.com.tw/news/aipl/202611290160.aspx",
+      "date": "2026-11-29",
+      "note": "Two Manila-based analysts read the vote as a midterm test for Lai and a prelude to 2028."
+    },
+    {
+      "beat": "politics",
       "outlet": "Taipei Times",
-      "title": "2026 Elections: DPP takes control of  Yilan County and Chiayi City",
-      "title_en": "2026 Elections: DPP takes control of Yilan County and Chiayi City",
-      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/29/2003868585"
+      "lean": "green",
+      "title": "Donovan's Deep Dives: Cheng, Lu and the battle to shape 2028",
+      "title_en": "Donovan's Deep Dives: Cheng, Lu and the battle to shape 2028",
+      "url": "https://www.taipeitimes.com/News/feat/archives/2026/11/17/2003867863",
+      "date": "2026-11-17",
+      "note": "Pre-election column setting out what different results would mean for Cheng Li-wun and Lu Shiow-yen."
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "藍白合作 李彥秀：2028必走之路",
+      "title_en": "KMT-TPP cooperation is the necessary road for 2028, says KMT legislator 李彥秀",
+      "url": "https://udn.com/news/story/125082/9909734",
+      "date": "2026-11-30",
+      "note": "KMT and TPP readings of their alliance after the vote; TPP insiders say cooperation will become case-by-case."
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "雲林縣長驗票！638個票匭完成查封　「2選舉名冊、3袋用餘票」還沒找到",
+      "title_en": "Yunlin magistrate recount: 638 ballot boxes sealed, 2 registers and 3 bags of unused ballots still missing",
+      "url": "https://www.setn.com/news/1947028",
+      "date": "2026-11-30",
+      "note": "SETN's account of the Yunlin sealing, with the election commission's view that items were misfiled."
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "劉建國勝選雲林縣長 立委3個月內補選 綠營傳有口袋名單",
+      "title_en": "Liu Chien-kuo wins Yunlin; legislative by-election within 3 months, DPP said to have candidates in mind",
+      "url": "https://www.chinatimes.com/realtimenews/20261129002252-260407",
+      "date": "2026-11-29",
+      "note": "Kuomintang figures say a by-election for Mr. Liu's seat is not yet on the agenda while the recount is pending."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "High Court rules against Ting over election",
+      "title_en": "High Court rules against Ting over election",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2019/12/18/2003727755",
+      "date": "2019-12-18",
+      "note": "Background: how the 2018 Taipei recount was followed by a failed suit to annul the result."
     },
     {
       "beat": "cross-strait",
-      "date": "2026-11-29",
-      "lean": "independent",
-      "note": "A scholar's account of alleged Chinese cyberattacks and illicit funding around the election.",
-      "outlet": "Storm Media",
-      "title": "中共介選規模史上最大？258萬次網攻、858億不法金流　學者揭北京「3大戰略」：2028有新一波攻勢",
-      "title_en": "Largest Chinese interference yet? A scholar on Beijing's three strategies and 2028",
-      "url": "https://www.storm.mg/article/11186192"
-    },
-    {
-      "beat": "world",
-      "date": "2026-11-29",
-      "lean": "independent",
-      "note": "Former U.S. secretary of state calls for approved arms sales to proceed.",
-      "outlet": "CNA",
-      "title": "蓬佩奧籲川普放行對台軍售　促正式承認台灣",
-      "title_en": "Pompeo urges Trump to release arms sales to Taiwan and formally recognize it",
-      "url": "https://www.cna.com.tw/news/aipl/202611290166.aspx"
-    },
-    {
-      "beat": "economy",
-      "date": "2026-11-29",
-      "lean": "independent",
-      "note": "Banks, insurers and brokers posted record pretax profit through October.",
-      "outlet": "CNA",
-      "title": "金融三業前10月獲利衝1.3兆　全年有望創新高",
-      "title_en": "Financial sector earns NT$1.3 trillion in first 10 months, on track for a record",
-      "url": "https://www.cna.com.tw/news/afe/202611290107.aspx"
-    },
-    {
-      "beat": "economy",
-      "date": "2026-11-29",
-      "lean": "green",
-      "note": "Financial Supervisory Commission figures and the effect of November's stock slump.",
-      "outlet": "Liberty Times",
-      "title": "金融三業前10月大賺1.34兆 11月股災將衝擊獲利",
-      "title_en": "Financial sector earns NT$1.34 trillion through October; November market slump to hit profits",
-      "url": "https://ec.ltn.com.tw/article/breakingnews/5657761"
-    },
-    {
-      "beat": "economy",
-      "date": "2026-11-29",
-      "lean": "blue",
-      "note": "Profit growth has slowed for five months; stock drop in November clouds year-end results.",
       "outlet": "United Daily News",
-      "title": "金融業前十月賺近1.4兆元飆高 卻笑不出來？年底獲利埋變數",
-      "title_en": "Financial sector earns nearly NT$1.4 trillion through October, but year-end profits uncertain",
-      "url": "https://udn.com/news/story/7239/9909404"
+      "lean": "blue",
+      "title": "新聞眼／美中台變數多 賴政府應把握緩和兩岸契機",
+      "title_en": "News eye: With U.S.-China-Taiwan uncertainty, the Lai government should seize the chance to ease cross-strait ties",
+      "url": "https://udn.com/news/story/7331/9909594",
+      "date": "2026-11-30",
+      "note": "Analysis calling the government's handling of the Taipei-Shanghai forum application the first post-election test, ahead of the Dec. 8-9 cross-strait entrepreneurs summit in Xiamen."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "外媒：九合一選舉成2028大選風向球　北京關注台灣民意變化",
+      "title_en": "Foreign media: local elections a bellwether for 2028 as Beijing watches Taiwanese opinion",
+      "url": "https://www.cna.com.tw/news/aipl/202611290052.aspx",
+      "date": "2026-11-29",
+      "note": "South China Morning Post-based round-up on what Beijing will watch, including KMT-TPP cooperation and city-level exchanges."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "學者籲先恢復事務性對話、放寬民間交流",
+      "title_en": "Scholars urge resuming working-level talks and easing civilian exchanges",
+      "url": "https://www.chinatimes.com/newspapers/20261129000359-260118",
+      "date": "2026-11-29",
+      "note": "Scholars doubt President Lai will change his China policy after the vote; partly paywalled."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "九合一結果 日媒：總統大選前哨戰 可能左右北京對台政策",
+      "title_en": "Japanese media: the local vote, a prelude to the presidential race, may shape Beijing's Taiwan policy",
+      "url": "https://udn.com/news/story/125082/9908541",
+      "date": "2026-11-29",
+      "note": "Round-up of Mainichi, AP, Bloomberg/UBS and a mainland scholar on the vote's meaning for Beijing and for markets."
+    },
+    {
+      "beat": "energy",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "廢除非核家園公投通過　政院：尊重並審慎因應核電議題",
+      "title_en": "Referendum passes; cabinet says it respects the result and will handle nuclear issue carefully",
+      "url": "https://www.cna.com.tw/news/aipl/202611280187.aspx",
+      "date": "2026-11-28",
+      "note": "Cabinet spokeswoman Michelle Lee relays the premier's statement and the three principles on election night."
+    },
+    {
+      "beat": "energy",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "廢除非核家園公投通過  廢核團體提3點聲明",
+      "title_en": "Referendum passes; anti-nuclear groups issue three-point statement",
+      "url": "https://www.cna.com.tw/news/ahel/202611280164.aspx",
+      "date": "2026-11-28",
+      "note": "Full account of the National Nuclear Abolition Action Platform's statement, including its call for a high-level waste siting bill."
+    },
+    {
+      "beat": "energy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "2026公投開票結果／8年來4度核能公投「雙門檻通過」 環團：核安紅線不容退讓",
+      "title_en": "Referendum results: fourth nuclear vote in eight years clears both thresholds; green groups say safety red lines cannot be crossed",
+      "url": "https://udn.com/news/story/125076/9908102",
+      "date": "2026-11-28",
+      "note": "Anti-nuclear platform says the vote cost NT$810 million and was a 'large-scale push poll'."
+    },
+    {
+      "beat": "energy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "「廢除非核家園」公投通過！同意票743萬 跨越4分之1門檻",
+      "title_en": "Referendum to abolish nuclear-free homeland passes with 7.43 million yes votes",
+      "url": "https://udn.com/news/story/125076/9908522",
+      "date": "2026-11-29",
+      "note": "Kuomintang thanks voters for ending a nearly 40-year energy dispute; Cheng Li-wun calls for a restart in the shortest time."
+    },
+    {
+      "beat": "energy",
+      "outlet": "Commercial Times",
+      "lean": "blue",
+      "title": "2026核電公投過關！廢除非核家園成共識 重啟核能期程外界矚目",
+      "title_en": "Nuclear referendum passes; attention turns to the restart timetable",
+      "url": "https://www.ctee.com.tw/news/20261129700079-439901",
+      "date": "2026-11-29",
+      "note": "Business daily asks whether the government will speed up restarts; only the article's opening was retrievable."
+    },
+    {
+      "beat": "energy",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "廢除非核家園公投多數決通過 工商協進會：盼政府順應民意",
+      "title_en": "Referendum passes; business association urges government to follow public opinion",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5657514",
+      "date": "2026-11-29",
+      "note": "Chinese National Association of Industry and Commerce statement on power demand and the energy mix."
     },
     {
       "beat": "economy",
-      "date": "2026-11-29",
-      "lean": "green",
-      "note": "Analysts on how Taiwan stocks have tended to move after elections.",
-      "outlet": "Liberty Times",
-      "title": "選後台股》法人：年底作帳行情 上漲機率較高",
-      "title_en": "Post-election stocks: institutions see better odds of a year-end rally",
-      "url": "https://ec.ltn.com.tw/article/breakingnews/5657567"
-    },
-    {
-      "beat": "society",
-      "date": "2026-11-29",
-      "lean": "independent",
-      "note": "Local dengue cluster in Kaohsiung and the city's testing response.",
       "outlet": "CNA",
-      "title": "高雄鼓山登革熱群聚增1例　30日設置擴大採檢站",
-      "title_en": "Kaohsiung Gushan dengue cluster adds one case; expanded testing station opens Nov. 30",
-      "url": "https://www.cna.com.tw/news/aloc/202611290121.aspx"
-    },
-    {
-      "beat": "society",
-      "date": "2026-11-29",
-      "lean": "green",
-      "note": "Cluster total and gene sequencing of the virus strain.",
-      "outlet": "Liberty Times",
-      "title": "高雄鼓山區登革熱增1例 累計11例無擴散跡象",
-      "title_en": "Kaohsiung Gushan dengue adds one case, 11 in cluster with no sign of spread",
-      "url": "https://news.ltn.com.tw/news/life/breakingnews/5657713"
-    },
-    {
-      "beat": "society",
-      "date": "2026-11-29",
       "lean": "independent",
-      "note": "Weather outlook: cold mornings, warming through the week.",
-      "outlet": "CNA",
-      "title": "輻射冷卻影響台南以北30日防低溫　竹苗下探10度",
-      "title_en": "Radiative cooling brings lows near 10C in Hsinchu and Miaoli on Nov. 30",
-      "url": "https://www.cna.com.tw/news/ahel/202611290137.aspx"
+      "title": "美收緊先進AI晶片出口管制　東南亞AI基礎建設面臨考驗",
+      "title_en": "U.S. tightens advanced AI chip controls; Southeast Asian AI infrastructure faces a test",
+      "url": "https://www.cna.com.tw/news/aopl/202611270088.aspx",
+      "date": "2026-11-27",
+      "note": "Singapore says it is consulting companies and cannot confirm reports of Nvidia's shipment halt; Fitch expects slower data center investment."
     },
     {
-      "beat": "society",
-      "date": "2026-11-29",
-      "lean": "independent",
-      "note": "Travel volumes as voters returned home after the election.",
+      "beat": "economy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "失去免死金牌？東南亞資料中心業者烏雲罩頂 唯「這國」逆勢崛起",
+      "title_en": "Southeast Asian data center operators under a cloud, with one country gaining",
+      "url": "https://udn.com/news/story/6811/9904362",
+      "date": "2026-11-26",
+      "note": "How the U.S. remote-access rule hits Malaysian and other data center projects serving Chinese clients."
+    },
+    {
+      "beat": "economy",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "中國AI慘了？輝達傳祭管制新規　暫停對「東南亞4國」出貨伺服器",
+      "title_en": "Nvidia reportedly halts server shipments to four Southeast Asian countries under new rules",
+      "url": "https://news.tvbs.com.tw/world/4056524",
+      "date": "2026-11-26",
+      "note": "Details of the Financial Times report, including a Singapore cloud firm's ByteDance deal losing bank financing."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Economic Daily News (UDN)",
+      "lean": "blue",
+      "title": "美補破網傳擴大 AI 出口管制 防止大陸遠端使用先進晶片",
+      "title_en": "U.S. reportedly to widen AI export controls to stop remote use of advanced chips from the mainland",
+      "url": "https://money.udn.com/money/story/5599/9875619",
+      "date": "2026-11-13",
+      "note": "Earlier report noting Wiwynn, Wistron, Inventec and Quanta have AI server capacity in Malaysia and Thailand."
+    },
+    {
+      "beat": "economy",
       "outlet": "PTS",
-      "title": "選後湧現返工潮 雙鐵、國道共計疏運135.3萬人",
-      "title_en": "Post-election return travel: rail and highways carry 1.353 million people",
-      "url": "https://news.pts.org.tw/article/837872"
+      "lean": "independent",
+      "title": "經濟部更新出口管制實體清單 華為與中芯國際皆入列",
+      "title_en": "Economics ministry updates export-control entity list, adding Huawei and SMIC",
+      "url": "https://news.pts.org.tw/article/756307",
+      "date": "2025-06-16",
+      "note": "Background on Taiwan's own strategic high-tech export entity list."
     },
     {
       "beat": "society",
-      "date": "2026-11-29",
-      "lean": "independent",
-      "note": "Proposed rules on small electric vehicles after a rise in accidents.",
-      "outlet": "PTS",
-      "title": "交通部擬針對微電車修法 違規改裝最高罰1.2萬元",
-      "title_en": "Transport ministry plans fines up to NT$12,000 for illegally modified micro e-vehicles",
-      "url": "https://news.pts.org.tw/article/837873"
-    },
-    {
-      "beat": "society",
-      "date": "2026-11-29",
-      "lean": "independent",
-      "note": "Tourism Administration figures for January to October.",
       "outlet": "CNA",
-      "title": "來台旅客數較114年同期增2%  日本客居第1",
-      "title_en": "Visitor arrivals up 2% year on year; Japan the largest market",
-      "url": "https://www.cna.com.tw/news/ahel/202611290118.aspx"
+      "lean": "independent",
+      "title": "涉送茶葉等方式賄選 屏縣議員候選人請回、樁腳遭押",
+      "title_en": "Pingtung council candidate released, agent detained over alleged gifts of tea",
+      "url": "https://www.cna.com.tw/news/asoc/202611270162.aspx",
+      "date": "2026-11-27",
+      "note": "An earlier Pingtung case, alleging gifts of tea, flasks and promised public works."
+    },
+    {
+      "beat": "society",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "花蓮玉里鎮男子疑自認廢票撕毀選票 警方將函請選委會裁處",
+      "title_en": "Hualien man tears up ballot thinking it was spoiled; police refer case for a fine",
+      "url": "https://www.cna.com.tw/news/asoc/202611280044.aspx",
+      "date": "2026-11-28",
+      "note": "One of the polling-day ballot-tearing cases, which carry fines of NT$5,000 to NT$50,000."
+    },
+    {
+      "beat": "society",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "苗檢溯源查賄 昨晚聲押禁見鎮民代表候選人之配偶獲准",
+      "title_en": "Miaoli prosecutors trace vote buying; spouse of township council candidate detained",
+      "url": "https://udn.com/news/story/7321/9908980",
+      "date": "2026-11-29",
+      "note": "Post-election detention in Miaoli, showing probes continuing after the vote."
+    },
+    {
+      "beat": "society",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "投票前一天還在買票！南投2鄉鎮爆賄選 全縣已有3名候選人在押",
+      "title_en": "Still buying votes the day before polling: two Nantou cases, three candidates now detained",
+      "url": "https://udn.com/news/story/7321/9907701",
+      "date": "2026-11-28",
+      "note": "Nantou prosecutors report three candidates detained and say probes will continue after the vote."
+    },
+    {
+      "beat": "society",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "送茶葉、保溫瓶還有期約工程…屏東議員候選人涉賄 樁腳收押禁見",
+      "title_en": "Tea, flasks and promised works: Pingtung council candidate in vote-buying probe, agent detained",
+      "url": "https://udn.com/news/story/125080/9906238",
+      "date": "2026-11-27",
+      "note": "UDN's version of the earlier Pingtung council case."
+    },
+    {
+      "beat": "culture",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "黑豹旗》敲醒北科附工首冠美夢 平鎮教頭點出勝負分水嶺",
+      "title_en": "Black Panther Flag: Pingzhen coach names the turning point that ended North Tech's first-title hopes",
+      "url": "https://sports.ltn.com.tw/news/breakingnews/5657602",
+      "date": "2026-11-29",
+      "note": "Coach Wu Po-hung on the sixth-inning error, the wind and dedicating the title to the new principal."
     }
-  ],
-  "summaries": {
-    "all": "The day's links are dominated by the aftermath of the Nov. 28 local elections: recounts in Yunlin and Hualien, turmoil in the Kuomintang, Beijing's response and the next steps after the nuclear referendum. They also cover Gigabyte's answer on an Nvidia rack found in Shanghai, vote-buying detentions, financial-sector profits and a high school baseball final.",
-    "cross-strait": "The Taiwan Affairs Office statement on the vote, the Mainland Affairs Council reply and a PLA patrol at Scarborough Shoal.",
-    "culture": "Pingzhen High's Black Panther Flag title and a former player's Blue Jays contract.",
-    "economy": "Gigabyte's statement on the GB300 rack, Nvidia's upcoming U.S. hearings and record financial-sector profits.",
-    "energy": "Taipower's restart steps after the nuclear referendum, the cabinet's conditions and critics of the ballot's wording.",
-    "politics": "Recount filings in Yunlin, Hualien and Douliu, the Kuomintang's leadership turmoil and by-elections, and analysis of why each party won where it did.",
-    "society": "Vote-buying detentions, polling-day violations, counting procedures, dengue in Kaohsiung and weather.",
-    "world": "A former U.S. secretary of state's call to release arms sales to Taiwan."
-  },
-  "week": "2026-11-23"
+  ]
 }

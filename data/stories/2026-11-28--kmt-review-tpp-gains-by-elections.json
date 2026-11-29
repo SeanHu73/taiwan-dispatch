@@ -27,22 +27,22 @@
     {
       "label": "What happened",
       "paragraphs": [
-        "Cheng Li-wun, the Kuomintang chairwoman, ordered a review of every county and city on Saturday night and said the election had seen the harshest intervention by prosecutors since Taiwan democratized, as her party lost at least five posts it had held, TVBS and United Daily News reported [1][2].",
-        "\"司法介入最粗暴、規模最大的一次\" (\"the most brutal and largest-scale judicial intervention,\" translated), Ms. Cheng said, naming Yilan, Hsinchu County and Changhua as the places most affected [1][2]. United Daily News reported that she also said the losses were not due to judicial intervention alone, that the party chairmen in Hsinchu County and Changhua had resigned, that she did not mention Taichung and that she did not answer questions about personnel changes or a planned trip to Britain [2]. The party had \"沒有時間顧影自憐、療傷止痛\" (\"no time for self-pity or to nurse its wounds,\" translated), she said, pointing to coming by-elections and the 2028 presidential race [2]. SETN reported that the party's livestream of her remarks lost sound for about 10 seconds [3].",
-        "The Taiwan People's Party won more than 30 council seats, up from 14 in 2022, and can form caucuses in six councils, its chairman, Huang Kuo-chang, said, according to the Central News Agency [4]. \"治理國家不能只靠網軍跟媒體\" (\"Governing a country cannot rely only on online armies and media,\" translated), he said of the governing party, United Daily News reported [5]."
+        "鄭麗文 (Cheng Li-wun), the 國民黨 (Kuomintang) chairwoman (黨主席), ordered a review (檢討) of every county and city on Saturday night and said the election had seen the harshest intervention by prosecutors since Taiwan democratized, as her party lost at least five posts it had held, TVBS and United Daily News reported [1][2].",
+        "\"司法介入最粗暴、規模最大的一次\" (\"the most brutal and largest-scale judicial intervention,\" translated), Ms. Cheng said, naming Yilan, Hsinchu County and Changhua as the places most affected [1][2]. United Daily News reported that she also said the losses were not due to judicial intervention alone, that the party chairmen in Hsinchu County and Changhua had resigned, that she did not mention Taichung and that she did not answer questions about personnel changes or a planned trip to Britain [2]. The party had \"沒有時間顧影自憐、療傷止痛\" (\"no time for self-pity or to nurse its wounds,\" translated), she said, pointing to coming by-elections (補選) and the 2028 presidential race [2]. SETN reported that the party's livestream of her remarks lost sound for about 10 seconds [3].",
+        "The 民眾黨 (Taiwan People's Party) won more than 30 council seats (議員席次), up from 14 in 2022, and can form caucuses (黨團) in six councils, its chairman, 黃國昌 (Huang Kuo-chang), said, according to the Central News Agency [4]. \"治理國家不能只靠網軍跟媒體\" (\"Governing a country cannot rely only on online armies and media,\" translated), he said of the governing party, United Daily News reported [5]."
       ]
     },
     {
       "label": "Context",
       "paragraphs": [
-        "Seven district legislators won executive posts, six from the Democratic Progressive Party and one from the Kuomintang, and their seats will go to by-elections, the Liberty Times reported [6]. If Chang Chia-chun's claimed win in Yunlin is confirmed, her at-large seat will pass to the next name on the Kuomintang list [6]. The by-elections affect a legislature in which the opposition parties together hold a majority.",
-        "Prosecutors had detained vote-buying suspects across several counties in the campaign's final weeks. In Miaoli, where prosecutors said 18 people had been detained, three detained candidates all lost, the Liberty Times reported [7]. In Taichung, Mayor Lu Shiow-yen stood beside the defeated Kuomintang candidate and said, \"沒競選成功，覺得非常抱歉\" (\"We did not succeed, and I am very sorry,\" translated), the Central News Agency reported [8]."
+        "Seven district legislators (區域立委) won executive posts, six from the 民進黨 (Democratic Progressive Party) and one from the Kuomintang, and their seats will go to by-elections, the Liberty Times reported [6]. If Chang Chia-chun's claimed win in Yunlin is confirmed, her at-large (不分區) seat will pass to the next name on the Kuomintang list [6]. The by-elections affect a legislature in which the opposition parties together hold a majority.",
+        "Prosecutors had detained vote-buying (賄選) suspects across several counties in the campaign's final weeks. In Miaoli, where prosecutors said 18 people had been detained, three detained candidates all lost, the Liberty Times reported [7]. In Taichung, Mayor 盧秀燕 (Lu Shiow-yen) stood beside the defeated Kuomintang candidate and said, \"沒競選成功，覺得非常抱歉\" (\"We did not succeed, and I am very sorry,\" translated), the Central News Agency reported [8]."
       ]
     },
     {
       "label": "What is unsettled",
       "paragraphs": [
-        "Ms. Cheng offered no evidence on Saturday for her claim of political use of prosecutions, and neither the Justice Ministry nor prosecutors had responded in the coverage reviewed. United Daily News reported that whether she would resign or reshuffle the party leadership was being watched, and that some party members read her planned trip abroad as a way to avoid pressure to step down [9]. Dates for the by-elections have not been set [6]."
+        "Ms. Cheng offered no evidence on Saturday for her claim of political use of prosecutions, and neither the 法務部 (Justice Ministry) nor prosecutors had responded in the coverage reviewed. United Daily News reported that whether she would resign or reshuffle the party leadership was being watched, and that some party members read her planned trip abroad as a way to avoid pressure to step down [9]. Dates for the by-elections have not been set [6]."
       ]
     }
   ],
@@ -127,6 +127,162 @@
       "title": "2026大選當選結果／藍營守住雙北與桃園、丟了台中 鄭麗文21時30分發表談話",
       "title_en": "KMT holds Taipei, New Taipei and Taoyuan, loses Taichung; Cheng to speak",
       "url": "https://udn.com/news/story/125076/9908166"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "鄭麗文",
+      "pinyin": "zhèng lì wén",
+      "zhuyin": "ㄓㄥˋ ㄌㄧˋ ㄨㄣˊ",
+      "en": "Cheng Li-wun",
+      "note": "Chairwoman of the Kuomintang."
+    },
+    {
+      "zh": "國民黨",
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "Kuomintang (KMT), the main opposition party (blue camp)."
+    },
+    {
+      "zh": "民眾黨",
+      "pinyin": "mín zhòng dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄓㄨㄥˋ ㄉㄤˇ",
+      "en": "Taiwan People's Party",
+      "note": "Taiwan People's Party (TPP), the smaller opposition party (white camp)."
+    },
+    {
+      "zh": "黃國昌",
+      "pinyin": "huáng guó chāng",
+      "zhuyin": "ㄏㄨㄤˊ ㄍㄨㄛˊ ㄔㄤ",
+      "en": "Huang Kuo-chang",
+      "note": "Chairman of the Taiwan People's Party."
+    },
+    {
+      "zh": "民進黨",
+      "pinyin": "mín jìn dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ",
+      "en": "Democratic Progressive Party",
+      "note": "Democratic Progressive Party, Taiwan's governing party (green camp)."
+    },
+    {
+      "zh": "盧秀燕",
+      "pinyin": "lú xiù yàn",
+      "zhuyin": "ㄌㄨˊ ㄒㄧㄡˋ ㄧㄢˋ",
+      "en": "Lu Shiow-yen",
+      "note": "Mayor of Taichung, Kuomintang."
+    },
+    {
+      "zh": "法務部",
+      "pinyin": "fǎ wù bù",
+      "zhuyin": "ㄈㄚˇ ㄨˋ ㄅㄨˋ",
+      "en": "Justice Ministry",
+      "note": "Ministry of Justice."
+    },
+    {
+      "zh": "黨主席",
+      "pinyin": "dǎng zhǔ xí",
+      "zhuyin": "ㄉㄤˇ ㄓㄨˇ ㄒㄧˊ",
+      "en": "party chair",
+      "note": "The leader of a political party."
+    },
+    {
+      "zh": "檢討",
+      "pinyin": "jiǎn tǎo",
+      "zhuyin": "ㄐㄧㄢˇ ㄊㄠˇ",
+      "en": "review",
+      "note": "A post-defeat review of what went wrong."
+    },
+    {
+      "zh": "補選",
+      "pinyin": "bǔ xuǎn",
+      "zhuyin": "ㄅㄨˇ ㄒㄩㄢˇ",
+      "en": "by-election",
+      "note": "An election to fill a vacant seat."
+    },
+    {
+      "zh": "議員席次",
+      "pinyin": "yì yuán xí cì",
+      "zhuyin": "ㄧˋ ㄩㄢˊ ㄒㄧˊ ㄘˋ",
+      "en": "council seats",
+      "note": "The number of city and county council seats a party holds."
+    },
+    {
+      "zh": "黨團",
+      "pinyin": "dǎng tuán",
+      "zhuyin": "ㄉㄤˇ ㄊㄨㄢˊ",
+      "en": "caucus",
+      "note": "A party's organized group in a legislature or council."
+    },
+    {
+      "zh": "區域立委",
+      "pinyin": "qū yù lì wěi",
+      "zhuyin": "ㄑㄩ ㄩˋ ㄌㄧˋ ㄨㄟˇ",
+      "en": "district legislator",
+      "note": "A legislator elected from a geographic constituency."
+    },
+    {
+      "zh": "不分區",
+      "pinyin": "bù fēn qū",
+      "zhuyin": "ㄅㄨˋ ㄈㄣ ㄑㄩ",
+      "en": "at-large",
+      "note": "Legislative seats filled from party lists rather than districts."
+    },
+    {
+      "zh": "賄選",
+      "pinyin": "huì xuǎn",
+      "zhuyin": "ㄏㄨㄟˋ ㄒㄩㄢˇ",
+      "en": "vote-buying",
+      "note": "Buying votes, a criminal offense."
+    },
+    {
+      "zh": "司法介入最粗暴",
+      "pinyin": "sī fǎ jiè rù zuì cū bào",
+      "zhuyin": "ㄙ ㄈㄚˇ ㄐㄧㄝˋ ㄖㄨˋ ㄗㄨㄟˋ ㄘㄨ ㄅㄠˋ",
+      "en": "the most brutal judicial intervention",
+      "note": "Part of Cheng Li-wun's election-night remark."
+    },
+    {
+      "zh": "規模最大的一次",
+      "pinyin": "guī mó zuì dà de yī cì",
+      "zhuyin": "ㄍㄨㄟ ㄇㄛˊ ㄗㄨㄟˋ ㄉㄚˋ ˙ㄉㄜ ㄧ ㄘˋ",
+      "en": "the largest in scale",
+      "note": "Part of Cheng Li-wun's election-night remark."
+    },
+    {
+      "zh": "沒有時間顧影自憐",
+      "pinyin": "méi yǒu shí jiān gù yǐng zì lián",
+      "zhuyin": "ㄇㄟˊ ㄧㄡˇ ㄕˊ ㄐㄧㄢ ㄍㄨˋ ㄧㄥˇ ㄗˋ ㄌㄧㄢˊ",
+      "en": "no time for self-pity",
+      "note": "Part of Cheng Li-wun's election-night remark; 顧影自憐 is an idiom for self-pity."
+    },
+    {
+      "zh": "療傷止痛",
+      "pinyin": "liáo shāng zhǐ tòng",
+      "zhuyin": "ㄌㄧㄠˊ ㄕㄤ ㄓˇ ㄊㄨㄥˋ",
+      "en": "nurse wounds and ease pain",
+      "note": "Part of Cheng Li-wun's election-night remark."
+    },
+    {
+      "zh": "治理國家不能只靠網軍跟媒體",
+      "pinyin": "zhì lǐ guó jiā bù néng zhǐ kào wǎng jūn gēn méi tǐ",
+      "zhuyin": "ㄓˋ ㄌㄧˇ ㄍㄨㄛˊ ㄐㄧㄚ ㄅㄨˋ ㄋㄥˊ ㄓˇ ㄎㄠˋ ㄨㄤˇ ㄐㄩㄣ ㄍㄣ ㄇㄟˊ ㄊㄧˇ",
+      "en": "governing a country cannot rely only on online armies and media",
+      "note": "Huang Kuo-chang's remark about the governing party; 網軍 means online troll armies."
+    },
+    {
+      "zh": "沒競選成功",
+      "pinyin": "méi jìng xuǎn chéng gōng",
+      "zhuyin": "ㄇㄟˊ ㄐㄧㄥˋ ㄒㄩㄢˇ ㄔㄥˊ ㄍㄨㄥ",
+      "en": "did not succeed in the campaign",
+      "note": "Part of Lu Shiow-yen's remark in Taichung."
+    },
+    {
+      "zh": "覺得非常抱歉",
+      "pinyin": "jué de fēi cháng bào qiàn",
+      "zhuyin": "ㄐㄩㄝˊ ˙ㄉㄜ ㄈㄟ ㄔㄤˊ ㄅㄠˋ ㄑㄧㄢˋ",
+      "en": "feel very sorry",
+      "note": "Part of Lu Shiow-yen's remark in Taichung."
     }
   ]
 }

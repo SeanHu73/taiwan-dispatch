@@ -1,92 +1,265 @@
 {
-  "beat": "culture",
-  "chart": null,
-  "context": "The Black Panther Flag is Taiwan's national high school baseball tournament, held each autumn since 2013; several of its standouts have gone on to sign with U.S. clubs.",
-  "date": "2026-11-29",
-  "framing": [
-    {
-      "camp": "green",
-      "outlets": "Liberty Times",
-      "text": "Coverage was similar across camps: inning-by-inning accounts of the comeback, with attention to the award winners' prospects abroad."
-    },
-    {
-      "camp": "blue",
-      "outlets": "United Daily News",
-      "text": "Coverage was similar: a game report stressing the all-Taoyuan final and Pingzhen's second straight title."
-    }
-  ],
-  "headline": "Pingzhen High wins Black Panther Flag baseball title as a recent graduate signs with the Toronto Blue Jays",
-  "headline_zh": "黑豹旗青棒賽平鎮奪隊史第9冠　栽培好手向上輸送是使命",
   "id": "pingzhen-black-panther-flag-blue-jays",
+  "date": "2026-11-29",
+  "beat": "culture",
+  "headline": "Pingzhen High wins the Black Panther Flag baseball title as a recent graduate confirms a Blue Jays deal",
+  "headline_zh": "黑豹旗青棒賽平鎮奪隊史第9冠　栽培好手向上輸送是使命",
+  "context": "The Black Panther Flag, sponsored by CTBC Bank and first held in 2013, is Taiwan's largest high school baseball tournament.",
   "sections": [
     {
       "label": "What happened",
       "paragraphs": [
-        "Pingzhen High School of Taoyuan won the Black Panther Flag national high school baseball tournament on Sunday, beating the vocational high school affiliated with National Taipei University of Technology, 3-2, at Xinzhuang Stadium for its second straight title and ninth overall, the Central News Agency reported. [1][2]",
-        "Pingzhen trailed, 2-0, after a pinch-hitter's two-run double in the fifth inning. In the sixth it scored once on a single, a walk, a sacrifice bunt and a ground ball, tied the game on a fielding error and went ahead on Hsing Shih-hsien's double to center field. [1][2] The starting pitcher, Fan Po-chao, threw all seven innings on 94 pitches, allowing one hit and striking out 10, with a fastest pitch of 146 kilometers an hour, about 91 miles an hour. [1][3]",
-        "Pingzhen's left-hander Liu Jen-yu was named the tournament's most valuable player. [4] The coach, Wu Po-hung, said the school's mission was to develop players and send them up to higher levels (translated). [1]"
+        "平鎮高中 (Pingzhen High School) of Taoyuan won the Black Panther Flag (黑豹旗) high school baseball (青棒) tournament on Sunday, beating 北科附工 (the vocational high school affiliated with National Taipei University of Technology), 3-2, at Xinzhuang Stadium for its second straight title (二連霸) and ninth overall, the Central News Agency reported. [1][2]",
+        "Pingzhen's starting pitcher, 范博超 (Fan Po-chao), a senior left-hander, threw all seven innings on 94 pitches, allowing one hit and two runs and striking out 10, with a fastest pitch of 146 kilometers an hour, about 91 miles an hour. [1][2][3] The only hit was a two-run double by a pinch-hitter in the fifth inning that put the Taoyuan rival ahead, 2-0. [3] In the sixth, Pingzhen scored once on a single, a walk, a sacrifice bunt and a ground ball, tied the game on a fielding error and went ahead on a double to center field by 幸世賢 (Hsing Shih-hsien). [1][3]",
+        "The coach, 吳柏宏 (Wu Po-hung), said Pingzhen's mission was \"to cultivate good players and send them upward\" (translated), and named Mr. Fan's one missed pitch and the opponent's error as the turning points. [1] 劉任右 (Liu Jen-yu), a Pingzhen senior left-hander who pitched six innings in the semifinal, was named most valuable player. [4][11]"
       ]
     },
     {
       "label": "Context",
       "paragraphs": [
-        "The tournament, in its 14th year, is one of the main showcases for Taiwanese players who hope to sign abroad. Earlier winners of its most valuable player award, including Lin Yu-min, went on to play overseas, the Liberty Times reported. [4] Both finalists are from Taoyuan, and the final repeated the matchup of the first tournament 13 years ago, United Daily News reported. [3]",
-        "On the same day the Central News Agency reported that Tsai Chen-lung, a pitcher who graduated from Pingzhen this year and skipped Taiwan's professional draft, had signed with the Toronto Blue Jays. The agency said the contract was understood to be worth about US$300,000, or about NT$9.9 million. [5] Mr. Tsai, whose parents died when he was a child, said he wanted to tell his late father, \"I did it\" (translated). [5]",
-        "Mr. Tsai had hoped to raise his value at the Asian under-18 championship but did not pitch against Japan or South Korea there, the agency reported. He trained with the Blue Jays for about two weeks and said the club had given him a program to follow in Taiwan; he said he would not set himself a ceiling and would go as far as he could. [5]"
+        "The 14th tournament drew 215 teams, United Daily News reported, and the final repeated the matchup of the first edition 13 years ago. [5][3] Earlier winners of its most valuable player award, including 林昱珉 (Lin Yu-min), went on to play abroad, the Liberty Times reported. [4]",
+        "On Sunday the Central News Agency reported that 蔡辰瀧 (Tsai Chen-lung), a pitcher who graduated from Pingzhen this year and skipped the domestic professional draft, had signed with the Toronto Blue Jays (藍鳥) after the Asian under-18 championship (亞青). The agency said the contract was understood to total about US$300,000, or about NT$9.9 million. Mr. Tsai called it \"something of a surprise\" (translated). [6]",
+        "Mr. Tsai's mother died of illness as he was starting primary school, and his father died in a car accident during his primary school years, the agency reported. He said he wanted to tell his father, \"I did it\" (translated). He trained with the club for about two weeks and said it had given him a program to follow in Taiwan. [6]",
+        "A left-hander from the same Pingzhen class, 吳丞顥 (Wu Cheng-hao), now at 開南大學 (Kainan University), signed with the Blue Jays after the under-23 World Cup for a reported US$200,000, the Liberty Times reported on Nov. 18. [7] The club signed three Taiwanese pitchers at once, and Mr. Wu said he wanted to prove through competition that he was not inferior (translated), according to a Central News Agency interview carried by United Daily News. [8]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "The Liberty Times, a green outlet, wrote that whether Mr. Liu can go abroad after graduating next year is worth watching (translated), and reported that Mr. Fan said his goal was to play overseas. [4][9] In a Liberty Times interview last December, Mr. Tsai said he would choose the United States if bonuses were similar but stay if a domestic team offered more, because \"after all, the signing bonus is very important\" (translated); the paper said scouts rated him a likely first-round pick and that a NT$6 million domestic bonus record set in 2002 still stood. [10]"
       ]
     },
     {
       "label": "What is unsettled",
       "paragraphs": [
-        "The value of Mr. Tsai's contract has not been announced by the club; the figure was reported by the Central News Agency as its understanding. [5] Whether Mr. Liu will sign abroad after he graduates next year is open, the Liberty Times reported. [4]"
+        "The contract values for Mr. Tsai and Mr. Wu were reported as the outlets' understanding and have not been announced by the club. [6][7] The Liberty Times reported on Nov. 18 that Mr. Tsai's signing had already been reported, so Sunday's report confirmed it rather than broke it. [7] The Liberty Times, in December 2025, listed Mr. Tsai's father's death before his mother's; the Central News Agency said his mother died first. [10][6]"
       ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Coverage was similar across camps: inning-by-inning game reports and coach interviews; the Liberty Times also stressed the award winners' prospects abroad."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News",
+      "text": "Coverage was similar: game reports stressing the all-Taoyuan final, Pingzhen's second straight title and the sponsor's closing ceremony."
+    },
+    {
+      "camp": "independent",
+      "outlets": "CNA",
+      "text": "Carried the game report, the coach's comments on developing players and an interview with Mr. Tsai on his Blue Jays contract."
     }
   ],
   "sources": [
     {
-      "date": "2026-11-29",
-      "lean": "independent",
       "n": 1,
       "outlet": "CNA",
+      "lean": "independent",
       "title": "黑豹旗青棒賽平鎮奪隊史第9冠　栽培好手向上輸送是使命",
-      "title_en": "Pingzhen wins ninth Black Panther Flag title; coach says developing players is the mission",
-      "url": "https://www.cna.com.tw/news/aspt/202611290115.aspx"
+      "title_en": "Pingzhen wins ninth Black Panther Flag title; coach says developing players and sending them up is the mission",
+      "url": "https://www.cna.com.tw/news/aspt/202611290115.aspx",
+      "date": "2026-11-29"
     },
     {
-      "date": "2026-11-29",
-      "lean": "green",
       "n": 2,
       "outlet": "Liberty Times",
+      "lean": "green",
       "title": "黑豹旗》不可思議大逆轉！  平鎮高中勇奪隊史第9冠",
       "title_en": "Black Panther Flag: an incredible comeback as Pingzhen wins its ninth title",
-      "url": "https://sports.ltn.com.tw/news/breakingnews/5657520"
+      "url": "https://sports.ltn.com.tw/news/breakingnews/5657520",
+      "date": "2026-11-29"
     },
     {
-      "date": "2026-11-29",
-      "lean": "blue",
       "n": 3,
       "outlet": "United Daily News",
+      "lean": "blue",
       "title": "黑豹旗／范博超7局完投勝 平鎮3：2逆轉北科完成二連霸、奪第9冠",
-      "title_en": "Black Panther Flag: Fan Po-chao's complete game lifts Pingzhen to 3-2 comeback, second straight and ninth title",
-      "url": "https://udn.com/news/story/7001/9909210"
+      "title_en": "Black Panther Flag: Fan Po-chao's complete game lifts Pingzhen to 3-2 comeback over North Tech for a second straight and ninth title",
+      "url": "https://udn.com/news/story/7001/9909210",
+      "date": "2026-11-29"
     },
     {
-      "date": "2026-11-29",
-      "lean": "green",
       "n": 4,
       "outlet": "Liberty Times",
+      "lean": "green",
       "title": "黑豹旗》個人獎項出爐  劉任右榮膺大會MVP",
       "title_en": "Black Panther Flag individual awards: Liu Jen-yu named MVP",
-      "url": "https://sports.ltn.com.tw/news/breakingnews/5657649"
+      "url": "https://sports.ltn.com.tw/news/breakingnews/5657649",
+      "date": "2026-11-29"
     },
     {
-      "date": "2026-11-29",
-      "lean": "independent",
       "n": 5,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "中信盃黑豹旗 平鎮高中9度奪冠",
+      "title_en": "CTBC Cup Black Panther Flag: Pingzhen High wins for the ninth time",
+      "url": "https://udn.com/news/story/7001/9909715",
+      "date": "2026-11-30"
+    },
+    {
+      "n": 6,
       "outlet": "CNA",
+      "lean": "independent",
       "title": "蔡辰瀧加盟美職藍鳥努力拚　想對天上爸爸說：我做到了",
       "title_en": "Tsai Chen-lung joins the Blue Jays and wants to tell his late father: I did it",
-      "url": "https://www.cna.com.tw/news/aspt/202611290099.aspx"
+      "url": "https://www.cna.com.tw/news/aspt/202611290099.aspx",
+      "date": "2026-11-29"
+    },
+    {
+      "n": 7,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "MLB》U23國手吳丞顥與藍鳥隊簽約！與高中同窗蔡辰瀧再當隊友",
+      "title_en": "MLB: U23 national team pitcher Wu Cheng-hao signs with the Blue Jays, rejoining high school classmate Tsai Chen-lung",
+      "url": "https://sports.ltn.com.tw/news/breakingnews/5645270",
+      "date": "2026-11-18"
+    },
+    {
+      "n": 8,
+      "outlet": "United Daily News (carrying CNA)",
+      "lean": "independent",
+      "title": "棒球／吳丞顥U23世界盃收穫多 加盟美職藍鳥盼證明不輸人",
+      "title_en": "Baseball: Wu Cheng-hao gained much at the U23 World Cup, hopes to prove himself with the Blue Jays",
+      "url": "https://udn.com/news/story/7001/9901251",
+      "date": "2026-11-25"
+    },
+    {
+      "n": 9,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "黑豹旗 》飆速146公里！范博超封王戰奪勝投  未來目標旅外",
+      "title_en": "Black Panther Flag: Fan Po-chao hits 146 km/h, wins the title game and aims to play abroad",
+      "url": "https://sports.ltn.com.tw/news/breakingnews/5657646",
+      "date": "2026-11-29"
+    },
+    {
+      "n": 10,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "中職若加碼 平鎮強投蔡辰瀧留台？",
+      "title_en": "Would Pingzhen ace Tsai Chen-lung stay in Taiwan if the CPBL paid more?",
+      "url": "https://sports.ltn.com.tw/news/paper/1737754",
+      "date": "2025-12-29"
+    },
+    {
+      "n": 11,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "黑豹旗／第14屆賽事落幕個人獎項揭曉 平鎮劉任右奪大會MVP",
+      "title_en": "Black Panther Flag: 14th tournament ends with awards; Pingzhen's Liu Jen-yu named MVP",
+      "url": "https://udn.com/news/story/7001/9909370",
+      "date": "2026-11-29"
     }
-  ]
+  ],
+  "terms": [
+    {
+      "zh": "平鎮高中",
+      "pinyin": "píng zhèn gāo zhōng",
+      "zhuyin": "ㄆㄧㄥˊ ㄓㄣˋ ㄍㄠ ㄓㄨㄥ",
+      "en": "Pingzhen High School",
+      "note": "A public high school in Taoyuan with one of Taiwan's strongest baseball programs."
+    },
+    {
+      "zh": "黑豹旗",
+      "pinyin": "hēi bào qí",
+      "zhuyin": "ㄏㄟ ㄅㄠˋ ㄑㄧˊ",
+      "en": "Black Panther Flag",
+      "note": "Taiwan's largest national high school baseball tournament, sponsored by CTBC."
+    },
+    {
+      "zh": "青棒",
+      "pinyin": "qīng bàng",
+      "zhuyin": "ㄑㄧㄥ ㄅㄤˋ",
+      "en": "high school (youth) baseball",
+      "note": "The senior-high level in Taiwan's youth baseball ladder, above junior-high baseball."
+    },
+    {
+      "zh": "北科附工",
+      "pinyin": "běi kē fù gōng",
+      "zhuyin": "ㄅㄟˇ ㄎㄜ ㄈㄨˋ ㄍㄨㄥ",
+      "en": "the vocational high school affiliated with National Taipei University of Technology",
+      "note": "A Taoyuan school, formerly Taoyuan Agricultural and Industrial, that lost the final."
+    },
+    {
+      "zh": "二連霸",
+      "pinyin": "èr lián bà",
+      "zhuyin": "ㄦˋ ㄌㄧㄢˊ ㄅㄚˋ",
+      "en": "second straight title",
+      "note": "Sports term for winning a title two years running."
+    },
+    {
+      "zh": "范博超",
+      "pinyin": "fàn bó chāo",
+      "zhuyin": "ㄈㄢˋ ㄅㄛˊ ㄔㄠ",
+      "en": "Fan Po-chao",
+      "note": "Pingzhen senior left-handed pitcher who threw a complete game in the final."
+    },
+    {
+      "zh": "幸世賢",
+      "pinyin": "xìng shì xián",
+      "zhuyin": "ㄒㄧㄥˋ ㄕˋ ㄒㄧㄢˊ",
+      "en": "Hsing Shih-hsien",
+      "note": "Pingzhen batter whose sixth-inning double won the final."
+    },
+    {
+      "zh": "吳柏宏",
+      "pinyin": "wú bó hóng",
+      "zhuyin": "ㄨˊ ㄅㄛˊ ㄏㄨㄥˊ",
+      "en": "Wu Po-hung",
+      "note": "Head coach of Pingzhen High's baseball team."
+    },
+    {
+      "zh": "劉任右",
+      "pinyin": "liú rèn yòu",
+      "zhuyin": "ㄌㄧㄡˊ ㄖㄣˋ ㄧㄡˋ",
+      "en": "Liu Jen-yu",
+      "note": "Pingzhen senior left-handed pitcher, the tournament's most valuable player."
+    },
+    {
+      "zh": "林昱珉",
+      "pinyin": "lín yù mín",
+      "zhuyin": "ㄌㄧㄣˊ ㄩˋ ㄇㄧㄣˊ",
+      "en": "Lin Yu-min",
+      "note": "A past Black Panther Flag MVP who went on to play abroad."
+    },
+    {
+      "zh": "蔡辰瀧",
+      "pinyin": "cài chén lóng",
+      "zhuyin": "ㄘㄞˋ ㄔㄣˊ ㄌㄨㄥˊ",
+      "en": "Tsai Chen-lung",
+      "note": "Pitcher who graduated from Pingzhen in 2026 and signed with the Toronto Blue Jays."
+    },
+    {
+      "zh": "藍鳥",
+      "pinyin": "lán niǎo",
+      "zhuyin": "ㄌㄢˊ ㄋㄧㄠˇ",
+      "en": "Blue Jays",
+      "note": "Taiwanese press name for the Toronto Blue Jays."
+    },
+    {
+      "zh": "亞青",
+      "pinyin": "yà qīng",
+      "zhuyin": "ㄧㄚˋ ㄑㄧㄥ",
+      "en": "Asian youth (under-18) championship",
+      "note": "Short for the Asian under-18 baseball championship."
+    },
+    {
+      "zh": "吳丞顥",
+      "pinyin": "wú chéng hào",
+      "zhuyin": "ㄨˊ ㄔㄥˊ ㄏㄠˋ",
+      "en": "Wu Cheng-hao",
+      "note": "Left-handed pitcher from Pingzhen, now at Kainan University, who signed with the Blue Jays."
+    },
+    {
+      "zh": "開南大學",
+      "pinyin": "kāi nán dà xué",
+      "zhuyin": "ㄎㄞ ㄋㄢˊ ㄉㄚˋ ㄒㄩㄝˊ",
+      "en": "Kainan University",
+      "note": "The university where Wu Cheng-hao now plays."
+    }
+  ],
+  "chart": null
 }

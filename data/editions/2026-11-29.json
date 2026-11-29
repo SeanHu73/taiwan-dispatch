@@ -1,109 +1,118 @@
 {
-  "blocked": [
-    "Reuters (reuters.com) - HTTP 401 to an automated request; Reuters text read only as carried by Nikkei Asia",
-    "AP (apnews.com/hub/taiwan) - HTTP 403",
-    "The Guardian (theguardian.com/world/taiwan) - HTTP 403",
-    "The Diplomat (thediplomat.com) - HTTP 403",
-    "BBC Taiwan topic page (bbc.com/news/topics) - HTTP 404 at the address tried; no BBC article read",
-    "The News Lens (thenewslens.com/latest) - HTTP 403",
-    "CommonWealth (cw.com.tw/today) - HTTP 403",
-    "FTV (ftvnews.com.tw/realtime) - HTTP 404; no FTV article read",
-    "Focus Taiwan - HTTP 403 to curl; its pages were read through the fetch tool instead",
-    "Bloomberg originals not opened; Bloomberg reporting is cited as relayed by CNA, UDN and the Liberty Times",
-    "The Reporter (twreporter.org) - home page opened, no article on these stories found",
-    "NHK World - news page returned an empty shell; no NHK article read"
-  ],
   "date": "2026-11-29",
-  "sentence": "Losing candidates seek recounts in Yunlin and Hualien, the Kuomintang's chairwoman cancels a trip abroad as deputies offer to resign, and Beijing says Taiwan's vote cannot stop unification.",
-  "source_count": 77,
+  "week": "2026-11-23",
+  "written_hour": 22,
+  "sentence": "The Kuomintang's chairwoman cancels a trip abroad as deputies offer to resign, recounts begin in Yunlin and Hualien, and Beijing says Taiwan's vote cannot stop unification.",
+  "source_count": 267,
+  "blocked": [
+    "Reuters (reuters.com) - HTTP 401 to automated requests; Reuters text read only as carried by Nikkei Asia",
+    "Nikkei Asia - paywall after the headline and lead; only those were used",
+    "Bloomberg originals not opened; Bloomberg reporting cited only as carried by CNA and United Daily News",
+    "The News Lens (thenewslens.com) - HTTP 403 (Cloudflare check)",
+    "FTV (ftvnews.com.tw) - HTTP 404",
+    "Ministry of Economic Affairs and Ministry of National Defense news pages - HTTP 403; their statements taken from Commercial Times, China Times and the Liberty Times",
+    "Commercial Times (ctee.com.tw) and some China Times newspaper pages - only the first paragraph available without a subscription",
+    "Central Election Commission results site - JavaScript-only; figures taken from CNA's report of the completed count",
+    "East Asia Forum - HTTP 403 (Cloudflare check); not an approved outlet, not used",
+    "UDN breaking-news list page - loaded as an empty JavaScript shell"
+  ],
+  "audit": {
+    "checked": 741,
+    "corrected": 75,
+    "removed": 6
+  },
   "stories": [
     {
+      "id": "kmt-cheng-cancels-uk-trip-resignations",
       "beat": "politics",
-      "camps": [
-        "blue",
-        "green",
-        "independent"
-      ],
-      "context": "Taiwan's law lets a runner-up seek a recount within seven days when the margin is 0.3 percent of valid votes or less; courts then have 20 days to finish.",
-      "headline": "Recounts sought in Yunlin and Hualien as court finds voter registers missing during ballot sealing",
-      "headline_zh": "雲林完成638個票匭查封　2選舉名冊、3袋用餘票未尋獲",
-      "id": "yunlin-hualien-recounts"
-    },
-    {
-      "beat": "politics",
-      "camps": [
-        "blue",
-        "green",
-        "independent"
-      ],
-      "context": "The opposition Kuomintang won 11 of 22 local executive posts on Nov. 28, down from 14 in 2022; its chairwoman, Cheng Li-wun, has led the party since late 2025.",
-      "headline": "Kuomintang chairwoman cancels U.K. trip as two deputies offer to resign and by-elections near",
+      "headline": "Kuomintang chairwoman cancels U.K. trip as deputies offer to resign after local losses",
       "headline_zh": "九合一選舉結果揭曉　鄭麗文以選後工作為重、取消赴英訪問",
-      "id": "kmt-cheng-cancels-uk-trip-resignations"
+      "context": "Taiwan held nine-in-one local elections on Saturday, Nov. 28; the opposition Kuomintang, led by Cheng Li-wun, fell to 11 of 22 mayor and magistrate posts.",
+      "camps": [
+        "independent",
+        "green",
+        "blue",
+        "international"
+      ]
     },
     {
-      "beat": "cross-strait",
+      "id": "yunlin-hualien-recounts",
+      "beat": "politics",
+      "headline": "Recounts sought in Yunlin and Hualien as court finds voter registers missing",
+      "headline_zh": "雲林完成638個票匭查封　2選舉名冊、3袋用餘票未尋獲",
+      "context": "Taiwan's law lets the runner-up in a mayoral, magistrate or legislative race seek a court recount when the margin is within 0.3 percent of valid votes.",
       "camps": [
-        "blue",
-        "green",
         "independent",
-        "international",
-        "prc"
-      ],
-      "context": "Beijing claims Taiwan and has refused official talks with its government since 2016 because the governing party rejects the '1992 consensus.'",
+        "green",
+        "blue",
+        "official"
+      ]
+    },
+    {
+      "id": "tao-unification-mac-reply",
+      "beat": "cross-strait",
       "headline": "Beijing says Taiwan's vote cannot stop unification, and Taipei tells it to respect voters' choices",
       "headline_zh": "九合一選舉結束  國台辦稱繼續深化兩岸交流合作",
-      "id": "tao-unification-mac-reply"
+      "context": "Beijing claims Taiwan and has refused official talks with its government since 2016, when the Democratic Progressive Party, which rejects the '1992 consensus,' returned to power.",
+      "camps": [
+        "prc",
+        "independent",
+        "blue",
+        "green",
+        "international"
+      ]
     },
     {
+      "id": "nuclear-restart-next-steps",
       "beat": "energy",
+      "headline": "After the nuclear referendum passes, Taipower lists restart steps and the cabinet keeps its three conditions",
+      "headline_zh": "核電成主流民意！重啟核二核三 估每度電價成本可降0.33元、8%",
+      "context": "Taiwan's last reactor shut in May 2025; on Nov. 28 voters approved a referendum, held with the local elections, to abandon the \"nuclear-free homeland\" policy.",
       "camps": [
         "blue",
+        "independent",
         "green",
-        "independent"
-      ],
-      "context": "Taiwan shut its last reactor in May 2025; on Nov. 28 voters approved a Kuomintang-backed referendum to abandon the 'nuclear-free homeland' policy.",
-      "headline": "After the nuclear vote, Taipower outlines restart steps as the cabinet keeps its three conditions",
-      "headline_zh": "核電成主流民意！重啟核二核三 估每度電價成本可降0.33元、8%",
-      "id": "nuclear-restart-next-steps"
+        "official",
+        "international"
+      ]
     },
     {
+      "id": "gigabyte-gb300-malaysia-sample",
       "beat": "economy",
-      "camps": [
-        "blue",
-        "green",
-        "independent"
-      ],
-      "context": "Taiwanese companies assemble most of the world's AI servers, and the United States bars exports of Nvidia's most advanced chips to China without a license.",
       "headline": "Gigabyte says Nvidia rack found in Shanghai was a licensed sample shipped to Malaysia",
       "headline_zh": "彭博追查GB300流入中國　技嘉：流程合法合規",
-      "id": "gigabyte-gb300-malaysia-sample"
+      "context": "Taiwanese companies such as Gigabyte assemble Nvidia's AI chips into servers, and the United States bars exports of Nvidia's most advanced chips to China without a license.",
+      "camps": [
+        "independent",
+        "green",
+        "blue",
+        "international"
+      ]
     },
     {
+      "id": "pingtung-vote-buying-detentions",
       "beat": "society",
-      "camps": [
-        "blue",
-        "green",
-        "independent"
-      ],
-      "context": "Vote buying is a crime under Taiwan's election law, and a court can void a winner's election if the campaign is found to have bought votes.",
-      "headline": "Five detained in Pingtung vote-buying cases as police log 177 polling-day incidents",
+      "headline": "Five detained in Pingtung vote-buying cases brought on election day",
       "headline_zh": "屏檢嚴查賄選連辦3案　聲押5人獲准",
-      "id": "pingtung-vote-buying-detentions"
+      "context": "Vote buying is a crime under Taiwan's election law, and a winner found to have bought votes can lose the seat through a civil suit.",
+      "camps": [
+        "independent",
+        "green",
+        "blue",
+        "official"
+      ]
     },
     {
+      "id": "pingzhen-black-panther-flag-blue-jays",
       "beat": "culture",
-      "camps": [
-        "blue",
-        "green",
-        "independent"
-      ],
-      "context": "The Black Panther Flag is Taiwan's national high school baseball tournament, held each autumn since 2013; several of its standouts have gone on to sign with U.S. clubs.",
-      "headline": "Pingzhen High wins Black Panther Flag baseball title as a recent graduate signs with the Toronto Blue Jays",
+      "headline": "Pingzhen High wins the Black Panther Flag baseball title as a recent graduate confirms a Blue Jays deal",
       "headline_zh": "黑豹旗青棒賽平鎮奪隊史第9冠　栽培好手向上輸送是使命",
-      "id": "pingzhen-black-panther-flag-blue-jays"
+      "context": "The Black Panther Flag, sponsored by CTBC Bank and first held in 2013, is Taiwan's largest high school baseball tournament.",
+      "camps": [
+        "independent",
+        "green",
+        "blue"
+      ]
     }
-  ],
-  "week": "2026-11-23",
-  "written_hour": 22
+  ]
 }
