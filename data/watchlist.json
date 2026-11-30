@@ -6,11 +6,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "economy",
-      "latest": "Gigabyte says the GB300 rack traced to Shanghai was a licensed sample shipped to a Malaysian customer; Nvidia's Jensen Huang faces U.S. congressional questioning Dec. 1 and 3.",
+      "latest": "Science minister Wu Cheng-wen said Taiwan will follow U.S. requirements after the Gigabyte rack report; Jensen Huang faces closed House sessions Dec. 1 and a Senate hearing Dec. 3.",
       "name": "AI supply chain and U.S. export controls",
       "priority": false,
       "status": "heating",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "why": "AI server and chip exports are driving double-digit growth, and the statistics agency names new U.S. licensing rules as the main risk to its 2027 forecast."
     },
     {
@@ -19,11 +19,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "cross-strait",
-      "latest": "The Taiwan Affairs Office said the vote cannot stop unification; the Mainland Affairs Council told Beijing to respect voters' choices, and Taipei plans to apply to host a Taipei-Shanghai forum in December.",
+      "latest": "China's coast guard announced patrols east of Taiwan and near Kinmen on Nov. 30 as Song Tao met a Kuomintang delegation in Beijing.",
       "name": "Chinese pressure around the elections and PLA patrols",
       "priority": false,
-      "status": "steady",
-      "updated": "2026-11-29",
+      "status": "heating",
+      "updated": "2026-11-30",
       "why": "Officials report state media campaigns against a Taipei candidate, and joint combat readiness patrols were reported twice in one week."
     },
     {
@@ -32,11 +32,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "politics",
-      "latest": "Kuomintang chairwoman Cheng Li-wun canceled a U.K. trip as two deputies offered to resign before a Nov. 30 review; recounts were filed in Yunlin, Hualien and Douliu.",
+      "latest": "The Kuomintang kept its officials in place pending a review as legislators and a protester called for Cheng Li-wun to go; Hualien's recount began.",
       "name": "Local election results and party fallout",
       "priority": false,
       "status": "heating",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "why": "Counting begins at 4 p.m. on Nov. 28, and the outcomes in Taipei, New Taipei, Taichung and Kaohsiung will shape leadership questions in both major parties ahead of 2028."
     },
     {
@@ -58,11 +58,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "politics",
-      "latest": "Seven governing-party seats and Kinmen's Kuomintang seat fall vacant after Dec. 25; United Daily News says four wins would give the Kuomintang 57 of 113 seats.",
+      "latest": "Kuomintang legislator Wang Hung-wei says only the Kinmen seat has a settled Kuomintang contender; the others await coordination with the Taiwan People's Party.",
       "name": "Legislative by-elections after the local vote",
       "priority": false,
       "status": "heating",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "why": "Eight district legislators won local posts, so by-elections are due within three months of the Dec. 25 inauguration and will test both parties' leadership before 2028."
     },
     {
@@ -116,6 +116,19 @@
       "status": "steady",
       "updated": "2026-11-29",
       "why": "Comments are due Jan. 5 and hearings start Jan. 25, 2027, before Washington fixes final rates and Taiwan sends its trade agreement to the Legislature."
+    },
+    {
+      "id": "central-bank-rates-and-taiwan-dollar",
+      "active": true,
+      "added_by": "claude",
+      "ask": false,
+      "beat": "economy",
+      "latest": "The central bank said the currency's slide was not caused by the Taiwan-U.S. rate gap; one bank economist puts a December rise at about 70 percent.",
+      "name": "Central bank rates and the Taiwan dollar",
+      "priority": false,
+      "status": "new",
+      "updated": "2026-11-30",
+      "why": "The central bank meets in December with bankers split on a rate rise, while the Taiwan dollar has weakened despite record growth."
     }
   ]
 }

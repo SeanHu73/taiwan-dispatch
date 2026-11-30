@@ -1,0 +1,344 @@
+{
+  "beat": "economy",
+  "chart": null,
+  "context": "Taiwan's economy is forecast to grow 13.28 percent this year on AI exports, yet foreign investors sold heavily in November and the Taiwan dollar weakened.",
+  "date": "2026-11-30",
+  "framing": [
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, China Times",
+      "text": "Gave the central bank's rebuttal in detail, tracked foreign selling over the month and carried bankers' rate forecasts; framed the Gigabyte case as a warning for Taiwan's AI server makers."
+    },
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Emphasized that retail investors did not chase the rally and that foreign investors kept short futures positions, and gave close coverage to Mr. Huang's week before Congress and the U.S. investigations."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Focus Taiwan",
+      "text": "Reported the record-sized gain, the central bank statement and Mr. Wu's comments on export controls."
+    },
+    {
+      "camp": "international",
+      "outlets": "Nikkei Asia",
+      "text": "Earlier reporting focused on suppliers halting Southeast Asian shipments under U.S. curbs."
+    }
+  ],
+  "headline": "Taiwan stocks post fourth-largest point gain as central bank says weak currency is not about the rate gap",
+  "headline_zh": "新台幣11月累計重貶4.68角　央行：貶值非台美利差因素",
+  "id": "taiex-rebound-central-bank-currency",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Taiwan's benchmark stock index rose 1,811.47 points, or 4.61 percent, to 41,119.55 on Monday, its fourth-largest one-day point gain on record, but the Taiwan dollar (新台幣) edged lower, and the 中央銀行 (Central Bank) said in the evening that the currency's slide was not caused by the gap between Taiwanese and American interest rates (利差). [1][2]",
+        "Foreign investors (外資) bought a net NT$34.29 billion of Taiwanese shares, ending 10 straight sessions of net selling, the United Daily News and the Liberty Times reported. [3][14] 台積電 (Taiwan Semiconductor Manufacturing Co.) rose 4.59 percent to NT$2,280 and accounted for about 835 points of the index's gain. [2][3] 彭金隆 (Peng Jin-lung), the chairman of the 金管會 (Financial Supervisory Commission), told legislators that foreign investors' share of holdings had not changed noticeably and that there was no clear sign of them leaving the market, the United Daily News reported. [6] For November as a whole, the index lost 4,092.28 points, or 9.05 percent, and foreign and mainland Chinese investors sold a net NT$1.09 trillion of shares. [2][3]",
+        "The Taiwan dollar closed at 32.946 to the U.S. dollar, down NT$0.011 on the day, and lost NT$0.468, or 1.42 percent, in November, the Central News Agency reported. [1] In its statement, the bank said exchange rates are driven mainly by financial flows; that exporters were not holding back dollars, since the 30 biggest net sellers of foreign currency sold nearly 50 percent more from January through October than a year earlier; and that the currency's fall this year reflected a strong U.S. dollar and foreign selling of Taiwanese stocks during a global tech sell-off, driven by worries over AI valuations and tighter U.S. data-center regulation. [1][4][5] It said it had no exchange-rate target or particular level to defend. [4]",
+        "Separately, 吳誠文 (Wu Cheng-wen), the head of the 國科會 (National Science and Technology Council), said Taiwan would follow U.S. requirements and \"will not violate the rules\" (translated) after a Bloomberg report traced a 輝達 (Nvidia) GB300 server rack at a Shanghai data center to 技嘉 (Gigabyte Technology), and that the two governments could discuss tighter controls on AI chips if necessary. [7] Gigabyte said the rack was a sample shipped with an export license to a Malaysian customer at the end of 2025 and that it was \"also a victim\"; its shares fell NT$3 to NT$270.5 on a rising market. [8][9]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The 主計總處 (Directorate-General of Budget, Accounting and Statistics) raised its 2026 growth forecast last week to 13.28 percent, the highest in nearly half a century, the Central News Agency reported. [1] The central bank left its policy rate unchanged for a 10th straight meeting in September, when Governor 楊金龍 (Yang Chin-long) cited uneven growth between industries and the burden on first-time home buyers. [13] Nikkei Asia reported on Nov. 20 that at least two of Nvidia's server partners had suspended shipments to Southeast Asian customers under new U.S. export controls. [15]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "The chief economist of 合庫金 (Taiwan Cooperative Financial Holding) put the chance that the central bank raises rates (升息) by half a notch (半碼), or 0.125 percentage point, at its December meeting at about 70 percent, citing core inflation above 2 percent and negative real interest rates, and called any increase \"preventive fine-tuning\" (translated). [11][12] The bank last raised rates by that amount in March 2024. [13][17] The president of 中信金 (CTBC Financial Holding) said the long-term trend toward higher rates was intact but that the bank might wait another quarter to steady market confidence, the United Daily News reported. [16]",
+        "A fund manager quoted by Focus Taiwan said investors would watch congressional appearances by 黃仁勳 (Jensen Huang), Nvidia's chief executive, for signs of tighter AI regulation. [2] Mr. Huang meets three House committees behind closed doors on Dec. 1 and testifies before the Senate Banking Committee on Dec. 3, the Liberty Times reported. [10]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Bankers disagree on whether the central bank will raise rates in December. [11][16] Gigabyte said it could not confirm the equipment was in Shanghai and was investigating whether it had been transshipped. [9] Foreign investors bought shares on Monday but added to their net short positions in index futures, the Liberty Times reported. [14]"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "date": "2026-11-30",
+      "lean": "independent",
+      "n": 1,
+      "outlet": "Central News Agency",
+      "title": "新台幣11月累計重貶4.68角　央行：貶值非台美利差因素",
+      "title_en": "Taiwan dollar loses NT$0.468 in November; central bank says depreciation not due to Taiwan-U.S. rate gap",
+      "url": "https://www.cna.com.tw/news/afe/202611300257.aspx"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "independent",
+      "n": 2,
+      "outlet": "Focus Taiwan",
+      "title": "Taiex surges over 1,800 points, posts 4th-largest daily point gain",
+      "title_en": "Taiex surges over 1,800 points, posts 4th-largest daily point gain",
+      "url": "https://focustaiwan.tw/business/202611300012"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "blue",
+      "n": 3,
+      "outlet": "United Daily News",
+      "title": "外資終止連10賣！台股重返月線 三大法人買超529億、11月仍提款1.2兆",
+      "title_en": "Foreign investors end 10-day selling streak; Taiwan stocks reclaim monthly average, but institutions pulled NT$1.2 trillion in November",
+      "url": "https://udn.com/news/story/7251/9910989"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "blue",
+      "n": 4,
+      "outlet": "United Daily News",
+      "title": "央行：新台幣走貶非台美利差所致 未設特定防守價位",
+      "title_en": "Central bank: Taiwan dollar's fall not caused by rate gap; no specific level to defend",
+      "url": "https://udn.com/news/story/7239/9911445"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "blue",
+      "n": 5,
+      "outlet": "China Times",
+      "title": "台美利差拖垮台幣匯率 央行4理由駁斥",
+      "title_en": "Rate gap dragging down Taiwan dollar? Central bank rebuts with four reasons",
+      "url": "https://www.chinatimes.com/realtimenews/20261130003742-260410"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "blue",
+      "n": 6,
+      "outlet": "United Daily News",
+      "title": "立委關切外資狂賣台股 彭金隆：外資撤出台股跡象不明顯",
+      "title_en": "Legislators ask about foreign selling; FSC chief says no clear sign of foreign exit",
+      "url": "https://udn.com/news/story/7251/9910354"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "independent",
+      "n": 7,
+      "outlet": "Central News Agency",
+      "title": "技嘉遭點名輝達晶片流入中國　吳誠文：有必要時可加嚴管制",
+      "title_en": "Gigabyte named over Nvidia chips reaching China; Wu Cheng-wen says controls could be tightened if necessary",
+      "url": "https://www.cna.com.tw/news/afe/202611300235.aspx"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "independent",
+      "n": 8,
+      "outlet": "Focus Taiwan",
+      "title": "Gigabyte says it followed export rules after Shanghai server report",
+      "title_en": "Gigabyte says it followed export rules after Shanghai server report",
+      "url": "https://focustaiwan.tw/business/202611300010"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "blue",
+      "n": 9,
+      "outlet": "United Daily News",
+      "title": "技嘉捲輝達GB300流入中國疑雲 公司高喊「我們也是受害者」",
+      "title_en": "Gigabyte caught up in Nvidia GB300 China case, says 'we are also victims'",
+      "url": "https://udn.com/news/story/7240/9910982"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "green",
+      "n": 10,
+      "outlet": "Liberty Times",
+      "title": "黃仁勳本周4場閉門和公開聽證埋變數 輝達GTC大會主人翁恐缺席",
+      "title_en": "Jensen Huang faces four closed and public hearings this week; may miss Nvidia's GTC",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5658830"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "independent",
+      "n": 11,
+      "outlet": "Central News Agency",
+      "title": "合庫金談合併若有合適對象不排斥　估台灣央行12月升息機率高",
+      "title_en": "Taiwan Cooperative open to mergers; sees high chance of central bank rate rise in December",
+      "url": "https://www.cna.com.tw/news/afe/202611300229.aspx"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "blue",
+      "n": 12,
+      "outlet": "United Daily News",
+      "title": "聯準會和台灣央行會怎麼升息？合庫首席經濟學家這麼看",
+      "title_en": "How will the Fed and Taiwan's central bank raise rates? Taiwan Cooperative's chief economist weighs in",
+      "url": "https://udn.com/news/story/7239/9911263"
+    },
+    {
+      "date": "2026-09-17",
+      "lean": "independent",
+      "n": 13,
+      "outlet": "Central News Agency",
+      "title": "景氣熱通膨破2%央行不升息　楊金龍：須考量K型經濟",
+      "title_en": "Economy hot and inflation above 2%, central bank holds; Yang Chin-long cites K-shaped economy",
+      "url": "https://www.cna.com.tw/news/afe/202609170308.aspx"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "green",
+      "n": 14,
+      "outlet": "Liberty Times",
+      "title": "散戶不想追了！今日大漲1811點 上市櫃融資僅小增10.14億",
+      "title_en": "Retail investors don't chase: index up 1,811 points, margin loans rise only NT$1.014 billion",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5658820"
+    },
+    {
+      "date": "2026-11-20",
+      "lean": "international",
+      "n": 15,
+      "outlet": "Nikkei Asia",
+      "title": "Nvidia server suppliers halt Southeast Asia shipments over US curbs",
+      "title_en": "Nvidia server suppliers halt Southeast Asia shipments over US curbs",
+      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/nvidia-server-suppliers-halt-southeast-asia-shipments-over-us-curbs"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "blue",
+      "n": 16,
+      "outlet": "United Daily News",
+      "title": "央行是否升息？中信金不排除可能再觀察一個季度",
+      "title_en": "Will the central bank raise rates? CTBC says it may wait another quarter",
+      "url": "https://udn.com/news/story/7239/9911057"
+    },
+    {
+      "date": "2024-03-21",
+      "lean": "independent",
+      "n": 17,
+      "outlet": "Central News Agency",
+      "title": "央行意外升息半碼 台灣為何不跟隨全球降息趨勢？QA一次看",
+      "title_en": "Central bank unexpectedly raises rates half a notch: why Taiwan isn't following the global easing trend",
+      "url": "https://www.cna.com.tw/news/afe/202403210435.aspx"
+    }
+  ],
+  "terms": [
+    {
+      "en": "New Taiwan dollar",
+      "note": "Taiwan's currency, written NT$.",
+      "pinyin": "xīn tái bì",
+      "zh": "新台幣",
+      "zhuyin": "ㄒㄧㄣ ㄊㄞˊ ㄅㄧˋ"
+    },
+    {
+      "en": "Central Bank",
+      "note": "Taiwan's central bank, usually shortened to 央行.",
+      "pinyin": "zhōng yāng yín háng",
+      "zh": "中央銀行",
+      "zhuyin": "ㄓㄨㄥ ㄧㄤ ㄧㄣˊ ㄏㄤˊ"
+    },
+    {
+      "en": "interest-rate gap",
+      "note": "The difference between interest rates in two places, here Taiwan and the United States.",
+      "pinyin": "lì chā",
+      "zh": "利差",
+      "zhuyin": "ㄌㄧˋ ㄔㄚ"
+    },
+    {
+      "en": "foreign investors",
+      "note": "Foreign institutional investors, whose buying and selling moves Taiwan's stock market.",
+      "pinyin": "wài zī",
+      "zh": "外資",
+      "zhuyin": "ㄨㄞˋ ㄗ"
+    },
+    {
+      "en": "Taiwan Semiconductor Manufacturing Co.",
+      "note": "The world's largest contract chipmaker and the biggest stock on Taiwan's market.",
+      "pinyin": "tái jī diàn",
+      "zh": "台積電",
+      "zhuyin": "ㄊㄞˊ ㄐㄧ ㄉㄧㄢˋ"
+    },
+    {
+      "en": "Wu Cheng-wen",
+      "note": "Minister without portfolio and head of the National Science and Technology Council.",
+      "pinyin": "Wú Chéngwén",
+      "zh": "吳誠文",
+      "zhuyin": "ㄨˊ ㄔㄥˊ ㄨㄣˊ"
+    },
+    {
+      "en": "National Science and Technology Council",
+      "note": "Taiwan's cabinet-level science agency.",
+      "pinyin": "guó kē huì",
+      "zh": "國科會",
+      "zhuyin": "ㄍㄨㄛˊ ㄎㄜ ㄏㄨㄟˋ"
+    },
+    {
+      "en": "Nvidia",
+      "note": "The U.S. maker of AI chips, whose servers are largely assembled by Taiwanese firms.",
+      "pinyin": "huī dá",
+      "zh": "輝達",
+      "zhuyin": "ㄏㄨㄟ ㄉㄚˊ"
+    },
+    {
+      "en": "Gigabyte Technology",
+      "note": "Taiwanese maker of motherboards and AI servers.",
+      "pinyin": "Jìjiā",
+      "zh": "技嘉",
+      "zhuyin": "ㄐㄧˋ ㄐㄧㄚ"
+    },
+    {
+      "en": "Directorate-General of Budget, Accounting and Statistics",
+      "note": "Taiwan's statistics agency, which publishes growth forecasts.",
+      "pinyin": "zhǔ jì zǒng chù",
+      "zh": "主計總處",
+      "zhuyin": "ㄓㄨˇ ㄐㄧˋ ㄗㄨㄥˇ ㄔㄨˋ"
+    },
+    {
+      "en": "Yang Chin-long",
+      "note": "Governor of Taiwan's central bank.",
+      "pinyin": "Yáng Jīnlóng",
+      "zh": "楊金龍",
+      "zhuyin": "ㄧㄤˊ ㄐㄧㄣ ㄌㄨㄥˊ"
+    },
+    {
+      "en": "Taiwan Cooperative Financial Holding",
+      "note": "A state-controlled financial group.",
+      "pinyin": "hé kù jīn",
+      "zh": "合庫金",
+      "zhuyin": "ㄏㄜˊ ㄎㄨˋ ㄐㄧㄣ"
+    },
+    {
+      "en": "Peng Jin-lung",
+      "note": "Chairman of the Financial Supervisory Commission.",
+      "pinyin": "Péng Jīnlóng",
+      "zh": "彭金隆",
+      "zhuyin": "ㄆㄥˊ ㄐㄧㄣ ㄌㄨㄥˊ"
+    },
+    {
+      "en": "Financial Supervisory Commission",
+      "note": "Taiwan's financial regulator.",
+      "pinyin": "jīn guǎn huì",
+      "zh": "金管會",
+      "zhuyin": "ㄐㄧㄣ ㄍㄨㄢˇ ㄏㄨㄟˋ"
+    },
+    {
+      "en": "rate increase",
+      "note": "Raising interest rates.",
+      "pinyin": "shēng xí",
+      "zh": "升息",
+      "zhuyin": "ㄕㄥ ㄒㄧˊ"
+    },
+    {
+      "en": "half a notch",
+      "note": "One 碼 is 0.25 percentage point, so half a 碼 is 0.125 point.",
+      "pinyin": "bàn mǎ",
+      "zh": "半碼",
+      "zhuyin": "ㄅㄢˋ ㄇㄚˇ"
+    },
+    {
+      "en": "CTBC Financial Holding",
+      "note": "One of Taiwan's largest private financial groups.",
+      "pinyin": "zhōng xìn jīn",
+      "zh": "中信金",
+      "zhuyin": "ㄓㄨㄥ ㄒㄧㄣˋ ㄐㄧㄣ"
+    },
+    {
+      "en": "Jensen Huang",
+      "note": "Taiwan-born chief executive of Nvidia.",
+      "pinyin": "Huáng Rénxūn",
+      "zh": "黃仁勳",
+      "zhuyin": "ㄏㄨㄤˊ ㄖㄣˊ ㄒㄩㄣ"
+    }
+  ]
+}

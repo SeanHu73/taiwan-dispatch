@@ -1,0 +1,190 @@
+{
+  "beat": "society",
+  "chart": null,
+  "context": "Taiwan's Occupational Safety and Health Act allows fines of up to NT$3 million for safety violations, the maximum New Taipei says it will seek in this case.",
+  "date": "2026-11-30",
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Led with Mayor Hou's promise to pursue accountability and the referral of the employer to prosecutors."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News",
+      "text": "Coverage was similar, adding the labor inspectors' finding that the neighboring building was not shored up and the engineers' warning of a second collapse."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Focus Taiwan",
+      "text": "Reported the rescue timeline and the city's penalties in detail; coverage across camps was similar."
+    }
+  ],
+  "headline": "Three workers killed when a wall collapses at a New Taipei construction site",
+  "headline_zh": "新莊建案工安釀3死　新北市府最重罰300萬、過失致死送辦",
+  "id": "xinzhuang-wall-collapse-kills-three",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Three construction workers were killed on Monday afternoon when the brick wall of an older building beside a construction site in the 新莊 (Xinzhuang) district of 新北市 (New Taipei) collapsed on them, and the city ordered work at the site stopped (勒令停工) and said it would refer the case to prosecutors on suspicion of negligent homicide (過失致死). [1][2]",
+        "The collapse happened at about 3 p.m. on Xinzhuang Road, apparently during excavation of a guide trench (導溝) for a diaphragm wall (連續壁), the city's fire department said; the section that fell measured about 3 meters by 4 meters. [1][2] Rescuers found a worker in his 40s at about 3 p.m. and one in his 20s at about 4 p.m.; neither showed signs of life, and both were pronounced dead in hospital. [1][2] The third worker was found in the evening and pronounced dead at Far Eastern Memorial Hospital. [1][2][6]",
+        "Mayor 侯友宜 (Hou Yu-ih) said the operator would be penalized heavily, with a fine of up to NT$3 million under the 職業安全衛生法 (Occupational Safety and Health Act), and that the employer and responsible staff would be referred to prosecutors, the Liberty Times and the Central News Agency reported. [1][6] The city's labor inspection office (勞檢處) said the builders had not shored up or protected the neighboring building before digging, a breach of work-site safety (工安) rules, the United Daily News reported. [4] Deputy Mayor 朱惕之 (Chu Tih-ju) said the wall fell very quickly, and that the city would set up a task force and commission a professional association to determine the cause and responsibility. [1][2]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The head of the 新北市土木技師公會 (New Taipei civil engineers' association), who inspected the site, said a guide trench is dug before a diaphragm wall is built, usually about two meters deep, and should be lined with concrete as it is dug; he said part of the trench was only half finished and urged emergency protective work that night to prevent another collapse, the United Daily News reported. [5] The city's public works department said it would impose heavy penalties on the builder and the construction supervisor, and its labor department said it would require the employer to pay occupational accident compensation and help the families. [1][3]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Whether design or construction flaws caused the collapse is still to be determined by the city's task force and the engineers' association. [1][5] The Central News Agency said the third worker was found at about 6 p.m.; the Liberty Times put the time at 6:25 p.m. [1][6]"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "date": "2026-11-30",
+      "lean": "independent",
+      "n": 1,
+      "outlet": "Central News Agency",
+      "title": "新莊建案工安釀3死　新北市府最重罰300萬、過失致死送辦",
+      "title_en": "Xinzhuang construction accident kills 3; New Taipei to impose maximum NT$3 million fine and refer case for negligent homicide",
+      "url": "https://www.cna.com.tw/news/asoc/202611300289.aspx"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "independent",
+      "n": 2,
+      "outlet": "Focus Taiwan",
+      "title": "3 workers killed in wall collapse at New Taipei construction site (update)",
+      "title_en": "3 workers killed in wall collapse at New Taipei construction site (update)",
+      "url": "https://focustaiwan.tw/society/202611300021"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "blue",
+      "n": 3,
+      "outlet": "United Daily News",
+      "title": "新莊工地磚牆倒塌3人受困 肇因指向導溝開挖作業出包",
+      "title_en": "Xinzhuang site wall collapse traps 3; cause points to guide-trench excavation",
+      "url": "https://udn.com/news/story/7320/9911418"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "blue",
+      "n": 4,
+      "outlet": "United Daily News",
+      "title": "新莊重大工安 勞檢處認定違反作業安全規定將開罰",
+      "title_en": "Major Xinzhuang accident: labor inspectors find safety rules breached, will fine",
+      "url": "https://udn.com/news/story/7320/9911330"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "blue",
+      "n": 5,
+      "outlet": "United Daily News",
+      "title": "新莊工地磚牆倒塌3人送醫 專家憂二次倒塌、建議今晚緊急處置",
+      "title_en": "Xinzhuang wall collapse: experts fear second collapse, urge emergency work tonight",
+      "url": "https://udn.com/news/story/7320/9911489"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "green",
+      "n": 6,
+      "outlet": "Liberty Times",
+      "title": "新莊建案工安意外釀3死 雇主與失職人員擬依過失致死送辦",
+      "title_en": "Xinzhuang construction accident kills 3; employer and responsible staff to be referred for negligent homicide",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5658764"
+    }
+  ],
+  "terms": [
+    {
+      "en": "Xinzhuang",
+      "note": "A district of New Taipei.",
+      "pinyin": "xīn zhuāng",
+      "zh": "新莊",
+      "zhuyin": "ㄒㄧㄣ ㄓㄨㄤ"
+    },
+    {
+      "en": "New Taipei",
+      "note": "Taiwan's most populous city, surrounding Taipei.",
+      "pinyin": "xīn běi shì",
+      "zh": "新北市",
+      "zhuyin": "ㄒㄧㄣ ㄅㄟˇ ㄕˋ"
+    },
+    {
+      "en": "order work stopped",
+      "note": "An official order halting work at a site, common after accidents.",
+      "pinyin": "lè lìng tíng gōng",
+      "zh": "勒令停工",
+      "zhuyin": "ㄌㄜˋ ㄌㄧㄥˋ ㄊㄧㄥˊ ㄍㄨㄥ"
+    },
+    {
+      "en": "negligent homicide",
+      "note": "Causing death through negligence, a criminal offense.",
+      "pinyin": "guò shī zhì sǐ",
+      "zh": "過失致死",
+      "zhuyin": "ㄍㄨㄛˋ ㄕ ㄓˋ ㄙˇ"
+    },
+    {
+      "en": "guide trench",
+      "note": "A shallow trench dug to guide the building of a diaphragm wall.",
+      "pinyin": "dǎo gōu",
+      "zh": "導溝",
+      "zhuyin": "ㄉㄠˇ ㄍㄡ"
+    },
+    {
+      "en": "diaphragm wall",
+      "note": "An underground concrete wall built to hold back soil around a deep excavation.",
+      "pinyin": "lián xù bì",
+      "zh": "連續壁",
+      "zhuyin": "ㄌㄧㄢˊ ㄒㄩˋ ㄅㄧˋ"
+    },
+    {
+      "en": "Hou Yu-ih",
+      "note": "Mayor of New Taipei, Kuomintang.",
+      "pinyin": "Hóu Yǒuyí",
+      "zh": "侯友宜",
+      "zhuyin": "ㄏㄡˊ ㄧㄡˇ ㄧˊ"
+    },
+    {
+      "en": "Occupational Safety and Health Act",
+      "note": "Taiwan's main workplace safety law, often shortened to 職安法.",
+      "pinyin": "zhí yè ān quán wèi shēng fǎ",
+      "zh": "職業安全衛生法",
+      "zhuyin": "ㄓˊ ㄧㄝˋ ㄢ ㄑㄩㄢˊ ㄨㄟˋ ㄕㄥ ㄈㄚˇ"
+    },
+    {
+      "en": "labor inspection office",
+      "note": "A city office that inspects workplaces for safety violations.",
+      "pinyin": "láo jiǎn chù",
+      "zh": "勞檢處",
+      "zhuyin": "ㄌㄠˊ ㄐㄧㄢˇ ㄔㄨˋ"
+    },
+    {
+      "en": "work-site safety",
+      "note": "Short for industrial safety; 工安意外 means a workplace accident.",
+      "pinyin": "gōng ān",
+      "zh": "工安",
+      "zhuyin": "ㄍㄨㄥ ㄢ"
+    },
+    {
+      "en": "Chu Tih-ju",
+      "note": "Deputy mayor of New Taipei.",
+      "pinyin": "Zhū Tìzhī",
+      "zh": "朱惕之",
+      "zhuyin": "ㄓㄨ ㄊㄧˋ ㄓ"
+    },
+    {
+      "en": "New Taipei civil engineers' association",
+      "note": "The professional body of civil engineers in New Taipei, often asked to assess accidents.",
+      "pinyin": "xīn běi shì tǔ mù jì shī gōng huì",
+      "zh": "新北市土木技師公會",
+      "zhuyin": "ㄒㄧㄣ ㄅㄟˇ ㄕˋ ㄊㄨˇ ㄇㄨˋ ㄐㄧˋ ㄕ ㄍㄨㄥ ㄏㄨㄟˋ"
+    }
+  ]
+}

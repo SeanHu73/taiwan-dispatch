@@ -75,7 +75,8 @@
       "stories": [
         "2026-11-27--china-interference-warnings-election-eve",
         "2026-11-28--china-weibo-limits-taiwan-election-talk",
-        "2026-11-29--tao-unification-mac-reply"
+        "2026-11-29--tao-unification-mac-reply",
+        "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit"
       ]
     },
     "台灣民主實驗室": {
@@ -108,7 +109,9 @@
         "2026-11-29--nuclear-restart-next-steps",
         "2026-11-29--pingtung-vote-buying-detentions",
         "2026-11-29--tao-unification-mac-reply",
-        "2026-11-29--yunlin-hualien-recounts"
+        "2026-11-29--yunlin-hualien-recounts",
+        "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit",
+        "2026-11-30--kmt-review-calls-for-cheng-to-go"
       ]
     },
     "傅崐萁": {
@@ -140,7 +143,8 @@
       "first_seen": "2026-11-27",
       "stories": [
         "2026-11-27--china-interference-warnings-election-eve",
-        "2026-11-29--tao-unification-mac-reply"
+        "2026-11-29--tao-unification-mac-reply",
+        "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit"
       ]
     },
     "國安局": {
@@ -176,7 +180,8 @@
         "2026-11-28--china-weibo-limits-taiwan-election-talk",
         "2026-11-28--dpp-gains-kmt-holds-north",
         "2026-11-29--kmt-cheng-cancels-uk-trip-resignations",
-        "2026-11-29--tao-unification-mac-reply"
+        "2026-11-29--tao-unification-mac-reply",
+        "2026-11-30--kmt-review-calls-for-cheng-to-go"
       ]
     },
     "共機": {
@@ -217,7 +222,8 @@
       "note": "Directorate-General of Budget, Accounting and Statistics (DGBAS), the cabinet statistics agency.",
       "first_seen": "2026-11-27",
       "stories": [
-        "2026-11-27--dgbas-raises-2026-growth-forecast"
+        "2026-11-27--dgbas-raises-2026-growth-forecast",
+        "2026-11-30--taiex-rebound-central-bank-currency"
       ]
     },
     "陳淑姿": {
@@ -358,7 +364,8 @@
         "2026-11-29--kmt-cheng-cancels-uk-trip-resignations",
         "2026-11-29--nuclear-restart-next-steps",
         "2026-11-29--tao-unification-mac-reply",
-        "2026-11-29--yunlin-hualien-recounts"
+        "2026-11-29--yunlin-hualien-recounts",
+        "2026-11-30--kmt-review-calls-for-cheng-to-go"
       ]
     },
     "蔣萬安": {
@@ -392,7 +399,8 @@
       "stories": [
         "2026-11-27--election-eve-final-rallies",
         "2026-11-28--kmt-review-tpp-gains-by-elections",
-        "2026-11-29--kmt-cheng-cancels-uk-trip-resignations"
+        "2026-11-29--kmt-cheng-cancels-uk-trip-resignations",
+        "2026-11-30--kmt-review-calls-for-cheng-to-go"
       ]
     },
     "朱立倫": {
@@ -418,7 +426,9 @@
         "2026-11-28--kmt-review-tpp-gains-by-elections",
         "2026-11-28--taipei-chiang-reelected-shen-concedes",
         "2026-11-29--kmt-cheng-cancels-uk-trip-resignations",
-        "2026-11-29--nuclear-restart-next-steps"
+        "2026-11-29--nuclear-restart-next-steps",
+        "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit",
+        "2026-11-30--kmt-review-calls-for-cheng-to-go"
       ]
     },
     "鄭麗文": {
@@ -434,7 +444,8 @@
         "2026-11-28--nuclear-free-homeland-referendum-passes",
         "2026-11-29--kmt-cheng-cancels-uk-trip-resignations",
         "2026-11-29--nuclear-restart-next-steps",
-        "2026-11-29--tao-unification-mac-reply"
+        "2026-11-29--tao-unification-mac-reply",
+        "2026-11-30--kmt-review-calls-for-cheng-to-go"
       ]
     },
     "賴清德": {
@@ -448,7 +459,8 @@
         "2026-11-28--dpp-gains-kmt-holds-north",
         "2026-11-28--taipei-chiang-reelected-shen-concedes",
         "2026-11-29--kmt-cheng-cancels-uk-trip-resignations",
-        "2026-11-29--tao-unification-mac-reply"
+        "2026-11-29--tao-unification-mac-reply",
+        "2026-11-30--kmt-review-calls-for-cheng-to-go"
       ]
     },
     "蔡英文": {
@@ -489,7 +501,8 @@
       "note": "Outgoing mayor of New Taipei, Kuomintang.",
       "first_seen": "2026-11-27",
       "stories": [
-        "2026-11-27--election-eve-final-rallies"
+        "2026-11-27--election-eve-final-rallies",
+        "2026-11-30--xinzhuang-wall-collapse-kills-three"
       ]
     },
     "中選會": {
@@ -875,7 +888,8 @@
       "stories": [
         "2026-11-27--nuclear-free-homeland-referendum-eve",
         "2026-11-27--us-section-301-overcapacity-tariff-15-percent",
-        "2026-11-29--kmt-cheng-cancels-uk-trip-resignations"
+        "2026-11-29--kmt-cheng-cancels-uk-trip-resignations",
+        "2026-11-30--kmt-review-calls-for-cheng-to-go"
       ]
     },
     "全國廢核行動平台": {
@@ -1394,7 +1408,8 @@
       "first_seen": "2026-11-28",
       "stories": [
         "2026-11-28--china-weibo-limits-taiwan-election-talk",
-        "2026-11-29--tao-unification-mac-reply"
+        "2026-11-29--tao-unification-mac-reply",
+        "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit"
       ]
     },
     "認知作戰": {
@@ -1474,7 +1489,8 @@
       "note": "Kuomintang candidate for mayor of Taichung in 2026.",
       "first_seen": "2026-11-28",
       "stories": [
-        "2026-11-28--dpp-gains-kmt-holds-north"
+        "2026-11-28--dpp-gains-kmt-holds-north",
+        "2026-11-30--kmt-review-calls-for-cheng-to-go"
       ]
     },
     "王美惠": {
@@ -1806,7 +1822,8 @@
       "note": "A post-defeat review of what went wrong.",
       "first_seen": "2026-11-28",
       "stories": [
-        "2026-11-28--kmt-review-tpp-gains-by-elections"
+        "2026-11-28--kmt-review-tpp-gains-by-elections",
+        "2026-11-30--kmt-review-calls-for-cheng-to-go"
       ]
     },
     "補選": {
@@ -1817,7 +1834,8 @@
       "first_seen": "2026-11-28",
       "stories": [
         "2026-11-28--kmt-review-tpp-gains-by-elections",
-        "2026-11-29--kmt-cheng-cancels-uk-trip-resignations"
+        "2026-11-29--kmt-cheng-cancels-uk-trip-resignations",
+        "2026-11-30--kmt-review-calls-for-cheng-to-go"
       ]
     },
     "議員席次": {
@@ -2191,7 +2209,8 @@
       "note": "Taiwanese maker of motherboards and AI servers.",
       "first_seen": "2026-11-29",
       "stories": [
-        "2026-11-29--gigabyte-gb300-malaysia-sample"
+        "2026-11-29--gigabyte-gb300-malaysia-sample",
+        "2026-11-30--taiex-rebound-central-bank-currency"
       ]
     },
     "伺服器": {
@@ -2271,7 +2290,8 @@
       "note": "Taiwan-born chief executive of Nvidia.",
       "first_seen": "2026-11-29",
       "stories": [
-        "2026-11-29--gigabyte-gb300-malaysia-sample"
+        "2026-11-29--gigabyte-gb300-malaysia-sample",
+        "2026-11-30--taiex-rebound-central-bank-currency"
       ]
     },
     "聽證會": {
@@ -2381,7 +2401,8 @@
       "note": "Director of the Kuomintang's Culture and Communications Committee.",
       "first_seen": "2026-11-29",
       "stories": [
-        "2026-11-29--kmt-cheng-cancels-uk-trip-resignations"
+        "2026-11-29--kmt-cheng-cancels-uk-trip-resignations",
+        "2026-11-30--kmt-review-calls-for-cheng-to-go"
       ]
     },
     "逼宮": {
@@ -2401,7 +2422,8 @@
       "note": "Vice chairman and secretary-general of the Kuomintang.",
       "first_seen": "2026-11-29",
       "stories": [
-        "2026-11-29--kmt-cheng-cancels-uk-trip-resignations"
+        "2026-11-29--kmt-cheng-cancels-uk-trip-resignations",
+        "2026-11-30--kmt-review-calls-for-cheng-to-go"
       ]
     },
     "辭呈": {
@@ -2421,7 +2443,8 @@
       "note": "Kuomintang deputy secretary-general and head of its Organizational Development Committee.",
       "first_seen": "2026-11-29",
       "stories": [
-        "2026-11-29--kmt-cheng-cancels-uk-trip-resignations"
+        "2026-11-29--kmt-cheng-cancels-uk-trip-resignations",
+        "2026-11-30--kmt-review-calls-for-cheng-to-go"
       ]
     },
     "鍾東錦": {
@@ -2451,7 +2474,9 @@
       "note": "Kuomintang legislator for Kinmen, elected Kinmen County magistrate Nov. 28.",
       "first_seen": "2026-11-29",
       "stories": [
-        "2026-11-29--kmt-cheng-cancels-uk-trip-resignations"
+        "2026-11-29--kmt-cheng-cancels-uk-trip-resignations",
+        "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit",
+        "2026-11-30--kmt-review-calls-for-cheng-to-go"
       ]
     },
     "羅友志": {
@@ -2481,7 +2506,8 @@
       "note": "Alliance of the Kuomintang (blue) and the Taiwan People's Party (white).",
       "first_seen": "2026-11-29",
       "stories": [
-        "2026-11-29--kmt-cheng-cancels-uk-trip-resignations"
+        "2026-11-29--kmt-cheng-cancels-uk-trip-resignations",
+        "2026-11-30--kmt-review-calls-for-cheng-to-go"
       ]
     },
     "核三廠": {
@@ -2871,7 +2897,8 @@
       "note": "A disputed understanding on 'one China' that Beijing and the Kuomintang accept and the Democratic Progressive Party rejects.",
       "first_seen": "2026-11-29",
       "stories": [
-        "2026-11-29--tao-unification-mac-reply"
+        "2026-11-29--tao-unification-mac-reply",
+        "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit"
       ]
     },
     "融合發展": {
@@ -3142,6 +3169,466 @@
       "first_seen": "2026-11-29",
       "stories": [
         "2026-11-29--yunlin-hualien-recounts"
+      ]
+    },
+    "常態化執法巡查": {
+      "pinyin": "cháng tài huà zhí fǎ xún chá",
+      "zhuyin": "ㄔㄤˊ ㄊㄞˋ ㄏㄨㄚˋ ㄓˊ ㄈㄚˇ ㄒㄩㄣˊ ㄔㄚˊ",
+      "en": "routine law enforcement patrols",
+      "note": "Beijing's term for coast guard patrols in waters it claims around Taiwan; Taipei calls them fake law enforcement.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit"
+      ]
+    },
+    "宋濤": {
+      "pinyin": "Sòng Tāo",
+      "zhuyin": "ㄙㄨㄥˋ ㄊㄠ",
+      "en": "Song Tao",
+      "note": "Director of China's Taiwan Affairs Office.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit"
+      ]
+    },
+    "姜略": {
+      "pinyin": "Jiāng Lüè",
+      "zhuyin": "ㄐㄧㄤ ㄌㄩㄝˋ",
+      "en": "Jiang Lue",
+      "note": "Spokesman for the China Coast Guard.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit"
+      ]
+    },
+    "中國海警局": {
+      "pinyin": "zhōng guó hǎi jǐng jú",
+      "zhuyin": "ㄓㄨㄥ ㄍㄨㄛˊ ㄏㄞˇ ㄐㄧㄥˇ ㄐㄩˊ",
+      "en": "China Coast Guard",
+      "note": "China's maritime law enforcement force.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit"
+      ]
+    },
+    "海巡署": {
+      "pinyin": "hǎi xún shǔ",
+      "zhuyin": "ㄏㄞˇ ㄒㄩㄣˊ ㄕㄨˇ",
+      "en": "Coast Guard Administration",
+      "note": "Taiwan's coast guard.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit"
+      ]
+    },
+    "限制水域": {
+      "pinyin": "xiàn zhì shuǐ yù",
+      "zhuyin": "ㄒㄧㄢˋ ㄓˋ ㄕㄨㄟˇ ㄩˋ",
+      "en": "restricted waters",
+      "note": "Waters around Kinmen and Matsu that Taiwan bars Chinese vessels from entering without permission.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit"
+      ]
+    },
+    "海委會": {
+      "pinyin": "hǎi wěi huì",
+      "zhuyin": "ㄏㄞˇ ㄨㄟˇ ㄏㄨㄟˋ",
+      "en": "Ocean Affairs Council",
+      "note": "The cabinet-level body that oversees Taiwan's coast guard.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit"
+      ]
+    },
+    "張榮恭": {
+      "pinyin": "Zhāng Rónggōng",
+      "zhuyin": "ㄓㄤ ㄖㄨㄥˊ ㄍㄨㄥ",
+      "en": "Chang Jung-kung",
+      "note": "Vice chairman of the Kuomintang.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit"
+      ]
+    },
+    "台企聯": {
+      "pinyin": "tái qǐ lián",
+      "zhuyin": "ㄊㄞˊ ㄑㄧˇ ㄌㄧㄢˊ",
+      "en": "association of Taiwanese businesses in mainland China",
+      "note": "The Beijing-based federation of Taiwanese-invested companies in China.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit"
+      ]
+    },
+    "沈有忠": {
+      "pinyin": "Shěn Yǒuzhōng",
+      "zhuyin": "ㄕㄣˇ ㄧㄡˇ ㄓㄨㄥ",
+      "en": "Shen Yu-chung",
+      "note": "Deputy minister of the Mainland Affairs Council.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit"
+      ]
+    },
+    "王宏仁": {
+      "pinyin": "Wáng Hóngrén",
+      "zhuyin": "ㄨㄤˊ ㄏㄨㄥˊ ㄖㄣˊ",
+      "en": "Wang Hung-jen",
+      "note": "Political science professor at National Cheng Kung University.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit"
+      ]
+    },
+    "劉明浩": {
+      "pinyin": "Liú Mínghào",
+      "zhuyin": "ㄌㄧㄡˊ ㄇㄧㄥˊ ㄏㄠˋ",
+      "en": "Liu Ming-hao",
+      "note": "Assistant professor of political science at Tunghai University.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit"
+      ]
+    },
+    "下台": {
+      "pinyin": "xià tái",
+      "zhuyin": "ㄒㄧㄚˋ ㄊㄞˊ",
+      "en": "step down",
+      "note": "To leave office, often under pressure; literally 'get off the stage'.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--kmt-review-calls-for-cheng-to-go"
+      ]
+    },
+    "謝票": {
+      "pinyin": "xiè piào",
+      "zhuyin": "ㄒㄧㄝˋ ㄆㄧㄠˋ",
+      "en": "thanking voters",
+      "note": "The tours candidates make after an election to thank voters, usually in motorcades.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--kmt-review-calls-for-cheng-to-go"
+      ]
+    },
+    "中常會": {
+      "pinyin": "zhōng cháng huì",
+      "zhuyin": "ㄓㄨㄥ ㄔㄤˊ ㄏㄨㄟˋ",
+      "en": "Central Standing Committee",
+      "note": "The Kuomintang's main decision-making body, which meets weekly.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--kmt-review-calls-for-cheng-to-go"
+      ]
+    },
+    "王鴻薇": {
+      "pinyin": "Wáng Hóngwēi",
+      "zhuyin": "ㄨㄤˊ ㄏㄨㄥˊ ㄨㄟ",
+      "en": "Wang Hung-wei",
+      "note": "Kuomintang legislator.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--kmt-review-calls-for-cheng-to-go"
+      ]
+    },
+    "黃健豪": {
+      "pinyin": "Huáng Jiànháo",
+      "zhuyin": "ㄏㄨㄤˊ ㄐㄧㄢˋ ㄏㄠˊ",
+      "en": "Huang Chien-hao",
+      "note": "Kuomintang legislator from Taichung.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--kmt-review-calls-for-cheng-to-go"
+      ]
+    },
+    "賴士葆": {
+      "pinyin": "Lài Shìbǎo",
+      "zhuyin": "ㄌㄞˋ ㄕˋ ㄅㄠˇ",
+      "en": "Lai Shyh-bao",
+      "note": "Kuomintang legislator.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--kmt-review-calls-for-cheng-to-go"
+      ]
+    },
+    "趙少康": {
+      "pinyin": "Zhào Shàokāng",
+      "zhuyin": "ㄓㄠˋ ㄕㄠˋ ㄎㄤ",
+      "en": "Jaw Shaw-kong",
+      "note": "Veteran broadcaster and political commentator.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--kmt-review-calls-for-cheng-to-go"
+      ]
+    },
+    "黃暐瀚": {
+      "pinyin": "Huáng Wěihàn",
+      "zhuyin": "ㄏㄨㄤˊ ㄨㄟˇ ㄏㄢˋ",
+      "en": "Huang Wei-han",
+      "note": "Political commentator.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--kmt-review-calls-for-cheng-to-go"
+      ]
+    },
+    "新台幣": {
+      "pinyin": "xīn tái bì",
+      "zhuyin": "ㄒㄧㄣ ㄊㄞˊ ㄅㄧˋ",
+      "en": "New Taiwan dollar",
+      "note": "Taiwan's currency, written NT$.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--taiex-rebound-central-bank-currency"
+      ]
+    },
+    "中央銀行": {
+      "pinyin": "zhōng yāng yín háng",
+      "zhuyin": "ㄓㄨㄥ ㄧㄤ ㄧㄣˊ ㄏㄤˊ",
+      "en": "Central Bank",
+      "note": "Taiwan's central bank, usually shortened to 央行.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--taiex-rebound-central-bank-currency"
+      ]
+    },
+    "利差": {
+      "pinyin": "lì chā",
+      "zhuyin": "ㄌㄧˋ ㄔㄚ",
+      "en": "interest-rate gap",
+      "note": "The difference between interest rates in two places, here Taiwan and the United States.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--taiex-rebound-central-bank-currency"
+      ]
+    },
+    "外資": {
+      "pinyin": "wài zī",
+      "zhuyin": "ㄨㄞˋ ㄗ",
+      "en": "foreign investors",
+      "note": "Foreign institutional investors, whose buying and selling moves Taiwan's stock market.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--taiex-rebound-central-bank-currency"
+      ]
+    },
+    "台積電": {
+      "pinyin": "tái jī diàn",
+      "zhuyin": "ㄊㄞˊ ㄐㄧ ㄉㄧㄢˋ",
+      "en": "Taiwan Semiconductor Manufacturing Co.",
+      "note": "The world's largest contract chipmaker and the biggest stock on Taiwan's market.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--taiex-rebound-central-bank-currency"
+      ]
+    },
+    "吳誠文": {
+      "pinyin": "Wú Chéngwén",
+      "zhuyin": "ㄨˊ ㄔㄥˊ ㄨㄣˊ",
+      "en": "Wu Cheng-wen",
+      "note": "Minister without portfolio and head of the National Science and Technology Council.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--taiex-rebound-central-bank-currency"
+      ]
+    },
+    "國科會": {
+      "pinyin": "guó kē huì",
+      "zhuyin": "ㄍㄨㄛˊ ㄎㄜ ㄏㄨㄟˋ",
+      "en": "National Science and Technology Council",
+      "note": "Taiwan's cabinet-level science agency.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--taiex-rebound-central-bank-currency"
+      ]
+    },
+    "輝達": {
+      "pinyin": "huī dá",
+      "zhuyin": "ㄏㄨㄟ ㄉㄚˊ",
+      "en": "Nvidia",
+      "note": "The U.S. maker of AI chips, whose servers are largely assembled by Taiwanese firms.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--taiex-rebound-central-bank-currency"
+      ]
+    },
+    "楊金龍": {
+      "pinyin": "Yáng Jīnlóng",
+      "zhuyin": "ㄧㄤˊ ㄐㄧㄣ ㄌㄨㄥˊ",
+      "en": "Yang Chin-long",
+      "note": "Governor of Taiwan's central bank.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--taiex-rebound-central-bank-currency"
+      ]
+    },
+    "合庫金": {
+      "pinyin": "hé kù jīn",
+      "zhuyin": "ㄏㄜˊ ㄎㄨˋ ㄐㄧㄣ",
+      "en": "Taiwan Cooperative Financial Holding",
+      "note": "A state-controlled financial group.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--taiex-rebound-central-bank-currency"
+      ]
+    },
+    "彭金隆": {
+      "pinyin": "Péng Jīnlóng",
+      "zhuyin": "ㄆㄥˊ ㄐㄧㄣ ㄌㄨㄥˊ",
+      "en": "Peng Jin-lung",
+      "note": "Chairman of the Financial Supervisory Commission.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--taiex-rebound-central-bank-currency"
+      ]
+    },
+    "金管會": {
+      "pinyin": "jīn guǎn huì",
+      "zhuyin": "ㄐㄧㄣ ㄍㄨㄢˇ ㄏㄨㄟˋ",
+      "en": "Financial Supervisory Commission",
+      "note": "Taiwan's financial regulator.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--taiex-rebound-central-bank-currency"
+      ]
+    },
+    "升息": {
+      "pinyin": "shēng xí",
+      "zhuyin": "ㄕㄥ ㄒㄧˊ",
+      "en": "rate increase",
+      "note": "Raising interest rates.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--taiex-rebound-central-bank-currency"
+      ]
+    },
+    "半碼": {
+      "pinyin": "bàn mǎ",
+      "zhuyin": "ㄅㄢˋ ㄇㄚˇ",
+      "en": "half a notch",
+      "note": "One 碼 is 0.25 percentage point, so half a 碼 is 0.125 point.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--taiex-rebound-central-bank-currency"
+      ]
+    },
+    "中信金": {
+      "pinyin": "zhōng xìn jīn",
+      "zhuyin": "ㄓㄨㄥ ㄒㄧㄣˋ ㄐㄧㄣ",
+      "en": "CTBC Financial Holding",
+      "note": "One of Taiwan's largest private financial groups.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--taiex-rebound-central-bank-currency"
+      ]
+    },
+    "新莊": {
+      "pinyin": "xīn zhuāng",
+      "zhuyin": "ㄒㄧㄣ ㄓㄨㄤ",
+      "en": "Xinzhuang",
+      "note": "A district of New Taipei.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--xinzhuang-wall-collapse-kills-three"
+      ]
+    },
+    "新北市": {
+      "pinyin": "xīn běi shì",
+      "zhuyin": "ㄒㄧㄣ ㄅㄟˇ ㄕˋ",
+      "en": "New Taipei",
+      "note": "Taiwan's most populous city, surrounding Taipei.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--xinzhuang-wall-collapse-kills-three"
+      ]
+    },
+    "勒令停工": {
+      "pinyin": "lè lìng tíng gōng",
+      "zhuyin": "ㄌㄜˋ ㄌㄧㄥˋ ㄊㄧㄥˊ ㄍㄨㄥ",
+      "en": "order work stopped",
+      "note": "An official order halting work at a site, common after accidents.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--xinzhuang-wall-collapse-kills-three"
+      ]
+    },
+    "過失致死": {
+      "pinyin": "guò shī zhì sǐ",
+      "zhuyin": "ㄍㄨㄛˋ ㄕ ㄓˋ ㄙˇ",
+      "en": "negligent homicide",
+      "note": "Causing death through negligence, a criminal offense.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--xinzhuang-wall-collapse-kills-three"
+      ]
+    },
+    "導溝": {
+      "pinyin": "dǎo gōu",
+      "zhuyin": "ㄉㄠˇ ㄍㄡ",
+      "en": "guide trench",
+      "note": "A shallow trench dug to guide the building of a diaphragm wall.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--xinzhuang-wall-collapse-kills-three"
+      ]
+    },
+    "連續壁": {
+      "pinyin": "lián xù bì",
+      "zhuyin": "ㄌㄧㄢˊ ㄒㄩˋ ㄅㄧˋ",
+      "en": "diaphragm wall",
+      "note": "An underground concrete wall built to hold back soil around a deep excavation.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--xinzhuang-wall-collapse-kills-three"
+      ]
+    },
+    "職業安全衛生法": {
+      "pinyin": "zhí yè ān quán wèi shēng fǎ",
+      "zhuyin": "ㄓˊ ㄧㄝˋ ㄢ ㄑㄩㄢˊ ㄨㄟˋ ㄕㄥ ㄈㄚˇ",
+      "en": "Occupational Safety and Health Act",
+      "note": "Taiwan's main workplace safety law, often shortened to 職安法.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--xinzhuang-wall-collapse-kills-three"
+      ]
+    },
+    "勞檢處": {
+      "pinyin": "láo jiǎn chù",
+      "zhuyin": "ㄌㄠˊ ㄐㄧㄢˇ ㄔㄨˋ",
+      "en": "labor inspection office",
+      "note": "A city office that inspects workplaces for safety violations.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--xinzhuang-wall-collapse-kills-three"
+      ]
+    },
+    "工安": {
+      "pinyin": "gōng ān",
+      "zhuyin": "ㄍㄨㄥ ㄢ",
+      "en": "work-site safety",
+      "note": "Short for industrial safety; 工安意外 means a workplace accident.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--xinzhuang-wall-collapse-kills-three"
+      ]
+    },
+    "朱惕之": {
+      "pinyin": "Zhū Tìzhī",
+      "zhuyin": "ㄓㄨ ㄊㄧˋ ㄓ",
+      "en": "Chu Tih-ju",
+      "note": "Deputy mayor of New Taipei.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--xinzhuang-wall-collapse-kills-three"
+      ]
+    },
+    "新北市土木技師公會": {
+      "pinyin": "xīn běi shì tǔ mù jì shī gōng huì",
+      "zhuyin": "ㄒㄧㄣ ㄅㄟˇ ㄕˋ ㄊㄨˇ ㄇㄨˋ ㄐㄧˋ ㄕ ㄍㄨㄥ ㄏㄨㄟˋ",
+      "en": "New Taipei civil engineers' association",
+      "note": "The professional body of civil engineers in New Taipei, often asked to assess accidents.",
+      "first_seen": "2026-11-30",
+      "stories": [
+        "2026-11-30--xinzhuang-wall-collapse-kills-three"
       ]
     }
   }

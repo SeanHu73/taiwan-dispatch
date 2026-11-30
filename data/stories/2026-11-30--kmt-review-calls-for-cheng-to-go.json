@@ -1,0 +1,351 @@
+{
+  "beat": "politics",
+  "chart": null,
+  "context": "The Kuomintang won 11 of the 22 mayor and magistrate posts in the Nov. 28 local elections, losing Taichung and five other counties and cities.",
+  "date": "2026-11-30",
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Taipei Times, SETN, Liberty Times",
+      "text": "Stressed insiders' accounts that candidates avoided Ms. Cheng, the damage to Ms. Lu's 2028 prospects, and commentators' view that the opposition had lost its edge for 2028."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, TVBS",
+      "text": "Carried Kuomintang legislators' criticism and calls for reform alongside the by-election arithmetic and the need to coordinate with the Taiwan People's Party; a United Daily News commentary argued the problem was the party's structure rather than Ms. Cheng alone."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Focus Taiwan",
+      "text": "Reported the meeting's decision, Ms. Wang's remarks, the protester and the by-election timetable without commentary."
+    },
+    {
+      "camp": "international",
+      "outlets": "Nikkei Asia",
+      "text": "Framed the losses as a setback to the opposition's plans to unseat President Lai."
+    }
+  ],
+  "headline": "Kuomintang keeps officials in place for a review as calls grow for its chairwoman to step down",
+  "headline_zh": "九合一敗選　國民黨：全面檢討後再進行人事調整",
+  "id": "kmt-review-calls-for-cheng-to-go",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "鄭麗文 (Cheng Li-wun), the chairwoman of the opposition 國民黨 (Kuomintang), decided on Monday that the party's central and local officials would stay in their posts until a full review (檢討) of Saturday's local election losses is completed, as legislators and local politicians called for change and a protester at party headquarters demanded that she step down (下台). [1][2][3]",
+        "陳以信 (Chen Yi-hsin), the party's communications director, said after a morning meeting of party officials that personnel changes would come only after the review and that the party would immediately begin touring Taiwan to thank voters (謝票). [1] 李乾龍 (Lee Chien-lung), the vice chairman and secretary-general, and 李哲華 (Lee Che-hua), who heads the organizational development committee, both of whom had offered to resign, would stay on for now, the United Daily News reported. [2] The meeting held a first discussion of possible candidates for legislative by-elections (補選) and for council speaker and deputy speaker elections; the Central Standing Committee (中常會) will meet as usual on Dec. 2. [1]",
+        "王鴻薇 (Wang Hung-wei), a Kuomintang legislator, blurted out that the party was \"beyond saving\" before a radio interview and said the chairmanship should go to whoever would run for president in 2028: \"If you want to run for president but simply cannot, and still insist on holding command of the troops, I can only say the Kuomintang is certain to lose in 2028,\" the Central News Agency reported (translated). [3] During the meeting, a protester entered the headquarters lobby shouting for Ms. Cheng to step down, the agency said. [3]",
+        "黃健豪 (Huang Chien-hao), a Taichung legislator regarded as a protégé of the city's outgoing mayor, 盧秀燕 (Lu Shiow-yen), said Ms. Cheng and the headquarters bore a degree of responsibility, since races in which headquarters was most involved, including Hsinchu County and Changhua, went badly, TVBS reported. [4] 賴士葆 (Lai Shyh-bao), another legislator, said whether she should resign needed \"an overall assessment\" (translated). [5] 江啟臣 (Johnny Chiang), the deputy speaker of the 立法院 (Legislative Yuan), who lost the Taichung mayoral race, said the headquarters had a review mechanism and was bound to \"give supporters an account\" (translated). [7]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "In the nine-in-one local elections (九合一) on Saturday, the Kuomintang lost Taichung, Hsinchu County, Changhua, Yunlin, Chiayi City and Yilan. [4][8] Its share of the vote, 46.86 percent, was slightly below the 48.04 percent won by the governing 民進黨 (Democratic Progressive Party), TVBS reported. [4] The Taipei Times, citing party insiders, said the Kuomintang's big-city mayoral candidates had kept their distance from Ms. Cheng, who campaigned instead in Chiayi City, Yilan, Hsinchu and Changhua, all of which the party lost. [8]",
+        "Eight district legislators won local posts, seven from the Democratic Progressive Party and one, 陳玉珍 (Chen Yu-jen) of Kinmen, from the Kuomintang; by-elections are likely by the end of March, Focus Taiwan reported. [13] Ms. Wang said only the Kinmen seat had a settled Kuomintang contender with a good chance of winning and that the others needed coordination with the 民眾黨 (Taiwan People's Party); winning four would give the Kuomintang a majority of its own in the legislature, the United Daily News reported. [6] Mr. Huang said the party would move toward opposition cooperation (藍白合) in the by-elections. [4]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "趙少康 (Jaw Shaw-kong), a veteran broadcaster, said on radio that apart from Nantou, and Yunlin where a recount is under way, the party had lost every county and city south of Taichung, making a 2028 return to power harder, and that the party \"cannot spend the whole review blaming others\" (translated), SETN reported. [9] The commentator 黃暐瀚 (Huang Wei-han) wrote that the blue and white camps no longer had any advantage for 2028, counting 6.032 million votes for the green camp and 5.884 million for the blue camp, the Liberty Times reported. [10]",
+        "A United Daily News commentary argued that the party's trouble was structural and that removing Ms. Cheng would not fix it unless power shifted to its legislators and local leaders. [11] Nikkei Asia wrote that the losses complicated the Kuomintang's strategy for unseating President 賴清德 (Lai Ching-te) and left its leading figures facing tough questions. [12]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Sources differ on the party's 2022 baseline: the Central News Agency's Chinese service and the Taipei Times say the Kuomintang held 15 posts, while Focus Taiwan says 14. [1][8][13] Whether Ms. Cheng will stay on, and whether the Kuomintang and the Taiwan People's Party will agree on joint by-election candidates, remained open on Monday. [2][6]"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "date": "2026-11-30",
+      "lean": "independent",
+      "n": 1,
+      "outlet": "Central News Agency",
+      "title": "九合一敗選　國民黨：全面檢討後再進行人事調整",
+      "title_en": "After local election defeat, Kuomintang says personnel changes will follow a full review",
+      "url": "https://www.cna.com.tw/news/aipl/202611300096.aspx"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "blue",
+      "n": 2,
+      "outlet": "United Daily News",
+      "title": "敗選檢討／鄭麗文：李乾龍李哲華請辭均先留任 檢討完再調整人事",
+      "title_en": "Defeat review: Cheng Li-wun keeps Lee Chien-lung and Lee Che-hua on despite resignations, will adjust personnel after review",
+      "url": "https://udn.com/news/story/125082/9910612"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "independent",
+      "n": 3,
+      "outlet": "Central News Agency",
+      "title": "九合一敗選檢討聲起　民眾赴國民黨部高喊鄭麗文下台",
+      "title_en": "Calls for review after local defeat; member of public goes to Kuomintang headquarters shouting for Cheng Li-wun to step down",
+      "url": "https://www.cna.com.tw/news/aipl/202611300093.aspx"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "blue",
+      "n": 4,
+      "outlet": "TVBS",
+      "title": "開嗆鄭麗文「有輔選都輸」　盧系子弟兵：立委補選藍白合才有機會贏",
+      "title_en": "Lu protégé says races Cheng Li-wun backed all lost, and only blue-white cooperation can win by-elections",
+      "url": "https://news.tvbs.com.tw/politics/4058465"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "blue",
+      "n": 5,
+      "outlet": "United Daily News",
+      "title": "鄭麗文該下台負責？賴士葆籲黨中央改革並儘速備戰立委補選止損",
+      "title_en": "Should Cheng Li-wun step down? Lai Shyh-bao urges headquarters reform and quick by-election preparations",
+      "url": "https://udn.com/news/story/125082/9910844"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "blue",
+      "n": 6,
+      "outlet": "United Daily News",
+      "title": "立委補選8席 王鴻薇：1席藍已有人選 其餘待與民眾黨協調",
+      "title_en": "Eight legislative by-elections: Wang Hung-wei says one Kuomintang candidate is set, others await coordination with TPP",
+      "url": "https://udn.com/news/story/124652/9910719"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "independent",
+      "n": 7,
+      "outlet": "Central News Agency",
+      "title": "國民黨台中敗選 江啟臣：黨中央有檢討機制要給支持者交代",
+      "title_en": "Kuomintang loses Taichung; Johnny Chiang says headquarters has a review mechanism and owes supporters an account",
+      "url": "https://www.cna.com.tw/news/aloc/202611300189.aspx"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "green",
+      "n": 8,
+      "outlet": "Taipei Times",
+      "title": "2026 Elections: KMT leadership rocked by Taichung mayoral loss",
+      "title_en": "2026 Elections: KMT leadership rocked by Taichung mayoral loss",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/30/2003868625"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "green",
+      "n": 9,
+      "outlet": "SETN",
+      "title": "國民黨丟失台中等6縣市　趙少康轟黨中央：不能檢討半天只檢討別人",
+      "title_en": "Kuomintang loses Taichung and five others; Jaw Shaw-kong says headquarters cannot just blame others",
+      "url": "https://www.setn.com/news/1947426"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "green",
+      "n": 10,
+      "outlet": "Liberty Times",
+      "title": "九合一大選衝擊2028 黃暐瀚：藍白已沒有任何優勢",
+      "title_en": "Local elections shake up 2028; Huang Wei-han says blue and white camps have lost any advantage",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5658766"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "blue",
+      "n": 11,
+      "outlet": "United Daily News",
+      "title": "【即時短評】國民黨若否定鄭麗文 就須擁抱「宋教仁」",
+      "title_en": "Commentary: if the Kuomintang rejects Cheng Li-wun, it must embrace Song Jiaoren",
+      "url": "https://udn.com/news/story/125082/9911404"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "international",
+      "n": 12,
+      "outlet": "Nikkei Asia",
+      "title": "Taiwan elections complicate KMT strategy for toppling President Lai",
+      "title_en": "Taiwan elections complicate KMT strategy for toppling President Lai",
+      "url": "https://asia.nikkei.com/politics/taiwan-elections-complicate-kmt-strategy-for-toppling-president-lai"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "independent",
+      "n": 13,
+      "outlet": "Focus Taiwan",
+      "title": "2026 ELECTIONS/Miaoli magistrate criticizes KMT's 'disorganized' election campaign",
+      "title_en": "2026 ELECTIONS/Miaoli magistrate criticizes KMT's 'disorganized' election campaign",
+      "url": "https://focustaiwan.tw/politics/202611300005"
+    }
+  ],
+  "terms": [
+    {
+      "en": "Cheng Li-wun",
+      "note": "Chairwoman of the Kuomintang.",
+      "pinyin": "Zhèng Lìwén",
+      "zh": "鄭麗文",
+      "zhuyin": "ㄓㄥˋ ㄌㄧˋ ㄨㄣˊ"
+    },
+    {
+      "en": "Kuomintang",
+      "note": "Taiwan's main opposition party, also called the KMT.",
+      "pinyin": "guó mín dǎng",
+      "zh": "國民黨",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ"
+    },
+    {
+      "en": "review",
+      "note": "A post-mortem a party or agency holds after a setback.",
+      "pinyin": "jiǎn tǎo",
+      "zh": "檢討",
+      "zhuyin": "ㄐㄧㄢˇ ㄊㄠˇ"
+    },
+    {
+      "en": "step down",
+      "note": "To leave office, often under pressure; literally 'get off the stage'.",
+      "pinyin": "xià tái",
+      "zh": "下台",
+      "zhuyin": "ㄒㄧㄚˋ ㄊㄞˊ"
+    },
+    {
+      "en": "Chen Yi-hsin",
+      "note": "Director of the Kuomintang's culture and communications committee.",
+      "pinyin": "Chén Yǐxìn",
+      "zh": "陳以信",
+      "zhuyin": "ㄔㄣˊ ㄧˇ ㄒㄧㄣˋ"
+    },
+    {
+      "en": "thanking voters",
+      "note": "The tours candidates make after an election to thank voters, usually in motorcades.",
+      "pinyin": "xiè piào",
+      "zh": "謝票",
+      "zhuyin": "ㄒㄧㄝˋ ㄆㄧㄠˋ"
+    },
+    {
+      "en": "Lee Chien-lung",
+      "note": "Kuomintang vice chairman and secretary-general.",
+      "pinyin": "Lǐ Qiánlóng",
+      "zh": "李乾龍",
+      "zhuyin": "ㄌㄧˇ ㄑㄧㄢˊ ㄌㄨㄥˊ"
+    },
+    {
+      "en": "Lee Che-hua",
+      "note": "Head of the Kuomintang's organizational development committee.",
+      "pinyin": "Lǐ Zhéhuá",
+      "zh": "李哲華",
+      "zhuyin": "ㄌㄧˇ ㄓㄜˊ ㄏㄨㄚˊ"
+    },
+    {
+      "en": "by-election",
+      "note": "A vote to fill a seat left vacant mid-term.",
+      "pinyin": "bǔ xuǎn",
+      "zh": "補選",
+      "zhuyin": "ㄅㄨˇ ㄒㄩㄢˇ"
+    },
+    {
+      "en": "Central Standing Committee",
+      "note": "The Kuomintang's main decision-making body, which meets weekly.",
+      "pinyin": "zhōng cháng huì",
+      "zh": "中常會",
+      "zhuyin": "ㄓㄨㄥ ㄔㄤˊ ㄏㄨㄟˋ"
+    },
+    {
+      "en": "Wang Hung-wei",
+      "note": "Kuomintang legislator.",
+      "pinyin": "Wáng Hóngwēi",
+      "zh": "王鴻薇",
+      "zhuyin": "ㄨㄤˊ ㄏㄨㄥˊ ㄨㄟ"
+    },
+    {
+      "en": "Huang Chien-hao",
+      "note": "Kuomintang legislator from Taichung.",
+      "pinyin": "Huáng Jiànháo",
+      "zh": "黃健豪",
+      "zhuyin": "ㄏㄨㄤˊ ㄐㄧㄢˋ ㄏㄠˊ"
+    },
+    {
+      "en": "Lu Shiow-yen",
+      "note": "Outgoing mayor of Taichung, Kuomintang.",
+      "pinyin": "Lú Xiùyàn",
+      "zh": "盧秀燕",
+      "zhuyin": "ㄌㄨˊ ㄒㄧㄡˋ ㄧㄢˋ"
+    },
+    {
+      "en": "Lai Shyh-bao",
+      "note": "Kuomintang legislator.",
+      "pinyin": "Lài Shìbǎo",
+      "zh": "賴士葆",
+      "zhuyin": "ㄌㄞˋ ㄕˋ ㄅㄠˇ"
+    },
+    {
+      "en": "Johnny Chiang",
+      "note": "Deputy speaker of the Legislative Yuan; lost the 2026 Taichung mayoral race for the Kuomintang.",
+      "pinyin": "Jiāng Qǐchén",
+      "zh": "江啟臣",
+      "zhuyin": "ㄐㄧㄤ ㄑㄧˇ ㄔㄣˊ"
+    },
+    {
+      "en": "Legislative Yuan",
+      "note": "Taiwan's 113-seat legislature.",
+      "pinyin": "lì fǎ yuàn",
+      "zh": "立法院",
+      "zhuyin": "ㄌㄧˋ ㄈㄚˇ ㄩㄢˋ"
+    },
+    {
+      "en": "nine-in-one",
+      "note": "Taiwan's local elections, which choose nine kinds of local officials on one day.",
+      "pinyin": "jiǔ hé yī",
+      "zh": "九合一",
+      "zhuyin": "ㄐㄧㄡˇ ㄏㄜˊ ㄧ"
+    },
+    {
+      "en": "Democratic Progressive Party",
+      "note": "Taiwan's governing party, also called the DPP.",
+      "pinyin": "mín jìn dǎng",
+      "zh": "民進黨",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ"
+    },
+    {
+      "en": "Chen Yu-jen",
+      "note": "Kuomintang legislator for Kinmen, elected Kinmen County magistrate in 2026.",
+      "pinyin": "Chén Yùzhēn",
+      "zh": "陳玉珍",
+      "zhuyin": "ㄔㄣˊ ㄩˋ ㄓㄣ"
+    },
+    {
+      "en": "Taiwan People's Party",
+      "note": "Taiwan's third party, also called the TPP.",
+      "pinyin": "mín zhòng dǎng",
+      "zh": "民眾黨",
+      "zhuyin": "ㄇㄧㄣˊ ㄓㄨㄥˋ ㄉㄤˇ"
+    },
+    {
+      "en": "blue-white cooperation",
+      "note": "Joint candidacies of the Kuomintang (blue) and the Taiwan People's Party (white).",
+      "pinyin": "lán bái hé",
+      "zh": "藍白合",
+      "zhuyin": "ㄌㄢˊ ㄅㄞˊ ㄏㄜˊ"
+    },
+    {
+      "en": "Jaw Shaw-kong",
+      "note": "Veteran broadcaster and political commentator.",
+      "pinyin": "Zhào Shàokāng",
+      "zh": "趙少康",
+      "zhuyin": "ㄓㄠˋ ㄕㄠˋ ㄎㄤ"
+    },
+    {
+      "en": "Huang Wei-han",
+      "note": "Political commentator.",
+      "pinyin": "Huáng Wěihàn",
+      "zh": "黃暐瀚",
+      "zhuyin": "ㄏㄨㄤˊ ㄨㄟˇ ㄏㄢˋ"
+    },
+    {
+      "en": "Lai Ching-te",
+      "note": "President of Taiwan, Democratic Progressive Party.",
+      "pinyin": "Lài Qīngdé",
+      "zh": "賴清德",
+      "zhuyin": "ㄌㄞˋ ㄑㄧㄥ ㄉㄜˊ"
+    }
+  ]
+}

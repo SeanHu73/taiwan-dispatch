@@ -1,0 +1,74 @@
+{
+  "audit": {
+    "checked": 258,
+    "corrected": 11,
+    "removed": 1
+  },
+  "blocked": [
+    "Liberty Times (ltn.com.tw) - HTTP 403 to direct requests; its articles were read through a fetch tool that returned close paraphrases, not full text, and only those claims were used",
+    "Taipei Times article pages - intermittent HTTP 403; one article read through a fetch tool as a paragraph-by-paragraph paraphrase",
+    "Reuters (reuters.com) - HTTP 401; Reuters text read only as carried by Nikkei Asia",
+    "Nikkei Asia - paywall after the headline and lead; only those were used",
+    "The Guardian Taiwan page and AP's Taiwan hub - HTTP 403; The Diplomat - HTTP 403; BBC Taiwan topic page - HTTP 404",
+    "FTV (ftvnews.com.tw) - HTTP 404",
+    "Web search returned no international reports dated Nov. 30 on the coast guard patrols or the Kuomintang review"
+  ],
+  "date": "2026-11-30",
+  "sentence": "The Kuomintang puts off personnel changes pending a review as critics call for its chairwoman to go, China's coast guard patrols near Taiwan, stocks rebound sharply and a wall collapse kills three workers.",
+  "source_count": 84,
+  "stories": [
+    {
+      "beat": "politics",
+      "camps": [
+        "independent",
+        "blue",
+        "green",
+        "international"
+      ],
+      "context": "The Kuomintang won 11 of the 22 mayor and magistrate posts in the Nov. 28 local elections, losing Taichung and five other counties and cities.",
+      "headline": "Kuomintang keeps officials in place for a review as calls grow for its chairwoman to step down",
+      "headline_zh": "九合一敗選　國民黨：全面檢討後再進行人事調整",
+      "id": "kmt-review-calls-for-cheng-to-go"
+    },
+    {
+      "beat": "cross-strait",
+      "camps": [
+        "independent",
+        "blue",
+        "green",
+        "international"
+      ],
+      "context": "Since June, China's coast guard has announced what it calls routine law enforcement patrols east of Taiwan; Taipei says Beijing has no jurisdiction in those waters.",
+      "headline": "China's coast guard patrols east of Taiwan and near Kinmen as a Kuomintang delegation meets Beijing's Taiwan chief",
+      "headline_zh": "中國海警聲稱台灣東部海域執法　陸委會：對區域和平穩定無幫助",
+      "id": "china-coast-guard-patrols-kmt-beijing-visit"
+    },
+    {
+      "beat": "economy",
+      "camps": [
+        "independent",
+        "blue",
+        "green",
+        "international"
+      ],
+      "context": "Taiwan's economy is forecast to grow 13.28 percent this year on AI exports, yet foreign investors sold heavily in November and the Taiwan dollar weakened.",
+      "headline": "Taiwan stocks post fourth-largest point gain as central bank says weak currency is not about the rate gap",
+      "headline_zh": "新台幣11月累計重貶4.68角　央行：貶值非台美利差因素",
+      "id": "taiex-rebound-central-bank-currency"
+    },
+    {
+      "beat": "society",
+      "camps": [
+        "independent",
+        "blue",
+        "green"
+      ],
+      "context": "Taiwan's Occupational Safety and Health Act allows fines of up to NT$3 million for safety violations, the maximum New Taipei says it will seek in this case.",
+      "headline": "Three workers killed when a wall collapses at a New Taipei construction site",
+      "headline_zh": "新莊建案工安釀3死　新北市府最重罰300萬、過失致死送辦",
+      "id": "xinzhuang-wall-collapse-kills-three"
+    }
+  ],
+  "week": "2026-11-30",
+  "written_hour": 22
+}

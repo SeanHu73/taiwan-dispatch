@@ -1,0 +1,379 @@
+{
+  "beat": "cross-strait",
+  "chart": null,
+  "context": "Since June, China's coast guard has announced what it calls routine law enforcement patrols east of Taiwan; Taipei says Beijing has no jurisdiction in those waters.",
+  "date": "2026-11-30",
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times, SETN",
+      "text": "Stressed that the patrols came on the first working day after the election and that Ms. Chen was the first newly elected local leader to go to China, carrying an official's description of the meeting as a victory banquet."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, China Times, TVBS",
+      "text": "Gave fuller accounts of Mr. Song's and Mr. Chang's speeches and Ms. Chen's requests for Kinmen, and described the Chinese cutter's armament; also reported the coast guard figures."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Focus Taiwan",
+      "text": "Covered the patrols, Taiwan's rebuttals and the Beijing meeting, and carried scholars' readings of Beijing's next steps."
+    },
+    {
+      "camp": "international",
+      "outlets": "Reuters (as carried by Nikkei Asia)",
+      "text": "Focused on Beijing's response to the election and its statement that unification cannot be stopped."
+    }
+  ],
+  "headline": "China's coast guard patrols east of Taiwan and near Kinmen as a Kuomintang delegation meets Beijing's Taiwan chief",
+  "headline_zh": "中國海警聲稱台灣東部海域執法　陸委會：對區域和平穩定無幫助",
+  "id": "china-coast-guard-patrols-kmt-beijing-visit",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "China's coast guard said on Monday, the first working day after Taiwan's local elections, that its ships were conducting routine law enforcement patrols (常態化執法巡查) in waters east of Taiwan and near the Taiwanese-held island of Kinmen, and Taiwan's government said Beijing had no jurisdiction there. [1][4][8] Later that day in Beijing, 宋濤 (Song Tao), the head of China's 國台辦 (Taiwan Affairs Office), received a delegation from the opposition 國民黨 (Kuomintang) that included Kinmen's newly elected magistrate. [9][10]",
+        "姜略 (Jiang Lue), a spokesman for the 中國海警局 (China Coast Guard), said a task group led by the cutter Zhujiajian had strengthened control of the waters since November to protect the rights of Chinese people, \"including Taiwan compatriots\" (translated). [1][5] Taiwan's 海巡署 (Coast Guard Administration) said that at about 1 p.m. two Chinese coast guard ships were 186 nautical miles east of Green Island and 53 nautical miles east of Orchid Island, shadowed by Taiwanese cutters. [2] It said the Zhujiajian had radioed a Taiwanese ship on Nov. 12 that \"your so-called Republic of China does not exist\" (translated). [2]",
+        "On Kinmen, the coast guard administration said Chinese coast guard ships had passed through the island's restricted waters (限制水域) 46 times last year and 43 times so far this year, calling it \"routine harassment\" rather than law enforcement (translated). [4][6] The 海委會 (Ocean Affairs Council) said only Taiwan holds sovereign rights and jurisdiction in the waters east of the island under the U.N. Convention on the Law of the Sea, and the 陸委會 (Mainland Affairs Council) said the patrols were meant to create a false impression of jurisdiction and did nothing for regional peace and stability. [1][3][7][13]",
+        "In Beijing, Mr. Song told the delegation, led by the Kuomintang vice chairman 張榮恭 (Chang Jung-kung), that whatever changes occurred in Taiwan, Beijing's policy on resolving the Taiwan question would not change, and that it was willing to hold talks with Taiwanese parties on the basis of the 1992 consensus (九二共識) and opposition to independence (translated). [9][10] He congratulated 陳玉珍 (Chen Yu-jen), a Kuomintang legislator who won the Kinmen magistrate race on Saturday, addressing her as magistrate, the Central News Agency reported. [9] Mr. Chang said that with official cross-strait negotiating channels suspended, active relations between the Kuomintang and the Communist Party were a pillar of peace in the Taiwan Strait, China Times reported (translated). [10]",
+        "Ms. Chen said she had gone mainly to attend the inauguration of the new president of the 台企聯 (the association of Taiwanese businesses in mainland China), and that she asked Mr. Song for more Chinese tourists in Kinmen and duty-free sales of Kinmen products in China; she said he replied that Beijing would study and fully support measures that help Kinmen, the United Daily News and SETN reported. [11][20]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The coast guard began the patrols east of Taiwan in June, citing maritime boundary talks between Japan and the Philippines, and announced similar patrols on Sept. 29 and Oct. 31, according to the Mainland Affairs Council, Focus Taiwan and the United Daily News. [1][5][13] Beijing claims Taiwan as its territory; on Sunday the Taiwan Affairs Office said the election could not stop \"the historical trend that the motherland must and will inevitably be reunified,\" Reuters reported (as translated by Reuters). [12]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "沈有忠 (Shen Yu-chung), a deputy minister of the Mainland Affairs Council, told a Tunghai University seminar that the vote had not changed the basic shape of cross-strait relations and that Beijing might step up \"composite pressure\" on Taiwan (translated). [14] 王宏仁 (Wang Hung-jen) of National Cheng Kung University said Beijing would likely press the central government while courting local governments and businesses, and 劉明浩 (Liu Ming-hao) of Tunghai University told the Central News Agency afterward that the 民眾黨 (Taiwan People's Party) could become another channel for Beijing, so that the Kuomintang \"will probably no longer be able to monopolize cross-strait exchanges,\" Focus Taiwan reported. [15][16]",
+        "The Liberty Times quoted an unnamed official as calling the Beijing meeting a victory banquet for Ms. Chen. [17] Taipei plans to hold the Taipei-Shanghai Twin City Forum (雙城論壇) in mid- to late December, pending central government approval, TVBS reported; Mr. Shen said it warranted national security consideration. [18][19]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Focus Taiwan said the coast guard announced the patrol early on Monday, while the Central News Agency's Chinese service put the announcement at about 1 p.m. [1][13] Only the opening remarks in Beijing were open to reporters; the account of the closed-door talks that followed came from Ms. Chen. [11]"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "date": "2026-11-30",
+      "lean": "independent",
+      "n": 1,
+      "outlet": "Central News Agency",
+      "title": "中國海警聲稱台灣東部海域執法　陸委會：對區域和平穩定無幫助",
+      "title_en": "China's coast guard claims law enforcement east of Taiwan; MAC says it does not help regional peace",
+      "url": "https://www.cna.com.tw/news/acn/202611300179.aspx"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "independent",
+      "n": 2,
+      "outlet": "Central News Agency",
+      "title": "中國海警侵擾台灣東部　海巡署：全程掌握監控",
+      "title_en": "Chinese coast guard intrudes east of Taiwan; Coast Guard Administration says it monitored throughout",
+      "url": "https://www.cna.com.tw/news/asoc/202611300150.aspx"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "independent",
+      "n": 3,
+      "outlet": "Central News Agency",
+      "title": "中國海警宣布將展開越界巡查　海委會：違反國際法",
+      "title_en": "Chinese coast guard announces cross-boundary patrols; Ocean Affairs Council says they violate international law",
+      "url": "https://www.cna.com.tw/news/aloc/202611300172.aspx"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "independent",
+      "n": 4,
+      "outlet": "Central News Agency",
+      "title": "中國海警稱金門附近海域巡查 海巡署：假執法真侵擾",
+      "title_en": "Chinese coast guard claims patrols near Kinmen; Coast Guard Administration calls it fake enforcement, real harassment",
+      "url": "https://www.cna.com.tw/news/asoc/202611300291.aspx"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "blue",
+      "n": 5,
+      "outlet": "United Daily News",
+      "title": "台灣九合一選舉剛結束 陸海警船再赴我東部海域侵擾",
+      "title_en": "Just after Taiwan's local elections, mainland coast guard ships return to waters east of Taiwan",
+      "url": "https://udn.com/news/story/7331/9910736"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "blue",
+      "n": 6,
+      "outlet": "United Daily News",
+      "title": "陸海警稱金門海域常態執法 海巡署：去年迄今穿越限制水域89次",
+      "title_en": "Mainland coast guard claims routine enforcement near Kinmen; CGA says it crossed restricted waters 89 times since last year",
+      "url": "https://udn.com/news/story/10930/9911661"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "green",
+      "n": 7,
+      "outlet": "Liberty Times",
+      "title": "中國海警越界巡查台灣東部海域 陸委會：形塑管轄權假象",
+      "title_en": "Chinese coast guard patrols east of Taiwan; MAC says it seeks to create illusion of jurisdiction",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5658831"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "green",
+      "n": 8,
+      "outlet": "Liberty Times",
+      "title": "選後首工作日動作頻頻！中國海警再闖金門水域 海巡署斥常態騷擾",
+      "title_en": "Busy first working day after the election: Chinese coast guard enters Kinmen waters again; CGA condemns routine harassment",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5658809"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "independent",
+      "n": 9,
+      "outlet": "Central News Agency",
+      "title": "選後2天張榮恭率團訪陸　宋濤賀陳玉珍當選縣長",
+      "title_en": "Two days after the vote, Chang Jung-kung leads delegation to mainland; Song Tao congratulates Chen Yu-jen on election",
+      "url": "https://www.cna.com.tw/news/acn/202611300236.aspx"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "blue",
+      "n": 10,
+      "outlet": "China Times",
+      "title": "九合一後首團！宋濤會見張榮恭、陳玉珍 握手直接賀「縣長好」",
+      "title_en": "First delegation after the elections: Song Tao meets Chang Jung-kung and Chen Yu-jen, greets 'Magistrate'",
+      "url": "https://www.chinatimes.com/realtimenews/20261130003752-260409"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "blue",
+      "n": 11,
+      "outlet": "United Daily News",
+      "title": "陳玉珍當選後即赴陸會宋濤 主要原因曝光",
+      "title_en": "Chen Yu-jen meets Song Tao right after election; main reason revealed",
+      "url": "https://udn.com/news/story/7331/9911688"
+    },
+    {
+      "date": "2026-11-29",
+      "lean": "international",
+      "n": 12,
+      "outlet": "Reuters (as carried by Nikkei Asia)",
+      "title": "China responds to Taiwan election with new call for 'reunification'",
+      "title_en": "China responds to Taiwan election with new call for 'reunification'",
+      "url": "https://asia.nikkei.com/politics/international-relations/taiwan-tensions/china-responds-to-taiwan-election-with-new-call-for-reunification"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "independent",
+      "n": 13,
+      "outlet": "Focus Taiwan",
+      "title": "Gov't reaffirms sovereignty as China conducts new patrols east of Taiwan",
+      "title_en": "Gov't reaffirms sovereignty as China conducts new patrols east of Taiwan",
+      "url": "https://focustaiwan.tw/politics/202611300017"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "independent",
+      "n": 14,
+      "outlet": "Central News Agency",
+      "title": "沈有忠：九合一結果未影響兩岸格局　中共將持續「兩促兩反」",
+      "title_en": "Shen Yu-chung: local election results do not change cross-strait landscape; Beijing will continue its 'two promotes, two opposes'",
+      "url": "https://www.cna.com.tw/news/acn/202611300258.aspx"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "independent",
+      "n": 15,
+      "outlet": "Central News Agency",
+      "title": "九合一選後　學者：北京恐對藍綠縣市差異看待以施壓中央",
+      "title_en": "After local elections, scholars say Beijing may treat blue and green localities differently to pressure central government",
+      "url": "https://www.cna.com.tw/news/acn/202611300274.aspx"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "independent",
+      "n": 16,
+      "outlet": "Focus Taiwan",
+      "title": "Beijing may adjust tactics, not policy after local elections: Scholars",
+      "title_en": "Beijing may adjust tactics, not policy after local elections: Scholars",
+      "url": "https://focustaiwan.tw/politics/202611300019"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "green",
+      "n": 17,
+      "outlet": "Liberty Times",
+      "title": "陳玉珍當選今在北京見宋濤 官員：中共替她辦慶功宴",
+      "title_en": "Chen Yu-jen meets Song Tao in Beijing after election; official says CCP threw her a victory banquet",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5658760"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "blue",
+      "n": 18,
+      "outlet": "TVBS",
+      "title": "今年雙城論壇北市主辦！傳已發函上海「12月中登場」　蔣萬安回應了",
+      "title_en": "Taipei hosts this year's Twin City Forum, reportedly invites Shanghai for mid-December; Chiang Wan-an responds",
+      "url": "https://news.tvbs.com.tw/politics/4058559"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "blue",
+      "n": 19,
+      "outlet": "China Times",
+      "title": "九合一選舉落幕  陸委會批陸介選  恐加大「兩促兩反」施壓",
+      "title_en": "After local elections, MAC criticizes mainland interference, warns of more pressure",
+      "url": "https://www.chinatimes.com/realtimenews/20261130004026-260409"
+    },
+    {
+      "date": "2026-11-30",
+      "lean": "green",
+      "n": 20,
+      "outlet": "SETN",
+      "title": "九合一選後第一人！陳玉珍剛當選金門縣長就赴中　現身北京會見宋濤",
+      "title_en": "First after the elections: newly elected Kinmen magistrate Chen Yu-jen goes to China, meets Song Tao in Beijing",
+      "url": "https://www.setn.com/news/1947432"
+    }
+  ],
+  "terms": [
+    {
+      "en": "routine law enforcement patrols",
+      "note": "Beijing's term for coast guard patrols in waters it claims around Taiwan; Taipei calls them fake law enforcement.",
+      "pinyin": "cháng tài huà zhí fǎ xún chá",
+      "zh": "常態化執法巡查",
+      "zhuyin": "ㄔㄤˊ ㄊㄞˋ ㄏㄨㄚˋ ㄓˊ ㄈㄚˇ ㄒㄩㄣˊ ㄔㄚˊ"
+    },
+    {
+      "en": "Song Tao",
+      "note": "Director of China's Taiwan Affairs Office.",
+      "pinyin": "Sòng Tāo",
+      "zh": "宋濤",
+      "zhuyin": "ㄙㄨㄥˋ ㄊㄠ"
+    },
+    {
+      "en": "Taiwan Affairs Office",
+      "note": "The Chinese government office in charge of Taiwan policy.",
+      "pinyin": "guó tái bàn",
+      "zh": "國台辦",
+      "zhuyin": "ㄍㄨㄛˊ ㄊㄞˊ ㄅㄢˋ"
+    },
+    {
+      "en": "Kuomintang",
+      "note": "Taiwan's main opposition party, also called the KMT.",
+      "pinyin": "guó mín dǎng",
+      "zh": "國民黨",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ"
+    },
+    {
+      "en": "Jiang Lue",
+      "note": "Spokesman for the China Coast Guard.",
+      "pinyin": "Jiāng Lüè",
+      "zh": "姜略",
+      "zhuyin": "ㄐㄧㄤ ㄌㄩㄝˋ"
+    },
+    {
+      "en": "China Coast Guard",
+      "note": "China's maritime law enforcement force.",
+      "pinyin": "zhōng guó hǎi jǐng jú",
+      "zh": "中國海警局",
+      "zhuyin": "ㄓㄨㄥ ㄍㄨㄛˊ ㄏㄞˇ ㄐㄧㄥˇ ㄐㄩˊ"
+    },
+    {
+      "en": "Coast Guard Administration",
+      "note": "Taiwan's coast guard.",
+      "pinyin": "hǎi xún shǔ",
+      "zh": "海巡署",
+      "zhuyin": "ㄏㄞˇ ㄒㄩㄣˊ ㄕㄨˇ"
+    },
+    {
+      "en": "restricted waters",
+      "note": "Waters around Kinmen and Matsu that Taiwan bars Chinese vessels from entering without permission.",
+      "pinyin": "xiàn zhì shuǐ yù",
+      "zh": "限制水域",
+      "zhuyin": "ㄒㄧㄢˋ ㄓˋ ㄕㄨㄟˇ ㄩˋ"
+    },
+    {
+      "en": "Ocean Affairs Council",
+      "note": "The cabinet-level body that oversees Taiwan's coast guard.",
+      "pinyin": "hǎi wěi huì",
+      "zh": "海委會",
+      "zhuyin": "ㄏㄞˇ ㄨㄟˇ ㄏㄨㄟˋ"
+    },
+    {
+      "en": "Mainland Affairs Council",
+      "note": "Taiwan's cabinet agency for China policy.",
+      "pinyin": "lù wěi huì",
+      "zh": "陸委會",
+      "zhuyin": "ㄌㄨˋ ㄨㄟˇ ㄏㄨㄟˋ"
+    },
+    {
+      "en": "Chang Jung-kung",
+      "note": "Vice chairman of the Kuomintang.",
+      "pinyin": "Zhāng Rónggōng",
+      "zh": "張榮恭",
+      "zhuyin": "ㄓㄤ ㄖㄨㄥˊ ㄍㄨㄥ"
+    },
+    {
+      "en": "1992 consensus",
+      "note": "A formula under which both sides agree there is one China, which Beijing requires for official talks and the DPP rejects.",
+      "pinyin": "jiǔ èr gòngshì",
+      "zh": "九二共識",
+      "zhuyin": "ㄐㄧㄡˇ ㄦˋ ㄍㄨㄥˋ ㄕˋ"
+    },
+    {
+      "en": "Chen Yu-jen",
+      "note": "Kuomintang legislator for Kinmen, elected Kinmen County magistrate in 2026.",
+      "pinyin": "Chén Yùzhēn",
+      "zh": "陳玉珍",
+      "zhuyin": "ㄔㄣˊ ㄩˋ ㄓㄣ"
+    },
+    {
+      "en": "association of Taiwanese businesses in mainland China",
+      "note": "The Beijing-based federation of Taiwanese-invested companies in China.",
+      "pinyin": "tái qǐ lián",
+      "zh": "台企聯",
+      "zhuyin": "ㄊㄞˊ ㄑㄧˇ ㄌㄧㄢˊ"
+    },
+    {
+      "en": "Shen Yu-chung",
+      "note": "Deputy minister of the Mainland Affairs Council.",
+      "pinyin": "Shěn Yǒuzhōng",
+      "zh": "沈有忠",
+      "zhuyin": "ㄕㄣˇ ㄧㄡˇ ㄓㄨㄥ"
+    },
+    {
+      "en": "Wang Hung-jen",
+      "note": "Political science professor at National Cheng Kung University.",
+      "pinyin": "Wáng Hóngrén",
+      "zh": "王宏仁",
+      "zhuyin": "ㄨㄤˊ ㄏㄨㄥˊ ㄖㄣˊ"
+    },
+    {
+      "en": "Liu Ming-hao",
+      "note": "Assistant professor of political science at Tunghai University.",
+      "pinyin": "Liú Mínghào",
+      "zh": "劉明浩",
+      "zhuyin": "ㄌㄧㄡˊ ㄇㄧㄥˊ ㄏㄠˋ"
+    },
+    {
+      "en": "Taiwan People's Party",
+      "note": "Taiwan's third party, also called the TPP.",
+      "pinyin": "mín zhòng dǎng",
+      "zh": "民眾黨",
+      "zhuyin": "ㄇㄧㄣˊ ㄓㄨㄥˋ ㄉㄤˇ"
+    },
+    {
+      "en": "Twin City Forum",
+      "note": "Annual exchange between Taipei and Shanghai city governments, held alternately in each city.",
+      "pinyin": "shuāng chéng lùn tán",
+      "zh": "雙城論壇",
+      "zhuyin": "ㄕㄨㄤ ㄔㄥˊ ㄌㄨㄣˋ ㄊㄢˊ"
+    }
+  ]
+}

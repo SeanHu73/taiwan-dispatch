@@ -1,10 +1,12 @@
 {
   "editions": [
+    "2026-11-30",
     "2026-11-29",
     "2026-11-28",
     "2026-11-27"
   ],
   "linkdays": [
+    "2026-11-30",
     "2026-11-29",
     "2026-11-28",
     "2026-11-27"
@@ -13,6 +15,12 @@
     "2026-11-23"
   ],
   "stories": {
+    "2026-11-30": [
+      "kmt-review-calls-for-cheng-to-go",
+      "china-coast-guard-patrols-kmt-beijing-visit",
+      "taiex-rebound-central-bank-currency",
+      "xinzhuang-wall-collapse-kills-three"
+    ],
     "2026-11-29": [
       "kmt-cheng-cancels-uk-trip-resignations",
       "yunlin-hualien-recounts",
