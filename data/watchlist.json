@@ -6,11 +6,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "economy",
-      "latest": "Science minister Wu Cheng-wen said Taiwan will follow U.S. requirements after the Gigabyte rack report; Jensen Huang faces closed House sessions Dec. 1 and a Senate hearing Dec. 3.",
+      "latest": "Jensen Huang faced a closed-door House interview on Dec. 1 as Reuters reported $13.3 billion in Megaspeed contracts; Nvidia named TSMC, Foxconn and Wistron in its U.S. manufacturing push.",
       "name": "AI supply chain and U.S. export controls",
       "priority": false,
       "status": "heating",
-      "updated": "2026-11-30",
+      "updated": "2026-12-01",
       "why": "AI server and chip exports are driving double-digit growth, and the statistics agency names new U.S. licensing rules as the main risk to its 2027 forecast."
     },
     {
@@ -19,11 +19,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "cross-strait",
-      "latest": "China's coast guard announced patrols east of Taiwan and near Kinmen on Nov. 30 as Song Tao met a Kuomintang delegation in Beijing.",
+      "latest": "Kinmen's magistrate-elect met Song Tao in Beijing two days after the vote; the defense ministry saw no sign of major PLA drills after the coast guard patrols.",
       "name": "Chinese pressure around the elections and PLA patrols",
       "priority": false,
       "status": "heating",
-      "updated": "2026-11-30",
+      "updated": "2026-12-01",
       "why": "Officials report state media campaigns against a Taipei candidate, and joint combat readiness patrols were reported twice in one week."
     },
     {
@@ -32,11 +32,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "politics",
-      "latest": "The Kuomintang kept its officials in place pending a review as legislators and a protester called for Cheng Li-wun to go; Hualien's recount began.",
+      "latest": "Courts sealed ballots for recounts in Hualien (from Dec. 4) and Yunlin (from Dec. 7) as losing camps questioned ballot storage; Kuomintang legislators said they knew of no move to oust Cheng Li-wun.",
       "name": "Local election results and party fallout",
       "priority": false,
       "status": "heating",
-      "updated": "2026-11-30",
+      "updated": "2026-12-01",
       "why": "Counting begins at 4 p.m. on Nov. 28, and the outcomes in Taipei, New Taipei, Taichung and Kaohsiung will shape leadership questions in both major parties ahead of 2028."
     },
     {
@@ -58,11 +58,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "politics",
-      "latest": "Kuomintang legislator Wang Hung-wei says only the Kinmen seat has a settled Kuomintang contender; the others await coordination with the Taiwan People's Party.",
+      "latest": "Kuomintang caucus secretary-general Hsu Yu-chen said the party must now face the legislative by-elections and council speaker votes rather than trade blame.",
       "name": "Legislative by-elections after the local vote",
       "priority": false,
       "status": "heating",
-      "updated": "2026-11-30",
+      "updated": "2026-12-01",
       "why": "Eight district legislators won local posts, so by-elections are due within three months of the Dec. 25 inauguration and will test both parties' leadership before 2028."
     },
     {
@@ -71,11 +71,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "world",
-      "latest": "Taiwan's foreign ministry said it has no plan to rename the office after Lithuania's president and prime minister raised unilateral action.",
+      "latest": "Deputy Foreign Minister Chen Ming-chi said the situation had changed and the two sides were communicating about the office.",
       "name": "Lithuania and the Taiwanese office's name",
       "priority": false,
-      "status": "new",
-      "updated": "2026-11-28",
+      "status": "steady",
+      "updated": "2026-12-01",
       "why": "Lithuania's leaders say they could revoke the office's legal status unilaterally while Taipei refuses to rename it, and Vilnius wants to restore ties with Beijing."
     },
     {
@@ -123,12 +123,25 @@
       "added_by": "claude",
       "ask": false,
       "beat": "economy",
-      "latest": "The central bank said the currency's slide was not caused by the Taiwan-U.S. rate gap; one bank economist puts a December rise at about 70 percent.",
+      "latest": "Home sales in the six largest cities fell 8.8 percent in November, and agents say the central bank's December decision will shape the market.",
       "name": "Central bank rates and the Taiwan dollar",
       "priority": false,
-      "status": "new",
-      "updated": "2026-11-30",
+      "status": "steady",
+      "updated": "2026-12-01",
       "why": "The central bank meets in December with bankers split on a rate rise, while the Taiwan dollar has weakened despite record growth."
+    },
+    {
+      "id": "taipei-shanghai-twin-city-forum",
+      "active": true,
+      "added_by": "claude",
+      "ask": false,
+      "beat": "cross-strait",
+      "latest": "The city plans to file its application for the Shanghai delegation this week; the council says it will assess it once filed.",
+      "name": "Taipei-Shanghai Twin City Forum",
+      "priority": false,
+      "status": "new",
+      "updated": "2026-12-01",
+      "why": "Taipei plans to host the forum in mid- to late December, and the Mainland Affairs Council says it will not approve Shanghai Taiwan affairs officials at deputy director level or above."
     }
   ]
 }

@@ -1,0 +1,746 @@
+{
+  "date": "2026-12-01",
+  "links": [
+    {
+      "beat": "politics",
+      "date": "2026-12-01",
+      "lean": "independent",
+      "note": "Source for: Courts seal ballots for recounts in Hualien and Yunlin as losing camps question how votes were stored",
+      "outlet": "Central News Agency",
+      "title": "花蓮縣長選舉驗票　地院完成查封程序12/4起重新計票",
+      "title_en": "Hualien magistrate recount: court completes sealing, recount from Dec. 4",
+      "url": "https://www.cna.com.tw/news/aipl/202612010015.aspx"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-01",
+      "lean": "independent",
+      "note": "Source for: Courts seal ballots for recounts in Hualien and Yunlin as losing camps question how votes were stored",
+      "outlet": "Central News Agency",
+      "title": "花蓮縣長選票封袋被開封過？　張峻陣營盼檢調調查",
+      "title_en": "Were Hualien ballot bags opened? Chang Chun's camp asks prosecutors to investigate",
+      "url": "https://www.cna.com.tw/news/aipl/202612010082.aspx"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-01",
+      "lean": "independent",
+      "note": "Source for: Courts seal ballots for recounts in Hualien and Yunlin as losing camps question how votes were stored",
+      "outlet": "Focus Taiwan",
+      "title": "Recounts ordered in close local election races in Hualien, Yunlin",
+      "title_en": "Recounts ordered in close local election races in Hualien, Yunlin",
+      "url": "https://focustaiwan.tw/politics/202612010009"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-01",
+      "lean": "blue",
+      "note": "Source for: Courts seal ballots for recounts in Hualien and Yunlin as losing camps question how votes were stored",
+      "outlet": "United Daily News",
+      "title": "選票封存出現破口？張峻競總驚爆4處票袋疑遭拆 不排除提當選無效訴訟",
+      "title_en": "A breach in sealed ballots? Chang Chun's campaign says bags at 4 stations may have been opened, does not rule out a suit",
+      "url": "https://udn.com/news/story/124652/9912632"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-01",
+      "lean": "blue",
+      "note": "Source for: Courts seal ballots for recounts in Hualien and Yunlin as losing camps question how votes were stored",
+      "outlet": "TVBS",
+      "title": "花蓮縣長僅差357票！張峻控驗票前「12個封袋遭拆」涉及1532票",
+      "title_en": "Hualien race separated by 357 votes: Chang Chun says 12 sealed bags opened before recount, involving 1,532 ballots",
+      "url": "https://news.tvbs.com.tw/politics/4058868"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-01",
+      "lean": "independent",
+      "note": "Source for: Courts seal ballots for recounts in Hualien and Yunlin as losing camps question how votes were stored",
+      "outlet": "PTS",
+      "title": "花蓮選後驗票4彌封票袋遭拆封 雲林選舉人名冊遺失",
+      "title_en": "Hualien recount: 4 sealed bags found opened; Yunlin voter registers missing",
+      "url": "https://news.pts.org.tw/article/838175"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-01",
+      "lean": "independent",
+      "note": "Source for: Courts seal ballots for recounts in Hualien and Yunlin as losing camps question how votes were stored",
+      "outlet": "Central News Agency",
+      "title": "雲林縣長選舉廢票爭議　游盈隆：較上次選舉少",
+      "title_en": "Yunlin invalid ballot dispute: CEC chairman says fewer than last election",
+      "url": "https://www.cna.com.tw/news/aipl/202612010040.aspx"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-01",
+      "lean": "independent",
+      "note": "Source for: Courts seal ballots for recounts in Hualien and Yunlin as losing camps question how votes were stored",
+      "outlet": "Central News Agency",
+      "title": "雲林縣長選舉驗票　國民黨團盼法院客觀公正還原真相",
+      "title_en": "Yunlin recount: Kuomintang caucus hopes court will be impartial and establish the truth",
+      "url": "https://www.cna.com.tw/news/aipl/202612010151.aspx"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-01",
+      "lean": "blue",
+      "note": "Source for: Courts seal ballots for recounts in Hualien and Yunlin as losing camps question how votes were stored",
+      "outlet": "United Daily News",
+      "title": "游盈隆稱選務難完美 許宇甄轟中選會螺絲掉滿地、不可等閒視之",
+      "title_en": "You says elections cannot be perfect; Hsu Yu-chen says the commission is falling apart",
+      "url": "https://udn.com/news/story/125076/9912568"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-01",
+      "lean": "green",
+      "note": "Source for: Courts seal ballots for recounts in Hualien and Yunlin as losing camps question how votes were stored",
+      "outlet": "Liberty Times",
+      "title": "差2票！宜蘭大同鄉長選戰驚嘆號 法院今查封選票將重新計票",
+      "title_en": "Two votes apart: court seals ballots for recount in Yilan's Datong township chief race",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5659117"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-01",
+      "lean": "green",
+      "note": "Source for: Courts seal ballots for recounts in Hualien and Yunlin as losing camps question how votes were stored",
+      "outlet": "Liberty Times",
+      "title": "雲林、花蓮爆選務爭議！ 沈伯洋點名「張家、傅家」舊片掀網朝聖",
+      "title_en": "Election disputes in Yunlin and Hualien; old Puma Shen clip naming two political families recirculates",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5659686"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-01",
+      "lean": "blue",
+      "note": "Source for: Courts seal ballots for recounts in Hualien and Yunlin as losing camps question how votes were stored",
+      "outlet": "United Daily News",
+      "title": "【重磅快評】游盈隆說沒有完美的選舉 但人民要的只是選務公正",
+      "title_en": "Commentary: You says no election is perfect, but people only want fair administration",
+      "url": "https://udn.com/news/story/125076/9912427"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-01",
+      "lean": "independent",
+      "note": "Source for: Taiwan's China council questions Kinmen magistrate-elect's trip to Beijing two days after the vote",
+      "outlet": "Focus Taiwan",
+      "title": "MAC questions optics of Kinmen magistrate-elect's swift Beijing visit",
+      "title_en": "MAC questions optics of Kinmen magistrate-elect's swift Beijing visit",
+      "url": "https://focustaiwan.tw/politics/202612010005"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-11-30",
+      "lean": "independent",
+      "note": "Source for: Taiwan's China council questions Kinmen magistrate-elect's trip to Beijing two days after the vote",
+      "outlet": "Central News Agency",
+      "title": "新科縣長陳玉珍：見宋濤盼開放陸客遊金門、產品銷陸",
+      "title_en": "Magistrate-elect Chen Yu-jen: asked Song Tao to open Kinmen to Chinese tourists and its products to China",
+      "url": "https://www.cna.com.tw/news/acn/202611300302.aspx"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-01",
+      "lean": "independent",
+      "note": "Source for: Taiwan's China council questions Kinmen magistrate-elect's trip to Beijing two days after the vote",
+      "outlet": "PTS",
+      "title": "準金門縣長陳玉珍赴中見宋濤 陸委會：兩岸交流應注意國安",
+      "title_en": "Kinmen magistrate-elect meets Song Tao in China; MAC says exchanges must mind national security",
+      "url": "https://news.pts.org.tw/article/838095"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-01",
+      "lean": "blue",
+      "note": "Source for: Taiwan's China council questions Kinmen magistrate-elect's trip to Beijing two days after the vote",
+      "outlet": "United Daily News",
+      "title": "批陳玉珍上任前赴陸「面聖」 民進黨團：鑽漏洞 欺騙金門選民",
+      "title_en": "DPP caucus says Chen Yu-jen's pre-inauguration 'audience' in China exploits a loophole and deceives Kinmen voters",
+      "url": "https://udn.com/news/story/124652/9912588"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-01",
+      "lean": "green",
+      "note": "Source for: Taiwan's China council questions Kinmen magistrate-elect's trip to Beijing two days after the vote",
+      "outlet": "SETN",
+      "title": "陳玉珍選後赴北京見宋濤　陳培瑜轟「鑽法律漏洞」：到底去報告什麼？",
+      "title_en": "Chen Yu-jen meets Song Tao after election; Chen Pei-yu says she exploited a loophole",
+      "url": "https://www.setn.com/news/1947790"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-01",
+      "lean": "green",
+      "note": "Source for: Taiwan's China council questions Kinmen magistrate-elect's trip to Beijing two days after the vote",
+      "outlet": "Liberty Times",
+      "title": "陳玉珍剛當選縣長就進京述職 林俊憲酸：考滿分迫不及待要跟爸媽分享",
+      "title_en": "Chen Yu-jen reports to Beijing right after winning; Lin Chun-hsien mocks her",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5659658"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-01",
+      "lean": "green",
+      "note": "Source for: Taiwan's China council questions Kinmen magistrate-elect's trip to Beijing two days after the vote",
+      "outlet": "Liberty Times",
+      "title": "參加台企聯會長就職典禮 陳玉珍：推動金門成為兩岸產業合作示範基地",
+      "title_en": "At Taiwanese business association inauguration, Chen Yu-jen pledges Kinmen as model base for cross-strait industry",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5659875"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-01",
+      "lean": "independent",
+      "note": "Source for: Taiwan's China council questions Kinmen magistrate-elect's trip to Beijing two days after the vote",
+      "outlet": "Central News Agency",
+      "title": "陸委會籲城市交流莫忘國安　北市府：並不衝突",
+      "title_en": "MAC says city exchanges must not forget national security; Taipei says there is no conflict",
+      "url": "https://www.cna.com.tw/news/aipl/202612010317.aspx"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-01",
+      "lean": "blue",
+      "note": "Source for: Taiwan's China council questions Kinmen magistrate-elect's trip to Beijing two days after the vote",
+      "outlet": "United Daily News",
+      "title": "雙城論壇不准上海台辦正副主任來台 北市：不樂見任何阻礙交流",
+      "title_en": "Shanghai Taiwan affairs chiefs barred from Twin City Forum; Taipei does not want exchanges obstructed",
+      "url": "https://udn.com/news/story/125078/9913706"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-01",
+      "lean": "green",
+      "note": "Source for: Taiwan's China council questions Kinmen magistrate-elect's trip to Beijing two days after the vote",
+      "outlet": "Liberty Times",
+      "title": "雙城論壇不准上海台辦正副主任來台 北市府：循規定辦理",
+      "title_en": "Shanghai Taiwan affairs chiefs barred from Twin City Forum; Taipei will follow the rules",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5659941"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-11-30",
+      "lean": "independent",
+      "note": "Source for: Taiwan's China council questions Kinmen magistrate-elect's trip to Beijing two days after the vote",
+      "outlet": "Central News Agency",
+      "title": "九合一選後　學者：北京恐對藍綠縣市差異看待以施壓中央",
+      "title_en": "After the local elections, scholars say Beijing may treat blue and green localities differently to pressure the central government",
+      "url": "https://www.cna.com.tw/news/acn/202611300274.aspx"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-11-30",
+      "lean": "independent",
+      "note": "Source for: Taiwan's China council questions Kinmen magistrate-elect's trip to Beijing two days after the vote",
+      "outlet": "Focus Taiwan",
+      "title": "Beijing may adjust tactics, not policy after local elections: Scholars",
+      "title_en": "Beijing may adjust tactics, not policy after local elections: Scholars",
+      "url": "https://focustaiwan.tw/politics/202611300019"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-01",
+      "lean": "independent",
+      "note": "Source for: Nvidia's chief faces Congress as the company expands U.S. production with Taiwanese partners",
+      "outlet": "Central News Agency",
+      "title": "黃仁勳抵美國會接受約談　國安、AI風險及接班等議題受矚",
+      "title_en": "Jensen Huang arrives at Congress for interview; national security, AI risk and succession in focus",
+      "url": "https://www.cna.com.tw/news/aopl/202612010339.aspx"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-01",
+      "lean": "independent",
+      "note": "Source for: Nvidia's chief faces Congress as the company expands U.S. production with Taiwanese partners",
+      "outlet": "PTS",
+      "title": "黃仁勳將赴美眾院說明國安疑慮 情委會退出約談遭民主黨質疑",
+      "title_en": "Huang to address national security concerns in the House; Democrats question Intelligence Committee's withdrawal",
+      "url": "https://news.pts.org.tw/article/838088"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-01",
+      "lean": "blue",
+      "note": "Source for: Nvidia's chief faces Congress as the company expands U.S. production with Taiwanese partners",
+      "outlet": "United Daily News",
+      "title": "黃仁勳抵達國會山莊了...出席閉門訪談 全程將錄音逐字記錄",
+      "title_en": "Huang arrives at Capitol Hill for closed-door interview, to be recorded verbatim",
+      "url": "https://udn.com/news/story/6811/9914061"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-01",
+      "lean": "international",
+      "note": "Source for: Nvidia's chief faces Congress as the company expands U.S. production with Taiwanese partners",
+      "outlet": "Reuters (as carried by RTÉ)",
+      "title": "Megaspeed records reveal $13 billion in Nvidia deals",
+      "title_en": "Megaspeed records reveal $13 billion in Nvidia deals",
+      "url": "https://www.rte.ie/news/business/2026/1201/1601276-megaspeed-records-reveal-13-billion-in-nvidia-deals/"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-01",
+      "lean": "green",
+      "note": "Source for: Nvidia's chief faces Congress as the company expands U.S. production with Taiwanese partners",
+      "outlet": "Liberty Times",
+      "title": "輝達133億美元交易曝光！路透揭黃樂公司文件 阿里巴巴赫然在列",
+      "title_en": "$13.3 billion in Nvidia deals revealed: Reuters documents from Alice Huang's company list Alibaba",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5659779"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-01",
+      "lean": "official",
+      "note": "Source for: Nvidia's chief faces Congress as the company expands U.S. production with Taiwanese partners",
+      "outlet": "NVIDIA",
+      "title": "NVIDIA and Partners Expand US Manufacturing, Create Jobs and Invest in American Workers",
+      "title_en": "NVIDIA and Partners Expand US Manufacturing, Create Jobs and Invest in American Workers",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-01",
+      "lean": "independent",
+      "note": "Source for: Nvidia's chief faces Congress as the company expands U.S. production with Taiwanese partners",
+      "outlet": "Central News Agency",
+      "title": "輝達攜手台積電、鴻海與美光擴大美AI製造　估創30萬就業機會",
+      "title_en": "Nvidia works with TSMC, Foxconn and Micron to expand U.S. AI manufacturing, citing 300,000 jobs",
+      "url": "https://www.cna.com.tw/news/afe/202612010315.aspx"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-01",
+      "lean": "green",
+      "note": "Source for: Nvidia's chief faces Congress as the company expands U.S. production with Taiwanese partners",
+      "outlet": "Liberty Times",
+      "title": "鴻海搶攻輝達模組化AI工廠 劉揚偉：已做好量產準備",
+      "title_en": "Foxconn moves into Nvidia modular AI factories; Young Liu says it is ready for mass production",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5659845"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-01",
+      "lean": "independent",
+      "note": "Source for: Nvidia's chief faces Congress as the company expands U.S. production with Taiwanese partners",
+      "outlet": "Focus Taiwan",
+      "title": "Taiwan shares end up but off high as TSMC's gains eroded",
+      "title_en": "Taiwan shares end up but off high as TSMC's gains eroded",
+      "url": "https://focustaiwan.tw/business/202612010014"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-01",
+      "lean": "independent",
+      "note": "Source for: Nvidia's chief faces Congress as the company expands U.S. production with Taiwanese partners",
+      "outlet": "Focus Taiwan",
+      "title": "Taiwan's manufacturing slows amid concerns over AI development",
+      "title_en": "Taiwan's manufacturing slows amid concerns over AI development",
+      "url": "https://focustaiwan.tw/business/202612010026"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-01",
+      "lean": "blue",
+      "note": "Source for: Nvidia's chief faces Congress as the company expands U.S. production with Taiwanese partners",
+      "outlet": "United Daily News",
+      "title": "AI疑慮難擋亞洲製造業PMI擴張 台灣新訂單增速逾五年最快",
+      "title_en": "AI doubts fail to stop Asian factory expansion; Taiwan's new orders grow fastest in over five years",
+      "url": "https://udn.com/news/story/6811/9912704"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-01",
+      "lean": "independent",
+      "note": "Source for: Nvidia's chief faces Congress as the company expands U.S. production with Taiwanese partners",
+      "outlet": "Central News Agency",
+      "title": "傳川普考慮美政府入股輝達　盤前股價大漲逾4%",
+      "title_en": "Trump reportedly weighs U.S. stake in Nvidia; shares jump over 4% before the open",
+      "url": "https://www.cna.com.tw/news/afe/202612010341.aspx"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-01",
+      "lean": "green",
+      "note": "Source for: Nvidia's chief faces Congress as the company expands U.S. production with Taiwanese partners",
+      "outlet": "SETN",
+      "title": "黃仁勳赴美國會作證！許毓仁曝1隱憂：台灣科技產業恐受影響",
+      "title_en": "Huang testifies to Congress; Jason Hsu warns Taiwan's tech industry may be affected",
+      "url": "https://www.setn.com/news/1947997"
+    },
+    {
+      "beat": "society",
+      "date": "2026-12-01",
+      "lean": "independent",
+      "note": "Source for: Two Taipei preschool teachers indicted for coercion over treatment of eight children",
+      "outlet": "Focus Taiwan",
+      "title": "2 teachers indicted over alleged physical, mental abuse of preschoolers",
+      "title_en": "2 teachers indicted over alleged physical, mental abuse of preschoolers",
+      "url": "https://focustaiwan.tw/society/202612010011"
+    },
+    {
+      "beat": "society",
+      "date": "2026-12-01",
+      "lean": "independent",
+      "note": "Source for: Two Taipei preschool teachers indicted for coercion over treatment of eight children",
+      "outlet": "Central News Agency",
+      "title": "夏莉絲幼兒園案起訴2教保員　受害家長5點聲明盼重刑",
+      "title_en": "Two Charisse preschool teachers indicted; parents issue five-point statement seeking heavy sentences",
+      "url": "https://www.cna.com.tw/news/asoc/202612010232.aspx"
+    },
+    {
+      "beat": "society",
+      "date": "2026-12-01",
+      "lean": "blue",
+      "note": "Source for: Two Taipei preschool teachers indicted for coercion over treatment of eight children",
+      "outlet": "United Daily News",
+      "title": "夏莉絲案...教保員不當管教8童遭強制罪起訴 北市府回應了",
+      "title_en": "Charisse case: teachers indicted for coercion over 8 children; Taipei city responds",
+      "url": "https://udn.com/news/story/7323/9913104"
+    },
+    {
+      "beat": "society",
+      "date": "2026-12-01",
+      "lean": "blue",
+      "note": "Source for: Two Taipei preschool teachers indicted for coercion over treatment of eight children",
+      "outlet": "United Daily News",
+      "title": "夏莉絲案教保員不當管教遭起訴 家長自救會今發布5聲明喊話中央地方",
+      "title_en": "Charisse teachers indicted; parents' group issues five statements to central and city governments",
+      "url": "https://udn.com/news/story/7321/9913226"
+    },
+    {
+      "beat": "society",
+      "date": "2026-12-01",
+      "lean": "green",
+      "note": "Source for: Two Taipei preschool teachers indicted for coercion over treatment of eight children",
+      "outlet": "Liberty Times",
+      "title": "教保員施虐、幼兒園老闆全身而退？律師點破「沒動手也有罪」1關鍵",
+      "title_en": "Teachers abused children but the owner walks free? A lawyer explains how those who did not act can still be guilty",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5659869"
+    },
+    {
+      "beat": "society",
+      "date": "2026-12-01",
+      "lean": "independent",
+      "note": "Source for: Two Taipei preschool teachers indicted for coercion over treatment of eight children",
+      "outlet": "PTS",
+      "title": "北市夏莉絲幼兒園涉不當管教8幼童 2教保員遭依強制罪起訴",
+      "title_en": "Taipei's Charisse preschool: 2 teachers indicted for coercion over improper discipline of 8 children",
+      "url": "https://news.pts.org.tw/article/838065"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-01",
+      "lean": "independent",
+      "note": "The Kuomintang caucus secretary-general says the party lost six counties it governed and must review itself, but has seen no move against the chairwoman.",
+      "outlet": "Central News Agency",
+      "title": "傳藍委醞釀倒鄭麗文　許宇甄：目前無所悉也未見串聯",
+      "title_en": "On reports Kuomintang legislators plan to oust Cheng Li-wun, Hsu Yu-chen says she knows of none",
+      "url": "https://www.cna.com.tw/news/aipl/202612010220.aspx"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-01",
+      "lean": "blue",
+      "note": "A Kuomintang legislator says she signed no petition and the post-election review should not become a power struggle.",
+      "outlet": "United Daily News",
+      "title": "30藍委串聯倒鄭麗文？徐巧芯：沒聽說…選後檢討別淪政治鬥爭",
+      "title_en": "Thirty Kuomintang legislators plotting against Cheng Li-wun? Hsu Chiao-hsin says she has not heard of it",
+      "url": "https://udn.com/news/story/124652/9913414"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-01",
+      "lean": "blue",
+      "note": "A blue-camp commentary on how the Kuomintang chairwoman should answer calls to resign.",
+      "outlet": "United Daily News",
+      "title": "【即時短評】回應逼宮聲浪 鄭麗文應立台中立委補選軍令狀",
+      "title_en": "Commentary: Cheng Li-wun should stake her job on the Taichung by-election",
+      "url": "https://udn.com/news/story/124652/9913981"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-01",
+      "lean": "green",
+      "note": "A green-camp commentary blaming the Kuomintang chairwoman's China policy for the local election losses.",
+      "outlet": "Liberty Times",
+      "title": "快評》黨內切割求生 鄭麗文親中路線成最大戰犯",
+      "title_en": "Commentary: Kuomintang members distance themselves; Cheng Li-wun's China-leaning line blamed for defeat",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5659913"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-01",
+      "lean": "independent",
+      "note": "The Kuomintang's Nov. 30 review meeting, as a protester called for the chairwoman to step down.",
+      "outlet": "PTS",
+      "title": "國民黨中央開內部檢討會議 鄭麗文留任黨務主管擬下鄉溝通",
+      "title_en": "Kuomintang holds internal review; Cheng Li-wun keeps party officials and plans local visits",
+      "url": "https://news.pts.org.tw/article/838021"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-01",
+      "lean": "independent",
+      "note": "Recount requests in two township races alongside the Hualien sealing.",
+      "outlet": "PTS",
+      "title": "竹縣新埔鎮長、宜蘭大同鄉長 選舉票數相近均聲請驗票",
+      "title_en": "Close township races in Hsinchu's Xinpu and Yilan's Datong go to recounts",
+      "url": "https://news.pts.org.tw/article/838024"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-01",
+      "lean": "independent",
+      "note": "The Yunlin election commission says the missing materials may have been put in the wrong bags.",
+      "outlet": "PTS",
+      "title": "雲林疑遺失2名冊、3袋用餘票 選委會稱恐放錯袋12/7驗票釐清",
+      "title_en": "Yunlin may have lost 2 registers and 3 bags of unused ballots; commission says they may be misfiled",
+      "url": "https://news.pts.org.tw/article/837931"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-01",
+      "lean": "independent",
+      "note": "Court seals ballots in the Yilan township race decided 1,936 to 1,934.",
+      "outlet": "Central News Agency",
+      "title": "宜蘭大同鄉長選舉差2票　法院查封待重新計票",
+      "title_en": "Datong township chief race decided by 2 votes; court seals ballots for recount",
+      "url": "https://www.cna.com.tw/news/aipl/202612010172.aspx"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-01",
+      "lean": "independent",
+      "note": "Taipei election officials say a clerk miscopied one station's result, now corrected.",
+      "outlet": "Central News Agency",
+      "title": "北市中山區某投開票所誤抄　蔣萬安得票數更正增353票",
+      "title_en": "Miscopied tally corrected; Chiang Wan-an gains 353 votes",
+      "url": "https://www.cna.com.tw/news/aipl/202612010299.aspx"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-01",
+      "lean": "independent",
+      "note": "The DPP spokeswoman's statement on the Kuomintang delegation and Ms. Chen's reply.",
+      "outlet": "Central News Agency",
+      "title": "藍選後赴中綠籲勿成打壓台灣幫凶　陳玉珍爭取金門民生議題",
+      "title_en": "DPP warns Kuomintang not to help China suppress Taiwan after post-election Beijing trip",
+      "url": "https://www.cna.com.tw/news/aipl/202612010257.aspx"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-01",
+      "lean": "independent",
+      "note": "The semi-official Straits Exchange Foundation reappoints its chairman, who warns of risks for Taiwanese visiting China.",
+      "outlet": "Central News Agency",
+      "title": "蘇嘉全續任海基會董事長　籲中國勿設政治障礙阻礙兩岸交流",
+      "title_en": "Straits Exchange Foundation chairman reappointed, urges China not to block exchanges",
+      "url": "https://www.cna.com.tw/news/acn/202612010234.aspx"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-01",
+      "lean": "independent",
+      "note": "Threat letters sent while a Canadian YouTuber's media group toured the museum.",
+      "outlet": "Central News Agency",
+      "title": "台博館接待加拿大媒體團收炸彈恐嚇信  陸委會：嚴厲譴責",
+      "title_en": "National Taiwan Museum received bomb threats during Canadian media visit; MAC condemns",
+      "url": "https://www.cna.com.tw/news/acn/202612010332.aspx"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-01",
+      "lean": "independent",
+      "note": "Defense ministry briefing after China's coast guard patrols east of Taiwan.",
+      "outlet": "Focus Taiwan",
+      "title": "Taiwan military sees no immediate sign of PLA planning major drills",
+      "title_en": "Taiwan military sees no immediate sign of PLA planning major drills",
+      "url": "https://focustaiwan.tw/politics/202612010012"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-01",
+      "lean": "independent",
+      "note": "Defense minister and premier answer questions on 2027 defense spending of over NT$1 trillion and delayed U.S. arms.",
+      "outlet": "Central News Agency",
+      "title": "國防支出攀升　顧立雄：編特別預算避免排擠其他預算",
+      "title_en": "Defense spending rises; minister says special budget avoids crowding out other spending",
+      "url": "https://www.cna.com.tw/news/aipl/202612010235.aspx"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-01",
+      "lean": "independent",
+      "note": "Five F-16V jets have arrived while new base construction runs to 2028.",
+      "outlet": "Central News Agency",
+      "title": "台東基地工程延宕　顧立雄：F-16V用既有機堡及洞庫",
+      "title_en": "Taitung base works delayed; F-16Vs will use existing shelters",
+      "url": "https://www.cna.com.tw/news/aipl/202612010202.aspx"
+    },
+    {
+      "beat": "world",
+      "date": "2026-12-01",
+      "lean": "independent",
+      "note": "Taiwan was not invited to Interpol's general assembly in Hong Kong.",
+      "outlet": "Focus Taiwan",
+      "title": "Taiwan left out of Interpol annual meeting again: MOFA",
+      "title_en": "Taiwan left out of Interpol annual meeting again: MOFA",
+      "url": "https://focustaiwan.tw/politics/202612010008"
+    },
+    {
+      "beat": "world",
+      "date": "2026-12-01",
+      "lean": "independent",
+      "note": "Response to an AFP report that Papua New Guinea's prime minister closed Taiwan's office to win Chinese support.",
+      "outlet": "Central News Agency",
+      "title": "外交部：台灣非交易籌碼　不容巴紐或中國置喙",
+      "title_en": "Foreign ministry: Taiwan is not a bargaining chip for Papua New Guinea or China",
+      "url": "https://www.cna.com.tw/news/aipl/202612010145.aspx"
+    },
+    {
+      "beat": "world",
+      "date": "2026-12-01",
+      "lean": "green",
+      "note": "Deputy foreign minister says Taipei and Vilnius are communicating over the office.",
+      "outlet": "Liberty Times",
+      "title": "立陶宛要求台灣代表處改名？外交部：「情勢改變」雙方正在溝通",
+      "title_en": "Lithuania wants Taiwan office renamed? Foreign ministry says situation has changed and talks are under way",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5659657"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-01",
+      "lean": "independent",
+      "note": "Chinese-language report on the think tank's factory survey.",
+      "outlet": "Central News Agency",
+      "title": "11月PMI擴張趨緩　中經院：AI發展存變數但需求面無憂",
+      "title_en": "November PMI growth slows; CIER says AI faces uncertainty but demand is sound",
+      "url": "https://www.cna.com.tw/news/afe/202612010282.aspx"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-01",
+      "lean": "independent",
+      "note": "Foxconn's role in Nvidia's DSX POD containers.",
+      "outlet": "Central News Agency",
+      "title": "輝達擴大美國製造　鴻海：模組化AI工廠明年初交付",
+      "title_en": "Nvidia expands U.S. manufacturing; Foxconn says modular AI factories ship early next year",
+      "url": "https://www.cna.com.tw/news/afe/202612010320.aspx"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-01",
+      "lean": "independent",
+      "note": "Property transactions fell in all six special municipalities after the November stock slump.",
+      "outlet": "Central News Agency",
+      "title": "11月六都買賣移轉月減8.8%　房仲：央行年底決策牽動後市",
+      "title_en": "Home sales in six biggest cities fell 8.8% in November; agents watch central bank",
+      "url": "https://www.cna.com.tw/news/afe/202612010314.aspx"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-01",
+      "lean": "independent",
+      "note": "Government-run labor funds lost money in October's market slide.",
+      "outlet": "Focus Taiwan",
+      "title": "Labor funds incur NT$229.7 billion October losses on market volatility",
+      "title_en": "Labor funds incur NT$229.7 billion October losses on market volatility",
+      "url": "https://focustaiwan.tw/business/202612010022"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-01",
+      "lean": "independent",
+      "note": "The basic living expense deduction rises NT$7,000 to NT$220,000 per person.",
+      "outlet": "Focus Taiwan",
+      "title": "Taxpayers to get higher basic living expense deduction in 2027",
+      "title_en": "Taxpayers to get higher basic living expense deduction in 2027",
+      "url": "https://focustaiwan.tw/business/202612010025"
+    },
+    {
+      "beat": "energy",
+      "date": "2026-12-01",
+      "lean": "independent",
+      "note": "579 large emitters cut direct emissions 3.3% and indirect 3.6% last year.",
+      "outlet": "Central News Agency",
+      "title": "排放大戶直接、間接排碳雙降　環境部：碳費制度助攻",
+      "title_en": "Large emitters cut direct and indirect emissions; ministry credits carbon fee",
+      "url": "https://www.cna.com.tw/news/ahel/202612010308.aspx"
+    },
+    {
+      "beat": "energy",
+      "date": "2026-12-01",
+      "lean": "independent",
+      "note": "State refiner keeps liquefied petroleum gas prices unchanged.",
+      "outlet": "Central News Agency",
+      "title": "中油12月桶裝瓦斯價格不調整　累計吸收159億元",
+      "title_en": "CPC holds bottled gas prices for December, absorbing NT$15.9 billion so far",
+      "url": "https://www.cna.com.tw/news/ahel/202612010208.aspx"
+    },
+    {
+      "beat": "society",
+      "date": "2026-12-01",
+      "lean": "independent",
+      "note": "Final safety board report on last year's electric bus fire.",
+      "outlet": "Focus Taiwan",
+      "title": "Battery, maintenance issues linked to Taipei electric bus fire: Board",
+      "title_en": "Battery, maintenance issues linked to Taipei electric bus fire: Board",
+      "url": "https://focustaiwan.tw/society/202612010021"
+    },
+    {
+      "beat": "culture",
+      "date": "2026-12-01",
+      "lean": "independent",
+      "note": "Yang Shuang-zi's novel led the online bookseller's annual sales charts.",
+      "outlet": "Central News Agency",
+      "title": "博客來2026閱讀報告　「臺灣漫遊錄」榮登三冠王",
+      "title_en": "Books.com.tw 2026 report: 'Taiwan Travelogue' tops three lists",
+      "url": "https://www.cna.com.tw/news/acul/202612010112.aspx"
+    },
+    {
+      "beat": "culture",
+      "date": "2026-12-01",
+      "lean": "independent",
+      "note": "A Taiwanese-language poetry collection and an account of Indigenous White Terror victims win.",
+      "outlet": "Central News Agency",
+      "title": "Openbook好書獎　日花閃爍、隱隱微光獲年度中文創作",
+      "title_en": "Openbook awards name two books of the year in Chinese writing",
+      "url": "https://www.cna.com.tw/news/acul/202612010122.aspx"
+    },
+    {
+      "beat": "culture",
+      "date": "2026-12-01",
+      "lean": "independent",
+      "note": "First Indigenous craftsman to receive the award.",
+      "outlet": "Central News Agency",
+      "title": "卑南族頭目哈古獲頒國家工藝成就獎  感念妻子鼓舞創作",
+      "title_en": "Puyuma chief Haku receives National Crafts Achievement Award",
+      "url": "https://www.cna.com.tw/news/acul/202612010200.aspx"
+    },
+    {
+      "beat": "culture",
+      "date": "2026-12-01",
+      "lean": "independent",
+      "note": "Taiwan's Paralympic body says the athlete took a supplement containing a banned substance.",
+      "outlet": "Central News Agency",
+      "title": "田曉雯亞帕運藥檢未過獎牌取消　中華帕總：誤食禁藥成分營養品",
+      "title_en": "Para table tennis player stripped of Asian Para Games medals over doping",
+      "url": "https://www.cna.com.tw/news/aspt/202612010267.aspx"
+    }
+  ],
+  "summaries": {
+    "all": "The day's links cover the recounts and ballot disputes after the Nov. 28 elections, the Kuomintang's leadership turmoil, a Kinmen magistrate-elect's Beijing visit, Nvidia's U.S. hearings and manufacturing plans, and a Taipei preschool indictment. They also include defense spending, Interpol and Lithuania, emissions data and book awards.",
+    "cross-strait": "The Kinmen magistrate-elect's meeting with Song Tao, the Twin City Forum, the Straits Exchange Foundation, defense spending and the military's reading of Chinese activity.",
+    "culture": "Annual book sales and awards, a craft award for a Puyuma artist and a para athlete's doping case.",
+    "economy": "Nvidia's hearings and U.S. manufacturing plans, two diverging factory surveys, stocks, housing and labor fund losses.",
+    "energy": "Large emitters' carbon output fell after the carbon fee, and the state refiner held gas prices.",
+    "politics": "Recounts in Hualien, Yunlin and Yilan, corrected tallies, and Kuomintang legislators' responses to reports of a move against Cheng Li-wun.",
+    "society": "The Charisse preschool indictment and the safety board's report on a Taipei electric bus fire.",
+    "world": "Taiwan's exclusion from Interpol, Papua New Guinea's reported deal with Beijing and talks with Lithuania over Taiwan's office."
+  },
+  "week": "2026-11-30"
+}

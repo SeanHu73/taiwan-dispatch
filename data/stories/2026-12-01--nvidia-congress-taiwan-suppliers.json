@@ -1,0 +1,287 @@
+{
+  "id": "nvidia-congress-taiwan-suppliers",
+  "date": "2026-12-01",
+  "beat": "economy",
+  "headline": "Nvidia's chief faces Congress as the company expands U.S. production with Taiwanese partners",
+  "headline_zh": "輝達攜手台積電、鴻海與美光擴大美AI製造　估創30萬就業機會",
+  "context": "Nvidia relies on Taiwanese manufacturers such as TSMC, Foxconn and Wistron, so U.S. scrutiny of the company is closely watched in Taiwan's markets.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "黃仁勳 (Jensen Huang), the chief executive of 輝達 (Nvidia), arrived at the U.S. Capitol on Tuesday for a closed-door interview (閉門約談) by House committees on national security (國安) concerns, on the same day Nvidia announced expanded U.S. production with partners that include three Taiwanese companies. [1][3][6]",
+        "The House Foreign Affairs Committee is leading the interview, which is being recorded word for word, after the House Intelligence Committee withdrew, the Central News Agency and United Daily News reported. [1][3] PTS reported that Nvidia's general counsel was to be questioned on Wednesday and that Mr. Huang is to appear at a public Senate Banking Committee hearing on Thursday. [2] Lawmakers are focused on how Nvidia's chips reached China and on his relationship with Alice Huang, who has been accused of spying for China; Beijing denies the accusations. [1][2] United Daily News, citing a prepared statement obtained by the Financial Times, reported that Mr. Huang would say he never gave her sensitive or confidential Nvidia information. [3]",
+        "Reuters reported on Tuesday that Megaspeed, a Singapore company Alice Huang once controlled, recorded $13.3 billion in contracts for Nvidia hardware subject to U.S. export controls (出口管制), including deals with a Singapore subsidiary of Alibaba. [4] Reuters said the documents did not show hardware reaching China; Megaspeed has denied wrongdoing, and Nvidia said it was cooperating with congressional investigations. [4][5]",
+        "At a conference in Washington, Nvidia said projected U.S. data center investment this year could support more than 300,000 manufacturing jobs and that it and its partners plan to produce up to $500 billion in computing infrastructure in the United States. [6] It said 台積電 (TSMC) plans to create 6,000 manufacturing jobs at its first three Arizona plants, that 緯創 (Wistron)'s Texas factory has created more than 500 jobs, and that 鴻海 (Foxconn) will be the first to build Nvidia's modular \"AI factory\" containers in Houston, expected in early 2027. [6][7] \"Foxconn is ready to bring NVIDIA DSX POD to market at scale,\" said 劉揚偉 (Young Liu), Foxconn's chairman. [6][8]",
+        "In Taipei, the benchmark index rose 1.02 percent to 41,540.04, but TSMC closed unchanged at NT$2,280 after giving up early gains as investors took profits before Mr. Huang's hearing, Focus Taiwan reported. [9] Two surveys of factory managers pointed in different directions. The 中經院 (Chung-Hua Institution for Economic Research) said its purchasing managers' index (採購經理人指數) fell 3.9 points to 58.6 in November, its lowest since March, citing in part the recent personnel changes at Nvidia. [10] S&P Global's index for Taiwan rose to 55.7 from 54.9, with new orders growing at the fastest pace since August 2021, United Daily News reported. [11]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "Mr. Huang resigned in November and returned 11 days later, Reuters reported. [4] Washington added Megaspeed and Alibaba's Apex unit to its trade blacklist on Nov. 23. [4] Semafor reported that White House officials said President Trump's talk of a government stake in Nvidia should be taken seriously, the Central News Agency reported. [12]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "連賢明 (Lien Hsien-ming), the institute's president, said there was no need to worry too much about AI demand because other countries still need computing power and could offset weaker U.S. orders. [10] 許毓仁 (Jason Hsu), a former legislator, told SETN that U.S. controls could extend from chips to computing power (算力) and end users, affecting Taiwan's foundries, packaging, servers and overseas data centers, and that supply chain (供應鏈) transparency could become a new hurdle for Taiwanese firms. [13] United Daily News reported that tighter U.S. rules on AI data centers add uncertainty for Asian manufacturers next year. [11]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The two purchasing managers' surveys are compiled by different organizations and moved in opposite directions in November. [10][11] The 300,000 jobs figure is a projection of what this year's data center investment could support, not a count of jobs created. [6]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times, SETN",
+      "text": "Emphasized the Reuters findings on Megaspeed and Alibaba and the risk to Taiwan's tech industry, while also reporting Foxconn's new role."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News",
+      "text": "Carried Mr. Huang's prepared statement denying he shared secrets and stressed strong Asian factory orders despite AI doubts."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Focus Taiwan, PTS",
+      "text": "Covered the hearings, Nvidia's manufacturing announcement, the market and the think tank's survey."
+    },
+    {
+      "camp": "international",
+      "outlets": "Reuters",
+      "text": "Focused on Megaspeed's contracts and the limits of what its documents show."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "黃仁勳抵美國會接受約談　國安、AI風險及接班等議題受矚",
+      "title_en": "Jensen Huang arrives at Congress for interview; national security, AI risk and succession in focus",
+      "url": "https://www.cna.com.tw/news/aopl/202612010339.aspx",
+      "date": "2026-12-01"
+    },
+    {
+      "n": 2,
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "黃仁勳將赴美眾院說明國安疑慮 情委會退出約談遭民主黨質疑",
+      "title_en": "Huang to address national security concerns in the House; Democrats question Intelligence Committee's withdrawal",
+      "url": "https://news.pts.org.tw/article/838088",
+      "date": "2026-12-01"
+    },
+    {
+      "n": 3,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "黃仁勳抵達國會山莊了...出席閉門訪談 全程將錄音逐字記錄",
+      "title_en": "Huang arrives at Capitol Hill for closed-door interview, to be recorded verbatim",
+      "url": "https://udn.com/news/story/6811/9914061",
+      "date": "2026-12-01"
+    },
+    {
+      "n": 4,
+      "outlet": "Reuters (as carried by RTÉ)",
+      "lean": "international",
+      "title": "Megaspeed records reveal $13 billion in Nvidia deals",
+      "title_en": "Megaspeed records reveal $13 billion in Nvidia deals",
+      "url": "https://www.rte.ie/news/business/2026/1201/1601276-megaspeed-records-reveal-13-billion-in-nvidia-deals/",
+      "date": "2026-12-01"
+    },
+    {
+      "n": 5,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "輝達133億美元交易曝光！路透揭黃樂公司文件 阿里巴巴赫然在列",
+      "title_en": "$13.3 billion in Nvidia deals revealed: Reuters documents from Alice Huang's company list Alibaba",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5659779",
+      "date": "2026-12-01"
+    },
+    {
+      "n": 6,
+      "outlet": "NVIDIA",
+      "lean": "official",
+      "title": "NVIDIA and Partners Expand US Manufacturing, Create Jobs and Invest in American Workers",
+      "title_en": "NVIDIA and Partners Expand US Manufacturing, Create Jobs and Invest in American Workers",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers",
+      "date": "2026-12-01"
+    },
+    {
+      "n": 7,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "輝達攜手台積電、鴻海與美光擴大美AI製造　估創30萬就業機會",
+      "title_en": "Nvidia works with TSMC, Foxconn and Micron to expand U.S. AI manufacturing, citing 300,000 jobs",
+      "url": "https://www.cna.com.tw/news/afe/202612010315.aspx",
+      "date": "2026-12-01"
+    },
+    {
+      "n": 8,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "鴻海搶攻輝達模組化AI工廠 劉揚偉：已做好量產準備",
+      "title_en": "Foxconn moves into Nvidia modular AI factories; Young Liu says it is ready for mass production",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5659845",
+      "date": "2026-12-01"
+    },
+    {
+      "n": 9,
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Taiwan shares end up but off high as TSMC's gains eroded",
+      "title_en": "Taiwan shares end up but off high as TSMC's gains eroded",
+      "url": "https://focustaiwan.tw/business/202612010014",
+      "date": "2026-12-01"
+    },
+    {
+      "n": 10,
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Taiwan's manufacturing slows amid concerns over AI development",
+      "title_en": "Taiwan's manufacturing slows amid concerns over AI development",
+      "url": "https://focustaiwan.tw/business/202612010026",
+      "date": "2026-12-01"
+    },
+    {
+      "n": 11,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "AI疑慮難擋亞洲製造業PMI擴張 台灣新訂單增速逾五年最快",
+      "title_en": "AI doubts fail to stop Asian factory expansion; Taiwan's new orders grow fastest in over five years",
+      "url": "https://udn.com/news/story/6811/9912704",
+      "date": "2026-12-01"
+    },
+    {
+      "n": 12,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "傳川普考慮美政府入股輝達　盤前股價大漲逾4%",
+      "title_en": "Trump reportedly weighs U.S. stake in Nvidia; shares jump over 4% before the open",
+      "url": "https://www.cna.com.tw/news/afe/202612010341.aspx",
+      "date": "2026-12-01"
+    },
+    {
+      "n": 13,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "黃仁勳赴美國會作證！許毓仁曝1隱憂：台灣科技產業恐受影響",
+      "title_en": "Huang testifies to Congress; Jason Hsu warns Taiwan's tech industry may be affected",
+      "url": "https://www.setn.com/news/1947997",
+      "date": "2026-12-01"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "黃仁勳",
+      "pinyin": "Huáng Rénxūn",
+      "zhuyin": "ㄏㄨㄤˊ ㄖㄣˊ ㄒㄩㄣ",
+      "en": "Jensen Huang",
+      "note": "Taiwan-born co-founder and chief executive of Nvidia."
+    },
+    {
+      "zh": "輝達",
+      "pinyin": "Huīdá",
+      "zhuyin": "ㄏㄨㄟ ㄉㄚˊ",
+      "en": "Nvidia",
+      "note": "The U.S. maker of AI chips, whose suppliers are largely Taiwanese."
+    },
+    {
+      "zh": "閉門約談",
+      "pinyin": "bìmén yuētán",
+      "zhuyin": "ㄅㄧˋ ㄇㄣˊ ㄩㄝ ㄊㄢˊ",
+      "en": "closed-door interview",
+      "note": "A private questioning session, here by congressional committees."
+    },
+    {
+      "zh": "國安",
+      "pinyin": "guó'ān",
+      "zhuyin": "ㄍㄨㄛˊ ㄢ",
+      "en": "national security",
+      "note": "Short for 國家安全."
+    },
+    {
+      "zh": "出口管制",
+      "pinyin": "chūkǒu guǎnzhì",
+      "zhuyin": "ㄔㄨ ㄎㄡˇ ㄍㄨㄢˇ ㄓˋ",
+      "en": "export controls",
+      "note": "Government limits on selling sensitive technology abroad, such as U.S. rules on AI chips for China."
+    },
+    {
+      "zh": "台積電",
+      "pinyin": "Táijīdiàn",
+      "zhuyin": "ㄊㄞˊ ㄐㄧ ㄉㄧㄢˋ",
+      "en": "TSMC",
+      "note": "Taiwan Semiconductor Manufacturing Co., the world's largest contract chipmaker."
+    },
+    {
+      "zh": "緯創",
+      "pinyin": "Wěichuàng",
+      "zhuyin": "ㄨㄟˇ ㄔㄨㄤˋ",
+      "en": "Wistron",
+      "note": "Taiwanese electronics and AI server maker."
+    },
+    {
+      "zh": "鴻海",
+      "pinyin": "Hónghǎi",
+      "zhuyin": "ㄏㄨㄥˊ ㄏㄞˇ",
+      "en": "Foxconn",
+      "note": "Hon Hai Precision Industry, the Taiwanese contract manufacturer known abroad as Foxconn."
+    },
+    {
+      "zh": "劉揚偉",
+      "pinyin": "Liú Yángwěi",
+      "zhuyin": "ㄌㄧㄡˊ ㄧㄤˊ ㄨㄟˇ",
+      "en": "Young Liu",
+      "note": "Chairman of Foxconn."
+    },
+    {
+      "zh": "中經院",
+      "pinyin": "Zhōngjīngyuàn",
+      "zhuyin": "ㄓㄨㄥ ㄐㄧㄥ ㄩㄢˋ",
+      "en": "Chung-Hua Institution for Economic Research",
+      "note": "A Taipei economic think tank that publishes a monthly purchasing managers' index."
+    },
+    {
+      "zh": "採購經理人指數",
+      "pinyin": "cǎigòu jīnglǐrén zhǐshù",
+      "zhuyin": "ㄘㄞˇ ㄍㄡˋ ㄐㄧㄥ ㄌㄧˇ ㄖㄣˊ ㄓˇ ㄕㄨˋ",
+      "en": "purchasing managers' index",
+      "note": "A monthly survey of factory managers; readings above 50 signal expansion."
+    },
+    {
+      "zh": "連賢明",
+      "pinyin": "Lián Xiánmíng",
+      "zhuyin": "ㄌㄧㄢˊ ㄒㄧㄢˊ ㄇㄧㄥˊ",
+      "en": "Lien Hsien-ming",
+      "note": "President of the Chung-Hua Institution for Economic Research."
+    },
+    {
+      "zh": "許毓仁",
+      "pinyin": "Xǔ Yùrén",
+      "zhuyin": "ㄒㄩˇ ㄩˋ ㄖㄣˊ",
+      "en": "Jason Hsu",
+      "note": "Former legislator who comments on technology policy."
+    },
+    {
+      "zh": "算力",
+      "pinyin": "suànlì",
+      "zhuyin": "ㄙㄨㄢˋ ㄌㄧˋ",
+      "en": "computing power",
+      "note": "Processing capacity, often rented from data centers to train AI models."
+    },
+    {
+      "zh": "供應鏈",
+      "pinyin": "gōngyìngliàn",
+      "zhuyin": "ㄍㄨㄥ ㄧㄥˋ ㄌㄧㄢˋ",
+      "en": "supply chain",
+      "note": "The network of suppliers that make a product's parts; Taiwan's firms dominate the AI hardware chain."
+    }
+  ],
+  "chart": null
+}

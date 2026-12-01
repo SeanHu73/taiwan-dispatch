@@ -1,0 +1,184 @@
+{
+  "id": "charisse-preschool-teachers-indicted",
+  "date": "2026-12-01",
+  "beat": "society",
+  "headline": "Two Taipei preschool teachers indicted for coercion over treatment of eight children",
+  "headline_zh": "北市夏莉絲幼兒園涉不當管教8幼童 2教保員遭依強制罪起訴",
+  "context": "Parents accused a Taipei preschool of mistreating children in July; the city closed it and banned two teachers for life before prosecutors finished their inquiry.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Prosecutors in Taipei on Tuesday indicted (起訴) two teachers at a private preschool on charges of coercion (強制罪), accusing them of mistreating eight young children, and declined to charge the person in charge of the school and three others. [1][2]",
+        "The 台北地檢署 (Taipei District Prosecutors Office) said the two preschool teachers (教保員) at 夏莉絲 (Charisse) International Preschool had used force against the children, PTS reported. [6] According to the indictment, one teacher dragged a child who had not napped to the classroom door and threw the child to the ground, then put the child's mattress outside and made the child sleep in the hallway; the same teacher also lifted another child by the clothes and threw the child out of the classroom with a backpack. [1][6] The other teacher is accused of making a child squat and walk back and forth in the hallway hugging the knees, and of making a child sleep outside the classroom. [1] Prosecutors said the two together made a child keep jumping on a trampoline until the child nearly vomited. [1]",
+        "Prosecutors asked the court to increase any sentence by up to one half under the law protecting children and young people, which allows heavier penalties when adults deliberately commit crimes against minors. [1][2] They did not pursue charges of bodily harm or of obstructing a child's development, saying the conduct went beyond acceptable discipline but did not amount to abuse in the ordinary sense, and that no injuries visible to the eye had been shown. [1][6] Four other defendants, including the person in charge of the school, were not indicted. [1][2]",
+        "A group of parents of the children said they would not settle and asked for heavy prison sentences without suspension. [2][4] They said security camera (監視器) footage showed the school's principal present four times without intervening, and that they would consult lawyers on asking for the decision not to prosecute the principal to be reconsidered (再議). [2][4] The parents also asked the city for a single program to help families through reporting, investigation, lawsuits and compensation, and asked that cameras be required by law in preschools (幼兒園), as they already are in infant care centers. [4]",
+        "The Taipei city government said it had zero tolerance for mistreatment of children. [3]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The case became public in July, when 徐立信 (Hsu Li-hsin), an independent Taipei city councilor, and about a dozen parents accused the school of collective abuse. [1][2] On July 28 the 台北市教育局 (Taipei City Department of Education) dismissed the two teachers, barred them for life from working with young children, fined each NT$600,000 and revoked the school's permit. [1][3]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "A lawyer interviewed by the Liberty Times said the offense of obstructing a child's development does not require that a child has been injured, and that people who have a duty and the ability to stop mistreatment but let it happen may also be criminally liable; he said why the operator was not charged would only be clear from the prosecutors' written decision. [5] The lawyer said the actual sentence for the two teachers, including any increase, would be for the court to decide. [5] The parents said their call for cameras was aimed at both central legislation and local inspections. [4]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Reports give different totals for the city's fines: Focus Taiwan reported fines of NT$2.352 million on the school and its affiliates in addition to the teachers' fines, while United Daily News quoted the city as saying it had imposed NT$3.28 million in all. [1][3] The parents' accusation that the principal colluded with others after the incidents has not been tested in court. [2]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "blue",
+      "outlets": "United Daily News",
+      "text": "Reported the indictment with the city government's response and the parents' five demands in full."
+    },
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Focused on whether the operator could still be held liable, through a lawyer's explanation of the law."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Focus Taiwan, PTS",
+      "text": "Detailed the allegations in the indictment and the reasons prosecutors dropped the more serious charges."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "2 teachers indicted over alleged physical, mental abuse of preschoolers",
+      "title_en": "2 teachers indicted over alleged physical, mental abuse of preschoolers",
+      "url": "https://focustaiwan.tw/society/202612010011",
+      "date": "2026-12-01"
+    },
+    {
+      "n": 2,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "夏莉絲幼兒園案起訴2教保員　受害家長5點聲明盼重刑",
+      "title_en": "Two Charisse preschool teachers indicted; parents issue five-point statement seeking heavy sentences",
+      "url": "https://www.cna.com.tw/news/asoc/202612010232.aspx",
+      "date": "2026-12-01"
+    },
+    {
+      "n": 3,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "夏莉絲案...教保員不當管教8童遭強制罪起訴 北市府回應了",
+      "title_en": "Charisse case: teachers indicted for coercion over 8 children; Taipei city responds",
+      "url": "https://udn.com/news/story/7323/9913104",
+      "date": "2026-12-01"
+    },
+    {
+      "n": 4,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "夏莉絲案教保員不當管教遭起訴 家長自救會今發布5聲明喊話中央地方",
+      "title_en": "Charisse teachers indicted; parents' group issues five statements to central and city governments",
+      "url": "https://udn.com/news/story/7321/9913226",
+      "date": "2026-12-01"
+    },
+    {
+      "n": 5,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "教保員施虐、幼兒園老闆全身而退？律師點破「沒動手也有罪」1關鍵",
+      "title_en": "Teachers abused children but the owner walks free? A lawyer explains how those who did not act can still be guilty",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5659869",
+      "date": "2026-12-01"
+    },
+    {
+      "n": 6,
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "北市夏莉絲幼兒園涉不當管教8幼童 2教保員遭依強制罪起訴",
+      "title_en": "Taipei's Charisse preschool: 2 teachers indicted for coercion over improper discipline of 8 children",
+      "url": "https://news.pts.org.tw/article/838065",
+      "date": "2026-12-01"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "起訴",
+      "pinyin": "qǐsù",
+      "zhuyin": "ㄑㄧˇ ㄙㄨˋ",
+      "en": "indict",
+      "note": "Prosecutors' formal decision to bring charges in court."
+    },
+    {
+      "zh": "強制罪",
+      "pinyin": "qiángzhì zuì",
+      "zhuyin": "ㄑㄧㄤˊ ㄓˋ ㄗㄨㄟˋ",
+      "en": "coercion",
+      "note": "The offense of using force or threats to make someone act or stop them exercising a right."
+    },
+    {
+      "zh": "台北地檢署",
+      "pinyin": "Táiběi Dìjiǎnshǔ",
+      "zhuyin": "ㄊㄞˊ ㄅㄟˇ ㄉㄧˋ ㄐㄧㄢˇ ㄕㄨˇ",
+      "en": "Taipei District Prosecutors Office",
+      "note": "The prosecutors' office attached to the Taipei District Court."
+    },
+    {
+      "zh": "教保員",
+      "pinyin": "jiàobǎoyuán",
+      "zhuyin": "ㄐㄧㄠˋ ㄅㄠˇ ㄩㄢˊ",
+      "en": "preschool teacher",
+      "note": "A licensed educator and caregiver in a Taiwanese preschool."
+    },
+    {
+      "zh": "夏莉絲",
+      "pinyin": "Xiàlìsī",
+      "zhuyin": "ㄒㄧㄚˋ ㄌㄧˋ ㄙ",
+      "en": "Charisse",
+      "note": "Charisse International Preschool, the Taipei school at the center of the case."
+    },
+    {
+      "zh": "監視器",
+      "pinyin": "jiānshìqì",
+      "zhuyin": "ㄐㄧㄢ ㄕˋ ㄑㄧˋ",
+      "en": "security camera",
+      "note": "Closed-circuit camera; footage often decides abuse cases in Taiwan."
+    },
+    {
+      "zh": "再議",
+      "pinyin": "zàiyì",
+      "zhuyin": "ㄗㄞˋ ㄧˋ",
+      "en": "request for reconsideration",
+      "note": "A complainant's appeal asking higher prosecutors to review a decision not to prosecute."
+    },
+    {
+      "zh": "幼兒園",
+      "pinyin": "yòu'éryuán",
+      "zhuyin": "ㄧㄡˋ ㄦˊ ㄩㄢˊ",
+      "en": "preschool",
+      "note": "A kindergarten for children aged 2 to 6."
+    },
+    {
+      "zh": "徐立信",
+      "pinyin": "Xú Lìxìn",
+      "zhuyin": "ㄒㄩˊ ㄌㄧˋ ㄒㄧㄣˋ",
+      "en": "Hsu Li-hsin",
+      "note": "Independent Taipei city councilor who brought the case to light."
+    },
+    {
+      "zh": "台北市教育局",
+      "pinyin": "Táiběi Shì Jiàoyùjú",
+      "zhuyin": "ㄊㄞˊ ㄅㄟˇ ㄕˋ ㄐㄧㄠˋ ㄩˋ ㄐㄩˊ",
+      "en": "Taipei City Department of Education",
+      "note": "The city agency that licenses and inspects preschools."
+    }
+  ],
+  "chart": null
+}

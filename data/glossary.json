@@ -76,7 +76,8 @@
         "2026-11-27--china-interference-warnings-election-eve",
         "2026-11-28--china-weibo-limits-taiwan-election-talk",
         "2026-11-29--tao-unification-mac-reply",
-        "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit"
+        "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit",
+        "2026-12-01--kinmen-magistrate-elect-beijing-visit"
       ]
     },
     "台灣民主實驗室": {
@@ -111,7 +112,9 @@
         "2026-11-29--tao-unification-mac-reply",
         "2026-11-29--yunlin-hualien-recounts",
         "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit",
-        "2026-11-30--kmt-review-calls-for-cheng-to-go"
+        "2026-11-30--kmt-review-calls-for-cheng-to-go",
+        "2026-12-01--kinmen-magistrate-elect-beijing-visit",
+        "2026-12-01--recount-disputes-hualien-yunlin"
       ]
     },
     "傅崐萁": {
@@ -144,7 +147,8 @@
       "stories": [
         "2026-11-27--china-interference-warnings-election-eve",
         "2026-11-29--tao-unification-mac-reply",
-        "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit"
+        "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit",
+        "2026-12-01--kinmen-magistrate-elect-beijing-visit"
       ]
     },
     "國安局": {
@@ -324,7 +328,8 @@
       "first_seen": "2026-11-27",
       "stories": [
         "2026-11-27--dgbas-raises-2026-growth-forecast",
-        "2026-11-29--gigabyte-gb300-malaysia-sample"
+        "2026-11-29--gigabyte-gb300-malaysia-sample",
+        "2026-12-01--nvidia-congress-taiwan-suppliers"
       ]
     },
     "景氣燈號": {
@@ -365,7 +370,9 @@
         "2026-11-29--nuclear-restart-next-steps",
         "2026-11-29--tao-unification-mac-reply",
         "2026-11-29--yunlin-hualien-recounts",
-        "2026-11-30--kmt-review-calls-for-cheng-to-go"
+        "2026-11-30--kmt-review-calls-for-cheng-to-go",
+        "2026-12-01--kinmen-magistrate-elect-beijing-visit",
+        "2026-12-01--recount-disputes-hualien-yunlin"
       ]
     },
     "蔣萬安": {
@@ -519,7 +526,8 @@
         "2026-11-28--nuclear-free-homeland-referendum-passes",
         "2026-11-28--taipei-chiang-reelected-shen-concedes",
         "2026-11-29--nuclear-restart-next-steps",
-        "2026-11-29--yunlin-hualien-recounts"
+        "2026-11-29--yunlin-hualien-recounts",
+        "2026-12-01--recount-disputes-hualien-yunlin"
       ]
     },
     "劉嘉薇": {
@@ -1409,7 +1417,8 @@
       "stories": [
         "2026-11-28--china-weibo-limits-taiwan-election-talk",
         "2026-11-29--tao-unification-mac-reply",
-        "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit"
+        "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit",
+        "2026-12-01--kinmen-magistrate-elect-beijing-visit"
       ]
     },
     "認知作戰": {
@@ -1605,7 +1614,8 @@
       "stories": [
         "2026-11-28--dpp-gains-kmt-holds-north",
         "2026-11-28--hualien-yunlin-too-close-to-call",
-        "2026-11-29--yunlin-hualien-recounts"
+        "2026-11-29--yunlin-hualien-recounts",
+        "2026-12-01--recount-disputes-hualien-yunlin"
       ]
     },
     "自行宣布當選": {
@@ -1667,7 +1677,8 @@
       "first_seen": "2026-11-28",
       "stories": [
         "2026-11-28--hualien-yunlin-too-close-to-call",
-        "2026-11-29--yunlin-hualien-recounts"
+        "2026-11-29--yunlin-hualien-recounts",
+        "2026-12-01--recount-disputes-hualien-yunlin"
       ]
     },
     "張峻": {
@@ -1678,7 +1689,8 @@
       "first_seen": "2026-11-28",
       "stories": [
         "2026-11-28--hualien-yunlin-too-close-to-call",
-        "2026-11-29--yunlin-hualien-recounts"
+        "2026-11-29--yunlin-hualien-recounts",
+        "2026-12-01--recount-disputes-hualien-yunlin"
       ]
     },
     "張嘉郡": {
@@ -1689,7 +1701,8 @@
       "first_seen": "2026-11-28",
       "stories": [
         "2026-11-28--hualien-yunlin-too-close-to-call",
-        "2026-11-29--yunlin-hualien-recounts"
+        "2026-11-29--yunlin-hualien-recounts",
+        "2026-12-01--recount-disputes-hualien-yunlin"
       ]
     },
     "劉建國": {
@@ -1700,7 +1713,8 @@
       "first_seen": "2026-11-28",
       "stories": [
         "2026-11-28--hualien-yunlin-too-close-to-call",
-        "2026-11-29--yunlin-hualien-recounts"
+        "2026-11-29--yunlin-hualien-recounts",
+        "2026-12-01--recount-disputes-hualien-yunlin"
       ]
     },
     "徐榛蔚": {
@@ -1741,7 +1755,8 @@
       "note": "A local election commission under the Central Election Commission.",
       "first_seen": "2026-11-28",
       "stories": [
-        "2026-11-28--hualien-yunlin-too-close-to-call"
+        "2026-11-28--hualien-yunlin-too-close-to-call",
+        "2026-12-01--recount-disputes-hualien-yunlin"
       ]
     },
     "今天差一些票": {
@@ -2291,7 +2306,8 @@
       "first_seen": "2026-11-29",
       "stories": [
         "2026-11-29--gigabyte-gb300-malaysia-sample",
-        "2026-11-30--taiex-rebound-central-bank-currency"
+        "2026-11-30--taiex-rebound-central-bank-currency",
+        "2026-12-01--nvidia-congress-taiwan-suppliers"
       ]
     },
     "聽證會": {
@@ -2391,7 +2407,8 @@
       "note": "Taipei economic think tank.",
       "first_seen": "2026-11-29",
       "stories": [
-        "2026-11-29--gigabyte-gb300-malaysia-sample"
+        "2026-11-29--gigabyte-gb300-malaysia-sample",
+        "2026-12-01--nvidia-congress-taiwan-suppliers"
       ]
     },
     "陳以信": {
@@ -2476,7 +2493,8 @@
       "stories": [
         "2026-11-29--kmt-cheng-cancels-uk-trip-resignations",
         "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit",
-        "2026-11-30--kmt-review-calls-for-cheng-to-go"
+        "2026-11-30--kmt-review-calls-for-cheng-to-go",
+        "2026-12-01--kinmen-magistrate-elect-beijing-visit"
       ]
     },
     "羅友志": {
@@ -2727,7 +2745,8 @@
       "note": "A civil suit asking a court to strip a winner of the seat.",
       "first_seen": "2026-11-29",
       "stories": [
-        "2026-11-29--pingtung-vote-buying-detentions"
+        "2026-11-29--pingtung-vote-buying-detentions",
+        "2026-12-01--recount-disputes-hualien-yunlin"
       ]
     },
     "平鎮高中": {
@@ -3018,7 +3037,8 @@
       "note": "The district court handling the Yunlin magistrate recount.",
       "first_seen": "2026-11-29",
       "stories": [
-        "2026-11-29--yunlin-hualien-recounts"
+        "2026-11-29--yunlin-hualien-recounts",
+        "2026-12-01--recount-disputes-hualien-yunlin"
       ]
     },
     "查封": {
@@ -3048,7 +3068,8 @@
       "note": "The roll of eligible voters kept at each polling station.",
       "first_seen": "2026-11-29",
       "stories": [
-        "2026-11-29--yunlin-hualien-recounts"
+        "2026-11-29--yunlin-hualien-recounts",
+        "2026-12-01--recount-disputes-hualien-yunlin"
       ]
     },
     "用餘票": {
@@ -3058,7 +3079,8 @@
       "note": "Blank ballots left over at a polling station, bagged and stored after the count.",
       "first_seen": "2026-11-29",
       "stories": [
-        "2026-11-29--yunlin-hualien-recounts"
+        "2026-11-29--yunlin-hualien-recounts",
+        "2026-12-01--recount-disputes-hualien-yunlin"
       ]
     },
     "雲林縣選委會": {
@@ -3088,7 +3110,8 @@
       "note": "A ballot not counted for any candidate.",
       "first_seen": "2026-11-29",
       "stories": [
-        "2026-11-29--yunlin-hualien-recounts"
+        "2026-11-29--yunlin-hualien-recounts",
+        "2026-12-01--recount-disputes-hualien-yunlin"
       ]
     },
     "胡慧君": {
@@ -3108,7 +3131,8 @@
       "note": "The court handling the Hualien recount.",
       "first_seen": "2026-11-29",
       "stories": [
-        "2026-11-29--yunlin-hualien-recounts"
+        "2026-11-29--yunlin-hualien-recounts",
+        "2026-12-01--recount-disputes-hualien-yunlin"
       ]
     },
     "尹令瑛": {
@@ -3118,7 +3142,8 @@
       "note": "Democratic Progressive Party candidate for mayor of Douliu.",
       "first_seen": "2026-11-29",
       "stories": [
-        "2026-11-29--yunlin-hualien-recounts"
+        "2026-11-29--yunlin-hualien-recounts",
+        "2026-12-01--recount-disputes-hualien-yunlin"
       ]
     },
     "黃尤美": {
@@ -3188,7 +3213,8 @@
       "note": "Director of China's Taiwan Affairs Office.",
       "first_seen": "2026-11-30",
       "stories": [
-        "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit"
+        "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit",
+        "2026-12-01--kinmen-magistrate-elect-beijing-visit"
       ]
     },
     "姜略": {
@@ -3248,7 +3274,8 @@
       "note": "Vice chairman of the Kuomintang.",
       "first_seen": "2026-11-30",
       "stories": [
-        "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit"
+        "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit",
+        "2026-12-01--kinmen-magistrate-elect-beijing-visit"
       ]
     },
     "台企聯": {
@@ -3258,7 +3285,8 @@
       "note": "The Beijing-based federation of Taiwanese-invested companies in China.",
       "first_seen": "2026-11-30",
       "stories": [
-        "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit"
+        "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit",
+        "2026-12-01--kinmen-magistrate-elect-beijing-visit"
       ]
     },
     "沈有忠": {
@@ -3278,7 +3306,8 @@
       "note": "Political science professor at National Cheng Kung University.",
       "first_seen": "2026-11-30",
       "stories": [
-        "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit"
+        "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit",
+        "2026-12-01--kinmen-magistrate-elect-beijing-visit"
       ]
     },
     "劉明浩": {
@@ -3288,7 +3317,8 @@
       "note": "Assistant professor of political science at Tunghai University.",
       "first_seen": "2026-11-30",
       "stories": [
-        "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit"
+        "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit",
+        "2026-12-01--kinmen-magistrate-elect-beijing-visit"
       ]
     },
     "下台": {
@@ -3418,7 +3448,8 @@
       "note": "The world's largest contract chipmaker and the biggest stock on Taiwan's market.",
       "first_seen": "2026-11-30",
       "stories": [
-        "2026-11-30--taiex-rebound-central-bank-currency"
+        "2026-11-30--taiex-rebound-central-bank-currency",
+        "2026-12-01--nvidia-congress-taiwan-suppliers"
       ]
     },
     "吳誠文": {
@@ -3448,7 +3479,8 @@
       "note": "The U.S. maker of AI chips, whose servers are largely assembled by Taiwanese firms.",
       "first_seen": "2026-11-30",
       "stories": [
-        "2026-11-30--taiex-rebound-central-bank-currency"
+        "2026-11-30--taiex-rebound-central-bank-currency",
+        "2026-12-01--nvidia-congress-taiwan-suppliers"
       ]
     },
     "楊金龍": {
@@ -3629,6 +3661,327 @@
       "first_seen": "2026-11-30",
       "stories": [
         "2026-11-30--xinzhuang-wall-collapse-kills-three"
+      ]
+    },
+    "起訴": {
+      "pinyin": "qǐsù",
+      "zhuyin": "ㄑㄧˇ ㄙㄨˋ",
+      "en": "indict",
+      "note": "Prosecutors' formal decision to bring charges in court.",
+      "first_seen": "2026-12-01",
+      "stories": [
+        "2026-12-01--charisse-preschool-teachers-indicted"
+      ]
+    },
+    "強制罪": {
+      "pinyin": "qiángzhì zuì",
+      "zhuyin": "ㄑㄧㄤˊ ㄓˋ ㄗㄨㄟˋ",
+      "en": "coercion",
+      "note": "The offense of using force or threats to make someone act or stop them exercising a right.",
+      "first_seen": "2026-12-01",
+      "stories": [
+        "2026-12-01--charisse-preschool-teachers-indicted"
+      ]
+    },
+    "台北地檢署": {
+      "pinyin": "Táiběi Dìjiǎnshǔ",
+      "zhuyin": "ㄊㄞˊ ㄅㄟˇ ㄉㄧˋ ㄐㄧㄢˇ ㄕㄨˇ",
+      "en": "Taipei District Prosecutors Office",
+      "note": "The prosecutors' office attached to the Taipei District Court.",
+      "first_seen": "2026-12-01",
+      "stories": [
+        "2026-12-01--charisse-preschool-teachers-indicted"
+      ]
+    },
+    "教保員": {
+      "pinyin": "jiàobǎoyuán",
+      "zhuyin": "ㄐㄧㄠˋ ㄅㄠˇ ㄩㄢˊ",
+      "en": "preschool teacher",
+      "note": "A licensed educator and caregiver in a Taiwanese preschool.",
+      "first_seen": "2026-12-01",
+      "stories": [
+        "2026-12-01--charisse-preschool-teachers-indicted"
+      ]
+    },
+    "夏莉絲": {
+      "pinyin": "Xiàlìsī",
+      "zhuyin": "ㄒㄧㄚˋ ㄌㄧˋ ㄙ",
+      "en": "Charisse",
+      "note": "Charisse International Preschool, the Taipei school at the center of the case.",
+      "first_seen": "2026-12-01",
+      "stories": [
+        "2026-12-01--charisse-preschool-teachers-indicted"
+      ]
+    },
+    "監視器": {
+      "pinyin": "jiānshìqì",
+      "zhuyin": "ㄐㄧㄢ ㄕˋ ㄑㄧˋ",
+      "en": "security camera",
+      "note": "Closed-circuit camera; footage often decides abuse cases in Taiwan.",
+      "first_seen": "2026-12-01",
+      "stories": [
+        "2026-12-01--charisse-preschool-teachers-indicted"
+      ]
+    },
+    "再議": {
+      "pinyin": "zàiyì",
+      "zhuyin": "ㄗㄞˋ ㄧˋ",
+      "en": "request for reconsideration",
+      "note": "A complainant's appeal asking higher prosecutors to review a decision not to prosecute.",
+      "first_seen": "2026-12-01",
+      "stories": [
+        "2026-12-01--charisse-preschool-teachers-indicted"
+      ]
+    },
+    "幼兒園": {
+      "pinyin": "yòu'éryuán",
+      "zhuyin": "ㄧㄡˋ ㄦˊ ㄩㄢˊ",
+      "en": "preschool",
+      "note": "A kindergarten for children aged 2 to 6.",
+      "first_seen": "2026-12-01",
+      "stories": [
+        "2026-12-01--charisse-preschool-teachers-indicted"
+      ]
+    },
+    "徐立信": {
+      "pinyin": "Xú Lìxìn",
+      "zhuyin": "ㄒㄩˊ ㄌㄧˋ ㄒㄧㄣˋ",
+      "en": "Hsu Li-hsin",
+      "note": "Independent Taipei city councilor who brought the case to light.",
+      "first_seen": "2026-12-01",
+      "stories": [
+        "2026-12-01--charisse-preschool-teachers-indicted"
+      ]
+    },
+    "台北市教育局": {
+      "pinyin": "Táiběi Shì Jiàoyùjú",
+      "zhuyin": "ㄊㄞˊ ㄅㄟˇ ㄕˋ ㄐㄧㄠˋ ㄩˋ ㄐㄩˊ",
+      "en": "Taipei City Department of Education",
+      "note": "The city agency that licenses and inspects preschools.",
+      "first_seen": "2026-12-01",
+      "stories": [
+        "2026-12-01--charisse-preschool-teachers-indicted"
+      ]
+    },
+    "兩岸交流": {
+      "pinyin": "liǎng'àn jiāoliú",
+      "zhuyin": "ㄌㄧㄤˇ ㄢˋ ㄐㄧㄠ ㄌㄧㄡˊ",
+      "en": "cross-strait exchanges",
+      "note": "Visits, forums and trade contacts between Taiwan and China.",
+      "first_seen": "2026-12-01",
+      "stories": [
+        "2026-12-01--kinmen-magistrate-elect-beijing-visit"
+      ]
+    },
+    "國安": {
+      "pinyin": "guó'ān",
+      "zhuyin": "ㄍㄨㄛˊ ㄢ",
+      "en": "national security",
+      "note": "Short for 國家安全; a constant theme in debates over contacts with China.",
+      "first_seen": "2026-12-01",
+      "stories": [
+        "2026-12-01--kinmen-magistrate-elect-beijing-visit",
+        "2026-12-01--nvidia-congress-taiwan-suppliers"
+      ]
+    },
+    "金門": {
+      "pinyin": "Jīnmén",
+      "zhuyin": "ㄐㄧㄣ ㄇㄣˊ",
+      "en": "Kinmen",
+      "note": "Taiwan-held islands a few kilometers off the Chinese city of Xiamen.",
+      "first_seen": "2026-12-01",
+      "stories": [
+        "2026-12-01--kinmen-magistrate-elect-beijing-visit"
+      ]
+    },
+    "邱垂正": {
+      "pinyin": "Qiū Chuízhèng",
+      "zhuyin": "ㄑㄧㄡ ㄔㄨㄟˊ ㄓㄥˋ",
+      "en": "Chiu Chui-cheng",
+      "note": "Minister of the Mainland Affairs Council.",
+      "first_seen": "2026-12-01",
+      "stories": [
+        "2026-12-01--kinmen-magistrate-elect-beijing-visit"
+      ]
+    },
+    "兩岸人民關係條例": {
+      "pinyin": "Liǎng'àn Rénmín Guānxì Tiáolì",
+      "zhuyin": "ㄌㄧㄤˇ ㄢˋ ㄖㄣˊ ㄇㄧㄣˊ ㄍㄨㄢ ㄒㄧˋ ㄊㄧㄠˊ ㄌㄧˋ",
+      "en": "Cross-Strait Act",
+      "note": "The law governing relations between people of Taiwan and China, including officials' travel.",
+      "first_seen": "2026-12-01",
+      "stories": [
+        "2026-12-01--kinmen-magistrate-elect-beijing-visit"
+      ]
+    },
+    "陳培瑜": {
+      "pinyin": "Chén Péiyú",
+      "zhuyin": "ㄔㄣˊ ㄆㄟˊ ㄩˊ",
+      "en": "Chen Pei-yu",
+      "note": "Democratic Progressive Party legislator and deputy secretary-general of its caucus.",
+      "first_seen": "2026-12-01",
+      "stories": [
+        "2026-12-01--kinmen-magistrate-elect-beijing-visit"
+      ]
+    },
+    "鑽漏洞": {
+      "pinyin": "zuān lòudòng",
+      "zhuyin": "ㄗㄨㄢ ㄌㄡˋ ㄉㄨㄥˋ",
+      "en": "exploit a loophole",
+      "note": "Literally to drill through a hole; used for getting around a rule.",
+      "first_seen": "2026-12-01",
+      "stories": [
+        "2026-12-01--kinmen-magistrate-elect-beijing-visit"
+      ]
+    },
+    "面聖": {
+      "pinyin": "miàn shèng",
+      "zhuyin": "ㄇㄧㄢˋ ㄕㄥˋ",
+      "en": "audience with the emperor",
+      "note": "A mocking term critics use for Taiwanese politicians' visits to Beijing's leaders.",
+      "first_seen": "2026-12-01",
+      "stories": [
+        "2026-12-01--kinmen-magistrate-elect-beijing-visit"
+      ]
+    },
+    "林俊憲": {
+      "pinyin": "Lín Jùnxiàn",
+      "zhuyin": "ㄌㄧㄣˊ ㄐㄩㄣˋ ㄒㄧㄢˋ",
+      "en": "Lin Chun-hsien",
+      "note": "Democratic Progressive Party legislator.",
+      "first_seen": "2026-12-01",
+      "stories": [
+        "2026-12-01--kinmen-magistrate-elect-beijing-visit"
+      ]
+    },
+    "閉門約談": {
+      "pinyin": "bìmén yuētán",
+      "zhuyin": "ㄅㄧˋ ㄇㄣˊ ㄩㄝ ㄊㄢˊ",
+      "en": "closed-door interview",
+      "note": "A private questioning session, here by congressional committees.",
+      "first_seen": "2026-12-01",
+      "stories": [
+        "2026-12-01--nvidia-congress-taiwan-suppliers"
+      ]
+    },
+    "緯創": {
+      "pinyin": "Wěichuàng",
+      "zhuyin": "ㄨㄟˇ ㄔㄨㄤˋ",
+      "en": "Wistron",
+      "note": "Taiwanese electronics and AI server maker.",
+      "first_seen": "2026-12-01",
+      "stories": [
+        "2026-12-01--nvidia-congress-taiwan-suppliers"
+      ]
+    },
+    "鴻海": {
+      "pinyin": "Hónghǎi",
+      "zhuyin": "ㄏㄨㄥˊ ㄏㄞˇ",
+      "en": "Foxconn",
+      "note": "Hon Hai Precision Industry, the Taiwanese contract manufacturer known abroad as Foxconn.",
+      "first_seen": "2026-12-01",
+      "stories": [
+        "2026-12-01--nvidia-congress-taiwan-suppliers"
+      ]
+    },
+    "劉揚偉": {
+      "pinyin": "Liú Yángwěi",
+      "zhuyin": "ㄌㄧㄡˊ ㄧㄤˊ ㄨㄟˇ",
+      "en": "Young Liu",
+      "note": "Chairman of Foxconn.",
+      "first_seen": "2026-12-01",
+      "stories": [
+        "2026-12-01--nvidia-congress-taiwan-suppliers"
+      ]
+    },
+    "採購經理人指數": {
+      "pinyin": "cǎigòu jīnglǐrén zhǐshù",
+      "zhuyin": "ㄘㄞˇ ㄍㄡˋ ㄐㄧㄥ ㄌㄧˇ ㄖㄣˊ ㄓˇ ㄕㄨˋ",
+      "en": "purchasing managers' index",
+      "note": "A monthly survey of factory managers; readings above 50 signal expansion.",
+      "first_seen": "2026-12-01",
+      "stories": [
+        "2026-12-01--nvidia-congress-taiwan-suppliers"
+      ]
+    },
+    "連賢明": {
+      "pinyin": "Lián Xiánmíng",
+      "zhuyin": "ㄌㄧㄢˊ ㄒㄧㄢˊ ㄇㄧㄥˊ",
+      "en": "Lien Hsien-ming",
+      "note": "President of the Chung-Hua Institution for Economic Research.",
+      "first_seen": "2026-12-01",
+      "stories": [
+        "2026-12-01--nvidia-congress-taiwan-suppliers"
+      ]
+    },
+    "許毓仁": {
+      "pinyin": "Xǔ Yùrén",
+      "zhuyin": "ㄒㄩˇ ㄩˋ ㄖㄣˊ",
+      "en": "Jason Hsu",
+      "note": "Former legislator who comments on technology policy.",
+      "first_seen": "2026-12-01",
+      "stories": [
+        "2026-12-01--nvidia-congress-taiwan-suppliers"
+      ]
+    },
+    "算力": {
+      "pinyin": "suànlì",
+      "zhuyin": "ㄙㄨㄢˋ ㄌㄧˋ",
+      "en": "computing power",
+      "note": "Processing capacity, often rented from data centers to train AI models.",
+      "first_seen": "2026-12-01",
+      "stories": [
+        "2026-12-01--nvidia-congress-taiwan-suppliers"
+      ]
+    },
+    "供應鏈": {
+      "pinyin": "gōngyìngliàn",
+      "zhuyin": "ㄍㄨㄥ ㄧㄥˋ ㄌㄧㄢˋ",
+      "en": "supply chain",
+      "note": "The network of suppliers that make a product's parts; Taiwan's firms dominate the AI hardware chain.",
+      "first_seen": "2026-12-01",
+      "stories": [
+        "2026-12-01--nvidia-congress-taiwan-suppliers"
+      ]
+    },
+    "票袋": {
+      "pinyin": "piào dài",
+      "zhuyin": "ㄆㄧㄠˋ ㄉㄞˋ",
+      "en": "ballot bag",
+      "note": "Sealed bags in which counted, invalid and unused ballots are stored after polls close.",
+      "first_seen": "2026-12-01",
+      "stories": [
+        "2026-12-01--recount-disputes-hualien-yunlin"
+      ]
+    },
+    "選舉無效之訴": {
+      "pinyin": "xuǎnjǔ wúxiào zhī sù",
+      "zhuyin": "ㄒㄩㄢˇ ㄐㄩˇ ㄨˊ ㄒㄧㄠˋ ㄓ ㄙㄨˋ",
+      "en": "suit to invalidate an election",
+      "note": "A lawsuit asking a court to void an entire election because of how it was conducted.",
+      "first_seen": "2026-12-01",
+      "stories": [
+        "2026-12-01--recount-disputes-hualien-yunlin"
+      ]
+    },
+    "游盈隆": {
+      "pinyin": "Yóu Yínglóng",
+      "zhuyin": "ㄧㄡˊ ㄧㄥˊ ㄌㄨㄥˊ",
+      "en": "Michael You",
+      "note": "Chairman of the Central Election Commission since April 2026.",
+      "first_seen": "2026-12-01",
+      "stories": [
+        "2026-12-01--recount-disputes-hualien-yunlin"
+      ]
+    },
+    "許宇甄": {
+      "pinyin": "Xǔ Yǔzhēn",
+      "zhuyin": "ㄒㄩˇ ㄩˇ ㄓㄣ",
+      "en": "Hsu Yu-chen",
+      "note": "Kuomintang legislator and secretary-general of the party's legislative caucus.",
+      "first_seen": "2026-12-01",
+      "stories": [
+        "2026-12-01--recount-disputes-hualien-yunlin"
       ]
     }
   }

@@ -1,0 +1,73 @@
+{
+  "audit": {
+    "checked": 164,
+    "corrected": 11,
+    "removed": 1
+  },
+  "blocked": [
+    "Liberty Times (ltn.com.tw) - HTTP 403 to direct requests; articles read through a fetch tool that returned close paraphrases rather than full text, and only those claims were used",
+    "SETN article bodies - not extractable by direct request; one article read through a fetch tool as a summary",
+    "Taipei Times (taipeitimes.com) - HTTP 403",
+    "Reuters (reuters.com) - HTTP 401; Reuters text read as carried by RTÉ",
+    "Investing.com (carrying a Reuters factbox) - HTTP 403",
+    "FTV (ftvnews.com.tw) - HTTP 404 on its realtime list and on the one article tried",
+    "Web search found no reports from the trusted international outlets on the recounts, the Kinmen visit or the preschool case"
+  ],
+  "date": "2026-12-01",
+  "sentence": "Courts seal ballots for recounts in Hualien and Yunlin, Taiwan's China council questions a Kinmen magistrate-elect's Beijing trip, Nvidia's chief faces Congress and two Taipei preschool teachers are indicted.",
+  "source_count": 82,
+  "stories": [
+    {
+      "beat": "politics",
+      "camps": [
+        "independent",
+        "blue",
+        "green"
+      ],
+      "context": "Taiwan's election law lets a candidate seek a court recount when the margin is within 0.3 percent of valid votes; courts must finish within 20 days.",
+      "headline": "Courts seal ballots for recounts in Hualien and Yunlin as losing camps question how votes were stored",
+      "headline_zh": "花蓮縣長選票封袋被開封過？　張峻陣營盼檢調調查",
+      "id": "recount-disputes-hualien-yunlin"
+    },
+    {
+      "beat": "cross-strait",
+      "camps": [
+        "independent",
+        "blue",
+        "green"
+      ],
+      "context": "Under Taiwan's Cross-Strait Act, sitting mayors and county magistrates need government approval to visit China; legislators do not.",
+      "headline": "Taiwan's China council questions Kinmen magistrate-elect's trip to Beijing two days after the vote",
+      "headline_zh": "準金門縣長陳玉珍赴中見宋濤 陸委會：兩岸交流應注意國安",
+      "id": "kinmen-magistrate-elect-beijing-visit"
+    },
+    {
+      "beat": "economy",
+      "camps": [
+        "independent",
+        "blue",
+        "international",
+        "green",
+        "official"
+      ],
+      "context": "Nvidia relies on Taiwanese manufacturers such as TSMC, Foxconn and Wistron, so U.S. scrutiny of the company is closely watched in Taiwan's markets.",
+      "headline": "Nvidia's chief faces Congress as the company expands U.S. production with Taiwanese partners",
+      "headline_zh": "輝達攜手台積電、鴻海與美光擴大美AI製造　估創30萬就業機會",
+      "id": "nvidia-congress-taiwan-suppliers"
+    },
+    {
+      "beat": "society",
+      "camps": [
+        "independent",
+        "blue",
+        "green"
+      ],
+      "context": "Parents accused a Taipei preschool of mistreating children in July; the city closed it and banned two teachers for life before prosecutors finished their inquiry.",
+      "headline": "Two Taipei preschool teachers indicted for coercion over treatment of eight children",
+      "headline_zh": "北市夏莉絲幼兒園涉不當管教8幼童 2教保員遭依強制罪起訴",
+      "id": "charisse-preschool-teachers-indicted"
+    }
+  ],
+  "week": "2026-11-30",
+  "written_hour": 22
+}

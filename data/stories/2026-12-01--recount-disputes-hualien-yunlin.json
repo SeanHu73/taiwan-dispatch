@@ -1,0 +1,309 @@
+{
+  "id": "recount-disputes-hualien-yunlin",
+  "date": "2026-12-01",
+  "beat": "politics",
+  "headline": "Courts seal ballots for recounts in Hualien and Yunlin as losing camps question how votes were stored",
+  "headline_zh": "花蓮縣長選票封袋被開封過？　張峻陣營盼檢調調查",
+  "context": "Taiwan's election law lets a candidate seek a court recount when the margin is within 0.3 percent of valid votes; courts must finish within 20 days.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Courts in Hualien and Yunlin counties have sealed ballots ahead of recounts (驗票) in two of the closest races in Saturday's local elections, and the losing campaigns raised new questions about how the ballots had been stored. [1][3]",
+        "In Hualien, the independent candidate 張峻 (Chang Chun) lost to 游淑貞 (Yu Shu-chen) of the 國民黨 (Kuomintang) by 357 votes, 63,013 to 62,656, a gap of 0.21 percentage points, TVBS reported. [3][5] The 花蓮地方法院 (Hualien District Court) said it had sealed the voter registers (選舉人名冊) and all ballots for the race, which will stay under 24-hour camera watch until the recount begins on Friday at the county election commission (選委會). [1]",
+        "At a news conference on Tuesday, Mr. Chang's campaign said its lawyers had seen sealed ballot bags (票袋) that had been opened before the court arrived, at four polling stations in Xiulin, Xincheng, Fenglin and Hualien City, the Central News Agency and United Daily News reported. [2][4] A lawyer for the campaign put the number of disputed ballots at about 1,532, far more than the margin, and said the team was weighing suits to invalidate the election (選舉無效之訴) or the result (當選無效之訴) and wanted prosecutors to investigate. [2] An official of the Hualien election commission said all ballots had been printed and sealed according to its rules and that it would cooperate with the court. [2][6]",
+        "In Yunlin, the 民進黨 (Democratic Progressive Party) candidate 劉建國 (Liu Chien-kuo) led 張嘉郡 (Chang Chia-chun) of the Kuomintang by 173 votes. [3] The 雲林地方法院 (Yunlin District Court) said it had sealed materials from all 638 polling stations but could not find two voter registers and three bags of unused ballots (用餘票). [3] It plans to begin recounting on Monday, first the magistrate race and then the Douliu mayoral race, which the Democratic Progressive Party's 尹令瑛 (Yin Ling-ying) lost by 27 votes. [3]",
+        "Ms. Chang has cited more than 8,000 invalid ballots (廢票). [3] 游盈隆 (Michael You), the chairman of the 中選會 (Central Election Commission), said on Tuesday that the invalid-ballot rate in Yunlin was about 2.4 percent, lower than about 2.6 percent in 2022, and that he believed the missing registers would be found. [7] He attributed errors to poll workers' shifts of more than 12 hours. [7] 許宇甄 (Hsu Yu-chen), the Kuomintang caucus secretary-general, said more than 100 Yunlin polling stations had revised their counts after reporting, and that the commission was \"falling apart\" (translated; literally, its screws were all over the floor). [8][9]",
+        "Elsewhere, a township chief race in Yilan's Datong Township, decided by two votes, 1,936 to 1,934, was also sealed for a recount, the Liberty Times reported. [10]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "A candidate may request a recount when the margin is within 0.3 percent of valid votes; the court then rules on each ballot, must finish within 20 days, and the election commission re-certifies the winner within seven days. [1][3][10]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Mr. You said the courts would give the public a clear account within 20 days, and that whether any local vote is rerun would depend on the recount. [7] Mr. Chang's campaign said it would wait for the recount before deciding whether to sue. [6] A United Daily News commentary said the errors did not prove anyone had rigged votes but could still damage trust in elections, and urged the commission to pull the original tally sheets and explain each error. [12] A lawyer at the Kuomintang caucus's news conference said that if the Yunlin registers were not found, the recount might be unable to start. [8]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Accounts of how many Hualien bags were opened differ: the campaign's lawyer named four polling stations, TVBS reported six bags at those stations and about 12 in all, and the campaign director told PTS there were \"11 or 12\" (translated). [2][5][6] None of these claims has been confirmed by the court. The Liberty Times carried a youth association leader's charge that Kuomintang figures had helped wreck the election commission; the Kuomintang caucus says it wants an impartial recount. [11][8]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, TVBS",
+      "text": "Gave prominence to the Kuomintang caucus's doubts about Yunlin and to the Hualien campaign's claims, and ran a commentary calling for the election commission to account for its errors."
+    },
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Reported the recounts in brief and carried criticism of Kuomintang figures for attacking the election commission."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Focus Taiwan, PTS",
+      "text": "Reported court procedures, the commission chairman's explanations and both camps' claims side by side."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "花蓮縣長選舉驗票　地院完成查封程序12/4起重新計票",
+      "title_en": "Hualien magistrate recount: court completes sealing, recount from Dec. 4",
+      "url": "https://www.cna.com.tw/news/aipl/202612010015.aspx",
+      "date": "2026-12-01"
+    },
+    {
+      "n": 2,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "花蓮縣長選票封袋被開封過？　張峻陣營盼檢調調查",
+      "title_en": "Were Hualien ballot bags opened? Chang Chun's camp asks prosecutors to investigate",
+      "url": "https://www.cna.com.tw/news/aipl/202612010082.aspx",
+      "date": "2026-12-01"
+    },
+    {
+      "n": 3,
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Recounts ordered in close local election races in Hualien, Yunlin",
+      "title_en": "Recounts ordered in close local election races in Hualien, Yunlin",
+      "url": "https://focustaiwan.tw/politics/202612010009",
+      "date": "2026-12-01"
+    },
+    {
+      "n": 4,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "選票封存出現破口？張峻競總驚爆4處票袋疑遭拆 不排除提當選無效訴訟",
+      "title_en": "A breach in sealed ballots? Chang Chun's campaign says bags at 4 stations may have been opened, does not rule out a suit",
+      "url": "https://udn.com/news/story/124652/9912632",
+      "date": "2026-12-01"
+    },
+    {
+      "n": 5,
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "花蓮縣長僅差357票！張峻控驗票前「12個封袋遭拆」涉及1532票",
+      "title_en": "Hualien race separated by 357 votes: Chang Chun says 12 sealed bags opened before recount, involving 1,532 ballots",
+      "url": "https://news.tvbs.com.tw/politics/4058868",
+      "date": "2026-12-01"
+    },
+    {
+      "n": 6,
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "花蓮選後驗票4彌封票袋遭拆封 雲林選舉人名冊遺失",
+      "title_en": "Hualien recount: 4 sealed bags found opened; Yunlin voter registers missing",
+      "url": "https://news.pts.org.tw/article/838175",
+      "date": "2026-12-01"
+    },
+    {
+      "n": 7,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "雲林縣長選舉廢票爭議　游盈隆：較上次選舉少",
+      "title_en": "Yunlin invalid ballot dispute: CEC chairman says fewer than last election",
+      "url": "https://www.cna.com.tw/news/aipl/202612010040.aspx",
+      "date": "2026-12-01"
+    },
+    {
+      "n": 8,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "雲林縣長選舉驗票　國民黨團盼法院客觀公正還原真相",
+      "title_en": "Yunlin recount: Kuomintang caucus hopes court will be impartial and establish the truth",
+      "url": "https://www.cna.com.tw/news/aipl/202612010151.aspx",
+      "date": "2026-12-01"
+    },
+    {
+      "n": 9,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "游盈隆稱選務難完美 許宇甄轟中選會螺絲掉滿地、不可等閒視之",
+      "title_en": "You says elections cannot be perfect; Hsu Yu-chen says the commission is falling apart",
+      "url": "https://udn.com/news/story/125076/9912568",
+      "date": "2026-12-01"
+    },
+    {
+      "n": 10,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "差2票！宜蘭大同鄉長選戰驚嘆號 法院今查封選票將重新計票",
+      "title_en": "Two votes apart: court seals ballots for recount in Yilan's Datong township chief race",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5659117",
+      "date": "2026-12-01"
+    },
+    {
+      "n": 11,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "雲林、花蓮爆選務爭議！ 沈伯洋點名「張家、傅家」舊片掀網朝聖",
+      "title_en": "Election disputes in Yunlin and Hualien; old Puma Shen clip naming two political families recirculates",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5659686",
+      "date": "2026-12-01"
+    },
+    {
+      "n": 12,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "【重磅快評】游盈隆說沒有完美的選舉 但人民要的只是選務公正",
+      "title_en": "Commentary: You says no election is perfect, but people only want fair administration",
+      "url": "https://udn.com/news/story/125076/9912427",
+      "date": "2026-12-01"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "驗票",
+      "pinyin": "yàn piào",
+      "zhuyin": "ㄧㄢˋ ㄆㄧㄠˋ",
+      "en": "recount",
+      "note": "A court-supervised re-examination of ballots that a losing candidate can request in a close race."
+    },
+    {
+      "zh": "張峻",
+      "pinyin": "Zhāng Jùn",
+      "zhuyin": "ㄓㄤ ㄐㄩㄣˋ",
+      "en": "Chang Chun",
+      "note": "Independent candidate for Hualien County magistrate and speaker of the county council."
+    },
+    {
+      "zh": "游淑貞",
+      "pinyin": "Yóu Shúzhēn",
+      "zhuyin": "ㄧㄡˊ ㄕㄨˊ ㄓㄣ",
+      "en": "Yu Shu-chen",
+      "note": "Kuomintang candidate declared the winner of the Hualien magistrate race."
+    },
+    {
+      "zh": "國民黨",
+      "pinyin": "Guómíndǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "Taiwan's main opposition party."
+    },
+    {
+      "zh": "花蓮地方法院",
+      "pinyin": "Huālián Dìfāng Fǎyuàn",
+      "zhuyin": "ㄏㄨㄚ ㄌㄧㄢˊ ㄉㄧˋ ㄈㄤ ㄈㄚˇ ㄩㄢˋ",
+      "en": "Hualien District Court",
+      "note": "The court handling the Hualien magistrate recount."
+    },
+    {
+      "zh": "選舉人名冊",
+      "pinyin": "xuǎnjǔrén míngcè",
+      "zhuyin": "ㄒㄩㄢˇ ㄐㄩˇ ㄖㄣˊ ㄇㄧㄥˊ ㄘㄜˋ",
+      "en": "voter register",
+      "note": "The list of eligible voters at each polling station, used to reconcile ballots issued and cast."
+    },
+    {
+      "zh": "選委會",
+      "pinyin": "xuǎn wěi huì",
+      "zhuyin": "ㄒㄩㄢˇ ㄨㄟˇ ㄏㄨㄟˋ",
+      "en": "election commission",
+      "note": "Short for a city or county election commission that runs the vote locally."
+    },
+    {
+      "zh": "票袋",
+      "pinyin": "piào dài",
+      "zhuyin": "ㄆㄧㄠˋ ㄉㄞˋ",
+      "en": "ballot bag",
+      "note": "Sealed bags in which counted, invalid and unused ballots are stored after polls close."
+    },
+    {
+      "zh": "選舉無效之訴",
+      "pinyin": "xuǎnjǔ wúxiào zhī sù",
+      "zhuyin": "ㄒㄩㄢˇ ㄐㄩˇ ㄨˊ ㄒㄧㄠˋ ㄓ ㄙㄨˋ",
+      "en": "suit to invalidate an election",
+      "note": "A lawsuit asking a court to void an entire election because of how it was conducted."
+    },
+    {
+      "zh": "當選無效之訴",
+      "pinyin": "dāngxuǎn wúxiào zhī sù",
+      "zhuyin": "ㄉㄤ ㄒㄩㄢˇ ㄨˊ ㄒㄧㄠˋ ㄓ ㄙㄨˋ",
+      "en": "suit to void an election",
+      "note": "A lawsuit asking a court to cancel a particular winner's election."
+    },
+    {
+      "zh": "民進黨",
+      "pinyin": "Mínjìndǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ",
+      "en": "Democratic Progressive Party",
+      "note": "Taiwan's governing party."
+    },
+    {
+      "zh": "劉建國",
+      "pinyin": "Liú Jiànguó",
+      "zhuyin": "ㄌㄧㄡˊ ㄐㄧㄢˋ ㄍㄨㄛˊ",
+      "en": "Liu Chien-kuo",
+      "note": "Democratic Progressive Party candidate leading the Yunlin magistrate race."
+    },
+    {
+      "zh": "張嘉郡",
+      "pinyin": "Zhāng Jiājùn",
+      "zhuyin": "ㄓㄤ ㄐㄧㄚ ㄐㄩㄣˋ",
+      "en": "Chang Chia-chun",
+      "note": "Kuomintang candidate for Yunlin County magistrate who requested a recount."
+    },
+    {
+      "zh": "雲林地方法院",
+      "pinyin": "Yúnlín Dìfāng Fǎyuàn",
+      "zhuyin": "ㄩㄣˊ ㄌㄧㄣˊ ㄉㄧˋ ㄈㄤ ㄈㄚˇ ㄩㄢˋ",
+      "en": "Yunlin District Court",
+      "note": "The court handling the Yunlin and Douliu recounts."
+    },
+    {
+      "zh": "用餘票",
+      "pinyin": "yòng yú piào",
+      "zhuyin": "ㄩㄥˋ ㄩˊ ㄆㄧㄠˋ",
+      "en": "unused ballots",
+      "note": "Blank ballots left over at a polling station, which must be sealed and kept."
+    },
+    {
+      "zh": "尹令瑛",
+      "pinyin": "Yǐn Lìngyīng",
+      "zhuyin": "ㄧㄣˇ ㄌㄧㄥˋ ㄧㄥ",
+      "en": "Yin Ling-ying",
+      "note": "Democratic Progressive Party candidate for Douliu mayor."
+    },
+    {
+      "zh": "廢票",
+      "pinyin": "fèipiào",
+      "zhuyin": "ㄈㄟˋ ㄆㄧㄠˋ",
+      "en": "invalid ballot",
+      "note": "A ballot not counted because it was marked incorrectly."
+    },
+    {
+      "zh": "游盈隆",
+      "pinyin": "Yóu Yínglóng",
+      "zhuyin": "ㄧㄡˊ ㄧㄥˊ ㄌㄨㄥˊ",
+      "en": "Michael You",
+      "note": "Chairman of the Central Election Commission since April 2026."
+    },
+    {
+      "zh": "中選會",
+      "pinyin": "Zhōngxuǎnhuì",
+      "zhuyin": "ㄓㄨㄥ ㄒㄩㄢˇ ㄏㄨㄟˋ",
+      "en": "Central Election Commission",
+      "note": "The national body that runs Taiwan's elections."
+    },
+    {
+      "zh": "許宇甄",
+      "pinyin": "Xǔ Yǔzhēn",
+      "zhuyin": "ㄒㄩˇ ㄩˇ ㄓㄣ",
+      "en": "Hsu Yu-chen",
+      "note": "Kuomintang legislator and secretary-general of the party's legislative caucus."
+    }
+  ],
+  "chart": null
+}
