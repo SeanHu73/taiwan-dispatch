@@ -1,0 +1,310 @@
+{
+  "id": "beijing-post-election-terms-kinmen-bridge",
+  "date": "2026-12-02",
+  "beat": "cross-strait",
+  "headline": "Beijing restates its terms after Taiwan's vote as Taipei rejects a Kinmen bridge and Washington warns against coercion",
+  "headline_zh": "九合一藍綠版圖變  國台辦重彈縣市經貿交流需政治基礎舊調",
+  "context": "Beijing deals with Taiwan's local governments mostly through the Kuomintang; the Nov. 28 vote moved six local governments to the governing Democratic Progressive Party.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "China's 國台辦 (Taiwan Affairs Office) said on Wednesday, at a regular news conference dominated by questions about Taiwan's local elections, that exchanges with Taiwan's parties, groups and local governments would rest on the 九二共識 (1992 consensus) and opposition to Taiwan independence, the Central News Agency reported. [1][2] Its spokeswoman, 朱鳳蓮 (Zhu Fenglian), said exchanges between the Chinese Communist Party and the 國民黨 (Kuomintang) remained important, and that however Taiwan's politics changed, the direction of cross-strait relations would not. [1]",
+        "Asked whether farm produce from counties that moved to the 民進黨 (Democratic Progressive Party) could still be sold in China, Ms. Zhu repeated that economic cooperation needed that political basis. [2] China's 海關總署 (General Administration of Customs) on Nov. 30 registered 40 more Taiwanese orchards and packing houses to export sugar apples (釋迦), and the Public Television Service reported they were 39 orchards and one packing house in Taitung. [2][8] Taiwan's 農業部 (Ministry of Agriculture) said it had not been notified through the agreed channel and called China a high-risk market that had suspended imports without scientific grounds. [7]",
+        "Ms. Zhu also said the Kinmen-Xiamen bridge (金廈大橋) and Xiamen's new 翔安機場 (Xiang'an Airport) would make the two places a closer \"same-city living circle\" (同城生活圈). [3][4] The 陸委會 (Mainland Affairs Council) replied that such works required formal negotiation between governments, could not be decided by Beijing alone, and that Taiwan had no policy or plan for cross-border infrastructure. [3][5] It said the airport must not affect flight safety or the running of Kinmen's 尚義機場 (Shang-yi Airport). [3] United Daily News reported that the Xiang'an airport, about three kilometers from Kinmen, is due to open at the end of the year. [4]",
+        "On the Taipei-Shanghai 雙城論壇 (Twin City Forum), which Taipei plans to host this month, Ms. Zhu said that obstructing exchanges \"will be opposed and will not win hearts\" (translated), after a council official said by convention it would not approve Shanghai Taiwan affairs officials at deputy director level or above. [9] The Public Television Service reported that the council had received the city's application and asked for a full list of the visitors. [8]",
+        "In Washington, the State Department congratulated Taiwan on the election, called Chinese accusations of U.S. interference false and said \"Beijing should cease its military, diplomatic, and economic pressure against Taiwan,\" Reuters reported. [12][13] A department spokesperson told the Central News Agency that China's coast guard activity east of Taiwan was deliberately coercive and destabilizing. [14]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "China banned Taiwanese sugar apples in 2021, partly restored them in 2023 and reimposed tariffs in 2024, the Public Television Service reported. [8] The Xiamen section of the bridge is near completion, but Taiwan has not approved the Kinmen section, according to United Daily News. [4]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Storm Media read the council's answer on ferries, which cited the rules under which Taiwan's transport ministry can approve new routes rather than ruling out sailings to the airport's pier, as an unusually positive signal. [6] 莊瑞雄 (Chuang Jui-hsiung), a Democratic Progressive Party caucus leader, said he expected the council to make a compromise judgment on the forum if its topics stayed with matters such as fashion and transport. [10] A United Daily News analysis argued that the government's stance on the forum had hardened after its candidate lost the Taipei race. [11] 蔡明芳 (Tsai Ming-fang), a Tamkang University economist, told the Public Television Service that China's slowing economy made it hard for Beijing to repeat the tactic of building dependence and then cutting it off (養套殺). [8]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The council has not ruled on the application, and it is not clear which Shanghai officials are on the list. [8][10] It is not known whether China will approve more Taiwanese produce for counties now run by the Democratic Progressive Party."
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "blue",
+      "outlets": "United Daily News",
+      "text": "Gave weight to Beijing's criticism of the forum restrictions and ran an analysis accusing the Lai government of changing its stance after the Taipei result."
+    },
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Led with the council's rejection of Beijing's 'same-city' framing and linked it to the Kinmen magistrate-elect's recent trip to Beijing."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, PTS, Storm Media",
+      "text": "Reported both sides' statements; PTS gave space to Taitung farmers who welcomed the orders as well as to officials and economists who warned against relying on China, and Storm Media saw a softer tone in the council's reply."
+    },
+    {
+      "camp": "international",
+      "outlets": "Reuters (as carried by Nikkei Asia)",
+      "text": "Framed the day around U.S. support for Taiwan's democracy and Chinese pressure, including the coast guard patrol."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "國台辦記者會聚焦九合一選舉　陸方稱國共交流仍重要",
+      "title_en": "Taiwan Affairs Office briefing focuses on local elections; Beijing says KMT-CCP exchanges still important",
+      "url": "https://www.cna.com.tw/news/acn/202612020153.aspx",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 2,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "九合一藍綠版圖變  國台辦重彈縣市經貿交流需政治基礎舊調",
+      "title_en": "With the local map changed, Taiwan Affairs Office repeats that county trade exchanges need a political basis",
+      "url": "https://www.cna.com.tw/news/acn/202612020112.aspx",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 3,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "陸談金廈大橋、翔安機場  陸委會：無跨境建設規劃",
+      "title_en": "China talks up Kinmen-Xiamen bridge and Xiang'an airport; MAC says no cross-border construction plans",
+      "url": "https://www.cna.com.tw/news/acn/202612020315.aspx",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 4,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "翔安機場將啟用…陸稱構建金廈交通新格局 陸委會：無跨境基礎建設規劃",
+      "title_en": "As Xiang'an airport nears opening, Beijing touts new Kinmen-Xiamen transport pattern; MAC says no cross-border infrastructure plans",
+      "url": "https://udn.com/news/story/7331/9916442",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 5,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "國台辦稱金廈緊密「同城生活圈」 陸委會：非中方片面決定",
+      "title_en": "TAO calls Kinmen and Xiamen a close 'same-city living circle'; MAC: not for China to decide alone",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5661121",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 6,
+      "outlet": "Storm Media",
+      "lean": "independent",
+      "title": "圖解》小三通可直通廈門翔安機場搭機出國？陸委會3大聲明曝光，罕見釋放正面訊息",
+      "title_en": "Explainer: can mini-three-links ferries go straight to Xiamen's Xiang'an airport? MAC's three statements send a rare positive signal",
+      "url": "https://www.storm.mg/article/11187223",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 7,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "中國新增部分釋迦輸入  農業部：無助台灣農產外銷",
+      "title_en": "China approves more sugar apple imports; agriculture ministry says it does not help Taiwan's farm exports",
+      "url": "https://www.cna.com.tw/news/aloc/202612020263.aspx",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 8,
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "選後中國新增釋迦輸入名單 40家台東業者入列",
+      "title_en": "After the election, China adds 40 Taitung sugar apple producers to its import list",
+      "url": "https://news.pts.org.tw/article/838358",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 9,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "陸委會擬禁上海台辦正副主任來台參加雙城論壇 國台辦「8字」批評",
+      "title_en": "MAC set to bar Shanghai Taiwan Affairs Office heads from Twin City Forum; TAO criticizes in eight characters",
+      "url": "https://udn.com/news/story/7331/9915138",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 10,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "上海台辦正副主任來台參加雙城論壇　綠：陸委會折衷考量",
+      "title_en": "Shanghai Taiwan affairs heads at the Twin City Forum: DPP says MAC will weigh a compromise",
+      "url": "https://www.cna.com.tw/news/aipl/202612020109.aspx",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 11,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "台北市長選舉失利後…賴政府對雙城論壇態度再「變臉」",
+      "title_en": "After losing the Taipei race, the Lai government changes its face on the Twin City Forum again",
+      "url": "https://udn.com/news/story/7331/9914191",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 12,
+      "outlet": "Reuters (as carried by Nikkei Asia)",
+      "lean": "international",
+      "title": "US says Taiwan must be able to exercise democracy free from Chinese coercion",
+      "title_en": "US says Taiwan must be able to exercise democracy free from Chinese coercion",
+      "url": "https://asia.nikkei.com/politics/international-relations/taiwan-tensions/us-says-taiwan-must-be-able-to-exercise-democracy-free-from-chinese-coercion",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 13,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "美國務院：恭賀台灣再度成功完成選舉　美介選指控非事實",
+      "title_en": "State Department congratulates Taiwan on another successful election, says interference claims are false",
+      "url": "https://www.cna.com.tw/news/aipl/202612020007.aspx",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 14,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "中國海警侵擾台灣東部海域　美國務院批蓄意脅迫、破壞穩定",
+      "title_en": "China coast guard intrudes off eastern Taiwan; State Department calls it deliberate coercion",
+      "url": "https://www.cna.com.tw/news/aipl/202612020010.aspx",
+      "date": "2026-12-02"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "國台辦",
+      "pinyin": "guó tái bàn",
+      "zhuyin": "ㄍㄨㄛˊ ㄊㄞˊ ㄅㄢˋ",
+      "en": "Taiwan Affairs Office",
+      "note": "The Chinese government office that handles Taiwan policy."
+    },
+    {
+      "zh": "九二共識",
+      "pinyin": "jiǔ èr gòng shì",
+      "zhuyin": "ㄐㄧㄡˇ ㄦˋ ㄍㄨㄥˋ ㄕˋ",
+      "en": "1992 consensus",
+      "note": "Beijing's precondition for talks, read by it as both sides belonging to one China; the DPP rejects it."
+    },
+    {
+      "zh": "朱鳳蓮",
+      "pinyin": "zhū fèng lián",
+      "zhuyin": "ㄓㄨ ㄈㄥˋ ㄌㄧㄢˊ",
+      "en": "Zhu Fenglian",
+      "note": "Spokeswoman of China's Taiwan Affairs Office."
+    },
+    {
+      "zh": "國民黨",
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "The main opposition party, also called the KMT."
+    },
+    {
+      "zh": "民進黨",
+      "pinyin": "mín jìn dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ",
+      "en": "Democratic Progressive Party",
+      "note": "The governing party, also called the DPP."
+    },
+    {
+      "zh": "海關總署",
+      "pinyin": "hǎi guān zǒng shǔ",
+      "zhuyin": "ㄏㄞˇ ㄍㄨㄢ ㄗㄨㄥˇ ㄕㄨˇ",
+      "en": "General Administration of Customs",
+      "note": "China's customs agency, which decides which foreign farms may export to China."
+    },
+    {
+      "zh": "釋迦",
+      "pinyin": "shì jiā",
+      "zhuyin": "ㄕˋ ㄐㄧㄚ",
+      "en": "sugar apple",
+      "note": "A fruit grown mainly in Taitung; named after the Buddha for its bumpy look."
+    },
+    {
+      "zh": "農業部",
+      "pinyin": "nóng yè bù",
+      "zhuyin": "ㄋㄨㄥˊ ㄧㄝˋ ㄅㄨˋ",
+      "en": "Ministry of Agriculture",
+      "note": "Taiwan's farm ministry."
+    },
+    {
+      "zh": "金廈大橋",
+      "pinyin": "jīn xià dà qiáo",
+      "zhuyin": "ㄐㄧㄣ ㄒㄧㄚˋ ㄉㄚˋ ㄑㄧㄠˊ",
+      "en": "Kinmen-Xiamen bridge",
+      "note": "A bridge Beijing proposes to link Kinmen to Xiamen; Taiwan has not agreed to its Kinmen section."
+    },
+    {
+      "zh": "翔安機場",
+      "pinyin": "xiáng ān jī chǎng",
+      "zhuyin": "ㄒㄧㄤˊ ㄢ ㄐㄧ ㄔㄤˇ",
+      "en": "Xiang'an Airport",
+      "note": "Xiamen's new international airport, close to Kinmen."
+    },
+    {
+      "zh": "同城生活圈",
+      "pinyin": "tóng chéng shēng huó quān",
+      "zhuyin": "ㄊㄨㄥˊ ㄔㄥˊ ㄕㄥ ㄏㄨㄛˊ ㄑㄩㄢ",
+      "en": "same-city living circle",
+      "note": "Beijing's phrase for integrating Kinmen's daily life with Xiamen's."
+    },
+    {
+      "zh": "陸委會",
+      "pinyin": "lù wěi huì",
+      "zhuyin": "ㄌㄨˋ ㄨㄟˇ ㄏㄨㄟˋ",
+      "en": "Mainland Affairs Council",
+      "note": "Taiwan's cabinet-level agency for China policy."
+    },
+    {
+      "zh": "尚義機場",
+      "pinyin": "shàng yì jī chǎng",
+      "zhuyin": "ㄕㄤˋ ㄧˋ ㄐㄧ ㄔㄤˇ",
+      "en": "Shang-yi Airport",
+      "note": "Kinmen's airport, serving flights to Taiwan's main island."
+    },
+    {
+      "zh": "雙城論壇",
+      "pinyin": "shuāng chéng lùn tán",
+      "zhuyin": "ㄕㄨㄤ ㄔㄥˊ ㄌㄨㄣˋ ㄊㄢˊ",
+      "en": "Twin City Forum",
+      "note": "An annual Taipei-Shanghai exchange held alternately in each city."
+    },
+    {
+      "zh": "莊瑞雄",
+      "pinyin": "zhuāng ruì xióng",
+      "zhuyin": "ㄓㄨㄤ ㄖㄨㄟˋ ㄒㄩㄥˊ",
+      "en": "Chuang Jui-hsiung",
+      "note": "Democratic Progressive Party legislator and caucus leader."
+    },
+    {
+      "zh": "蔡明芳",
+      "pinyin": "cài míng fāng",
+      "zhuyin": "ㄘㄞˋ ㄇㄧㄥˊ ㄈㄤ",
+      "en": "Tsai Ming-fang",
+      "note": "Economics professor at Tamkang University."
+    },
+    {
+      "zh": "養套殺",
+      "pinyin": "yǎng tào shā",
+      "zhuyin": "ㄧㄤˇ ㄊㄠˋ ㄕㄚ",
+      "en": "raise, trap, kill",
+      "note": "A phrase for making producers depend on a market and then cutting them off."
+    }
+  ],
+  "chart": null
+}

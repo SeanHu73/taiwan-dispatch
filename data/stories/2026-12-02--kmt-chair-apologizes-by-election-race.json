@@ -1,0 +1,402 @@
+{
+  "id": "kmt-chair-apologizes-by-election-race",
+  "date": "2026-12-02",
+  "beat": "politics",
+  "headline": "Kuomintang chair apologizes for local losses as both main parties turn to eight legislative by-elections",
+  "headline_zh": "鄭麗文為選戰失利鞠躬道歉　展開請益之旅通盤檢討",
+  "context": "Eight district legislators won local posts on Nov. 28, so by-elections must be held within three months; the results will shift the balance in a closely divided legislature.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "鄭麗文 (Cheng Li-wun), the chairwoman of the 國民黨 (Kuomintang), bowed and apologized on Wednesday for the party's losses in Saturday's local elections, telling its 中常會 (Central Standing Committee) that the results had fallen short of expectations, the Central News Agency reported. [1][2] She did not say whether she would resign, and said she had begun a tour of every county and city to review the campaign and that staff at party headquarters and local branches would be reviewed and reshuffled. [1][2]",
+        "The party lost six local governments, including Taichung, and now holds 11 of 22, according to Focus Taiwan, the Central News Agency's English service. [2] Before the meeting, the online outlet Up Media had reported that about 30 Kuomintang legislators were forming an alliance to oust Ms. Cheng; 李乾龍 (Lee Chien-lung), the party's vice chairman and secretary-general, who has submitted his resignation (辭呈), answered \"No, no\" when asked about it. [2][15]",
+        "Ms. Cheng named three problems: vote-buying (賄選) and what she called judicial interference against Kuomintang candidates, the party's weakness online after the surge for the 民進黨 (Democratic Progressive Party) Taipei candidate known as the \"O-Shen wave\" (洋流), and a shortage of young talent. [1][2]",
+        "Attention has turned to the by-elections (補選) for the eight seats of district legislators (立委) who won local office. [2][10] Before the meeting, 羅明才 (Lo Ming-tsai), a legislator and committee member, said members would propose drafting \"five tiger generals\" (五虎將): 盧秀燕 (Lu Shiow-yen), the outgoing mayor of Taichung; 柯志恩 (Ko Chih-en) and 魏平政 (Wei Ping-cheng), who lost races in Kaohsiung and Changhua; 黃敏惠 (Huang Min-hui), the outgoing mayor of Chiayi City; and 韓國瑜 (Han Kuo-yu), the speaker of the legislature. [3][11] The China Times reported that the room laughed when the idea was raised, that Ms. Cheng said those named would have to agree, and that no formal motion was made. [4] Mr. Lee later called the idea \"jokes\" (translated). [5][6]",
+        "Ms. Cheng said she had asked Ms. Huang to run in Chiayi City, and Ms. Huang said she would consider it. [1][2] Ms. Lu did not answer directly and said the party needed sweeping (大刀闊斧) reform \"to follow the right road\" (translated), especially in central and southern Taiwan. [7] Mr. Han replied \"OK, thank you\" (translated) to questions about his plans. [8]",
+        "The Democratic Progressive Party's spokesman, 吳崢 (Wu Cheng), said its 中執會 (Central Executive Committee) would meet on Dec. 9 to prepare for the by-elections. [9] 賴清德 (Lai Ching-te), the president and party chairman, warned the party's councilors that they would be disciplined if they broke ranks in council speaker (議長) elections. [9] In the 民眾黨 (Taiwan People's Party), 黃國昌 (Huang Kuo-chang) was the only candidate to register for its Dec. 19 chairmanship election. [16]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "Seven of the eight seats were held by Democratic Progressive Party legislators, according to 陳以信 (Chen Yi-hsin), the Kuomintang's communications chief, quoted by the Public Television Service; the eighth is in Kinmen. [10] Mr. Lee said the party's Kinmen candidate had been settled. [5][6]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "The Public Television Service reported that winning at least four of the eight seats would give the Kuomintang a majority of its own in the legislature; Mr. Lee said the party hoped to reach one. [10][5] 施正鋒 (Shih Cheng-feng), a retired professor quoted by United Daily News, said star candidates were no guarantee in single-seat districts and that a loss could end Mr. Han's chances of a presidential run. [11] A commentator quoted by the China Times said the seats were mostly the governing party's to lose, so the pressure fell on it. [12]",
+        "On the green side, the Liberty Times reported that 莊瑞雄 (Chuang Jui-hsiung), a Democratic Progressive Party caucus leader, said the plan amounted to the Kuomintang sidelining its own presidential hopefuls, and the commentator 黃暐瀚 (Huang Wei-han) said on SETN that Ms. Cheng would stay unless Ms. Lu or Taipei's mayor demanded she go. [14][13]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The Central News Agency put the party's previous total at 15 local governments, while Focus Taiwan said 11 was three fewer than in 2022, so the size of the loss depends on the baseline used. [1][2] The Yunlin result is still subject to a court recount. No by-election date has been set."
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, China Times, TVBS",
+      "text": "Played down the \"five tigers\" idea as banter, carried Wang Jin-pyng's and Lee Chien-lung's calls for unity, and quoted commentators who said the by-elections were a bigger risk for the governing party."
+    },
+    {
+      "camp": "green",
+      "outlets": "SETN, Liberty Times",
+      "text": "Focused on pressure on Ms. Cheng and the talk of an ouster, and on DPP figures who mocked the proposal or said it would clip the wings of Ms. Lu and Mr. Han."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Focus Taiwan, PTS",
+      "text": "Reported the apology, the party's own explanations for the loss and the arithmetic of the by-elections, including what a Kuomintang majority would require."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "鄭麗文為選戰失利鞠躬道歉　展開請益之旅通盤檢討",
+      "title_en": "Cheng Li-wun bows in apology for election defeat, begins consultation tour and full review",
+      "url": "https://www.cna.com.tw/news/aipl/202612020196.aspx",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 2,
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "KMT chair apologizes for election setbacks, vows to lead party into 2028",
+      "title_en": "KMT chair apologizes for election setbacks, vows to lead party into 2028",
+      "url": "https://focustaiwan.tw/politics/202612020022",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 3,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "8席立委補選　國民黨中常委擬提案徵召盧秀燕、韓國瑜參選",
+      "title_en": "Eight legislative by-elections: KMT standing committee members plan to propose drafting Lu Shiow-yen and Han Kuo-yu",
+      "url": "https://www.cna.com.tw/news/aipl/202612020194.aspx",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 4,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "中常委點名盧、韓補選立委 鄭麗文笑稱：也要當事人同意呀",
+      "title_en": "Standing committee members name Lu and Han for by-elections; Cheng Li-wun laughs: they have to agree too",
+      "url": "https://www.chinatimes.com/realtimenews/20261202003874-260407",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 5,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "鄭麗文拜會請益 王金平叮囑：好好化解黨內危機",
+      "title_en": "Cheng Li-wun calls on Wang Jin-pyng, who urges her to defuse the party's crisis",
+      "url": "https://udn.com/news/story/6656/9916189",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 6,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "藍派「五虎將」戰立委補選？李乾龍：都是玩笑話",
+      "title_en": "KMT to send 'five tigers' into by-elections? Lee Chien-lung: it was all a joke",
+      "url": "https://www.chinatimes.com/realtimenews/20261202004152-260407",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 7,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "立委補選未表態　盧秀燕：國民黨須大刀闊斧改革",
+      "title_en": "Lu Shiow-yen gives no answer on by-election, says KMT needs sweeping reform",
+      "url": "https://www.cna.com.tw/news/aloc/202612020279.aspx",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 8,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "被追問是否征戰2028、立委補選或藍營主席  韓國瑜反應曝",
+      "title_en": "Han Kuo-yu's response when pressed on 2028, a by-election or the party chairmanship",
+      "url": "https://www.chinatimes.com/realtimenews/20261202004232-260407",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 9,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "力拚立委補選　民進黨12/9開中執會討論",
+      "title_en": "DPP to hold Central Executive Committee meeting on Dec. 9 to discuss by-elections",
+      "url": "https://www.cna.com.tw/news/aipl/202612020227.aspx",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 10,
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "九合一後8席立委需補選 藍擬推「五虎將」搶攻",
+      "title_en": "Eight legislative seats need by-elections after local vote; KMT considers 'five tigers'",
+      "url": "https://news.pts.org.tw/article/838362",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 11,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "藍補選卸任與落選強將AII in？ 雲林、嘉義或有機會",
+      "title_en": "KMT to go all in with outgoing and defeated heavyweights? Yunlin and Chiayi may be winnable",
+      "url": "https://udn.com/news/story/124652/9916165",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 12,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "8席立委補選  藍營反而不必悲觀？謝寒冰揭民進黨更頭痛原因",
+      "title_en": "Eight by-elections: KMT need not be pessimistic? Commentator explains why the DPP has the bigger headache",
+      "url": "https://www.chinatimes.com/realtimenews/20261202003669-260407",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 13,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "傳30藍委擬逼宮鄭麗文？黃暐瀚揭「這2大咖」沒表態根本逼不下台",
+      "title_en": "30 KMT legislators to force Cheng out? Huang Wei-han says she cannot be ousted unless two heavyweights speak",
+      "url": "https://www.setn.com/news/1948643",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 14,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "盧秀燕韓國瑜「五虎將」補選立委？沈伯洋震驚回「3字」",
+      "title_en": "Lu Shiow-yen and Han Kuo-yu among 'five tigers' for by-elections? Puma Shen replies in three words",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5661175",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 15,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "鄭麗文未回應去留　李乾龍已提辭呈：該負責就負責",
+      "title_en": "Cheng Li-wun silent on her future; Lee Chien-lung has resigned: those responsible should take responsibility",
+      "url": "https://www.cna.com.tw/news/aipl/202612020148.aspx",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 16,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "民眾黨主席選舉登記截止　僅黃國昌登記、確定同額競選",
+      "title_en": "TPP chair registration closes with Huang Kuo-chang the only candidate",
+      "url": "https://www.cna.com.tw/news/aipl/202612020304.aspx",
+      "date": "2026-12-02"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "鄭麗文",
+      "pinyin": "zhèng lì wén",
+      "zhuyin": "ㄓㄥˋ ㄌㄧˋ ㄨㄣˊ",
+      "en": "Cheng Li-wun",
+      "note": "Chairwoman of the Kuomintang since November 2025."
+    },
+    {
+      "zh": "國民黨",
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "The main opposition party, also called the KMT."
+    },
+    {
+      "zh": "中常會",
+      "pinyin": "zhōng cháng huì",
+      "zhuyin": "ㄓㄨㄥ ㄔㄤˊ ㄏㄨㄟˋ",
+      "en": "Central Standing Committee",
+      "note": "A party's weekly top decision-making meeting."
+    },
+    {
+      "zh": "李乾龍",
+      "pinyin": "lǐ qián lóng",
+      "zhuyin": "ㄌㄧˇ ㄑㄧㄢˊ ㄌㄨㄥˊ",
+      "en": "Lee Chien-lung",
+      "note": "Kuomintang vice chairman and secretary-general."
+    },
+    {
+      "zh": "辭呈",
+      "pinyin": "cí chéng",
+      "zhuyin": "ㄘˊ ㄔㄥˊ",
+      "en": "letter of resignation",
+      "note": "A formal resignation, which a superior may accept or reject."
+    },
+    {
+      "zh": "民進黨",
+      "pinyin": "mín jìn dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ",
+      "en": "Democratic Progressive Party",
+      "note": "The governing party, also called the DPP."
+    },
+    {
+      "zh": "賄選",
+      "pinyin": "huì xuǎn",
+      "zhuyin": "ㄏㄨㄟˋ ㄒㄩㄢˇ",
+      "en": "vote-buying",
+      "note": "Paying or giving gifts for votes, a crime prosecutors pursue after every election."
+    },
+    {
+      "zh": "洋流",
+      "pinyin": "yáng liú",
+      "zhuyin": "ㄧㄤˊ ㄌㄧㄡˊ",
+      "en": "O-Shen wave",
+      "note": "Literally 'ocean current', a pun on Puma Shen's given name for the surge of support for him in Taipei."
+    },
+    {
+      "zh": "補選",
+      "pinyin": "bǔ xuǎn",
+      "zhuyin": "ㄅㄨˇ ㄒㄩㄢˇ",
+      "en": "by-election",
+      "note": "A vote to fill a seat that falls vacant during a term."
+    },
+    {
+      "zh": "立委",
+      "pinyin": "lì wěi",
+      "zhuyin": "ㄌㄧˋ ㄨㄟˇ",
+      "en": "legislator",
+      "note": "Short for a member of the Legislative Yuan."
+    },
+    {
+      "zh": "羅明才",
+      "pinyin": "luó míng cái",
+      "zhuyin": "ㄌㄨㄛˊ ㄇㄧㄥˊ ㄘㄞˊ",
+      "en": "Lo Ming-tsai",
+      "note": "Kuomintang legislator and Central Standing Committee member."
+    },
+    {
+      "zh": "五虎將",
+      "pinyin": "wǔ hǔ jiàng",
+      "zhuyin": "ㄨˇ ㄏㄨˇ ㄐㄧㄤˋ",
+      "en": "five tiger generals",
+      "note": "A phrase from the Three Kingdoms story, used for a party's five strongest candidates."
+    },
+    {
+      "zh": "盧秀燕",
+      "pinyin": "lú xiù yàn",
+      "zhuyin": "ㄌㄨˊ ㄒㄧㄡˋ ㄧㄢˋ",
+      "en": "Lu Shiow-yen",
+      "note": "Outgoing Kuomintang mayor of Taichung."
+    },
+    {
+      "zh": "柯志恩",
+      "pinyin": "kē zhì ēn",
+      "zhuyin": "ㄎㄜ ㄓˋ ㄣ",
+      "en": "Ko Chih-en",
+      "note": "Kuomintang legislator who lost the 2026 Kaohsiung mayoral race."
+    },
+    {
+      "zh": "魏平政",
+      "pinyin": "wèi píng zhèng",
+      "zhuyin": "ㄨㄟˋ ㄆㄧㄥˊ ㄓㄥˋ",
+      "en": "Wei Ping-cheng",
+      "note": "Kuomintang candidate who lost the 2026 Changhua magistrate race."
+    },
+    {
+      "zh": "黃敏惠",
+      "pinyin": "huáng mǐn huì",
+      "zhuyin": "ㄏㄨㄤˊ ㄇㄧㄣˇ ㄏㄨㄟˋ",
+      "en": "Huang Min-hui",
+      "note": "Outgoing Kuomintang mayor of Chiayi City."
+    },
+    {
+      "zh": "韓國瑜",
+      "pinyin": "hán guó yú",
+      "zhuyin": "ㄏㄢˊ ㄍㄨㄛˊ ㄩˊ",
+      "en": "Han Kuo-yu",
+      "note": "Speaker of the Legislative Yuan, Kuomintang."
+    },
+    {
+      "zh": "大刀闊斧",
+      "pinyin": "dà dāo kuò fǔ",
+      "zhuyin": "ㄉㄚˋ ㄉㄠ ㄎㄨㄛˋ ㄈㄨˇ",
+      "en": "sweeping",
+      "note": "Literally 'big sword and broad axe'; bold, thorough reform."
+    },
+    {
+      "zh": "吳崢",
+      "pinyin": "wú zhēng",
+      "zhuyin": "ㄨˊ ㄓㄥ",
+      "en": "Wu Cheng",
+      "note": "Spokesman of the Democratic Progressive Party."
+    },
+    {
+      "zh": "中執會",
+      "pinyin": "zhōng zhí huì",
+      "zhuyin": "ㄓㄨㄥ ㄓˊ ㄏㄨㄟˋ",
+      "en": "Central Executive Committee",
+      "note": "The DPP's main elected leadership body."
+    },
+    {
+      "zh": "賴清德",
+      "pinyin": "lài qīng dé",
+      "zhuyin": "ㄌㄞˋ ㄑㄧㄥ ㄉㄜˊ",
+      "en": "Lai Ching-te",
+      "note": "President of Taiwan and chairman of the Democratic Progressive Party."
+    },
+    {
+      "zh": "議長",
+      "pinyin": "yì zhǎng",
+      "zhuyin": "ㄧˋ ㄓㄤˇ",
+      "en": "council speaker",
+      "note": "Presiding officer of a city or county council, elected by councilors after they take office."
+    },
+    {
+      "zh": "民眾黨",
+      "pinyin": "mín zhòng dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄓㄨㄥˋ ㄉㄤˇ",
+      "en": "Taiwan People's Party",
+      "note": "The third party, also called the TPP."
+    },
+    {
+      "zh": "黃國昌",
+      "pinyin": "huáng guó chāng",
+      "zhuyin": "ㄏㄨㄤˊ ㄍㄨㄛˊ ㄔㄤ",
+      "en": "Huang Kuo-chang",
+      "note": "Chairman of the Taiwan People's Party."
+    },
+    {
+      "zh": "陳以信",
+      "pinyin": "chén yǐ xìn",
+      "zhuyin": "ㄔㄣˊ ㄧˇ ㄒㄧㄣˋ",
+      "en": "Chen Yi-hsin",
+      "note": "Head of the Kuomintang's culture and communications committee."
+    },
+    {
+      "zh": "施正鋒",
+      "pinyin": "shī zhèng fēng",
+      "zhuyin": "ㄕ ㄓㄥˋ ㄈㄥ",
+      "en": "Shih Cheng-feng",
+      "note": "Retired professor of ethnic relations at National Dong Hwa University."
+    },
+    {
+      "zh": "莊瑞雄",
+      "pinyin": "zhuāng ruì xióng",
+      "zhuyin": "ㄓㄨㄤ ㄖㄨㄟˋ ㄒㄩㄥˊ",
+      "en": "Chuang Jui-hsiung",
+      "note": "Democratic Progressive Party legislator and caucus leader."
+    },
+    {
+      "zh": "黃暐瀚",
+      "pinyin": "huáng wěi hàn",
+      "zhuyin": "ㄏㄨㄤˊ ㄨㄟˇ ㄏㄢˋ",
+      "en": "Huang Wei-han",
+      "note": "Political commentator."
+    }
+  ],
+  "chart": null
+}

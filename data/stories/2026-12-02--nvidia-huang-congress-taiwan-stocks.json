@@ -1,0 +1,345 @@
+{
+  "id": "nvidia-huang-congress-taiwan-stocks",
+  "date": "2026-12-02",
+  "beat": "economy",
+  "headline": "Lawmakers say Nvidia's chief conceded chips reached China; Taiwan stocks give up an early 1,000-point gain",
+  "headline_zh": "美議員對黃仁勳證詞失望　批國安立場可信度大打折扣",
+  "context": "Nvidia's AI chips are made and assembled largely by Taiwanese firms, and AI-related shares drive Taiwan's stock market, so U.S. scrutiny of the company moves Taipei.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "黃仁勳 (Jensen Huang), the chief executive of 輝達 (Nvidia), acknowledged under oath that some Nvidia chips had been transshipped (轉運) to China, a reversal of his earlier denials, Representative Gregory Meeks said after a closed-door interview (閉門約談) that lasted nearly 12 hours in Washington on Tuesday, Agence France-Presse reported. [3][1] The Associated Press, cited by the Central News Agency, quoted Mr. Meeks as saying the chips were not necessarily Nvidia's. [2] Mr. Meeks also said Mr. Huang told lawmakers he regularly deleted his text messages, United Daily News reported. [17]",
+        "The interview, before the House Foreign Affairs Committee and the House Select Committee on China, concerned Mr. Huang's relationship with 黃樂 (Alice Huang), a former executive of the Singapore cloud company Megaspeed whom U.S. officials suspect of spying for China, and whether Nvidia chips were diverted through it. [1][5] In a statement released beforehand, Mr. Huang said he did not believe he had given her sensitive information or that she was a spy, and that Nvidia had complied with export controls (出口管制). [5]",
+        "Brian Mast, the committee's Republican chairman, accused Mr. Huang of \"a willful blindness\" to national security, and John Moolenaar, the chairman of the China committee, called him \"very naive about the Chinese Communist Party,\" AFP reported. [5] Mr. Moolenaar said Mr. Huang told lawmakers that in dozens of visits to Taiwan he had never heard of Chinese espionage or influence operations there. [4]",
+        "The New York Times, as cited by the Central News Agency, reported that nearly 400 servers with Nvidia chips had gone to companies in China linked to Ms. Huang and her family, and that they were made by Super Micro and Taiwan's 技嘉 (Gigabyte Technology); a Gigabyte spokesperson asked the paper for its documents and said the company was investigating. [7] Bloomberg reported that U.S. authorities had subpoenaed Nvidia as a witness in a criminal chip-smuggling inquiry, Reuters said. [9][19]",
+        "In Taipei, the 加權指數 (Taiex) rose as much as 1,115.32 points to 42,655.36 in the morning, then fell to close down 288.03 points, or 0.69 percent, at 41,252.01. [10] 台積電 (Taiwan Semiconductor Manufacturing Co.) rose NT$30 to NT$2,310, while 聯發科 (MediaTek) fell 5.65 percent. [10] Focus Taiwan said that before Wednesday the index had gained 4,678.15 points, or 12.69 percent, since Mr. Huang returned as Nvidia's chief on Nov. 23. [11]",
+        "龔明鑫 (Kung Ming-hsin), the economics minister, said AI would not become a bubble (泡沫化) and that \"everyone need not worry\" (translated). [12] Separately, Taipei's 都審 (urban design review) committee was to consider on Thursday the first stage of Nvidia's planned overseas headquarters at the 北士科 (Beitou-Shilin Technology Park). [16]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "Mr. Huang resigned as chief executive on Nov. 12 after the affairs were reported and was reinstated days later after President Trump intervened, the Central News Agency reported. [13][4] He is due to appear at a public Senate Banking Committee hearing on Thursday, Washington time, and Nvidia's general counsel was to be questioned behind closed doors on Wednesday, the China Times reported. [1][18]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Mr. Meeks said Democrats would look closely at the White House's request for an Nvidia donation after they take control of Congress in January. [2] Mr. Moolenaar said one positive result was that Mr. Huang had begun to soften his opposition to legislation against chip smuggling. [4] Secretary of State Marco Rubio said that if chips went where they should not, those responsible must be held accountable. [8]",
+        "In Taiwan, a Mega International Investment Services analyst told Focus Taiwan that the day's fall was profit-taking near 42,000 points and that Thursday's Senate hearing could move the market. [11] The Liberty Times said Mr. Huang needed to explain how chips reached China, back stable export rules and show that the leadership was settled for the uncertainty over the shares to fade. [14] Agence France-Presse, cited by the Central News Agency, linked the pullback in Asian AI shares to the lawmakers' criticism. [15]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Accounts differ on what Mr. Huang conceded: Mr. Meeks's statement said some Nvidia chips, while the AP and Bloomberg quoted Mr. Meeks as saying the chips were not necessarily Nvidia's. [3][2][6] The New York Times said it was not clear when the Gigabyte-built servers reached China. [7]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, China Times",
+      "text": "Detailed the lawmakers' accusations, including that Mr. Huang deleted text messages, and looked ahead to the questioning of Nvidia's general counsel."
+    },
+    {
+      "camp": "green",
+      "outlets": "Liberty Times, SETN",
+      "text": "Stressed the widening Justice Department inquiry and what Nvidia must do to recover, while SETN highlighted Taiwanese suppliers that stand to gain from Nvidia's U.S. manufacturing push."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Focus Taiwan",
+      "text": "Translated wire reports from Washington at length, including the New York Times findings on Gigabyte servers, and reported the market fall as profit-taking."
+    },
+    {
+      "camp": "international",
+      "outlets": "Agence France-Presse (as carried by RTÉ)",
+      "text": "Led with the Republican charge of 'willful blindness' and contrasted it with President Trump's support for Mr. Huang."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "黃仁勳美眾院閉門約談近12小時結束　迅速離開未回應提問",
+      "title_en": "Jensen Huang's nearly 12-hour closed-door House interview ends; he leaves without answering questions",
+      "url": "https://www.cna.com.tw/news/aopl/202612020051.aspx",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 2,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "美議員對黃仁勳證詞失望　批國安立場可信度大打折扣",
+      "title_en": "U.S. lawmakers disappointed by Huang's testimony, say his national security credibility is badly damaged",
+      "url": "https://www.cna.com.tw/news/aopl/202612020170.aspx",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 3,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "美民主黨議員米克斯：黃仁勳承認部分輝達晶片被轉運至中國",
+      "title_en": "Democrat Meeks: Huang acknowledged some Nvidia chips were transshipped to China",
+      "url": "https://www.cna.com.tw/news/aopl/202612020266.aspx",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 4,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "美議員：黃仁勳對中國挑戰過於天真　約談過程常答「我不記得」",
+      "title_en": "Lawmakers: Huang too naive about China's challenge, often answered 'I don't remember'",
+      "url": "https://www.cna.com.tw/news/aopl/202612020141.aspx",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 5,
+      "outlet": "Agence France-Presse (as carried by RTÉ)",
+      "lean": "international",
+      "title": "Huang accused of 'willful blindness' after US grilling",
+      "title_en": "Huang accused of 'willful blindness' after US grilling",
+      "url": "https://www.rte.ie/news/2026/1202/1601390-nvidia-huang-congress/",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 6,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "美議員：黃仁勳承認知悉晶片轉運中國　未說明是否含輝達",
+      "title_en": "Lawmaker: Huang admits knowing chips were transshipped to China, without saying whether Nvidia's",
+      "url": "https://www.cna.com.tw/news/ait/202612023002.aspx",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 7,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "紐時：輝達先進晶片伺服器流向中企　3家公司皆與黃樂有關",
+      "title_en": "NYT: servers with advanced Nvidia chips went to Chinese firms, all three linked to Alice Huang",
+      "url": "https://www.cna.com.tw/news/aopl/202612020173.aspx",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 8,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "美國務卿：若輝達晶片流入中國　須追究責任",
+      "title_en": "Secretary of State: if Nvidia chips flowed to China, there must be accountability",
+      "url": "https://www.cna.com.tw/news/aopl/202612020325.aspx",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 9,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "外媒：美司法部向輝達發傳票　要求協助晶片走私調查",
+      "title_en": "Foreign media: U.S. Justice Department subpoenas Nvidia to help in chip smuggling inquiry",
+      "url": "https://www.cna.com.tw/news/aopl/202612020075.aspx",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 10,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台股漲逾千點後翻黑　高低震盪1771點終場收跌288點",
+      "title_en": "Taiwan stocks turn lower after rising more than 1,000 points, close down 288",
+      "url": "https://www.cna.com.tw/news/afe/202612020149.aspx",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 11,
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Taiwan shares end lower on profit-taking after recent rally",
+      "title_en": "Taiwan shares end lower on profit-taking after recent rally",
+      "url": "https://focustaiwan.tw/business/202612020017",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 12,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "談黃仁勳事件影響　龔明鑫：AI是再一次產業革命不會泡沫化",
+      "title_en": "On the Huang affair, Kung Ming-hsin says AI is another industrial revolution and will not become a bubble",
+      "url": "https://www.cna.com.tw/news/afe/202612020207.aspx",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 13,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "白宮：盧特尼克將赴參院委員會　就輝達晶片出口作證",
+      "title_en": "White House: Lutnick will testify to Senate committee on Nvidia chip exports",
+      "url": "https://www.cna.com.tw/news/aopl/202612020125.aspx",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 14,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "「三大難題」決定輝達命運 黃仁勳能否擺脫醜聞就看這一週",
+      "title_en": "Three problems will decide Nvidia's fate; this week shows whether Huang can shake off the scandal",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5661132",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 15,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "AI類股受美議員批黃仁勳證詞拖累　亞股走勢不一",
+      "title_en": "AI shares weighed down by lawmakers' criticism of Huang's testimony; Asian markets mixed",
+      "url": "https://www.cna.com.tw/news/afe/202612020299.aspx",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 16,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "北市都審委員會3日討論輝達北士科案",
+      "title_en": "Taipei urban design committee to discuss Nvidia's Beitou-Shilin project on Dec. 3",
+      "url": "https://www.cna.com.tw/news/aloc/202612020127.aspx",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 17,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "美議員揭：黃仁勳坦承知情有晶片流入中國 常刪簡訊 還曾把手機留黃樂",
+      "title_en": "Lawmakers: Huang admits knowing chips reached China, often deleted texts and left his phone with Alice Huang",
+      "url": "https://udn.com/news/story/125066/9915391",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 18,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "會有破口嗎？美國會調查輝達案 輪到法務長接受閉門拷問",
+      "title_en": "A breakthrough? Congress's Nvidia inquiry turns to the general counsel's closed-door questioning",
+      "url": "https://www.chinatimes.com/realtimenews/20261202004715-260408",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 19,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "輝達晶片「走私中國」愈挖愈深 司法部調查升級",
+      "title_en": "Nvidia chip 'smuggling to China' probe deepens as Justice Department steps up inquiry",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5661178",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 20,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "5000億美元AI商機引爆！輝達點名台廠組美國隊：「受惠台廠」一次看",
+      "title_en": "US$500 billion AI opportunity: Nvidia names Taiwanese firms for its U.S. team",
+      "url": "https://www.setn.com/news/1948648",
+      "date": "2026-12-02"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "黃仁勳",
+      "pinyin": "huáng rén xūn",
+      "zhuyin": "ㄏㄨㄤˊ ㄖㄣˊ ㄒㄩㄣ",
+      "en": "Jensen Huang",
+      "note": "Taiwan-born founder and chief executive of Nvidia."
+    },
+    {
+      "zh": "輝達",
+      "pinyin": "huī dá",
+      "zhuyin": "ㄏㄨㄟ ㄉㄚˊ",
+      "en": "Nvidia",
+      "note": "The U.S. AI chip designer, Taiwan's name for it."
+    },
+    {
+      "zh": "轉運",
+      "pinyin": "zhuǎn yùn",
+      "zhuyin": "ㄓㄨㄢˇ ㄩㄣˋ",
+      "en": "transshipment",
+      "note": "Routing goods through a third country, here to evade export controls."
+    },
+    {
+      "zh": "閉門約談",
+      "pinyin": "bì mén yuē tán",
+      "zhuyin": "ㄅㄧˋ ㄇㄣˊ ㄩㄝ ㄊㄢˊ",
+      "en": "closed-door interview",
+      "note": "Questioning held in private rather than at a public hearing."
+    },
+    {
+      "zh": "黃樂",
+      "pinyin": "huáng lè",
+      "zhuyin": "ㄏㄨㄤˊ ㄌㄜˋ",
+      "en": "Alice Huang",
+      "note": "Former Megaspeed executive whom U.S. officials suspect of spying for China; China denies it."
+    },
+    {
+      "zh": "出口管制",
+      "pinyin": "chū kǒu guǎn zhì",
+      "zhuyin": "ㄔㄨ ㄎㄡˇ ㄍㄨㄢˇ ㄓˋ",
+      "en": "export controls",
+      "note": "Government limits on selling sensitive goods abroad."
+    },
+    {
+      "zh": "技嘉",
+      "pinyin": "jì jiā",
+      "zhuyin": "ㄐㄧˋ ㄐㄧㄚ",
+      "en": "Gigabyte Technology",
+      "note": "Taiwanese maker of motherboards and AI servers."
+    },
+    {
+      "zh": "加權指數",
+      "pinyin": "jiā quán zhǐ shù",
+      "zhuyin": "ㄐㄧㄚ ㄑㄩㄢˊ ㄓˇ ㄕㄨˋ",
+      "en": "Taiex",
+      "note": "The Taiwan Stock Exchange's main index, literally 'weighted index'."
+    },
+    {
+      "zh": "台積電",
+      "pinyin": "tái jī diàn",
+      "zhuyin": "ㄊㄞˊ ㄐㄧ ㄉㄧㄢˋ",
+      "en": "Taiwan Semiconductor Manufacturing Co.",
+      "note": "The world's largest contract chipmaker, over 40 percent of Taiwan's market value."
+    },
+    {
+      "zh": "聯發科",
+      "pinyin": "lián fā kē",
+      "zhuyin": "ㄌㄧㄢˊ ㄈㄚ ㄎㄜ",
+      "en": "MediaTek",
+      "note": "Taiwanese chip designer."
+    },
+    {
+      "zh": "龔明鑫",
+      "pinyin": "gōng míng xīn",
+      "zhuyin": "ㄍㄨㄥ ㄇㄧㄥˊ ㄒㄧㄣ",
+      "en": "Kung Ming-hsin",
+      "note": "Minister of economic affairs."
+    },
+    {
+      "zh": "泡沫化",
+      "pinyin": "pào mò huà",
+      "zhuyin": "ㄆㄠˋ ㄇㄛˋ ㄏㄨㄚˋ",
+      "en": "become a bubble",
+      "note": "Used for a market whose prices run far ahead of real value."
+    },
+    {
+      "zh": "都審",
+      "pinyin": "dū shěn",
+      "zhuyin": "ㄉㄨ ㄕㄣˇ",
+      "en": "urban design review",
+      "note": "Short for a city's urban design review committee, which must approve large building projects."
+    },
+    {
+      "zh": "北士科",
+      "pinyin": "běi shì kē",
+      "zhuyin": "ㄅㄟˇ ㄕˋ ㄎㄜ",
+      "en": "Beitou-Shilin Technology Park",
+      "note": "A Taipei development zone where Nvidia plans its Taiwan headquarters."
+    }
+  ],
+  "chart": null
+}

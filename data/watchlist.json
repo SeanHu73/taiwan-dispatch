@@ -6,11 +6,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "economy",
-      "latest": "Jensen Huang faced a closed-door House interview on Dec. 1 as Reuters reported $13.3 billion in Megaspeed contracts; Nvidia named TSMC, Foxconn and Wistron in its U.S. manufacturing push.",
+      "latest": "Lawmakers said Jensen Huang conceded some chips reached China; the New York Times tied Gigabyte-built servers to firms linked to Alice Huang, and the Taiex gave up a 1,000-point gain.",
       "name": "AI supply chain and U.S. export controls",
       "priority": false,
       "status": "heating",
-      "updated": "2026-12-01",
+      "updated": "2026-12-02",
       "why": "AI server and chip exports are driving double-digit growth, and the statistics agency names new U.S. licensing rules as the main risk to its 2027 forecast."
     },
     {
@@ -19,11 +19,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "cross-strait",
-      "latest": "Kinmen's magistrate-elect met Song Tao in Beijing two days after the vote; the defense ministry saw no sign of major PLA drills after the coast guard patrols.",
+      "latest": "The State Department called China's coast guard activity east of Taiwan deliberately coercive, and the Taiwan Affairs Office said exchanges with counties rest on the 1992 consensus.",
       "name": "Chinese pressure around the elections and PLA patrols",
       "priority": false,
       "status": "heating",
-      "updated": "2026-12-01",
+      "updated": "2026-12-02",
       "why": "Officials report state media campaigns against a Taipei candidate, and joint combat readiness patrols were reported twice in one week."
     },
     {
@@ -32,11 +32,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "politics",
-      "latest": "Courts sealed ballots for recounts in Hualien (from Dec. 4) and Yunlin (from Dec. 7) as losing camps questioned ballot storage; Kuomintang legislators said they knew of no move to oust Cheng Li-wun.",
+      "latest": "Cheng Li-wun bowed in apology and began a review tour without saying whether she would resign; secretary-general Lee Chien-lung has submitted his resignation.",
       "name": "Local election results and party fallout",
       "priority": false,
       "status": "heating",
-      "updated": "2026-12-01",
+      "updated": "2026-12-02",
       "why": "Counting begins at 4 p.m. on Nov. 28, and the outcomes in Taipei, New Taipei, Taichung and Kaohsiung will shape leadership questions in both major parties ahead of 2028."
     },
     {
@@ -58,11 +58,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "politics",
-      "latest": "Kuomintang caucus secretary-general Hsu Yu-chen said the party must now face the legislative by-elections and council speaker votes rather than trade blame.",
+      "latest": "Kuomintang standing committee members floated drafting Lu Shiow-yen and Han Kuo-yu, which party leaders called a joke; the DPP's Central Executive Committee meets on Dec. 9.",
       "name": "Legislative by-elections after the local vote",
       "priority": false,
       "status": "heating",
-      "updated": "2026-12-01",
+      "updated": "2026-12-02",
       "why": "Eight district legislators won local posts, so by-elections are due within three months of the Dec. 25 inauguration and will test both parties' leadership before 2028."
     },
     {
@@ -110,11 +110,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "world",
-      "latest": "Taiwan's main business association welcomed the proposed 15 percent ceiling and urged the government to keep negotiating.",
+      "latest": "Premier Cho Jung-tai said the 15 percent tariff, which does not stack on others, keeps industry stable and Taiwan competitive.",
       "name": "U.S. Section 301 tariffs on Taiwan",
       "priority": false,
       "status": "steady",
-      "updated": "2026-11-29",
+      "updated": "2026-12-02",
       "why": "Comments are due Jan. 5 and hearings start Jan. 25, 2027, before Washington fixes final rates and Taiwan sends its trade agreement to the Legislature."
     },
     {
@@ -123,11 +123,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "economy",
-      "latest": "Home sales in the six largest cities fell 8.8 percent in November, and agents say the central bank's December decision will shape the market.",
+      "latest": "Fubon Financial expects half-notch rate rises by year-end and in the first quarter of 2027; the Taiwan dollar weakened to 32.991.",
       "name": "Central bank rates and the Taiwan dollar",
       "priority": false,
       "status": "steady",
-      "updated": "2026-12-01",
+      "updated": "2026-12-02",
       "why": "The central bank meets in December with bankers split on a rate rise, while the Taiwan dollar has weakened despite record growth."
     },
     {
@@ -136,12 +136,25 @@
       "added_by": "claude",
       "ask": false,
       "beat": "cross-strait",
-      "latest": "The city plans to file its application for the Shanghai delegation this week; the council says it will assess it once filed.",
+      "latest": "The council confirmed receiving Taipei's application and asked for a full visitor list; Beijing said obstructing the forum 'will be opposed'.",
       "name": "Taipei-Shanghai Twin City Forum",
       "priority": false,
-      "status": "new",
-      "updated": "2026-12-01",
+      "status": "heating",
+      "updated": "2026-12-02",
       "why": "Taipei plans to host the forum in mid- to late December, and the Mainland Affairs Council says it will not approve Shanghai Taiwan affairs officials at deputy director level or above."
+    },
+    {
+      "id": "xiamen-airport-and-kinmen-links",
+      "active": true,
+      "added_by": "claude",
+      "ask": false,
+      "beat": "cross-strait",
+      "latest": "The Mainland Affairs Council said it has no plan for cross-border infrastructure and the airport must not affect Kinmen's flights.",
+      "name": "Xiamen's Xiang'an airport and Kinmen links",
+      "priority": false,
+      "status": "new",
+      "updated": "2026-12-02",
+      "why": "Xiamen's new airport about three kilometers from Kinmen opens at the end of 2026, raising flight-safety and ferry questions, while Beijing presses for a Kinmen-Xiamen bridge Taipei has not approved."
     }
   ]
 }

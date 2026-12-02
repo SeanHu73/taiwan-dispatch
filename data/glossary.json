@@ -77,7 +77,8 @@
         "2026-11-28--china-weibo-limits-taiwan-election-talk",
         "2026-11-29--tao-unification-mac-reply",
         "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit",
-        "2026-12-01--kinmen-magistrate-elect-beijing-visit"
+        "2026-12-01--kinmen-magistrate-elect-beijing-visit",
+        "2026-12-02--beijing-post-election-terms-kinmen-bridge"
       ]
     },
     "台灣民主實驗室": {
@@ -114,7 +115,9 @@
         "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit",
         "2026-11-30--kmt-review-calls-for-cheng-to-go",
         "2026-12-01--kinmen-magistrate-elect-beijing-visit",
-        "2026-12-01--recount-disputes-hualien-yunlin"
+        "2026-12-01--recount-disputes-hualien-yunlin",
+        "2026-12-02--beijing-post-election-terms-kinmen-bridge",
+        "2026-12-02--kmt-chair-apologizes-by-election-race"
       ]
     },
     "傅崐萁": {
@@ -148,7 +151,8 @@
         "2026-11-27--china-interference-warnings-election-eve",
         "2026-11-29--tao-unification-mac-reply",
         "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit",
-        "2026-12-01--kinmen-magistrate-elect-beijing-visit"
+        "2026-12-01--kinmen-magistrate-elect-beijing-visit",
+        "2026-12-02--beijing-post-election-terms-kinmen-bridge"
       ]
     },
     "國安局": {
@@ -329,7 +333,8 @@
       "stories": [
         "2026-11-27--dgbas-raises-2026-growth-forecast",
         "2026-11-29--gigabyte-gb300-malaysia-sample",
-        "2026-12-01--nvidia-congress-taiwan-suppliers"
+        "2026-12-01--nvidia-congress-taiwan-suppliers",
+        "2026-12-02--nvidia-huang-congress-taiwan-stocks"
       ]
     },
     "景氣燈號": {
@@ -372,7 +377,9 @@
         "2026-11-29--yunlin-hualien-recounts",
         "2026-11-30--kmt-review-calls-for-cheng-to-go",
         "2026-12-01--kinmen-magistrate-elect-beijing-visit",
-        "2026-12-01--recount-disputes-hualien-yunlin"
+        "2026-12-01--recount-disputes-hualien-yunlin",
+        "2026-12-02--beijing-post-election-terms-kinmen-bridge",
+        "2026-12-02--kmt-chair-apologizes-by-election-race"
       ]
     },
     "蔣萬安": {
@@ -394,7 +401,8 @@
       "note": "Speaker of the Legislative Yuan, Kuomintang.",
       "first_seen": "2026-11-27",
       "stories": [
-        "2026-11-27--election-eve-final-rallies"
+        "2026-11-27--election-eve-final-rallies",
+        "2026-12-02--kmt-chair-apologizes-by-election-race"
       ]
     },
     "盧秀燕": {
@@ -407,7 +415,8 @@
         "2026-11-27--election-eve-final-rallies",
         "2026-11-28--kmt-review-tpp-gains-by-elections",
         "2026-11-29--kmt-cheng-cancels-uk-trip-resignations",
-        "2026-11-30--kmt-review-calls-for-cheng-to-go"
+        "2026-11-30--kmt-review-calls-for-cheng-to-go",
+        "2026-12-02--kmt-chair-apologizes-by-election-race"
       ]
     },
     "朱立倫": {
@@ -435,7 +444,8 @@
         "2026-11-29--kmt-cheng-cancels-uk-trip-resignations",
         "2026-11-29--nuclear-restart-next-steps",
         "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit",
-        "2026-11-30--kmt-review-calls-for-cheng-to-go"
+        "2026-11-30--kmt-review-calls-for-cheng-to-go",
+        "2026-12-02--kmt-chair-apologizes-by-election-race"
       ]
     },
     "鄭麗文": {
@@ -452,7 +462,8 @@
         "2026-11-29--kmt-cheng-cancels-uk-trip-resignations",
         "2026-11-29--nuclear-restart-next-steps",
         "2026-11-29--tao-unification-mac-reply",
-        "2026-11-30--kmt-review-calls-for-cheng-to-go"
+        "2026-11-30--kmt-review-calls-for-cheng-to-go",
+        "2026-12-02--kmt-chair-apologizes-by-election-race"
       ]
     },
     "賴清德": {
@@ -467,7 +478,8 @@
         "2026-11-28--taipei-chiang-reelected-shen-concedes",
         "2026-11-29--kmt-cheng-cancels-uk-trip-resignations",
         "2026-11-29--tao-unification-mac-reply",
-        "2026-11-30--kmt-review-calls-for-cheng-to-go"
+        "2026-11-30--kmt-review-calls-for-cheng-to-go",
+        "2026-12-02--kmt-chair-apologizes-by-election-race"
       ]
     },
     "蔡英文": {
@@ -599,7 +611,8 @@
       "first_seen": "2026-11-27",
       "stories": [
         "2026-11-27--election-eve-final-rallies",
-        "2026-11-28--taipei-chiang-reelected-shen-concedes"
+        "2026-11-28--taipei-chiang-reelected-shen-concedes",
+        "2026-12-02--kmt-chair-apologizes-by-election-race"
       ]
     },
     "公投": {
@@ -1211,7 +1224,8 @@
       "first_seen": "2026-11-27",
       "stories": [
         "2026-11-27--us-section-301-overcapacity-tariff-15-percent",
-        "2026-11-29--nuclear-restart-next-steps"
+        "2026-11-29--nuclear-restart-next-steps",
+        "2026-12-02--nvidia-huang-congress-taiwan-stocks"
       ]
     },
     "呂正華": {
@@ -1418,7 +1432,8 @@
         "2026-11-28--china-weibo-limits-taiwan-election-talk",
         "2026-11-29--tao-unification-mac-reply",
         "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit",
-        "2026-12-01--kinmen-magistrate-elect-beijing-visit"
+        "2026-12-01--kinmen-magistrate-elect-beijing-visit",
+        "2026-12-02--beijing-post-election-terms-kinmen-bridge"
       ]
     },
     "認知作戰": {
@@ -1735,7 +1750,8 @@
       "first_seen": "2026-11-28",
       "stories": [
         "2026-11-28--hualien-yunlin-too-close-to-call",
-        "2026-11-28--taipei-chiang-reelected-shen-concedes"
+        "2026-11-28--taipei-chiang-reelected-shen-concedes",
+        "2026-12-02--kmt-chair-apologizes-by-election-race"
       ]
     },
     "千分之三": {
@@ -1807,7 +1823,8 @@
       "first_seen": "2026-11-28",
       "stories": [
         "2026-11-28--kmt-review-tpp-gains-by-elections",
-        "2026-11-28--taipei-chiang-reelected-shen-concedes"
+        "2026-11-28--taipei-chiang-reelected-shen-concedes",
+        "2026-12-02--kmt-chair-apologizes-by-election-race"
       ]
     },
     "法務部": {
@@ -1850,7 +1867,8 @@
       "stories": [
         "2026-11-28--kmt-review-tpp-gains-by-elections",
         "2026-11-29--kmt-cheng-cancels-uk-trip-resignations",
-        "2026-11-30--kmt-review-calls-for-cheng-to-go"
+        "2026-11-30--kmt-review-calls-for-cheng-to-go",
+        "2026-12-02--kmt-chair-apologizes-by-election-race"
       ]
     },
     "議員席次": {
@@ -1901,7 +1919,8 @@
       "first_seen": "2026-11-28",
       "stories": [
         "2026-11-28--kmt-review-tpp-gains-by-elections",
-        "2026-11-29--pingtung-vote-buying-detentions"
+        "2026-11-29--pingtung-vote-buying-detentions",
+        "2026-12-02--kmt-chair-apologizes-by-election-race"
       ]
     },
     "司法介入最粗暴": {
@@ -2225,7 +2244,8 @@
       "first_seen": "2026-11-29",
       "stories": [
         "2026-11-29--gigabyte-gb300-malaysia-sample",
-        "2026-11-30--taiex-rebound-central-bank-currency"
+        "2026-11-30--taiex-rebound-central-bank-currency",
+        "2026-12-02--nvidia-huang-congress-taiwan-stocks"
       ]
     },
     "伺服器": {
@@ -2265,7 +2285,8 @@
       "note": "Routing goods through a third country, a common way to evade export controls.",
       "first_seen": "2026-11-29",
       "stories": [
-        "2026-11-29--gigabyte-gb300-malaysia-sample"
+        "2026-11-29--gigabyte-gb300-malaysia-sample",
+        "2026-12-02--nvidia-huang-congress-taiwan-stocks"
       ]
     },
     "陳俊聖": {
@@ -2307,7 +2328,8 @@
       "stories": [
         "2026-11-29--gigabyte-gb300-malaysia-sample",
         "2026-11-30--taiex-rebound-central-bank-currency",
-        "2026-12-01--nvidia-congress-taiwan-suppliers"
+        "2026-12-01--nvidia-congress-taiwan-suppliers",
+        "2026-12-02--nvidia-huang-congress-taiwan-stocks"
       ]
     },
     "聽證會": {
@@ -2419,7 +2441,8 @@
       "first_seen": "2026-11-29",
       "stories": [
         "2026-11-29--kmt-cheng-cancels-uk-trip-resignations",
-        "2026-11-30--kmt-review-calls-for-cheng-to-go"
+        "2026-11-30--kmt-review-calls-for-cheng-to-go",
+        "2026-12-02--kmt-chair-apologizes-by-election-race"
       ]
     },
     "逼宮": {
@@ -2440,7 +2463,8 @@
       "first_seen": "2026-11-29",
       "stories": [
         "2026-11-29--kmt-cheng-cancels-uk-trip-resignations",
-        "2026-11-30--kmt-review-calls-for-cheng-to-go"
+        "2026-11-30--kmt-review-calls-for-cheng-to-go",
+        "2026-12-02--kmt-chair-apologizes-by-election-race"
       ]
     },
     "辭呈": {
@@ -2450,7 +2474,8 @@
       "note": "The formal written resignation an official hands in.",
       "first_seen": "2026-11-29",
       "stories": [
-        "2026-11-29--kmt-cheng-cancels-uk-trip-resignations"
+        "2026-11-29--kmt-cheng-cancels-uk-trip-resignations",
+        "2026-12-02--kmt-chair-apologizes-by-election-race"
       ]
     },
     "李哲華": {
@@ -2917,7 +2942,8 @@
       "first_seen": "2026-11-29",
       "stories": [
         "2026-11-29--tao-unification-mac-reply",
-        "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit"
+        "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit",
+        "2026-12-02--beijing-post-election-terms-kinmen-bridge"
       ]
     },
     "融合發展": {
@@ -3348,7 +3374,8 @@
       "note": "The Kuomintang's main decision-making body, which meets weekly.",
       "first_seen": "2026-11-30",
       "stories": [
-        "2026-11-30--kmt-review-calls-for-cheng-to-go"
+        "2026-11-30--kmt-review-calls-for-cheng-to-go",
+        "2026-12-02--kmt-chair-apologizes-by-election-race"
       ]
     },
     "王鴻薇": {
@@ -3398,7 +3425,8 @@
       "note": "Political commentator.",
       "first_seen": "2026-11-30",
       "stories": [
-        "2026-11-30--kmt-review-calls-for-cheng-to-go"
+        "2026-11-30--kmt-review-calls-for-cheng-to-go",
+        "2026-12-02--kmt-chair-apologizes-by-election-race"
       ]
     },
     "新台幣": {
@@ -3449,7 +3477,8 @@
       "first_seen": "2026-11-30",
       "stories": [
         "2026-11-30--taiex-rebound-central-bank-currency",
-        "2026-12-01--nvidia-congress-taiwan-suppliers"
+        "2026-12-01--nvidia-congress-taiwan-suppliers",
+        "2026-12-02--nvidia-huang-congress-taiwan-stocks"
       ]
     },
     "吳誠文": {
@@ -3480,7 +3509,8 @@
       "first_seen": "2026-11-30",
       "stories": [
         "2026-11-30--taiex-rebound-central-bank-currency",
-        "2026-12-01--nvidia-congress-taiwan-suppliers"
+        "2026-12-01--nvidia-congress-taiwan-suppliers",
+        "2026-12-02--nvidia-huang-congress-taiwan-stocks"
       ]
     },
     "楊金龍": {
@@ -3570,7 +3600,8 @@
       "note": "Taiwan's most populous city, surrounding Taipei.",
       "first_seen": "2026-11-30",
       "stories": [
-        "2026-11-30--xinzhuang-wall-collapse-kills-three"
+        "2026-11-30--xinzhuang-wall-collapse-kills-three",
+        "2026-12-02--yonghe-sewer-works-gas-explosion"
       ]
     },
     "勒令停工": {
@@ -3580,7 +3611,8 @@
       "note": "An official order halting work at a site, common after accidents.",
       "first_seen": "2026-11-30",
       "stories": [
-        "2026-11-30--xinzhuang-wall-collapse-kills-three"
+        "2026-11-30--xinzhuang-wall-collapse-kills-three",
+        "2026-12-02--yonghe-sewer-works-gas-explosion"
       ]
     },
     "過失致死": {
@@ -3620,7 +3652,8 @@
       "note": "Taiwan's main workplace safety law, often shortened to 職安法.",
       "first_seen": "2026-11-30",
       "stories": [
-        "2026-11-30--xinzhuang-wall-collapse-kills-three"
+        "2026-11-30--xinzhuang-wall-collapse-kills-three",
+        "2026-12-02--yonghe-sewer-works-gas-explosion"
       ]
     },
     "勞檢處": {
@@ -3630,7 +3663,8 @@
       "note": "A city office that inspects workplaces for safety violations.",
       "first_seen": "2026-11-30",
       "stories": [
-        "2026-11-30--xinzhuang-wall-collapse-kills-three"
+        "2026-11-30--xinzhuang-wall-collapse-kills-three",
+        "2026-12-02--yonghe-sewer-works-gas-explosion"
       ]
     },
     "工安": {
@@ -3861,7 +3895,8 @@
       "note": "A private questioning session, here by congressional committees.",
       "first_seen": "2026-12-01",
       "stories": [
-        "2026-12-01--nvidia-congress-taiwan-suppliers"
+        "2026-12-01--nvidia-congress-taiwan-suppliers",
+        "2026-12-02--nvidia-huang-congress-taiwan-stocks"
       ]
     },
     "緯創": {
@@ -3982,6 +4017,347 @@
       "first_seen": "2026-12-01",
       "stories": [
         "2026-12-01--recount-disputes-hualien-yunlin"
+      ]
+    },
+    "朱鳳蓮": {
+      "pinyin": "zhū fèng lián",
+      "zhuyin": "ㄓㄨ ㄈㄥˋ ㄌㄧㄢˊ",
+      "en": "Zhu Fenglian",
+      "note": "Spokeswoman of China's Taiwan Affairs Office.",
+      "first_seen": "2026-12-02",
+      "stories": [
+        "2026-12-02--beijing-post-election-terms-kinmen-bridge"
+      ]
+    },
+    "海關總署": {
+      "pinyin": "hǎi guān zǒng shǔ",
+      "zhuyin": "ㄏㄞˇ ㄍㄨㄢ ㄗㄨㄥˇ ㄕㄨˇ",
+      "en": "General Administration of Customs",
+      "note": "China's customs agency, which decides which foreign farms may export to China.",
+      "first_seen": "2026-12-02",
+      "stories": [
+        "2026-12-02--beijing-post-election-terms-kinmen-bridge"
+      ]
+    },
+    "釋迦": {
+      "pinyin": "shì jiā",
+      "zhuyin": "ㄕˋ ㄐㄧㄚ",
+      "en": "sugar apple",
+      "note": "A fruit grown mainly in Taitung; named after the Buddha for its bumpy look.",
+      "first_seen": "2026-12-02",
+      "stories": [
+        "2026-12-02--beijing-post-election-terms-kinmen-bridge"
+      ]
+    },
+    "農業部": {
+      "pinyin": "nóng yè bù",
+      "zhuyin": "ㄋㄨㄥˊ ㄧㄝˋ ㄅㄨˋ",
+      "en": "Ministry of Agriculture",
+      "note": "Taiwan's farm ministry.",
+      "first_seen": "2026-12-02",
+      "stories": [
+        "2026-12-02--beijing-post-election-terms-kinmen-bridge"
+      ]
+    },
+    "金廈大橋": {
+      "pinyin": "jīn xià dà qiáo",
+      "zhuyin": "ㄐㄧㄣ ㄒㄧㄚˋ ㄉㄚˋ ㄑㄧㄠˊ",
+      "en": "Kinmen-Xiamen bridge",
+      "note": "A bridge Beijing proposes to link Kinmen to Xiamen; Taiwan has not agreed to its Kinmen section.",
+      "first_seen": "2026-12-02",
+      "stories": [
+        "2026-12-02--beijing-post-election-terms-kinmen-bridge"
+      ]
+    },
+    "翔安機場": {
+      "pinyin": "xiáng ān jī chǎng",
+      "zhuyin": "ㄒㄧㄤˊ ㄢ ㄐㄧ ㄔㄤˇ",
+      "en": "Xiang'an Airport",
+      "note": "Xiamen's new international airport, close to Kinmen.",
+      "first_seen": "2026-12-02",
+      "stories": [
+        "2026-12-02--beijing-post-election-terms-kinmen-bridge"
+      ]
+    },
+    "同城生活圈": {
+      "pinyin": "tóng chéng shēng huó quān",
+      "zhuyin": "ㄊㄨㄥˊ ㄔㄥˊ ㄕㄥ ㄏㄨㄛˊ ㄑㄩㄢ",
+      "en": "same-city living circle",
+      "note": "Beijing's phrase for integrating Kinmen's daily life with Xiamen's.",
+      "first_seen": "2026-12-02",
+      "stories": [
+        "2026-12-02--beijing-post-election-terms-kinmen-bridge"
+      ]
+    },
+    "尚義機場": {
+      "pinyin": "shàng yì jī chǎng",
+      "zhuyin": "ㄕㄤˋ ㄧˋ ㄐㄧ ㄔㄤˇ",
+      "en": "Shang-yi Airport",
+      "note": "Kinmen's airport, serving flights to Taiwan's main island.",
+      "first_seen": "2026-12-02",
+      "stories": [
+        "2026-12-02--beijing-post-election-terms-kinmen-bridge"
+      ]
+    },
+    "莊瑞雄": {
+      "pinyin": "zhuāng ruì xióng",
+      "zhuyin": "ㄓㄨㄤ ㄖㄨㄟˋ ㄒㄩㄥˊ",
+      "en": "Chuang Jui-hsiung",
+      "note": "Democratic Progressive Party legislator and caucus leader.",
+      "first_seen": "2026-12-02",
+      "stories": [
+        "2026-12-02--beijing-post-election-terms-kinmen-bridge",
+        "2026-12-02--kmt-chair-apologizes-by-election-race"
+      ]
+    },
+    "蔡明芳": {
+      "pinyin": "cài míng fāng",
+      "zhuyin": "ㄘㄞˋ ㄇㄧㄥˊ ㄈㄤ",
+      "en": "Tsai Ming-fang",
+      "note": "Economics professor at Tamkang University.",
+      "first_seen": "2026-12-02",
+      "stories": [
+        "2026-12-02--beijing-post-election-terms-kinmen-bridge"
+      ]
+    },
+    "養套殺": {
+      "pinyin": "yǎng tào shā",
+      "zhuyin": "ㄧㄤˇ ㄊㄠˋ ㄕㄚ",
+      "en": "raise, trap, kill",
+      "note": "A phrase for making producers depend on a market and then cutting them off.",
+      "first_seen": "2026-12-02",
+      "stories": [
+        "2026-12-02--beijing-post-election-terms-kinmen-bridge"
+      ]
+    },
+    "洋流": {
+      "pinyin": "yáng liú",
+      "zhuyin": "ㄧㄤˊ ㄌㄧㄡˊ",
+      "en": "O-Shen wave",
+      "note": "Literally 'ocean current', a pun on Puma Shen's given name for the surge of support for him in Taipei.",
+      "first_seen": "2026-12-02",
+      "stories": [
+        "2026-12-02--kmt-chair-apologizes-by-election-race"
+      ]
+    },
+    "羅明才": {
+      "pinyin": "luó míng cái",
+      "zhuyin": "ㄌㄨㄛˊ ㄇㄧㄥˊ ㄘㄞˊ",
+      "en": "Lo Ming-tsai",
+      "note": "Kuomintang legislator and Central Standing Committee member.",
+      "first_seen": "2026-12-02",
+      "stories": [
+        "2026-12-02--kmt-chair-apologizes-by-election-race"
+      ]
+    },
+    "五虎將": {
+      "pinyin": "wǔ hǔ jiàng",
+      "zhuyin": "ㄨˇ ㄏㄨˇ ㄐㄧㄤˋ",
+      "en": "five tiger generals",
+      "note": "A phrase from the Three Kingdoms story, used for a party's five strongest candidates.",
+      "first_seen": "2026-12-02",
+      "stories": [
+        "2026-12-02--kmt-chair-apologizes-by-election-race"
+      ]
+    },
+    "柯志恩": {
+      "pinyin": "kē zhì ēn",
+      "zhuyin": "ㄎㄜ ㄓˋ ㄣ",
+      "en": "Ko Chih-en",
+      "note": "Kuomintang legislator who lost the 2026 Kaohsiung mayoral race.",
+      "first_seen": "2026-12-02",
+      "stories": [
+        "2026-12-02--kmt-chair-apologizes-by-election-race"
+      ]
+    },
+    "魏平政": {
+      "pinyin": "wèi píng zhèng",
+      "zhuyin": "ㄨㄟˋ ㄆㄧㄥˊ ㄓㄥˋ",
+      "en": "Wei Ping-cheng",
+      "note": "Kuomintang candidate who lost the 2026 Changhua magistrate race.",
+      "first_seen": "2026-12-02",
+      "stories": [
+        "2026-12-02--kmt-chair-apologizes-by-election-race"
+      ]
+    },
+    "黃敏惠": {
+      "pinyin": "huáng mǐn huì",
+      "zhuyin": "ㄏㄨㄤˊ ㄇㄧㄣˇ ㄏㄨㄟˋ",
+      "en": "Huang Min-hui",
+      "note": "Outgoing Kuomintang mayor of Chiayi City.",
+      "first_seen": "2026-12-02",
+      "stories": [
+        "2026-12-02--kmt-chair-apologizes-by-election-race"
+      ]
+    },
+    "大刀闊斧": {
+      "pinyin": "dà dāo kuò fǔ",
+      "zhuyin": "ㄉㄚˋ ㄉㄠ ㄎㄨㄛˋ ㄈㄨˇ",
+      "en": "sweeping",
+      "note": "Literally 'big sword and broad axe'; bold, thorough reform.",
+      "first_seen": "2026-12-02",
+      "stories": [
+        "2026-12-02--kmt-chair-apologizes-by-election-race"
+      ]
+    },
+    "吳崢": {
+      "pinyin": "wú zhēng",
+      "zhuyin": "ㄨˊ ㄓㄥ",
+      "en": "Wu Cheng",
+      "note": "Spokesman of the Democratic Progressive Party.",
+      "first_seen": "2026-12-02",
+      "stories": [
+        "2026-12-02--kmt-chair-apologizes-by-election-race"
+      ]
+    },
+    "中執會": {
+      "pinyin": "zhōng zhí huì",
+      "zhuyin": "ㄓㄨㄥ ㄓˊ ㄏㄨㄟˋ",
+      "en": "Central Executive Committee",
+      "note": "The DPP's main elected leadership body.",
+      "first_seen": "2026-12-02",
+      "stories": [
+        "2026-12-02--kmt-chair-apologizes-by-election-race"
+      ]
+    },
+    "施正鋒": {
+      "pinyin": "shī zhèng fēng",
+      "zhuyin": "ㄕ ㄓㄥˋ ㄈㄥ",
+      "en": "Shih Cheng-feng",
+      "note": "Retired professor of ethnic relations at National Dong Hwa University.",
+      "first_seen": "2026-12-02",
+      "stories": [
+        "2026-12-02--kmt-chair-apologizes-by-election-race"
+      ]
+    },
+    "黃樂": {
+      "pinyin": "huáng lè",
+      "zhuyin": "ㄏㄨㄤˊ ㄌㄜˋ",
+      "en": "Alice Huang",
+      "note": "Former Megaspeed executive whom U.S. officials suspect of spying for China; China denies it.",
+      "first_seen": "2026-12-02",
+      "stories": [
+        "2026-12-02--nvidia-huang-congress-taiwan-stocks"
+      ]
+    },
+    "加權指數": {
+      "pinyin": "jiā quán zhǐ shù",
+      "zhuyin": "ㄐㄧㄚ ㄑㄩㄢˊ ㄓˇ ㄕㄨˋ",
+      "en": "Taiex",
+      "note": "The Taiwan Stock Exchange's main index, literally 'weighted index'.",
+      "first_seen": "2026-12-02",
+      "stories": [
+        "2026-12-02--nvidia-huang-congress-taiwan-stocks"
+      ]
+    },
+    "聯發科": {
+      "pinyin": "lián fā kē",
+      "zhuyin": "ㄌㄧㄢˊ ㄈㄚ ㄎㄜ",
+      "en": "MediaTek",
+      "note": "Taiwanese chip designer.",
+      "first_seen": "2026-12-02",
+      "stories": [
+        "2026-12-02--nvidia-huang-congress-taiwan-stocks"
+      ]
+    },
+    "泡沫化": {
+      "pinyin": "pào mò huà",
+      "zhuyin": "ㄆㄠˋ ㄇㄛˋ ㄏㄨㄚˋ",
+      "en": "become a bubble",
+      "note": "Used for a market whose prices run far ahead of real value.",
+      "first_seen": "2026-12-02",
+      "stories": [
+        "2026-12-02--nvidia-huang-congress-taiwan-stocks"
+      ]
+    },
+    "都審": {
+      "pinyin": "dū shěn",
+      "zhuyin": "ㄉㄨ ㄕㄣˇ",
+      "en": "urban design review",
+      "note": "Short for a city's urban design review committee, which must approve large building projects.",
+      "first_seen": "2026-12-02",
+      "stories": [
+        "2026-12-02--nvidia-huang-congress-taiwan-stocks"
+      ]
+    },
+    "北士科": {
+      "pinyin": "běi shì kē",
+      "zhuyin": "ㄅㄟˇ ㄕˋ ㄎㄜ",
+      "en": "Beitou-Shilin Technology Park",
+      "note": "A Taipei development zone where Nvidia plans its Taiwan headquarters.",
+      "first_seen": "2026-12-02",
+      "stories": [
+        "2026-12-02--nvidia-huang-congress-taiwan-stocks"
+      ]
+    },
+    "氣爆": {
+      "pinyin": "qì bào",
+      "zhuyin": "ㄑㄧˋ ㄅㄠˋ",
+      "en": "gas explosion",
+      "note": "Short for a gas blast; used for both street and building explosions.",
+      "first_seen": "2026-12-02",
+      "stories": [
+        "2026-12-02--yonghe-sewer-works-gas-explosion"
+      ]
+    },
+    "下水道": {
+      "pinyin": "xià shuǐ dào",
+      "zhuyin": "ㄒㄧㄚˋ ㄕㄨㄟˇ ㄉㄠˋ",
+      "en": "sewer",
+      "note": "Underground drainage; many older districts are still being connected.",
+      "first_seen": "2026-12-02",
+      "stories": [
+        "2026-12-02--yonghe-sewer-works-gas-explosion"
+      ]
+    },
+    "永和": {
+      "pinyin": "yǒng hé",
+      "zhuyin": "ㄩㄥˇ ㄏㄜˊ",
+      "en": "Yonghe",
+      "note": "A dense district of New Taipei across the river from Taipei.",
+      "first_seen": "2026-12-02",
+      "stories": [
+        "2026-12-02--yonghe-sewer-works-gas-explosion"
+      ]
+    },
+    "新北市水利局": {
+      "pinyin": "xīn běi shì shuǐ lì jú",
+      "zhuyin": "ㄒㄧㄣ ㄅㄟˇ ㄕˋ ㄕㄨㄟˇ ㄌㄧˋ ㄐㄩˊ",
+      "en": "New Taipei Water Resources Department",
+      "note": "City agency in charge of sewers and flood control.",
+      "first_seen": "2026-12-02",
+      "stories": [
+        "2026-12-02--yonghe-sewer-works-gas-explosion"
+      ]
+    },
+    "瓦斯管線": {
+      "pinyin": "wǎ sī guǎn xiàn",
+      "zhuyin": "ㄨㄚˇ ㄙ ㄍㄨㄢˇ ㄒㄧㄢˋ",
+      "en": "gas pipeline",
+      "note": "瓦斯 is the Taiwanese word for gas, from Japanese.",
+      "first_seen": "2026-12-02",
+      "stories": [
+        "2026-12-02--yonghe-sewer-works-gas-explosion"
+      ]
+    },
+    "地盤改良": {
+      "pinyin": "dì pán gǎi liáng",
+      "zhuyin": "ㄉㄧˋ ㄆㄢˊ ㄍㄞˇ ㄌㄧㄤˊ",
+      "en": "ground improvement",
+      "note": "Injecting chemicals into soft soil to harden it before tunnelling.",
+      "first_seen": "2026-12-02",
+      "stories": [
+        "2026-12-02--yonghe-sewer-works-gas-explosion"
+      ]
+    },
+    "欣欣天然氣": {
+      "pinyin": "xīn xīn tiān rán qì",
+      "zhuyin": "ㄒㄧㄣ ㄒㄧㄣ ㄊㄧㄢ ㄖㄢˊ ㄑㄧˋ",
+      "en": "Shin Shin Natural Gas",
+      "note": "Gas supplier for parts of Taipei and New Taipei.",
+      "first_seen": "2026-12-02",
+      "stories": [
+        "2026-12-02--yonghe-sewer-works-gas-explosion"
       ]
     }
   }

@@ -1,0 +1,74 @@
+{
+  "audit": {
+    "checked": 158,
+    "corrected": 11,
+    "removed": 3
+  },
+  "blocked": [
+    "Liberty Times (ltn.com.tw) - HTTP 403 to direct requests; six articles and two list pages read through a fetch tool that returned summaries rather than full text, and only those claims were used",
+    "Taipei Times (taipeitimes.com) - HTTP 403",
+    "FTV (ftvnews.com.tw) - HTTP 404 on its realtime list",
+    "The Guardian (theguardian.com) - HTTP 403",
+    "The Diplomat (thediplomat.com) - HTTP 403",
+    "AP (apnews.com) - bot-check page; AP reporting read as cited by the Central News Agency",
+    "BBC Taiwan topic page - HTTP 404",
+    "Web search returned no current reports for the day's stories, so outlets' own pages were read directly"
+  ],
+  "date": "2026-12-02",
+  "sentence": "The Kuomintang's chair apologizes as parties eye eight by-elections, lawmakers say Nvidia's chief conceded chips reached China, Beijing restates its terms after the vote, and a gas blast injures seven in New Taipei.",
+  "source_count": 119,
+  "stories": [
+    {
+      "beat": "politics",
+      "camps": [
+        "independent",
+        "blue",
+        "green"
+      ],
+      "context": "Eight district legislators won local posts on Nov. 28, so by-elections must be held within three months; the results will shift the balance in a closely divided legislature.",
+      "headline": "Kuomintang chair apologizes for local losses as both main parties turn to eight legislative by-elections",
+      "headline_zh": "鄭麗文為選戰失利鞠躬道歉　展開請益之旅通盤檢討",
+      "id": "kmt-chair-apologizes-by-election-race"
+    },
+    {
+      "beat": "economy",
+      "camps": [
+        "independent",
+        "international",
+        "green",
+        "blue"
+      ],
+      "context": "Nvidia's AI chips are made and assembled largely by Taiwanese firms, and AI-related shares drive Taiwan's stock market, so U.S. scrutiny of the company moves Taipei.",
+      "headline": "Lawmakers say Nvidia's chief conceded chips reached China; Taiwan stocks give up an early 1,000-point gain",
+      "headline_zh": "美議員對黃仁勳證詞失望　批國安立場可信度大打折扣",
+      "id": "nvidia-huang-congress-taiwan-stocks"
+    },
+    {
+      "beat": "cross-strait",
+      "camps": [
+        "independent",
+        "blue",
+        "green",
+        "international"
+      ],
+      "context": "Beijing deals with Taiwan's local governments mostly through the Kuomintang; the Nov. 28 vote moved six local governments to the governing Democratic Progressive Party.",
+      "headline": "Beijing restates its terms after Taiwan's vote as Taipei rejects a Kinmen bridge and Washington warns against coercion",
+      "headline_zh": "九合一藍綠版圖變  國台辦重彈縣市經貿交流需政治基礎舊調",
+      "id": "beijing-post-election-terms-kinmen-bridge"
+    },
+    {
+      "beat": "society",
+      "camps": [
+        "independent",
+        "green",
+        "blue"
+      ],
+      "context": "New Taipei is laying sewers in older districts such as Yonghe, where gas lines run shallow under narrow lanes and are not always on utility maps.",
+      "headline": "Gas explosion at sewer works in New Taipei's Yonghe injures seven, and the city halts the contractor",
+      "headline_zh": "永和下水道工程挖破管氣爆7傷　市府勒令停工究責、協助賠償",
+      "id": "yonghe-sewer-works-gas-explosion"
+    }
+  ],
+  "week": "2026-11-30",
+  "written_hour": 22
+}

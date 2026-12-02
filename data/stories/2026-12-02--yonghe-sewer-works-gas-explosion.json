@@ -1,0 +1,236 @@
+{
+  "id": "yonghe-sewer-works-gas-explosion",
+  "date": "2026-12-02",
+  "beat": "society",
+  "headline": "Gas explosion at sewer works in New Taipei's Yonghe injures seven, and the city halts the contractor",
+  "headline_zh": "永和下水道工程挖破管氣爆7傷　市府勒令停工究責、協助賠償",
+  "context": "New Taipei is laying sewers in older districts such as Yonghe, where gas lines run shallow under narrow lanes and are not always on utility maps.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "A gas explosion (氣爆) at a sewer (下水道) construction site in the 永和 (Yonghe) district of 新北市 (New Taipei) injured seven people on Wednesday afternoon, including a firefighter, and set fire to nearby homes and vehicles, the city's fire department said, according to the Central News Agency. [1][2][10][11]",
+        "The 新北市水利局 (New Taipei Water Resources Department) said a contractor's grouting machine had pierced a gas pipeline (瓦斯管線) on Wednesday morning during ground improvement (地盤改良) work at the mouth of Lane 61 of Daxin Street, and that the gas company was called to repair it. [1][6] The fire department said it was told of a leak shortly after noon and that firefighters sprayed water curtains while gas readings stood at zero; the explosion came at about 2 p.m., while the gas company was repairing the pipe. [1][2]",
+        "The department said five construction workers, a woman and a firefighter were hurt and that the workers and the firefighter were conscious when taken to hospital, while the woman was lightly hurt. [1][2] The fire was brought under control at about 3 p.m., the Central News Agency reported. [1] The Liberty Times reported that the gas valve was shut at 3:09 p.m. [6] TVBS reported that nine households near the site could not stay in their homes and were being housed elsewhere. [9]",
+        "The Water Resources Department ordered the contractor to stop work (勒令停工), said it would impose the heaviest penalties allowed under the contract and pledged to help the injured and residents seek compensation. [1][2] The city's 勞檢處 (labor inspection office) also ordered work halted until a safety plan is approved and said that if the employer is found negligent it faces a fine of NT$50,000 to NT$3 million under the 職業安全衛生法 (Occupational Safety and Health Act). [3]",
+        "The gas supplier, 欣欣天然氣 (Shin Shin Natural Gas), said about 1,400 households had lost their supply and that it hoped to restore it as early as 10 p.m. if repairs went smoothly. [4] The company said it did not know why the explosion happened after the leak had been stopped and would leave the cause to the fire department's investigation. [4]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The Water Resources Department said the damaged line was a four-inch plastic branch pipe, a type that is buried shallow, runs densely under roads and is often missing from pipeline maps, so it is frequently struck in road work. [5] It said the site had been surveyed before work began. [5]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "The department said it would review with the gas company why the gas ignited and when the valve was closed in order to assign responsibility, and that it would cooperate with the fire department's inquiry into the cause. [5][1] The Central News Agency described such branch pipes as a hidden hazard of road construction. [5] The labor office required the employer to pay occupational injury compensation to the injured workers. [3]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Reports differ on details. United Daily News said the five injured workers were gas company repair staff and that the firefighter was hurt by falling fixtures, while the Central News Agency described them as construction workers and said the firefighter was burned. [7][1] The China Times put the explosion at 2:23 p.m.; some outlets gave the street as Daxin Road rather than Daxin Street. [8][9] The cause of the ignition has not been determined. [4]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, China Times, TVBS",
+      "text": "Gave timelines of the fire and the response, and TVBS reported on displaced residents and a dead-end lane that made escape harder."
+    },
+    {
+      "camp": "green",
+      "outlets": "Liberty Times, SETN",
+      "text": "Reported the city's account of the contractor's error and its pledge to hold those responsible to account; coverage was otherwise similar to other outlets."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Focus Taiwan, PTS",
+      "text": "Covered the penalties and the gas cut-off, and raised the wider problem of unmapped branch pipes."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "永和下水道工程挖破管氣爆7傷　市府勒令停工究責、協助賠償",
+      "title_en": "Yonghe sewer works pierce gas pipe, explosion injures 7; city halts work, pledges accountability and compensation",
+      "url": "https://www.cna.com.tw/news/asoc/202612020257.aspx",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 2,
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Broken gas pipe fire injures 7 in Yonghe, New Taipei",
+      "title_en": "Broken gas pipe fire injures 7 in Yonghe, New Taipei",
+      "url": "https://focustaiwan.tw/society/202612020021",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 3,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "永和下水道工程挖破管氣爆　市府勞檢令停工",
+      "title_en": "Yonghe sewer works gas explosion: city labor inspectors order work stopped",
+      "url": "https://www.cna.com.tw/news/asoc/202612020293.aspx",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 4,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "永和瓦斯氣爆1400戶暫停供氣　欣欣天然氣：仍在搶修",
+      "title_en": "Yonghe gas explosion cuts supply to 1,400 households; Shin Shin Natural Gas says repairs continue",
+      "url": "https://www.cna.com.tw/news/aloc/202612020282.aspx",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 5,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "新北永和下水道工程挖破管氣爆　瓦斯分管成隱憂",
+      "title_en": "New Taipei Yonghe gas explosion shows branch gas pipes are a hidden hazard",
+      "url": "https://www.cna.com.tw/news/asoc/202612020297.aspx",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 6,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "永和大新街瓦斯氣爆 水利局委外工程釀災：會釐清事故原因究責",
+      "title_en": "Daxin Street gas explosion: Water Resources Department says outsourced works caused it and it will assign blame",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5661128",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 7,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "影／永和工程挖破瓦斯管線 驚人氣爆起火瞬間曝光",
+      "title_en": "Video: Yonghe works pierce gas line; moment of explosion revealed",
+      "url": "https://udn.com/news/story/7320/9916393",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 8,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "永和大新路施工挖斷瓦斯管線　氣爆火勢猛烈釀7傷",
+      "title_en": "Works on Yonghe's Daxin Road sever gas line; fierce explosion fire injures 7",
+      "url": "https://www.chinatimes.com/realtimenews/20261202003822-260402",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 9,
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "永和大火燒2小時！污水工程「挖破瓦斯管」止漏竟引爆炸",
+      "title_en": "Yonghe fire burns two hours: sewer works pierce gas pipe, and repair triggers explosion",
+      "url": "https://news.tvbs.com.tw/local/4059808",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 10,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "永和氣爆7人受傷！挖斷瓦斯管線「整條街」陷火海",
+      "title_en": "Yonghe gas explosion injures 7; severed line turns the whole street into a sea of fire",
+      "url": "https://www.setn.com/news/1948380",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 11,
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "永和瓦斯管線氣爆起火 含1消防員共7人傷",
+      "title_en": "Yonghe gas line explosion and fire injure 7, including a firefighter",
+      "url": "https://news.pts.org.tw/article/838365",
+      "date": "2026-12-02"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "氣爆",
+      "pinyin": "qì bào",
+      "zhuyin": "ㄑㄧˋ ㄅㄠˋ",
+      "en": "gas explosion",
+      "note": "Short for a gas blast; used for both street and building explosions."
+    },
+    {
+      "zh": "下水道",
+      "pinyin": "xià shuǐ dào",
+      "zhuyin": "ㄒㄧㄚˋ ㄕㄨㄟˇ ㄉㄠˋ",
+      "en": "sewer",
+      "note": "Underground drainage; many older districts are still being connected."
+    },
+    {
+      "zh": "永和",
+      "pinyin": "yǒng hé",
+      "zhuyin": "ㄩㄥˇ ㄏㄜˊ",
+      "en": "Yonghe",
+      "note": "A dense district of New Taipei across the river from Taipei."
+    },
+    {
+      "zh": "新北市",
+      "pinyin": "xīn běi shì",
+      "zhuyin": "ㄒㄧㄣ ㄅㄟˇ ㄕˋ",
+      "en": "New Taipei",
+      "note": "Taiwan's most populous city, surrounding Taipei."
+    },
+    {
+      "zh": "新北市水利局",
+      "pinyin": "xīn běi shì shuǐ lì jú",
+      "zhuyin": "ㄒㄧㄣ ㄅㄟˇ ㄕˋ ㄕㄨㄟˇ ㄌㄧˋ ㄐㄩˊ",
+      "en": "New Taipei Water Resources Department",
+      "note": "City agency in charge of sewers and flood control."
+    },
+    {
+      "zh": "瓦斯管線",
+      "pinyin": "wǎ sī guǎn xiàn",
+      "zhuyin": "ㄨㄚˇ ㄙ ㄍㄨㄢˇ ㄒㄧㄢˋ",
+      "en": "gas pipeline",
+      "note": "瓦斯 is the Taiwanese word for gas, from Japanese."
+    },
+    {
+      "zh": "地盤改良",
+      "pinyin": "dì pán gǎi liáng",
+      "zhuyin": "ㄉㄧˋ ㄆㄢˊ ㄍㄞˇ ㄌㄧㄤˊ",
+      "en": "ground improvement",
+      "note": "Injecting chemicals into soft soil to harden it before tunnelling."
+    },
+    {
+      "zh": "勒令停工",
+      "pinyin": "lè lìng tíng gōng",
+      "zhuyin": "ㄌㄜˋ ㄌㄧㄥˋ ㄊㄧㄥˊ ㄍㄨㄥ",
+      "en": "order work stopped",
+      "note": "An official stop-work order on a construction site."
+    },
+    {
+      "zh": "勞檢處",
+      "pinyin": "láo jiǎn chù",
+      "zhuyin": "ㄌㄠˊ ㄐㄧㄢˇ ㄔㄨˋ",
+      "en": "labor inspection office",
+      "note": "A city office that inspects workplaces for safety violations."
+    },
+    {
+      "zh": "職業安全衛生法",
+      "pinyin": "zhí yè ān quán wèi shēng fǎ",
+      "zhuyin": "ㄓˊ ㄧㄝˋ ㄢ ㄑㄩㄢˊ ㄨㄟˋ ㄕㄥ ㄈㄚˇ",
+      "en": "Occupational Safety and Health Act",
+      "note": "Taiwan's main workplace safety law."
+    },
+    {
+      "zh": "欣欣天然氣",
+      "pinyin": "xīn xīn tiān rán qì",
+      "zhuyin": "ㄒㄧㄣ ㄒㄧㄣ ㄊㄧㄢ ㄖㄢˊ ㄑㄧˋ",
+      "en": "Shin Shin Natural Gas",
+      "note": "Gas supplier for parts of Taipei and New Taipei."
+    }
+  ],
+  "chart": null
+}
