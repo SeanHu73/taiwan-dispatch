@@ -1,0 +1,281 @@
+{
+  "id": "yaita-assault-hong-kong-gang-sentence",
+  "date": "2026-12-03",
+  "beat": "society",
+  "headline": "Hong Kong gang member gets four and a half years for punching commentator Akio Yaita",
+  "headline_zh": "矢板明夫遭跨國鎮壓　香港幫派成員一審判4年6月",
+  "context": "Taiwan's government has called the July attack on Akio Yaita, a Japanese commentator critical of Beijing, a case of cross-border repression, and is weighing tougher laws.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "A Taiwanese court on Thursday sentenced a Hong Kong gang member to four years and six months in prison for punching Akio Yaita, a Japanese commentator who heads a think tank in Taiwan, in an attack that prosecutors described as cross-border repression (跨境鎮壓). [1][2][3]",
+        "The 台中地方法院 (Taichung District Court) convicted the 33-year-old man, a member of the Hong Kong triad 和勝和 (Wo Shing Wo), under the Organized Crime Prevention Act (組織犯罪防制條例) and other laws in a first-instance ruling (一審) that can be appealed. [1][4] Prosecutors had sought five years. [4][5] The man pleaded guilty, admitted receiving HK$15,000 in advance and promised never to enter Taiwan again after serving his sentence, and the case was heard under a simplified procedure, China Times reported. [6]",
+        "Mr. Yaita, the executive director of the 印太戰略智庫 (Indo-Pacific Strategic Think Tank), was punched in the face in the lobby of the Tempus Hotel in Taichung at 11:38 a.m. on July 6, after an event at which he was a speaker, according to the indictment as reported by the Central News Agency. [1][2] The Liberty Times reported that he suffered a bruised jaw and a bleeding cut to his upper lip. [4] The attacker changed his clothes and tried to fly to Busan, South Korea, but was arrested at Taichung International Airport. [1][2]",
+        "Prosecutors at the 台中地檢署 (Taichung District Prosecutors Office) said a man using the alias \"Chan Wai-ho\" (陳偉豪), whose real identity is unknown, paid for a cross-border group to beat Mr. Yaita in public in order to intimidate free speech. [1][2] The five men entered Taiwan in stages from July 1, planning to leave after the attack on July 5. Two withdrew because they thought it too risky, and the attacker, who had been assigned to scout the hotel, agreed to carry out the assault himself for a promised HK$100,000, or a little more than NT$400,000, the Central News Agency reported. [1][2] The other four, members of another Hong Kong gang, 和安樂 (Wo On Lok), have left Taiwan and are wanted (通緝). [1][2]",
+        "Mr. Yaita told PTS that the ruling showed how Taiwan's courts treat cross-border repression and that he hoped prosecutors and the news media would keep looking for whoever was behind the attack. He said the sentence would surely have been heavier in the United States, and that a law similar to a foreign agent law (外國代理人法) would have more deterrent effect. [3] PTS reported that the 外交部 (Ministry of Foreign Affairs) had called the attack the first violent case of cross-border repression since China's law on promoting ethnic unity and progress took effect. [3] The 內政部 (Ministry of the Interior) said on Thursday that police had received 13 reports of cross-border repression this year and that prosecutors had indicted five cases. [9]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "Mr. Yaita frequently comments in public on relations between Taiwan and China, according to the indictment as reported by United Daily News. [5] The Liberty Times reported that defendants in his case and in another, in which three people from a private detective agency pleaded guilty to tailing the governing party's legislator 沈伯洋 (Puma Shen) for a Hong Kong client, admitted acting on money and instructions from outside Taiwan, yet the 反滲透法 (Anti-Infiltration Act) could be applied in neither. [7]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "李慧芝 (Li Hui-chih), the spokeswoman for the 行政院 (cabinet), said the cabinet was planning amendments to the Anti-Infiltration Act aimed at people who follow, harass or threaten others on the instructions of, or with money from, hostile foreign forces, and PTS reported that the cabinet supports studying a foreign agent registration system. [3] The lawyer 黃帝穎 (Huang Di-ying) proposed extending the act to all crimes commissioned from abroad and requiring suspects to explain the source of their funding; the Liberty Times noted these are proposals, not current law. [7] 王定宇 (Wang Ting-yu), a legislator of the governing 民進黨 (Democratic Progressive Party), said he had filed amendments and that anyone who obstructed them would be an accomplice, United Daily News reported. [8]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The man who commissioned the attack has not been identified, and the four other suspects are at large. [1][3]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Headlined the case as cross-border repression and the price of HK$100,000 a punch, and the day before ran a lawyer's argument that the Anti-Infiltration Act has gaps."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, China Times",
+      "text": "Reported the verdict with much the same facts and also used the term cross-border repression; China Times stressed the defendant's guilty plea and promise not to return, and United Daily News carried governing-party lawmakers' call to amend the law."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, PTS, Focus Taiwan",
+      "text": "Set out the indictment in detail; PTS added Mr. Yaita's call for a foreign agent law and the cabinet's response. Coverage across camps was broadly similar."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "矢板明夫遭跨國鎮壓　香港幫派成員一審判4年6月",
+      "title_en": "Akio Yaita target of transnational repression: Hong Kong gang member sentenced to 4 years 6 months at first instance",
+      "url": "https://www.cna.com.tw/news/asoc/202612030181.aspx",
+      "date": "2026-12-03"
+    },
+    {
+      "n": 2,
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Alleged Hong Kong gang member receives 4.5 years for assault on Yaita",
+      "title_en": "Alleged Hong Kong gang member receives 4.5 years for assault on Yaita",
+      "url": "https://focustaiwan.tw/society/202612030021",
+      "date": "2026-12-03"
+    },
+    {
+      "n": 3,
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "跨境暴力集團毆打矢板明夫 港籍男子遭判4年6月",
+      "title_en": "Cross-border gang beat Akio Yaita; Hong Kong man sentenced to 4 years 6 months",
+      "url": "https://news.pts.org.tw/article/838525",
+      "date": "2026-12-03"
+    },
+    {
+      "n": 4,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "香港黑幫廖港發重判4年6月！ 跨境鎮壓暴打矢板明夫 1拳10萬港幣",
+      "title_en": "Hong Kong gangster gets heavy 4-year-6-month sentence for cross-border repression assault on Yaita: HK$100,000 a punch",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5661892",
+      "date": "2026-12-03"
+    },
+    {
+      "n": 5,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "跨境鎮壓痛毆矢板明夫 港黑幫成員1拳收10萬...重判4年6月",
+      "title_en": "Hong Kong gang member paid HK$100,000 for a punch at Yaita in cross-border repression case gets 4 years 6 months",
+      "url": "https://udn.com/news/story/7321/9917988",
+      "date": "2026-12-03"
+    },
+    {
+      "n": 6,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "跨境10萬港幣買凶！黑幫港男痛打矢板明夫　認罪求和下場曝",
+      "title_en": "HK$100,000 cross-border hit: Hong Kong gangster who beat Yaita pleaded guilty; sentence revealed",
+      "url": "https://www.chinatimes.com/realtimenews/20261203003249-260402",
+      "date": "2026-12-03"
+    },
+    {
+      "n": 7,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "毆打矢板明夫、跟監沈伯洋被告均認罪！ 黃帝穎揭反滲透法漏洞",
+      "title_en": "Defendants in Yaita assault and Puma Shen surveillance cases both plead guilty; Huang Di-ying points to Anti-Infiltration Act gaps",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5660588",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 8,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "跨國鎮壓頻傳 民團籲行政立法兩院速修反滲透法",
+      "title_en": "As transnational repression cases mount, civic groups urge cabinet and legislature to amend Anti-Infiltration Act quickly",
+      "url": "https://udn.com/news/story/6656/9915513",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 9,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "九合一落幕　內政部：移送賄選案312件1712人",
+      "title_en": "After the local elections, Interior Ministry says 312 vote-buying cases involving 1,712 people referred",
+      "url": "https://www.cna.com.tw/news/aipl/202612030259.aspx",
+      "date": "2026-12-03"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "跨境鎮壓",
+      "pinyin": "kuàjìng zhènyā",
+      "zhuyin": "ㄎㄨㄚˋ ㄐㄧㄥˋ ㄓㄣˋ ㄧㄚ",
+      "en": "cross-border repression",
+      "note": "Intimidation of critics abroad by or for a government; also written 跨國鎮壓 (transnational repression)."
+    },
+    {
+      "zh": "台中地方法院",
+      "pinyin": "Táizhōng Dìfāng Fǎyuàn",
+      "zhuyin": "ㄊㄞˊ ㄓㄨㄥ ㄉㄧˋ ㄈㄤ ㄈㄚˇ ㄩㄢˋ",
+      "en": "Taichung District Court",
+      "note": "The first-instance court for Taichung, often shortened to 台中地院."
+    },
+    {
+      "zh": "和勝和",
+      "pinyin": "Hé Shèng Hé",
+      "zhuyin": "ㄏㄜˊ ㄕㄥˋ ㄏㄜˊ",
+      "en": "Wo Shing Wo",
+      "note": "A Hong Kong triad (organized-crime society)."
+    },
+    {
+      "zh": "組織犯罪防制條例",
+      "pinyin": "Zǔzhī Fànzuì Fángzhì Tiáolì",
+      "zhuyin": "ㄗㄨˇ ㄓ ㄈㄢˋ ㄗㄨㄟˋ ㄈㄤˊ ㄓˋ ㄊㄧㄠˊ ㄌㄧˋ",
+      "en": "Organized Crime Prevention Act",
+      "note": "Taiwan's law against criminal organizations, often shortened to 組織犯罪條例."
+    },
+    {
+      "zh": "一審",
+      "pinyin": "yī shěn",
+      "zhuyin": "ㄧ ㄕㄣˇ",
+      "en": "first instance",
+      "note": "The first trial in a case; rulings can be appealed to a high court."
+    },
+    {
+      "zh": "印太戰略智庫",
+      "pinyin": "Yìn Tài Zhànlüè Zhìkù",
+      "zhuyin": "ㄧㄣˋ ㄊㄞˋ ㄓㄢˋ ㄌㄩㄝˋ ㄓˋ ㄎㄨˋ",
+      "en": "Indo-Pacific Strategic Think Tank",
+      "note": "A Taiwan-based research group whose executive director is Akio Yaita."
+    },
+    {
+      "zh": "台中地檢署",
+      "pinyin": "Táizhōng Dìjiǎnshǔ",
+      "zhuyin": "ㄊㄞˊ ㄓㄨㄥ ㄉㄧˋ ㄐㄧㄢˇ ㄕㄨˇ",
+      "en": "Taichung District Prosecutors Office",
+      "note": "The prosecutors' office for Taichung, also shortened to 中檢."
+    },
+    {
+      "zh": "陳偉豪",
+      "pinyin": "Chén Wěiháo",
+      "zhuyin": "ㄔㄣˊ ㄨㄟˇ ㄏㄠˊ",
+      "en": "Chan Wai-ho",
+      "note": "An alias used by the unidentified man prosecutors say paid for the attack."
+    },
+    {
+      "zh": "和安樂",
+      "pinyin": "Hé Ān Lè",
+      "zhuyin": "ㄏㄜˊ ㄢ ㄌㄜˋ",
+      "en": "Wo On Lok",
+      "note": "A Hong Kong triad."
+    },
+    {
+      "zh": "通緝",
+      "pinyin": "tōngjī",
+      "zhuyin": "ㄊㄨㄥ ㄐㄧ",
+      "en": "wanted",
+      "note": "A warrant for a suspect who cannot be found, often after fleeing abroad."
+    },
+    {
+      "zh": "外國代理人法",
+      "pinyin": "wàiguó dàilǐrén fǎ",
+      "zhuyin": "ㄨㄞˋ ㄍㄨㄛˊ ㄉㄞˋ ㄌㄧˇ ㄖㄣˊ ㄈㄚˇ",
+      "en": "foreign agent law",
+      "note": "A law requiring people acting for foreign governments to register; Taiwan has none and is debating one."
+    },
+    {
+      "zh": "外交部",
+      "pinyin": "wàijiāobù",
+      "zhuyin": "ㄨㄞˋ ㄐㄧㄠ ㄅㄨˋ",
+      "en": "Ministry of Foreign Affairs",
+      "note": "Taiwan's foreign ministry."
+    },
+    {
+      "zh": "內政部",
+      "pinyin": "nèizhèngbù",
+      "zhuyin": "ㄋㄟˋ ㄓㄥˋ ㄅㄨˋ",
+      "en": "Ministry of the Interior",
+      "note": "The ministry in charge of police, household registration and election law."
+    },
+    {
+      "zh": "沈伯洋",
+      "pinyin": "shěn bó yáng",
+      "zhuyin": "ㄕㄣˇ ㄅㄛˊ ㄧㄤˊ",
+      "en": "Puma Shen",
+      "note": "Democratic Progressive Party legislator and the party's 2026 Taipei mayoral candidate."
+    },
+    {
+      "zh": "反滲透法",
+      "pinyin": "Fǎn Shèntòu Fǎ",
+      "zhuyin": "ㄈㄢˇ ㄕㄣˋ ㄊㄡˋ ㄈㄚˇ",
+      "en": "Anti-Infiltration Act",
+      "note": "A law against election, recall and lobbying activity directed by hostile foreign forces."
+    },
+    {
+      "zh": "李慧芝",
+      "pinyin": "lǐ huì zhī",
+      "zhuyin": "ㄌㄧˇ ㄏㄨㄟˋ ㄓ",
+      "en": "Li Hui-chih",
+      "note": "Spokeswoman for the Executive Yuan (cabinet)."
+    },
+    {
+      "zh": "行政院",
+      "pinyin": "xíng zhèng yuàn",
+      "zhuyin": "ㄒㄧㄥˊ ㄓㄥˋ ㄩㄢˋ",
+      "en": "cabinet",
+      "note": "Executive Yuan, Taiwan's cabinet, headed by the premier."
+    },
+    {
+      "zh": "黃帝穎",
+      "pinyin": "Huáng Dìyǐng",
+      "zhuyin": "ㄏㄨㄤˊ ㄉㄧˋ ㄧㄥˇ",
+      "en": "Huang Di-ying",
+      "note": "Lawyer and vice chairman of the civic group 台灣永社."
+    },
+    {
+      "zh": "王定宇",
+      "pinyin": "Wáng Dìngyǔ",
+      "zhuyin": "ㄨㄤˊ ㄉㄧㄥˋ ㄩˇ",
+      "en": "Wang Ting-yu",
+      "note": "Democratic Progressive Party legislator."
+    },
+    {
+      "zh": "民進黨",
+      "pinyin": "mín jìn dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ",
+      "en": "Democratic Progressive Party",
+      "note": "Democratic Progressive Party, Taiwan's governing party (green camp)."
+    }
+  ],
+  "chart": null
+}

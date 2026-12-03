@@ -1,5 +1,6 @@
 {
   "editions": [
+    "2026-12-03",
     "2026-12-02",
     "2026-12-01",
     "2026-11-30",
@@ -8,6 +9,7 @@
     "2026-11-27"
   ],
   "linkdays": [
+    "2026-12-03",
     "2026-12-02",
     "2026-12-01",
     "2026-11-30",
@@ -19,6 +21,11 @@
     "2026-11-23"
   ],
   "stories": {
+    "2026-12-03": [
+      "recounts-hualien-yunlin-missing-rolls",
+      "beijing-taitung-fruit-after-vote",
+      "yaita-assault-hong-kong-gang-sentence"
+    ],
     "2026-12-02": [
       "kmt-chair-apologizes-by-election-race",
       "nvidia-huang-congress-taiwan-stocks",

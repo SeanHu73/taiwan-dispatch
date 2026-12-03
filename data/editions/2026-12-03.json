@@ -1,0 +1,63 @@
+{
+  "audit": {
+    "checked": 152,
+    "corrected": 12,
+    "removed": 3
+  },
+  "blocked": [
+    "Liberty Times (ltn.com.tw) - HTTP 403 to direct requests; seven articles and three list or search pages read through a fetch tool that returned summaries rather than full text, and only claims in those summaries were used",
+    "Taipei Times (taipeitimes.com) - HTTP 403",
+    "FTV (ftvnews.com.tw) - HTTP 404 on its realtime list",
+    "The Guardian (theguardian.com/world/taiwan) - HTTP 403",
+    "The Diplomat (thediplomat.com) - HTTP 403",
+    "AP (apnews.com/hub/taiwan) - HTTP 403",
+    "Reuters (reuters.com) - HTTP 401; Reuters reporting read as carried by Nikkei Asia",
+    "BBC Taiwan topic page - HTTP 404",
+    "No international outlet report was found on the Yunlin and Hualien recounts or the Yaita verdict"
+  ],
+  "date": "2026-12-03",
+  "sentence": "Hualien begins a recount as Yunlin's court still seeks missing voter registers, Taipei calls Beijing's post-election fruit approvals calculated, and a Hong Kong gang member is jailed for attacking Akio Yaita.",
+  "source_count": 83,
+  "stories": [
+    {
+      "beat": "politics",
+      "camps": [
+        "independent",
+        "green",
+        "blue"
+      ],
+      "context": "Two county magistrate races on Nov. 28 were decided by 173 and 357 votes, close enough for the runners-up to ask courts to recount every ballot.",
+      "headline": "Hualien recount starts Friday as Yunlin court still hunts for missing voter registers",
+      "headline_zh": "雲林縣長選舉驗票　尚有2本名冊、1袋用餘票未尋獲",
+      "id": "recounts-hualien-yunlin-missing-rolls"
+    },
+    {
+      "beat": "cross-strait",
+      "camps": [
+        "independent",
+        "green",
+        "blue",
+        "international",
+        "prc"
+      ],
+      "context": "Beijing has used access to its market for Taiwanese farm goods as a political lever, and Taitung's atemoya growers depend heavily on Chinese buyers.",
+      "headline": "Taipei says Beijing timed new Taitung fruit approvals to the Kuomintang's win, as Kinmen and Shanghai links come under review",
+      "headline_zh": "選後中國增40家台東釋迦輸入名單　梁文傑：時機點巧妙",
+      "id": "beijing-taitung-fruit-after-vote"
+    },
+    {
+      "beat": "society",
+      "camps": [
+        "independent",
+        "green",
+        "blue"
+      ],
+      "context": "Taiwan's government has called the July attack on Akio Yaita, a Japanese commentator critical of Beijing, a case of cross-border repression, and is weighing tougher laws.",
+      "headline": "Hong Kong gang member gets four and a half years for punching commentator Akio Yaita",
+      "headline_zh": "矢板明夫遭跨國鎮壓　香港幫派成員一審判4年6月",
+      "id": "yaita-assault-hong-kong-gang-sentence"
+    }
+  ],
+  "week": "2026-11-30",
+  "written_hour": 22
+}

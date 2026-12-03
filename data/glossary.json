@@ -11,7 +11,9 @@
         "2026-11-27--election-eve-final-rallies",
         "2026-11-28--china-weibo-limits-taiwan-election-talk",
         "2026-11-28--taipei-chiang-reelected-shen-concedes",
-        "2026-11-29--tao-unification-mac-reply"
+        "2026-11-29--tao-unification-mac-reply",
+        "2026-12-03--beijing-taitung-fruit-after-vote",
+        "2026-12-03--yaita-assault-hong-kong-gang-sentence"
       ]
     },
     "國防部": {
@@ -78,7 +80,8 @@
         "2026-11-29--tao-unification-mac-reply",
         "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit",
         "2026-12-01--kinmen-magistrate-elect-beijing-visit",
-        "2026-12-02--beijing-post-election-terms-kinmen-bridge"
+        "2026-12-02--beijing-post-election-terms-kinmen-bridge",
+        "2026-12-03--beijing-taitung-fruit-after-vote"
       ]
     },
     "台灣民主實驗室": {
@@ -117,7 +120,9 @@
         "2026-12-01--kinmen-magistrate-elect-beijing-visit",
         "2026-12-01--recount-disputes-hualien-yunlin",
         "2026-12-02--beijing-post-election-terms-kinmen-bridge",
-        "2026-12-02--kmt-chair-apologizes-by-election-race"
+        "2026-12-02--kmt-chair-apologizes-by-election-race",
+        "2026-12-03--beijing-taitung-fruit-after-vote",
+        "2026-12-03--recounts-hualien-yunlin-missing-rolls"
       ]
     },
     "傅崐萁": {
@@ -152,7 +157,8 @@
         "2026-11-29--tao-unification-mac-reply",
         "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit",
         "2026-12-01--kinmen-magistrate-elect-beijing-visit",
-        "2026-12-02--beijing-post-election-terms-kinmen-bridge"
+        "2026-12-02--beijing-post-election-terms-kinmen-bridge",
+        "2026-12-03--beijing-taitung-fruit-after-vote"
       ]
     },
     "國安局": {
@@ -189,7 +195,8 @@
         "2026-11-28--dpp-gains-kmt-holds-north",
         "2026-11-29--kmt-cheng-cancels-uk-trip-resignations",
         "2026-11-29--tao-unification-mac-reply",
-        "2026-11-30--kmt-review-calls-for-cheng-to-go"
+        "2026-11-30--kmt-review-calls-for-cheng-to-go",
+        "2026-12-03--recounts-hualien-yunlin-missing-rolls"
       ]
     },
     "共機": {
@@ -379,7 +386,10 @@
         "2026-12-01--kinmen-magistrate-elect-beijing-visit",
         "2026-12-01--recount-disputes-hualien-yunlin",
         "2026-12-02--beijing-post-election-terms-kinmen-bridge",
-        "2026-12-02--kmt-chair-apologizes-by-election-race"
+        "2026-12-02--kmt-chair-apologizes-by-election-race",
+        "2026-12-03--beijing-taitung-fruit-after-vote",
+        "2026-12-03--recounts-hualien-yunlin-missing-rolls",
+        "2026-12-03--yaita-assault-hong-kong-gang-sentence"
       ]
     },
     "蔣萬安": {
@@ -445,7 +455,8 @@
         "2026-11-29--nuclear-restart-next-steps",
         "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit",
         "2026-11-30--kmt-review-calls-for-cheng-to-go",
-        "2026-12-02--kmt-chair-apologizes-by-election-race"
+        "2026-12-02--kmt-chair-apologizes-by-election-race",
+        "2026-12-03--recounts-hualien-yunlin-missing-rolls"
       ]
     },
     "鄭麗文": {
@@ -539,7 +550,8 @@
         "2026-11-28--taipei-chiang-reelected-shen-concedes",
         "2026-11-29--nuclear-restart-next-steps",
         "2026-11-29--yunlin-hualien-recounts",
-        "2026-12-01--recount-disputes-hualien-yunlin"
+        "2026-12-01--recount-disputes-hualien-yunlin",
+        "2026-12-03--recounts-hualien-yunlin-missing-rolls"
       ]
     },
     "劉嘉薇": {
@@ -1433,7 +1445,8 @@
         "2026-11-29--tao-unification-mac-reply",
         "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit",
         "2026-12-01--kinmen-magistrate-elect-beijing-visit",
-        "2026-12-02--beijing-post-election-terms-kinmen-bridge"
+        "2026-12-02--beijing-post-election-terms-kinmen-bridge",
+        "2026-12-03--beijing-taitung-fruit-after-vote"
       ]
     },
     "認知作戰": {
@@ -1630,7 +1643,8 @@
         "2026-11-28--dpp-gains-kmt-holds-north",
         "2026-11-28--hualien-yunlin-too-close-to-call",
         "2026-11-29--yunlin-hualien-recounts",
-        "2026-12-01--recount-disputes-hualien-yunlin"
+        "2026-12-01--recount-disputes-hualien-yunlin",
+        "2026-12-03--recounts-hualien-yunlin-missing-rolls"
       ]
     },
     "自行宣布當選": {
@@ -1693,7 +1707,8 @@
       "stories": [
         "2026-11-28--hualien-yunlin-too-close-to-call",
         "2026-11-29--yunlin-hualien-recounts",
-        "2026-12-01--recount-disputes-hualien-yunlin"
+        "2026-12-01--recount-disputes-hualien-yunlin",
+        "2026-12-03--recounts-hualien-yunlin-missing-rolls"
       ]
     },
     "張峻": {
@@ -1705,7 +1720,8 @@
       "stories": [
         "2026-11-28--hualien-yunlin-too-close-to-call",
         "2026-11-29--yunlin-hualien-recounts",
-        "2026-12-01--recount-disputes-hualien-yunlin"
+        "2026-12-01--recount-disputes-hualien-yunlin",
+        "2026-12-03--recounts-hualien-yunlin-missing-rolls"
       ]
     },
     "張嘉郡": {
@@ -1717,7 +1733,8 @@
       "stories": [
         "2026-11-28--hualien-yunlin-too-close-to-call",
         "2026-11-29--yunlin-hualien-recounts",
-        "2026-12-01--recount-disputes-hualien-yunlin"
+        "2026-12-01--recount-disputes-hualien-yunlin",
+        "2026-12-03--recounts-hualien-yunlin-missing-rolls"
       ]
     },
     "劉建國": {
@@ -1729,7 +1746,8 @@
       "stories": [
         "2026-11-28--hualien-yunlin-too-close-to-call",
         "2026-11-29--yunlin-hualien-recounts",
-        "2026-12-01--recount-disputes-hualien-yunlin"
+        "2026-12-01--recount-disputes-hualien-yunlin",
+        "2026-12-03--recounts-hualien-yunlin-missing-rolls"
       ]
     },
     "徐榛蔚": {
@@ -1824,7 +1842,8 @@
       "stories": [
         "2026-11-28--kmt-review-tpp-gains-by-elections",
         "2026-11-28--taipei-chiang-reelected-shen-concedes",
-        "2026-12-02--kmt-chair-apologizes-by-election-race"
+        "2026-12-02--kmt-chair-apologizes-by-election-race",
+        "2026-12-03--recounts-hualien-yunlin-missing-rolls"
       ]
     },
     "法務部": {
@@ -1834,7 +1853,8 @@
       "note": "Ministry of Justice.",
       "first_seen": "2026-11-28",
       "stories": [
-        "2026-11-28--kmt-review-tpp-gains-by-elections"
+        "2026-11-28--kmt-review-tpp-gains-by-elections",
+        "2026-12-03--recounts-hualien-yunlin-missing-rolls"
       ]
     },
     "黨主席": {
@@ -1920,7 +1940,8 @@
       "stories": [
         "2026-11-28--kmt-review-tpp-gains-by-elections",
         "2026-11-29--pingtung-vote-buying-detentions",
-        "2026-12-02--kmt-chair-apologizes-by-election-race"
+        "2026-12-02--kmt-chair-apologizes-by-election-race",
+        "2026-12-03--recounts-hualien-yunlin-missing-rolls"
       ]
     },
     "司法介入最粗暴": {
@@ -2001,7 +2022,8 @@
       "first_seen": "2026-11-28",
       "stories": [
         "2026-11-28--nuclear-free-homeland-referendum-passes",
-        "2026-11-29--nuclear-restart-next-steps"
+        "2026-11-29--nuclear-restart-next-steps",
+        "2026-12-03--yaita-assault-hong-kong-gang-sentence"
       ]
     },
     "行政院": {
@@ -2012,7 +2034,8 @@
       "first_seen": "2026-11-28",
       "stories": [
         "2026-11-28--nuclear-free-homeland-referendum-passes",
-        "2026-11-29--nuclear-restart-next-steps"
+        "2026-11-29--nuclear-restart-next-steps",
+        "2026-12-03--yaita-assault-hong-kong-gang-sentence"
       ]
     },
     "卓榮泰": {
@@ -2022,7 +2045,8 @@
       "note": "Premier of Taiwan, Democratic Progressive Party.",
       "first_seen": "2026-11-28",
       "stories": [
-        "2026-11-28--nuclear-free-homeland-referendum-passes"
+        "2026-11-28--nuclear-free-homeland-referendum-passes",
+        "2026-12-03--recounts-hualien-yunlin-missing-rolls"
       ]
     },
     "同意票": {
@@ -2442,7 +2466,8 @@
       "stories": [
         "2026-11-29--kmt-cheng-cancels-uk-trip-resignations",
         "2026-11-30--kmt-review-calls-for-cheng-to-go",
-        "2026-12-02--kmt-chair-apologizes-by-election-race"
+        "2026-12-02--kmt-chair-apologizes-by-election-race",
+        "2026-12-03--beijing-taitung-fruit-after-vote"
       ]
     },
     "逼宮": {
@@ -2519,7 +2544,8 @@
         "2026-11-29--kmt-cheng-cancels-uk-trip-resignations",
         "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit",
         "2026-11-30--kmt-review-calls-for-cheng-to-go",
-        "2026-12-01--kinmen-magistrate-elect-beijing-visit"
+        "2026-12-01--kinmen-magistrate-elect-beijing-visit",
+        "2026-12-03--beijing-taitung-fruit-after-vote"
       ]
     },
     "羅友志": {
@@ -2730,7 +2756,8 @@
       "note": "One of the laws the Tainan councilor-elect is accused of violating.",
       "first_seen": "2026-11-29",
       "stories": [
-        "2026-11-29--pingtung-vote-buying-detentions"
+        "2026-11-29--pingtung-vote-buying-detentions",
+        "2026-12-03--yaita-assault-hong-kong-gang-sentence"
       ]
     },
     "警政署": {
@@ -2943,7 +2970,8 @@
       "stories": [
         "2026-11-29--tao-unification-mac-reply",
         "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit",
-        "2026-12-02--beijing-post-election-terms-kinmen-bridge"
+        "2026-12-02--beijing-post-election-terms-kinmen-bridge",
+        "2026-12-03--beijing-taitung-fruit-after-vote"
       ]
     },
     "融合發展": {
@@ -3064,7 +3092,8 @@
       "first_seen": "2026-11-29",
       "stories": [
         "2026-11-29--yunlin-hualien-recounts",
-        "2026-12-01--recount-disputes-hualien-yunlin"
+        "2026-12-01--recount-disputes-hualien-yunlin",
+        "2026-12-03--recounts-hualien-yunlin-missing-rolls"
       ]
     },
     "查封": {
@@ -3095,7 +3124,8 @@
       "first_seen": "2026-11-29",
       "stories": [
         "2026-11-29--yunlin-hualien-recounts",
-        "2026-12-01--recount-disputes-hualien-yunlin"
+        "2026-12-01--recount-disputes-hualien-yunlin",
+        "2026-12-03--recounts-hualien-yunlin-missing-rolls"
       ]
     },
     "用餘票": {
@@ -3106,7 +3136,8 @@
       "first_seen": "2026-11-29",
       "stories": [
         "2026-11-29--yunlin-hualien-recounts",
-        "2026-12-01--recount-disputes-hualien-yunlin"
+        "2026-12-01--recount-disputes-hualien-yunlin",
+        "2026-12-03--recounts-hualien-yunlin-missing-rolls"
       ]
     },
     "雲林縣選委會": {
@@ -3158,7 +3189,8 @@
       "first_seen": "2026-11-29",
       "stories": [
         "2026-11-29--yunlin-hualien-recounts",
-        "2026-12-01--recount-disputes-hualien-yunlin"
+        "2026-12-01--recount-disputes-hualien-yunlin",
+        "2026-12-03--recounts-hualien-yunlin-missing-rolls"
       ]
     },
     "尹令瑛": {
@@ -3240,7 +3272,8 @@
       "first_seen": "2026-11-30",
       "stories": [
         "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit",
-        "2026-12-01--kinmen-magistrate-elect-beijing-visit"
+        "2026-12-01--kinmen-magistrate-elect-beijing-visit",
+        "2026-12-03--beijing-taitung-fruit-after-vote"
       ]
     },
     "姜略": {
@@ -3986,7 +4019,8 @@
       "note": "Sealed bags in which counted, invalid and unused ballots are stored after polls close.",
       "first_seen": "2026-12-01",
       "stories": [
-        "2026-12-01--recount-disputes-hualien-yunlin"
+        "2026-12-01--recount-disputes-hualien-yunlin",
+        "2026-12-03--recounts-hualien-yunlin-missing-rolls"
       ]
     },
     "選舉無效之訴": {
@@ -4006,7 +4040,8 @@
       "note": "Chairman of the Central Election Commission since April 2026.",
       "first_seen": "2026-12-01",
       "stories": [
-        "2026-12-01--recount-disputes-hualien-yunlin"
+        "2026-12-01--recount-disputes-hualien-yunlin",
+        "2026-12-03--recounts-hualien-yunlin-missing-rolls"
       ]
     },
     "許宇甄": {
@@ -4026,7 +4061,8 @@
       "note": "Spokeswoman of China's Taiwan Affairs Office.",
       "first_seen": "2026-12-02",
       "stories": [
-        "2026-12-02--beijing-post-election-terms-kinmen-bridge"
+        "2026-12-02--beijing-post-election-terms-kinmen-bridge",
+        "2026-12-03--beijing-taitung-fruit-after-vote"
       ]
     },
     "海關總署": {
@@ -4036,7 +4072,8 @@
       "note": "China's customs agency, which decides which foreign farms may export to China.",
       "first_seen": "2026-12-02",
       "stories": [
-        "2026-12-02--beijing-post-election-terms-kinmen-bridge"
+        "2026-12-02--beijing-post-election-terms-kinmen-bridge",
+        "2026-12-03--beijing-taitung-fruit-after-vote"
       ]
     },
     "釋迦": {
@@ -4056,7 +4093,8 @@
       "note": "Taiwan's farm ministry.",
       "first_seen": "2026-12-02",
       "stories": [
-        "2026-12-02--beijing-post-election-terms-kinmen-bridge"
+        "2026-12-02--beijing-post-election-terms-kinmen-bridge",
+        "2026-12-03--beijing-taitung-fruit-after-vote"
       ]
     },
     "金廈大橋": {
@@ -4066,7 +4104,8 @@
       "note": "A bridge Beijing proposes to link Kinmen to Xiamen; Taiwan has not agreed to its Kinmen section.",
       "first_seen": "2026-12-02",
       "stories": [
-        "2026-12-02--beijing-post-election-terms-kinmen-bridge"
+        "2026-12-02--beijing-post-election-terms-kinmen-bridge",
+        "2026-12-03--beijing-taitung-fruit-after-vote"
       ]
     },
     "翔安機場": {
@@ -4107,7 +4146,8 @@
       "first_seen": "2026-12-02",
       "stories": [
         "2026-12-02--beijing-post-election-terms-kinmen-bridge",
-        "2026-12-02--kmt-chair-apologizes-by-election-race"
+        "2026-12-02--kmt-chair-apologizes-by-election-race",
+        "2026-12-03--beijing-taitung-fruit-after-vote"
       ]
     },
     "蔡明芳": {
@@ -4127,7 +4167,8 @@
       "note": "A phrase for making producers depend on a market and then cutting them off.",
       "first_seen": "2026-12-02",
       "stories": [
-        "2026-12-02--beijing-post-election-terms-kinmen-bridge"
+        "2026-12-02--beijing-post-election-terms-kinmen-bridge",
+        "2026-12-03--beijing-taitung-fruit-after-vote"
       ]
     },
     "洋流": {
@@ -4358,6 +4399,267 @@
       "first_seen": "2026-12-02",
       "stories": [
         "2026-12-02--yonghe-sewer-works-gas-explosion"
+      ]
+    },
+    "鳳梨釋迦": {
+      "pinyin": "fènglí shìjiā",
+      "zhuyin": "ㄈㄥˋ ㄌㄧˊ ㄕˋ ㄐㄧㄚ",
+      "en": "atemoya",
+      "note": "A cross of the sugar apple and the cherimoya grown mainly in Taitung, much of it sold to China.",
+      "first_seen": "2026-12-03",
+      "stories": [
+        "2026-12-03--beijing-taitung-fruit-after-vote"
+      ]
+    },
+    "梁文傑": {
+      "pinyin": "Liáng Wénjié",
+      "zhuyin": "ㄌㄧㄤˊ ㄨㄣˊ ㄐㄧㄝˊ",
+      "en": "Liang Wen-chieh",
+      "note": "Deputy head and spokesman of the Mainland Affairs Council.",
+      "first_seen": "2026-12-03",
+      "stories": [
+        "2026-12-03--beijing-taitung-fruit-after-vote"
+      ]
+    },
+    "吳秀華": {
+      "pinyin": "Wú Xiùhuá",
+      "zhuyin": "ㄨˊ ㄒㄧㄡˋ ㄏㄨㄚˊ",
+      "en": "Wu Hsiu-hua",
+      "note": "Speaker of the Taitung County Council, Kuomintang, elected Taitung County magistrate in 2026.",
+      "first_seen": "2026-12-03",
+      "stories": [
+        "2026-12-03--beijing-taitung-fruit-after-vote"
+      ]
+    },
+    "陳瑩": {
+      "pinyin": "Chén Yíng",
+      "zhuyin": "ㄔㄣˊ ㄧㄥˊ",
+      "en": "Chen Ying",
+      "note": "Democratic Progressive Party legislator who lost the 2026 Taitung County magistrate race.",
+      "first_seen": "2026-12-03",
+      "stories": [
+        "2026-12-03--beijing-taitung-fruit-after-vote"
+      ]
+    },
+    "小三通": {
+      "pinyin": "xiǎo sān tōng",
+      "zhuyin": "ㄒㄧㄠˇ ㄙㄢ ㄊㄨㄥ",
+      "en": "mini three links",
+      "note": "Direct ferry and trade links between Kinmen and Matsu and the nearby Chinese coast.",
+      "first_seen": "2026-12-03",
+      "stories": [
+        "2026-12-03--beijing-taitung-fruit-after-vote"
+      ]
+    },
+    "台北市政府": {
+      "pinyin": "Táiběi Shì Zhèngfǔ",
+      "zhuyin": "ㄊㄞˊ ㄅㄟˇ ㄕˋ ㄓㄥˋ ㄈㄨˇ",
+      "en": "Taipei City Government",
+      "note": "The city administration led by the mayor of Taipei; often shortened to 北市府.",
+      "first_seen": "2026-12-03",
+      "stories": [
+        "2026-12-03--beijing-taitung-fruit-after-vote"
+      ]
+    },
+    "陳吉寧": {
+      "pinyin": "Chén Jíníng",
+      "zhuyin": "ㄔㄣˊ ㄐㄧˊ ㄋㄧㄥˊ",
+      "en": "Chen Jining",
+      "note": "Communist Party secretary of Shanghai and Politburo member, placed under investigation in November 2026.",
+      "first_seen": "2026-12-03",
+      "stories": [
+        "2026-12-03--beijing-taitung-fruit-after-vote"
+      ]
+    },
+    "許智傑": {
+      "pinyin": "Xǔ Zhìjié",
+      "zhuyin": "ㄒㄩˇ ㄓˋ ㄐㄧㄝˊ",
+      "en": "Hsu Chih-chieh",
+      "note": "Democratic Progressive Party legislator.",
+      "first_seen": "2026-12-03",
+      "stories": [
+        "2026-12-03--beijing-taitung-fruit-after-vote"
+      ]
+    },
+    "行政疏失": {
+      "pinyin": "xíngzhèng shūshī",
+      "zhuyin": "ㄒㄧㄥˊ ㄓㄥˋ ㄕㄨ ㄕ",
+      "en": "administrative negligence",
+      "note": "An official's lapse in carrying out procedures, a common charge after a bureaucratic error.",
+      "first_seen": "2026-12-03",
+      "stories": [
+        "2026-12-03--recounts-hualien-yunlin-missing-rolls"
+      ]
+    },
+    "無效票": {
+      "pinyin": "wúxiào piào",
+      "zhuyin": "ㄨˊ ㄒㄧㄠˋ ㄆㄧㄠˋ",
+      "en": "invalid ballot",
+      "note": "A ballot not counted because it is marked wrongly, often called 廢票 in speech.",
+      "first_seen": "2026-12-03",
+      "stories": [
+        "2026-12-03--recounts-hualien-yunlin-missing-rolls"
+      ]
+    },
+    "內政部": {
+      "pinyin": "nèizhèngbù",
+      "zhuyin": "ㄋㄟˋ ㄓㄥˋ ㄅㄨˋ",
+      "en": "Ministry of the Interior",
+      "note": "The ministry in charge of police, household registration and election law.",
+      "first_seen": "2026-12-03",
+      "stories": [
+        "2026-12-03--recounts-hualien-yunlin-missing-rolls",
+        "2026-12-03--yaita-assault-hong-kong-gang-sentence"
+      ]
+    },
+    "民調": {
+      "pinyin": "míndiào",
+      "zhuyin": "ㄇㄧㄣˊ ㄉㄧㄠˋ",
+      "en": "opinion poll",
+      "note": "Short for 民意調查, a public opinion survey.",
+      "first_seen": "2026-12-03",
+      "stories": [
+        "2026-12-03--recounts-hualien-yunlin-missing-rolls"
+      ]
+    },
+    "跨境鎮壓": {
+      "pinyin": "kuàjìng zhènyā",
+      "zhuyin": "ㄎㄨㄚˋ ㄐㄧㄥˋ ㄓㄣˋ ㄧㄚ",
+      "en": "cross-border repression",
+      "note": "Intimidation of critics abroad by or for a government; also written 跨國鎮壓 (transnational repression).",
+      "first_seen": "2026-12-03",
+      "stories": [
+        "2026-12-03--yaita-assault-hong-kong-gang-sentence"
+      ]
+    },
+    "台中地方法院": {
+      "pinyin": "Táizhōng Dìfāng Fǎyuàn",
+      "zhuyin": "ㄊㄞˊ ㄓㄨㄥ ㄉㄧˋ ㄈㄤ ㄈㄚˇ ㄩㄢˋ",
+      "en": "Taichung District Court",
+      "note": "The first-instance court for Taichung, often shortened to 台中地院.",
+      "first_seen": "2026-12-03",
+      "stories": [
+        "2026-12-03--yaita-assault-hong-kong-gang-sentence"
+      ]
+    },
+    "和勝和": {
+      "pinyin": "Hé Shèng Hé",
+      "zhuyin": "ㄏㄜˊ ㄕㄥˋ ㄏㄜˊ",
+      "en": "Wo Shing Wo",
+      "note": "A Hong Kong triad (organized-crime society).",
+      "first_seen": "2026-12-03",
+      "stories": [
+        "2026-12-03--yaita-assault-hong-kong-gang-sentence"
+      ]
+    },
+    "組織犯罪防制條例": {
+      "pinyin": "Zǔzhī Fànzuì Fángzhì Tiáolì",
+      "zhuyin": "ㄗㄨˇ ㄓ ㄈㄢˋ ㄗㄨㄟˋ ㄈㄤˊ ㄓˋ ㄊㄧㄠˊ ㄌㄧˋ",
+      "en": "Organized Crime Prevention Act",
+      "note": "Taiwan's law against criminal organizations, often shortened to 組織犯罪條例.",
+      "first_seen": "2026-12-03",
+      "stories": [
+        "2026-12-03--yaita-assault-hong-kong-gang-sentence"
+      ]
+    },
+    "一審": {
+      "pinyin": "yī shěn",
+      "zhuyin": "ㄧ ㄕㄣˇ",
+      "en": "first instance",
+      "note": "The first trial in a case; rulings can be appealed to a high court.",
+      "first_seen": "2026-12-03",
+      "stories": [
+        "2026-12-03--yaita-assault-hong-kong-gang-sentence"
+      ]
+    },
+    "印太戰略智庫": {
+      "pinyin": "Yìn Tài Zhànlüè Zhìkù",
+      "zhuyin": "ㄧㄣˋ ㄊㄞˋ ㄓㄢˋ ㄌㄩㄝˋ ㄓˋ ㄎㄨˋ",
+      "en": "Indo-Pacific Strategic Think Tank",
+      "note": "A Taiwan-based research group whose executive director is Akio Yaita.",
+      "first_seen": "2026-12-03",
+      "stories": [
+        "2026-12-03--yaita-assault-hong-kong-gang-sentence"
+      ]
+    },
+    "台中地檢署": {
+      "pinyin": "Táizhōng Dìjiǎnshǔ",
+      "zhuyin": "ㄊㄞˊ ㄓㄨㄥ ㄉㄧˋ ㄐㄧㄢˇ ㄕㄨˇ",
+      "en": "Taichung District Prosecutors Office",
+      "note": "The prosecutors' office for Taichung, also shortened to 中檢.",
+      "first_seen": "2026-12-03",
+      "stories": [
+        "2026-12-03--yaita-assault-hong-kong-gang-sentence"
+      ]
+    },
+    "陳偉豪": {
+      "pinyin": "Chén Wěiháo",
+      "zhuyin": "ㄔㄣˊ ㄨㄟˇ ㄏㄠˊ",
+      "en": "Chan Wai-ho",
+      "note": "An alias used by the unidentified man prosecutors say paid for the attack.",
+      "first_seen": "2026-12-03",
+      "stories": [
+        "2026-12-03--yaita-assault-hong-kong-gang-sentence"
+      ]
+    },
+    "和安樂": {
+      "pinyin": "Hé Ān Lè",
+      "zhuyin": "ㄏㄜˊ ㄢ ㄌㄜˋ",
+      "en": "Wo On Lok",
+      "note": "A Hong Kong triad.",
+      "first_seen": "2026-12-03",
+      "stories": [
+        "2026-12-03--yaita-assault-hong-kong-gang-sentence"
+      ]
+    },
+    "通緝": {
+      "pinyin": "tōngjī",
+      "zhuyin": "ㄊㄨㄥ ㄐㄧ",
+      "en": "wanted",
+      "note": "A warrant for a suspect who cannot be found, often after fleeing abroad.",
+      "first_seen": "2026-12-03",
+      "stories": [
+        "2026-12-03--yaita-assault-hong-kong-gang-sentence"
+      ]
+    },
+    "外國代理人法": {
+      "pinyin": "wàiguó dàilǐrén fǎ",
+      "zhuyin": "ㄨㄞˋ ㄍㄨㄛˊ ㄉㄞˋ ㄌㄧˇ ㄖㄣˊ ㄈㄚˇ",
+      "en": "foreign agent law",
+      "note": "A law requiring people acting for foreign governments to register; Taiwan has none and is debating one.",
+      "first_seen": "2026-12-03",
+      "stories": [
+        "2026-12-03--yaita-assault-hong-kong-gang-sentence"
+      ]
+    },
+    "外交部": {
+      "pinyin": "wàijiāobù",
+      "zhuyin": "ㄨㄞˋ ㄐㄧㄠ ㄅㄨˋ",
+      "en": "Ministry of Foreign Affairs",
+      "note": "Taiwan's foreign ministry.",
+      "first_seen": "2026-12-03",
+      "stories": [
+        "2026-12-03--yaita-assault-hong-kong-gang-sentence"
+      ]
+    },
+    "黃帝穎": {
+      "pinyin": "Huáng Dìyǐng",
+      "zhuyin": "ㄏㄨㄤˊ ㄉㄧˋ ㄧㄥˇ",
+      "en": "Huang Di-ying",
+      "note": "Lawyer and vice chairman of the civic group 台灣永社.",
+      "first_seen": "2026-12-03",
+      "stories": [
+        "2026-12-03--yaita-assault-hong-kong-gang-sentence"
+      ]
+    },
+    "王定宇": {
+      "pinyin": "Wáng Dìngyǔ",
+      "zhuyin": "ㄨㄤˊ ㄉㄧㄥˋ ㄩˇ",
+      "en": "Wang Ting-yu",
+      "note": "Democratic Progressive Party legislator.",
+      "first_seen": "2026-12-03",
+      "stories": [
+        "2026-12-03--yaita-assault-hong-kong-gang-sentence"
       ]
     }
   }

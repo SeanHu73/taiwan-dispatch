@@ -1,0 +1,705 @@
+{
+  "date": "2026-12-03",
+  "links": [
+    {
+      "beat": "politics",
+      "date": "2026-12-03",
+      "lean": "independent",
+      "note": "Source for: Hualien recount starts Friday as Yunlin court still hunts for missing voter registers",
+      "outlet": "Central News Agency",
+      "title": "花蓮縣長選舉4日驗票　張峻委任8名律師參與",
+      "title_en": "Hualien magistrate recount on the 4th; Chang Chun appoints eight lawyers",
+      "url": "https://www.cna.com.tw/news/aipl/202612030280.aspx"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-03",
+      "lean": "independent",
+      "note": "Source for: Hualien recount starts Friday as Yunlin court still hunts for missing voter registers",
+      "outlet": "Central News Agency",
+      "title": "雲林縣長選舉驗票　尚有2本名冊、1袋用餘票未尋獲",
+      "title_en": "Yunlin magistrate recount: two registers and one bag of unused ballots still not found",
+      "url": "https://www.cna.com.tw/news/aipl/202612030264.aspx"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-03",
+      "lean": "independent",
+      "note": "Source for: Hualien recount starts Friday as Yunlin court still hunts for missing voter registers",
+      "outlet": "Central News Agency",
+      "title": "卓榮泰：九合一選票錯置名冊遺失　中選會應了解是否行政疏失",
+      "title_en": "Cho Jung-tai: election commission should examine misplaced ballots and lost registers for negligence",
+      "url": "https://www.cna.com.tw/news/aipl/202612030110.aspx"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-03",
+      "lean": "independent",
+      "note": "Source for: Hualien recount starts Friday as Yunlin court still hunts for missing voter registers",
+      "outlet": "Central News Agency",
+      "title": "游盈隆指沒有完美選舉　黃國昌：把票驗清楚才是真民主",
+      "title_en": "Michael You says no election is perfect; Huang Kuo-chang: counting the ballots clearly is real democracy",
+      "url": "https://www.cna.com.tw/news/aipl/202612030178.aspx"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-03",
+      "lean": "independent",
+      "note": "Source for: Hualien recount starts Friday as Yunlin court still hunts for missing voter registers",
+      "outlet": "Central News Agency",
+      "title": "九合一落幕　內政部：移送賄選案312件1712人",
+      "title_en": "After the local elections, Interior Ministry says 312 vote-buying cases involving 1,712 people referred",
+      "url": "https://www.cna.com.tw/news/aipl/202612030259.aspx"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-03",
+      "lean": "green",
+      "note": "Source for: Hualien recount starts Friday as Yunlin court still hunts for missing voter registers",
+      "outlet": "Liberty Times",
+      "title": "花蓮4投開票所票袋彌封口被打開 出包數校正回歸「11個變7個」",
+      "title_en": "Seals opened on ballot bags at four Hualien polling stations; count of problem bags corrected from 11 to 7",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5662373"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-03",
+      "lean": "green",
+      "note": "Source for: Hualien recount starts Friday as Yunlin court still hunts for missing voter registers",
+      "outlet": "Liberty Times",
+      "title": "雲林驗票2小時只找到2袋用餘票 2名冊、1用餘票仍下落不明",
+      "title_en": "Two-hour Yunlin search finds only two bags of unused ballots; two registers and one bag still missing",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5662129"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-03",
+      "lean": "green",
+      "note": "Source for: Hualien recount starts Friday as Yunlin court still hunts for missing voter registers",
+      "outlet": "SETN",
+      "title": "357票之差！花蓮縣長選舉4日啟動驗票　張峻組8人律師團監督",
+      "title_en": "A 357-vote gap: Hualien magistrate recount starts on the 4th, with Chang Chun's eight-lawyer team watching",
+      "url": "https://www.setn.com/news/1949217"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-03",
+      "lean": "blue",
+      "note": "Source for: Hualien recount starts Friday as Yunlin court still hunts for missing voter registers",
+      "outlet": "United Daily News",
+      "title": "影／選務人員又放錯袋！雲林縣選委會開袋找回2袋空白票 12月7日驗票續追",
+      "title_en": "Election staff misplaced bags again: Yunlin commission opens bags and recovers two bags of blank ballots; search continues at Dec. 7 recount",
+      "url": "https://udn.com/news/story/124652/9918611"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-03",
+      "lean": "blue",
+      "note": "Source for: Hualien recount starts Friday as Yunlin court still hunts for missing voter registers",
+      "outlet": "United Daily News",
+      "title": "內政部列九合一選舉爭議 賄選認定標準、民調準確度等都被點名",
+      "title_en": "Interior Ministry lists election disputes, including the vote-buying threshold and poll accuracy",
+      "url": "https://udn.com/news/story/124652/9918727"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-03",
+      "lean": "blue",
+      "note": "Source for: Hualien recount starts Friday as Yunlin court still hunts for missing voter registers",
+      "outlet": "China Times",
+      "title": "張嘉郡謝票遭酸「不想驗了」 藍委：算清楚票妨礙到誰？",
+      "title_en": "Chang Chia-chun mocked as 'not wanting a recount' after thank-you tour; KMT legislator: whom does an accurate count hurt?",
+      "url": "https://www.chinatimes.com/realtimenews/20261203004599-260407"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-03",
+      "lean": "blue",
+      "note": "Source for: Hualien recount starts Friday as Yunlin court still hunts for missing voter registers",
+      "outlet": "China Times",
+      "title": "花驗票明早登場 張峻委任8律師進駐 游淑貞：尊重司法",
+      "title_en": "Hualien recount tomorrow morning; Chang Chun brings eight lawyers; Yu Shu-chen: I respect the courts",
+      "url": "https://www.chinatimes.com/realtimenews/20261203004352-260407"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-03",
+      "lean": "blue",
+      "note": "Source for: Hualien recount starts Friday as Yunlin court still hunts for missing voter registers",
+      "outlet": "TVBS",
+      "title": "花蓮驗票發現彌封票袋被拆　張峻再爆料：監票員疑似整批換人",
+      "title_en": "Sealed ballot bags found opened in Hualien; Chang Chun alleges poll monitors were replaced en masse",
+      "url": "https://news.tvbs.com.tw/politics/4060075"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-03",
+      "lean": "independent",
+      "note": "Source for: Hualien recount starts Friday as Yunlin court still hunts for missing voter registers",
+      "outlet": "PTS",
+      "title": "雲林3袋消失用餘票尋獲2袋 選舉人名冊仍遺失",
+      "title_en": "Two of three missing bags of unused ballots found in Yunlin; voter registers still lost",
+      "url": "https://news.pts.org.tw/article/838528"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-03",
+      "lean": "blue",
+      "note": "Source for: Hualien recount starts Friday as Yunlin court still hunts for missing voter registers",
+      "outlet": "China Times",
+      "title": "選前民調與選舉結果差異過大 內政部要出手修法了",
+      "title_en": "Polls far off the results: Interior Ministry moves toward legal changes",
+      "url": "https://www.chinatimes.com/realtimenews/20261203004371-260407"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-03",
+      "lean": "independent",
+      "note": "Source for: Taipei says Beijing timed new Taitung fruit approvals to the Kuomintang's win, as Kinmen and Shanghai links come under review",
+      "outlet": "Central News Agency",
+      "title": "選後中國增40家台東釋迦輸入名單　梁文傑：時機點巧妙",
+      "title_en": "China adds 40 Taitung atemoya suppliers after the vote; Liang Wen-chieh: clever timing",
+      "url": "https://www.cna.com.tw/news/acn/202612030160.aspx"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-03",
+      "lean": "independent",
+      "note": "Source for: Taipei says Beijing timed new Taitung fruit approvals to the Kuomintang's win, as Kinmen and Shanghai links come under review",
+      "outlet": "Central News Agency",
+      "title": "吳秀華：中國採購台東鳳梨釋迦　訂單逾2000萬元",
+      "title_en": "Wu Hsiu-hua: Chinese buyer orders over NT$20 million of Taitung atemoya",
+      "url": "https://www.cna.com.tw/news/acn/202612030210.aspx"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-02",
+      "lean": "prc",
+      "note": "Source for: Taipei says Beijing timed new Taitung fruit approvals to the Kuomintang's win, as Kinmen and Shanghai links come under review",
+      "outlet": "Taiwan Affairs Office",
+      "title": "国务院台办新闻发布会辑录（2026-12-02）",
+      "title_en": "Transcript of the Taiwan Affairs Office news conference, Dec. 2, 2026",
+      "url": "https://www.gwytb.gov.cn/xwdt/xwfb/xwfbh/202612/t20261202_12827845.htm"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-03",
+      "lean": "green",
+      "note": "Source for: Taipei says Beijing timed new Taitung fruit approvals to the Kuomintang's win, as Kinmen and Shanghai links come under review",
+      "outlet": "Liberty Times",
+      "title": "選後中共增40台東釋迦果園准入 梁文傑酸：時間抓得非常巧妙",
+      "title_en": "After the vote, Beijing admits 40 more Taitung atemoya orchards; Liang Wen-chieh: very cleverly timed",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5661783"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-02",
+      "lean": "green",
+      "note": "Source for: Taipei says Beijing timed new Taitung fruit approvals to the Kuomintang's win, as Kinmen and Shanghai links come under review",
+      "outlet": "Liberty Times",
+      "title": "中國選擇性開放特定釋迦果園與包裝場輸入 農業部籲回歸正式平台協商",
+      "title_en": "China selectively opens to certain atemoya orchards; agriculture ministry urges talks through the formal channel",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5660671"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-03",
+      "lean": "blue",
+      "note": "Source for: Taipei says Beijing timed new Taitung fruit approvals to the Kuomintang's win, as Kinmen and Shanghai links come under review",
+      "outlet": "United Daily News",
+      "title": "陸委會將釋迦銷陸掛鉤選舉 陳以信反嗆梁文傑：先檢討失言害慘陳瑩",
+      "title_en": "MAC ties fruit sales to the election; Chen Yi-hsin hits back at Liang: first reflect on the gaffe that hurt Chen Ying",
+      "url": "https://udn.com/news/story/6656/9918838"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-02",
+      "lean": "green",
+      "note": "Source for: Taipei says Beijing timed new Taitung fruit approvals to the Kuomintang's win, as Kinmen and Shanghai links come under review",
+      "outlet": "Liberty Times",
+      "title": "中國推選後大禮包 綠委批兩手策略：「養套殺」故技重施",
+      "title_en": "China offers a post-election gift; DPP lawmakers call it a two-handed 'nurture, trap, kill' strategy",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5660771"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-03",
+      "lean": "independent",
+      "note": "Source for: Taipei says Beijing timed new Taitung fruit approvals to the Kuomintang's win, as Kinmen and Shanghai links come under review",
+      "outlet": "PTS",
+      "title": "陳玉珍選後赴北京會宋濤 陸委會：盼交流兼顧國家利益",
+      "title_en": "Chen Yu-jen meets Song Tao in Beijing after the vote; MAC hopes exchanges respect national interests",
+      "url": "https://news.pts.org.tw/article/838526"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-03",
+      "lean": "independent",
+      "note": "Source for: Taipei says Beijing timed new Taitung fruit approvals to the Kuomintang's win, as Kinmen and Shanghai links come under review",
+      "outlet": "Central News Agency",
+      "title": "雙城論壇誰來台？陸委會：名單尚不完整　預計下週審查",
+      "title_en": "Who comes for the Twin City Forum? MAC: list incomplete, review next week",
+      "url": "https://www.cna.com.tw/news/acn/202612030114.aspx"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-03",
+      "lean": "blue",
+      "note": "Source for: Taipei says Beijing timed new Taitung fruit approvals to the Kuomintang's win, as Kinmen and Shanghai links come under review",
+      "outlet": "China Times",
+      "title": "陸委會指雙城論壇訪團名單不完整 北市府：上海方明補齊",
+      "title_en": "MAC says forum delegation list incomplete; Taipei City: Shanghai will complete it tomorrow",
+      "url": "https://www.chinatimes.com/realtimenews/20261203004537-260407"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-03",
+      "lean": "independent",
+      "note": "Source for: Taipei says Beijing timed new Taitung fruit approvals to the Kuomintang's win, as Kinmen and Shanghai links come under review",
+      "outlet": "Central News Agency",
+      "title": "國台辦批沈伯洋是外部勢力棋子　梁文傑：典型說法勿隨中共起舞",
+      "title_en": "TAO calls Puma Shen a pawn of external forces; Liang: a typical line, don't dance to Beijing's tune",
+      "url": "https://www.cna.com.tw/news/acn/202612030133.aspx"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-03",
+      "lean": "independent",
+      "note": "Source for: Taipei says Beijing timed new Taitung fruit approvals to the Kuomintang's win, as Kinmen and Shanghai links come under review",
+      "outlet": "Focus Taiwan (CNA)",
+      "title": "MAC questions Beijing's motives behind Taitung fruit import measures",
+      "title_en": "MAC questions Beijing's motives behind Taitung fruit import measures",
+      "url": "https://focustaiwan.tw/politics/202612030018"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-11-29",
+      "lean": "international",
+      "note": "Source for: Taipei says Beijing timed new Taitung fruit approvals to the Kuomintang's win, as Kinmen and Shanghai links come under review",
+      "outlet": "Reuters (as carried by Nikkei Asia)",
+      "title": "China responds to Taiwan election with new call for 'reunification'",
+      "title_en": "China responds to Taiwan election with new call for 'reunification'",
+      "url": "https://asia.nikkei.com/politics/international-relations/taiwan-tensions/china-responds-to-taiwan-election-with-new-call-for-reunification"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-03",
+      "lean": "independent",
+      "note": "Source for: Taipei says Beijing timed new Taitung fruit approvals to the Kuomintang's win, as Kinmen and Shanghai links come under review",
+      "outlet": "Central News Agency",
+      "title": "小三通客運量創高　梁文傑：中轉赴陸旅遊占85%偏離設計原意",
+      "title_en": "Mini three links traffic hits record; Liang: 85% are transit trips to China, straying from the original purpose",
+      "url": "https://www.cna.com.tw/news/acn/202612030202.aspx"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-03",
+      "lean": "blue",
+      "note": "Source for: Taipei says Beijing timed new Taitung fruit approvals to the Kuomintang's win, as Kinmen and Shanghai links come under review",
+      "outlet": "China Times (Want Daily)",
+      "title": "陸選後放行40家台東釋迦果園  陸委會揭統戰套路",
+      "title_en": "Beijing clears 40 Taitung atemoya orchards after the vote; MAC lays out the united-front playbook",
+      "url": "https://www.chinatimes.com/realtimenews/20261203002925-260409"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-03",
+      "lean": "independent",
+      "note": "Source for: Taipei says Beijing timed new Taitung fruit approvals to the Kuomintang's win, as Kinmen and Shanghai links come under review",
+      "outlet": "Focus Taiwan (CNA)",
+      "title": "Taiwan to review Shanghai delegation's visit for Twin-City Forum",
+      "title_en": "Taiwan to review Shanghai delegation's visit for Twin-City Forum",
+      "url": "https://focustaiwan.tw/politics/202612030011"
+    },
+    {
+      "beat": "society",
+      "date": "2026-12-03",
+      "lean": "independent",
+      "note": "Source for: Hong Kong gang member gets four and a half years for punching commentator Akio Yaita",
+      "outlet": "Central News Agency",
+      "title": "矢板明夫遭跨國鎮壓　香港幫派成員一審判4年6月",
+      "title_en": "Akio Yaita target of transnational repression: Hong Kong gang member sentenced to 4 years 6 months at first instance",
+      "url": "https://www.cna.com.tw/news/asoc/202612030181.aspx"
+    },
+    {
+      "beat": "society",
+      "date": "2026-12-03",
+      "lean": "independent",
+      "note": "Source for: Hong Kong gang member gets four and a half years for punching commentator Akio Yaita",
+      "outlet": "Focus Taiwan (CNA)",
+      "title": "Alleged Hong Kong gang member receives 4.5 years for assault on Yaita",
+      "title_en": "Alleged Hong Kong gang member receives 4.5 years for assault on Yaita",
+      "url": "https://focustaiwan.tw/society/202612030021"
+    },
+    {
+      "beat": "society",
+      "date": "2026-12-03",
+      "lean": "independent",
+      "note": "Source for: Hong Kong gang member gets four and a half years for punching commentator Akio Yaita",
+      "outlet": "PTS",
+      "title": "跨境暴力集團毆打矢板明夫 港籍男子遭判4年6月",
+      "title_en": "Cross-border gang beat Akio Yaita; Hong Kong man sentenced to 4 years 6 months",
+      "url": "https://news.pts.org.tw/article/838525"
+    },
+    {
+      "beat": "society",
+      "date": "2026-12-03",
+      "lean": "green",
+      "note": "Source for: Hong Kong gang member gets four and a half years for punching commentator Akio Yaita",
+      "outlet": "Liberty Times",
+      "title": "香港黑幫廖港發重判4年6月！ 跨境鎮壓暴打矢板明夫 1拳10萬港幣",
+      "title_en": "Hong Kong gangster gets heavy 4-year-6-month sentence for cross-border repression assault on Yaita: HK$100,000 a punch",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5661892"
+    },
+    {
+      "beat": "society",
+      "date": "2026-12-03",
+      "lean": "blue",
+      "note": "Source for: Hong Kong gang member gets four and a half years for punching commentator Akio Yaita",
+      "outlet": "United Daily News",
+      "title": "跨境鎮壓痛毆矢板明夫 港黑幫成員1拳收10萬...重判4年6月",
+      "title_en": "Hong Kong gang member paid HK$100,000 for a punch at Yaita in cross-border repression case gets 4 years 6 months",
+      "url": "https://udn.com/news/story/7321/9917988"
+    },
+    {
+      "beat": "society",
+      "date": "2026-12-03",
+      "lean": "blue",
+      "note": "Source for: Hong Kong gang member gets four and a half years for punching commentator Akio Yaita",
+      "outlet": "China Times",
+      "title": "跨境10萬港幣買凶！黑幫港男痛打矢板明夫　認罪求和下場曝",
+      "title_en": "HK$100,000 cross-border hit: Hong Kong gangster who beat Yaita pleaded guilty; sentence revealed",
+      "url": "https://www.chinatimes.com/realtimenews/20261203003249-260402"
+    },
+    {
+      "beat": "society",
+      "date": "2026-12-02",
+      "lean": "green",
+      "note": "Source for: Hong Kong gang member gets four and a half years for punching commentator Akio Yaita",
+      "outlet": "Liberty Times",
+      "title": "毆打矢板明夫、跟監沈伯洋被告均認罪！ 黃帝穎揭反滲透法漏洞",
+      "title_en": "Defendants in Yaita assault and Puma Shen surveillance cases both plead guilty; Huang Di-ying points to Anti-Infiltration Act gaps",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5660588"
+    },
+    {
+      "beat": "society",
+      "date": "2026-12-02",
+      "lean": "blue",
+      "note": "Source for: Hong Kong gang member gets four and a half years for punching commentator Akio Yaita",
+      "outlet": "United Daily News",
+      "title": "跨國鎮壓頻傳 民團籲行政立法兩院速修反滲透法",
+      "title_en": "As transnational repression cases mount, civic groups urge cabinet and legislature to amend Anti-Infiltration Act quickly",
+      "url": "https://udn.com/news/story/6656/9915513"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-03",
+      "lean": "independent",
+      "note": "The governing party reports a wave of new, mostly young members after the local elections.",
+      "outlet": "Central News Agency",
+      "title": "民進黨選後6天新增3508名黨員　40歲以下逾7成",
+      "title_en": "DPP adds 3,508 members in six days after the vote, over 70% under 40",
+      "url": "https://www.cna.com.tw/news/aipl/202612030220.aspx"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-03",
+      "lean": "independent",
+      "note": "The Taiwan People's Party, which rose from 14 to 34 local councilors, reports its own membership surge.",
+      "outlet": "Central News Agency",
+      "title": "民眾黨：選後4天收到超過1000份入黨申請",
+      "title_en": "TPP says it received over 1,000 membership applications in four days after the vote",
+      "url": "https://www.cna.com.tw/news/aipl/202612030297.aspx"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-03",
+      "lean": "blue",
+      "note": "TVBS on young people posting their new TPP membership cards; Taipei leads in sign-ups.",
+      "outlet": "TVBS",
+      "title": "入黨潮！高中生曬黨證   民眾黨11/28後「超過1060人入黨」",
+      "title_en": "Membership wave: TPP says more than 1,060 have joined since Nov. 28",
+      "url": "https://news.tvbs.com.tw/politics/4060368"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-03",
+      "lean": "independent",
+      "note": "Taipei's mayor responds to calls to draft Lu Shiow-yen and Han Kuo-yu for legislative by-elections.",
+      "outlet": "Central News Agency",
+      "title": "國民黨立委補選布局　蔣萬安：黨務須改革",
+      "title_en": "On KMT by-election plans, Chiang Wan-an says members want party reform",
+      "url": "https://www.cna.com.tw/news/aloc/202612030279.aspx"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-03",
+      "lean": "independent",
+      "note": "Puma Shen jokes about the KMT idea of fielding its heavyweights in the eight by-elections.",
+      "outlet": "Central News Agency",
+      "title": "盧秀燕、韓國瑜投入立委補選？沈伯洋：優秀人才",
+      "title_en": "Lu Shiow-yen and Han Kuo-yu in the by-elections? Puma Shen: excellent talent",
+      "url": "https://www.cna.com.tw/news/aipl/202612030182.aspx"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-03",
+      "lean": "blue",
+      "note": "Strains in the opposition alliance after a local race in Hsinchu.",
+      "outlet": "China Times",
+      "title": "柯文哲喊「2028自己選」　蕭旭岑籲盡速協商",
+      "title_en": "Ko Wen-je says TPP may run alone in 2028; KMT vice chair urges quick talks",
+      "url": "https://www.chinatimes.com/realtimenews/20261203004670-260407"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-03",
+      "lean": "blue",
+      "note": "The Kuomintang vice chairman's defense of the party chair after the losses.",
+      "outlet": "United Daily News",
+      "title": "蕭旭岑力挺鄭麗文駁「親中」指控 認藍白合是是非題、團結拚2028",
+      "title_en": "KMT vice chair defends Cheng Li-wun against 'pro-China' charge, says blue-white cooperation is a must for 2028",
+      "url": "https://udn.com/news/story/124652/9918836"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-03",
+      "lean": "blue",
+      "note": "A commentary arguing the Kuomintang failed to defend its chair's China policy during the campaign.",
+      "outlet": "United Daily News",
+      "title": "【專家之眼】兩岸論述失語，國民黨需要善戰的黨主席",
+      "title_en": "Expert view: Lost for words on cross-strait policy, the KMT needs a fighting chair",
+      "url": "https://udn.com/news/story/125082/9918560"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-03",
+      "lean": "independent",
+      "note": "Local councils elect speakers on Dec. 25; the governing party moves to enforce discipline.",
+      "outlet": "Central News Agency",
+      "title": "民進黨備戰正副議長選舉　徐國勇林錫耀掌督導小組",
+      "title_en": "DPP names supervisors for council speaker elections",
+      "url": "https://www.cna.com.tw/news/aipl/202612030170.aspx"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-03",
+      "lean": "independent",
+      "note": "Raised by the case of a Changhua council speaker re-elected while detained on vote-buying charges.",
+      "outlet": "Central News Agency",
+      "title": "在押當選人能否外出宣誓就職　鄭銘謙：尊重法院職權",
+      "title_en": "Can detained election winners leave to be sworn in? Justice minister defers to courts",
+      "url": "https://www.cna.com.tw/news/aipl/202612030224.aspx"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-03",
+      "lean": "independent",
+      "note": "Interior Ministry tally of disinformation and deepfake cases during the campaign.",
+      "outlet": "PTS",
+      "title": "選舉期間警受理假訊息316案 移送188件、多集中FB與Threads",
+      "title_en": "Police handled 316 election disinformation cases, mostly on Facebook and Threads",
+      "url": "https://news.pts.org.tw/article/838527"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-03",
+      "lean": "international",
+      "note": "Nikkei on how the Taichung loss affects Kuomintang hopes for 2028.",
+      "outlet": "Nikkei Asia",
+      "title": "Taiwan elections complicate KMT strategy for toppling President Lai",
+      "title_en": "Taiwan elections complicate KMT strategy for toppling President Lai",
+      "url": "https://asia.nikkei.com/politics/taiwan-elections-complicate-kmt-strategy-for-toppling-president-lai"
+    },
+    {
+      "beat": "world",
+      "date": "2026-12-03",
+      "lean": "independent",
+      "note": "Delegation from Guatemala, Panama, Honduras and El Salvador led by a former Central American Parliament president.",
+      "outlet": "Central News Agency",
+      "title": "中美洲4國議員訪台　林佳龍：樂見常態性對話機制",
+      "title_en": "Lawmakers from four Central American countries visit; Lin Chia-lung welcomes regular dialogue",
+      "url": "https://www.cna.com.tw/news/aipl/202612030209.aspx"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-03",
+      "lean": "blue",
+      "note": "TVBS on Beijing's explanation of the new approvals.",
+      "outlet": "TVBS",
+      "title": "選舉甫結束！多家台灣釋迦果園獲輸陸資格　國台辦：回應業者期待",
+      "title_en": "Right after the vote, more Taiwanese atemoya orchards cleared for China; TAO: answering growers' wishes",
+      "url": "https://news.tvbs.com.tw/china/4059471"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-03",
+      "lean": "blue",
+      "note": "Beijing urges Taipei to lift limits on cross-strait flights; Taipei says capacity is unused.",
+      "outlet": "China Times (Want Daily)",
+      "title": "小三通旅客85％為本島中轉 梁文傑：春節暫無增班必要",
+      "title_en": "85% of mini-three-links travelers are in transit from Taiwan; MAC sees no need for extra Lunar New Year flights",
+      "url": "https://www.chinatimes.com/realtimenews/20261203002846-260409"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-03",
+      "lean": "independent",
+      "note": "The Taiex closed back above 42,000 points.",
+      "outlet": "Central News Agency",
+      "title": "台股攻高帶動熱錢回流　新台幣翻升收32.946元",
+      "title_en": "Stocks rally as money flows back; Taiwan dollar closes stronger at 32.946",
+      "url": "https://www.cna.com.tw/news/afe/202612030261.aspx"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-03",
+      "lean": "independent",
+      "note": "Memory maker's revenue up 365% from a year earlier.",
+      "outlet": "Central News Agency",
+      "title": "南亞科11月營收473億元　創歷史新高",
+      "title_en": "Nanya Technology posts record November revenue of NT$47.3 billion",
+      "url": "https://www.cna.com.tw/news/afe/202612030242.aspx"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-03",
+      "lean": "independent",
+      "note": "A financial group's 2027 outlook.",
+      "outlet": "Central News Agency",
+      "title": "凱基金看AI產業基本面未變　估台灣明年經濟成長逾6%",
+      "title_en": "KGI Financial says AI fundamentals unchanged, sees Taiwan growing over 6% next year",
+      "url": "https://www.cna.com.tw/news/afe/202612030321.aspx"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-03",
+      "lean": "blue",
+      "note": "Statistics agency projections show household consumption falling to about 36% of GDP next year.",
+      "outlet": "United Daily News",
+      "title": "AI浪潮帶動！出口成長改寫經濟版圖 台灣經濟規模3年增加近10兆",
+      "title_en": "AI wave: export growth reshapes the economy, adding nearly NT$10 trillion in three years",
+      "url": "https://udn.com/news/story/7238/9918653"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-03",
+      "lean": "blue",
+      "note": "Which service industries are and are not sharing in the AI boom.",
+      "outlet": "United Daily News",
+      "title": "AI紅利擴散不均？主計總處最新統計出爐 金融業年成長逾2成、餐飲業僅1.24%",
+      "title_en": "Uneven AI dividend? Finance grows over 20% while restaurants grow 1.24%",
+      "url": "https://udn.com/news/story/7238/9918648"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-03",
+      "lean": "independent",
+      "note": "A draft special law is due by year-end; an economist warns of political interference.",
+      "outlet": "PTS",
+      "title": "國發會規劃設主權基金 擬以資本額3百億成立專責機構",
+      "title_en": "Development council plans a sovereign fund agency with NT$30 billion in capital",
+      "url": "https://news.pts.org.tw/article/838514"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-03",
+      "lean": "independent",
+      "note": "Latest in the U.S. congressional inquiry into Nvidia chips reaching China.",
+      "outlet": "PTS",
+      "title": "輝達法務長眾院閉門作證 部分說法與黃仁勳矛盾",
+      "title_en": "Nvidia's general counsel testifies behind closed doors; lawmakers say parts contradict Jensen Huang",
+      "url": "https://news.pts.org.tw/article/838531"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-03",
+      "lean": "blue",
+      "note": "Draws on Reuters reporting on conditions China attached to the 2020 acquisition.",
+      "outlet": "United Daily News",
+      "title": "美議員：輝達同意不將關鍵技術轉移至美國 以換取大陸批准邁絡思收購",
+      "title_en": "U.S. lawmaker: Nvidia agreed not to move key technology to the U.S. to win Chinese approval for Mellanox deal",
+      "url": "https://udn.com/news/story/125066/9918564"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-03",
+      "lean": "independent",
+      "note": "Fallout from U.S. probes into Nvidia chips allegedly diverted to China.",
+      "outlet": "Central News Agency",
+      "title": "彭博：資料中心業者DayOne擬解約Megaspeed子公司",
+      "title_en": "Bloomberg: data center firm DayOne moves to end contract with Megaspeed unit",
+      "url": "https://www.cna.com.tw/news/aopl/202612033004.aspx"
+    },
+    {
+      "beat": "society",
+      "date": "2026-12-03",
+      "lean": "independent",
+      "note": "Prosecutors reopened a 2021 death; the court ordered the group's leader detained.",
+      "outlet": "Central News Agency",
+      "title": "陽明山磁山協會信徒疑遭虐死案　周姓主嫌遭羈押禁見",
+      "title_en": "Main suspect detained in suspected abuse death of a religious group member on Yangmingshan",
+      "url": "https://www.cna.com.tw/news/asoc/202612030288.aspx"
+    },
+    {
+      "beat": "society",
+      "date": "2026-12-03",
+      "lean": "independent",
+      "note": "New coverage rules took effect Dec. 1.",
+      "outlet": "Central News Agency",
+      "title": "健保擴大癌症用藥給付　賴總統：明年再挹注60億元",
+      "title_en": "Health insurance widens cancer drug coverage; President Lai pledges NT$6 billion more next year",
+      "url": "https://www.cna.com.tw/news/aipl/202612030254.aspx"
+    },
+    {
+      "beat": "society",
+      "date": "2026-12-03",
+      "lean": "independent",
+      "note": "Falling birth rates continue to close private high schools.",
+      "outlet": "PTS",
+      "title": "教育部通過5私校解散案 工會估15年內130私中退場",
+      "title_en": "Education ministry approves dissolution of five private schools; union expects 130 to close in 15 years",
+      "url": "https://news.pts.org.tw/article/838521"
+    },
+    {
+      "beat": "society",
+      "date": "2026-12-03",
+      "lean": "independent",
+      "note": "Agencies are to use AI tools from international firms to find vulnerabilities.",
+      "outlet": "Central News Agency",
+      "title": "AI網攻頻傳　鄭麗君指示關鍵基礎設施等全面資安體檢",
+      "title_en": "As AI-driven attacks rise, vice premier orders security checks of critical infrastructure",
+      "url": "https://www.cna.com.tw/news/aipl/202612030278.aspx"
+    },
+    {
+      "beat": "culture",
+      "date": "2026-12-03",
+      "lean": "independent",
+      "note": "Taiwan's boxer wins the season-ending event for the first time.",
+      "outlet": "Central News Agency",
+      "title": "林郁婷輕取烏茲別克好手　首摘WB盃年終總決賽金牌",
+      "title_en": "Lin Yu-ting beats Uzbek opponent to win first World Boxing Cup Finals gold",
+      "url": "https://www.cna.com.tw/news/aspt/202612030298.aspx"
+    },
+    {
+      "beat": "culture",
+      "date": "2026-12-03",
+      "lean": "independent",
+      "note": "Visitor numbers rose, and a new artist will represent Taiwan at the next Biennale.",
+      "outlet": "Central News Agency",
+      "title": "李亦凡代表威尼斯雙年展台灣館創佳績　張徐展2028年接棒",
+      "title_en": "Taiwan's Venice Biennale pavilion draws more visitors; next artist named for 2028",
+      "url": "https://www.cna.com.tw/news/acul/202612030283.aspx"
+    }
+  ],
+  "summaries": {
+    "all": "The day's links follow the recounts and the parties' post-election moves, Beijing's mix of trade gestures and pressure, and the first sentence in a cross-border repression case. They also cover a stock rally, a planned sovereign fund, the Nvidia inquiry and several society and culture items.",
+    "cross-strait": "Beijing's new approvals for Taitung fruit, its pitch for a Kinmen bridge and Taipei's review of the Shanghai forum delegation.",
+    "culture": "Lin Yu-ting wins boxing gold, and Taiwan names its next Venice Biennale artist.",
+    "economy": "Stocks and the Taiwan dollar rebound, the statistics agency's picture of an AI-driven economy, a planned sovereign fund and the U.S. inquiry into Nvidia.",
+    "politics": "Recounts in Yunlin and Hualien, membership surges in the governing party and the Taiwan People's Party, and Kuomintang debate over reform and the by-elections.",
+    "society": "A Hong Kong gang member is sentenced for attacking Akio Yaita; a cult abuse case, cancer drug coverage, school closures and an insider trading probe.",
+    "world": "Lawmakers from four Central American countries visit Taipei."
+  },
+  "week": "2026-11-30"
+}

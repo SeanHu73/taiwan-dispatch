@@ -6,11 +6,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "economy",
-      "latest": "Lawmakers said Jensen Huang conceded some chips reached China; the New York Times tied Gigabyte-built servers to firms linked to Alice Huang, and the Taiex gave up a 1,000-point gain.",
+      "latest": "A House committee chairman said Nvidia's general counsel disclosed that the company agreed not to move key technology to the U.S. to win Chinese approval of its 2020 Mellanox purchase.",
       "name": "AI supply chain and U.S. export controls",
       "priority": false,
       "status": "heating",
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "why": "AI server and chip exports are driving double-digit growth, and the statistics agency names new U.S. licensing rules as the main risk to its 2027 forecast."
     },
     {
@@ -19,11 +19,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "cross-strait",
-      "latest": "The State Department called China's coast guard activity east of Taiwan deliberately coercive, and the Taiwan Affairs Office said exchanges with counties rest on the 1992 consensus.",
+      "latest": "Beijing cleared 40 more Taitung atemoya suppliers after the vote, which the Mainland Affairs Council called calculated, and the Taiwan Affairs Office called Puma Shen a pawn of external forces.",
       "name": "Chinese pressure around the elections and PLA patrols",
       "priority": false,
       "status": "heating",
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "why": "Officials report state media campaigns against a Taipei candidate, and joint combat readiness patrols were reported twice in one week."
     },
     {
@@ -32,11 +32,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "politics",
-      "latest": "Cheng Li-wun bowed in apology and began a review tour without saying whether she would resign; secretary-general Lee Chien-lung has submitted his resignation.",
+      "latest": "Hualien's recount begins Dec. 4 and Yunlin's on Dec. 7, with two voter registers and a bag of unused ballots still missing; the premier asked for a review of possible negligence.",
       "name": "Local election results and party fallout",
       "priority": false,
       "status": "heating",
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "why": "Counting begins at 4 p.m. on Nov. 28, and the outcomes in Taipei, New Taipei, Taichung and Kaohsiung will shape leadership questions in both major parties ahead of 2028."
     },
     {
@@ -58,11 +58,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "politics",
-      "latest": "Kuomintang standing committee members floated drafting Lu Shiow-yen and Han Kuo-yu, which party leaders called a joke; the DPP's Central Executive Committee meets on Dec. 9.",
+      "latest": "Chiang Wan-an said members want party reform as Kuomintang members float drafting Lu Shiow-yen and Han Kuo-yu; the DPP says it added 3,508 members in six days.",
       "name": "Legislative by-elections after the local vote",
       "priority": false,
       "status": "heating",
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "why": "Eight district legislators won local posts, so by-elections are due within three months of the Dec. 25 inauguration and will test both parties' leadership before 2028."
     },
     {
@@ -82,12 +82,12 @@
       "id": "luzhou-nursing-homes-investigation",
       "active": true,
       "added_by": "claude",
-      "ask": false,
+      "ask": true,
       "beat": "society",
       "latest": "New Taipei says it flagged one home in July and referred it to prosecutors in September; councilors demand past inspection records.",
       "name": "New Taipei nursing homes investigation",
       "priority": false,
-      "status": "heating",
+      "status": "cooling",
       "updated": "2026-11-28",
       "why": "Prosecutors have yet to indict, the health ministry begins unannounced inspections of psychiatric nursing homes next week, and the city says it will seek repayment of placement fees."
     },
@@ -136,11 +136,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "cross-strait",
-      "latest": "The council confirmed receiving Taipei's application and asked for a full visitor list; Beijing said obstructing the forum 'will be opposed'.",
+      "latest": "The council says Shanghai's delegation list is incomplete and will be reviewed next week; Taipei says Shanghai will complete it on Dec. 4.",
       "name": "Taipei-Shanghai Twin City Forum",
       "priority": false,
       "status": "heating",
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "why": "Taipei plans to host the forum in mid- to late December, and the Mainland Affairs Council says it will not approve Shanghai Taiwan affairs officials at deputy director level or above."
     },
     {
@@ -149,12 +149,25 @@
       "added_by": "claude",
       "ask": false,
       "beat": "cross-strait",
-      "latest": "The Mainland Affairs Council said it has no plan for cross-border infrastructure and the airport must not affect Kinmen's flights.",
+      "latest": "Beijing promoted a Kinmen-Xiamen bridge alongside Xiang'an airport; the council said such projects are for the central government and asked Chen Yu-jen to respect that.",
       "name": "Xiamen's Xiang'an airport and Kinmen links",
       "priority": false,
-      "status": "new",
-      "updated": "2026-12-02",
+      "status": "steady",
+      "updated": "2026-12-03",
       "why": "Xiamen's new airport about three kilometers from Kinmen opens at the end of 2026, raising flight-safety and ferry questions, while Beijing presses for a Kinmen-Xiamen bridge Taipei has not approved."
+    },
+    {
+      "id": "cross-border-repression-laws",
+      "active": true,
+      "added_by": "claude",
+      "ask": false,
+      "beat": "society",
+      "latest": "A Taichung court gave the attacker of Akio Yaita four and a half years; police have logged 13 cross-border repression reports this year.",
+      "name": "Cross-border repression and the Anti-Infiltration Act",
+      "priority": false,
+      "status": "new",
+      "updated": "2026-12-03",
+      "why": "A Hong Kong gang member was jailed for attacking Akio Yaita, and the cabinet is planning Anti-Infiltration Act amendments and studying a foreign agent registry."
     }
   ]
 }

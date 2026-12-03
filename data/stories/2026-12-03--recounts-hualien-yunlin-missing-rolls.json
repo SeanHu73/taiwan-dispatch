@@ -1,0 +1,363 @@
+{
+  "id": "recounts-hualien-yunlin-missing-rolls",
+  "date": "2026-12-03",
+  "beat": "politics",
+  "headline": "Hualien recount starts Friday as Yunlin court still hunts for missing voter registers",
+  "headline_zh": "雲林縣長選舉驗票　尚有2本名冊、1袋用餘票未尋獲",
+  "context": "Two county magistrate races on Nov. 28 were decided by 173 and 357 votes, close enough for the runners-up to ask courts to recount every ballot.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "A court in eastern Taiwan will begin recounting the ballots in the Hualien County magistrate race on Friday, while a court in Yunlin County said on Thursday that two voter registers (選舉人名冊) and one bag of unused ballots (用餘票) from its own disputed race were still missing before a recount (驗票) on Monday. [1][2][7][8]",
+        "In Yunlin, 張嘉郡 (Chang Chia-chun) of the 國民黨 (Kuomintang) lost to 劉建國 (Liu Chien-kuo) of the 民進黨 (Democratic Progressive Party) by 173 votes. When the 雲林地方法院 (Yunlin District Court) sealed the ballots on Nov. 29, two registers and three bags of unused ballots could not be found, the Central News Agency reported. [2] On Thursday, with both camps and nearly 100 police officers present, court staff opened the bags of five polling stations and found two of the missing bags among the county council ballots. [2][7] The registers for stations 513 and 524 and the ballots for station 541 are still missing, the Liberty Times reported. [7]",
+        "In Hualien, the Kuomintang's 游淑貞 (Yu Shu-chen) beat 張峻 (Chang Chun), the independent speaker of the county council, by 357 votes. [1][8] Mr. Chang has hired eight lawyers for the recount, which starts at 8:30 a.m. Friday. [8][12] The 花蓮地方法院 (Hualien District Court) turned down his request to recount first four polling stations where his camp said seals on ballot bags (票袋) had been opened. [1][8] The Liberty Times reported that the campaign had corrected its count of affected bags from 11 to seven. [6] His camp also said poll workers at a station in Xincheng had been swapped on voting day, PTS reported; the township office said staff had gone to vote where they were registered and returned, a routine practice. [14][12]",
+        "Premier 卓榮泰 (Cho Jung-tai) told the cabinet that the election had gone smoothly overall, but asked the 中選會 (Central Election Commission) to have local commissions examine whether the misplaced ballots and lost registers reflected administrative negligence (行政疏失), a cabinet spokeswoman said. [3] The commission's chairman, 游盈隆 (Michael You), had said Yunlin's rate of invalid ballots (無效票) was about 2.4 percent, below about 2.6 percent in 2022, and that no democracy has a perfect election. [4] 黃國昌 (Huang Kuo-chang), chairman of the 民眾黨 (Taiwan People's Party), accused Mr. You of rushing to shed responsibility and wrote: \"Counting the ballots clearly is real democracy\" (translated). [4] A Kuomintang legislator noted that Yunlin's 8,885 invalid ballots were 51 times the margin, China Times reported. [11]",
+        "Separately, the 內政部 (Ministry of the Interior) said police had referred 312 vote-buying (賄選) cases, involving 1,712 people, to prosecutors. [5][10] It listed issues for possible legal changes, among them the NT$30 threshold for a bribe, which dates from a 2001 decision by the 法務部 (Ministry of Justice), and the gap between polls (民調) and results. [5][15]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "Both margins were within three-tenths of 1 percent, and both runners-up applied for recounts, the Central News Agency reported. [3] In the Nov. 28 local elections (九合一), the Kuomintang won 11 county and city chief posts and the Democratic Progressive Party 10, PTS reported. [14]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "The Interior Ministry said any changes to election rules, including poll disclosure, would have to be passed before the official announcement of the 2028 national elections to apply to them, and that it would consult other agencies quickly. [5][15] PTS reported that the courts expect to finish the recounts within 20 days. [14] Mr. Chang told reporters he would decide with his lawyers after the recount whether to accept the result, TVBS reported. [13] In Yunlin, the governing party's representative said he hoped the recount would be fair, open and quick, and the Kuomintang candidate's lawyer said the team would help the court ensure every ballot was counted correctly. [2][9]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Whether the missing Yunlin items affect the outcome is for the election judges to decide. [2] The Xincheng accusations are disputed and no finding has been reported. [12][14] Counts of the opened Hualien bags have varied: TVBS reported on Dec. 1 that the campaign spoke of 12, and the Liberty Times said the campaign had corrected an earlier 11 to seven. [13][6]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times, SETN",
+      "text": "Reported the court preparations and the Yunlin search in a factual register; the Liberty Times noted that the Hualien campaign had scaled back its count of opened bags."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, China Times, TVBS",
+      "text": "Gave more room to doubts about election administration: United Daily News headlined that election staff had \"misplaced bags again,\" China Times carried a Kuomintang legislator's defense of the Yunlin recount, and TVBS headlined Mr. Chang's claim that poll monitors were replaced."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, PTS",
+      "text": "Led with the court procedures and the premier's request for a review, and carried both the election commission chairman's remarks and Mr. Huang's criticism of them."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "花蓮縣長選舉4日驗票　張峻委任8名律師參與",
+      "title_en": "Hualien magistrate recount on the 4th; Chang Chun appoints eight lawyers",
+      "url": "https://www.cna.com.tw/news/aipl/202612030280.aspx",
+      "date": "2026-12-03"
+    },
+    {
+      "n": 2,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "雲林縣長選舉驗票　尚有2本名冊、1袋用餘票未尋獲",
+      "title_en": "Yunlin magistrate recount: two registers and one bag of unused ballots still not found",
+      "url": "https://www.cna.com.tw/news/aipl/202612030264.aspx",
+      "date": "2026-12-03"
+    },
+    {
+      "n": 3,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "卓榮泰：九合一選票錯置名冊遺失　中選會應了解是否行政疏失",
+      "title_en": "Cho Jung-tai: election commission should examine misplaced ballots and lost registers for negligence",
+      "url": "https://www.cna.com.tw/news/aipl/202612030110.aspx",
+      "date": "2026-12-03"
+    },
+    {
+      "n": 4,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "游盈隆指沒有完美選舉　黃國昌：把票驗清楚才是真民主",
+      "title_en": "Michael You says no election is perfect; Huang Kuo-chang: counting the ballots clearly is real democracy",
+      "url": "https://www.cna.com.tw/news/aipl/202612030178.aspx",
+      "date": "2026-12-03"
+    },
+    {
+      "n": 5,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "九合一落幕　內政部：移送賄選案312件1712人",
+      "title_en": "After the local elections, Interior Ministry says 312 vote-buying cases involving 1,712 people referred",
+      "url": "https://www.cna.com.tw/news/aipl/202612030259.aspx",
+      "date": "2026-12-03"
+    },
+    {
+      "n": 6,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "花蓮4投開票所票袋彌封口被打開 出包數校正回歸「11個變7個」",
+      "title_en": "Seals opened on ballot bags at four Hualien polling stations; count of problem bags corrected from 11 to 7",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5662373",
+      "date": "2026-12-03"
+    },
+    {
+      "n": 7,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "雲林驗票2小時只找到2袋用餘票 2名冊、1用餘票仍下落不明",
+      "title_en": "Two-hour Yunlin search finds only two bags of unused ballots; two registers and one bag still missing",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5662129",
+      "date": "2026-12-03"
+    },
+    {
+      "n": 8,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "357票之差！花蓮縣長選舉4日啟動驗票　張峻組8人律師團監督",
+      "title_en": "A 357-vote gap: Hualien magistrate recount starts on the 4th, with Chang Chun's eight-lawyer team watching",
+      "url": "https://www.setn.com/news/1949217",
+      "date": "2026-12-03"
+    },
+    {
+      "n": 9,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "影／選務人員又放錯袋！雲林縣選委會開袋找回2袋空白票 12月7日驗票續追",
+      "title_en": "Election staff misplaced bags again: Yunlin commission opens bags and recovers two bags of blank ballots; search continues at Dec. 7 recount",
+      "url": "https://udn.com/news/story/124652/9918611",
+      "date": "2026-12-03"
+    },
+    {
+      "n": 10,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "內政部列九合一選舉爭議 賄選認定標準、民調準確度等都被點名",
+      "title_en": "Interior Ministry lists election disputes, including the vote-buying threshold and poll accuracy",
+      "url": "https://udn.com/news/story/124652/9918727",
+      "date": "2026-12-03"
+    },
+    {
+      "n": 11,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "張嘉郡謝票遭酸「不想驗了」 藍委：算清楚票妨礙到誰？",
+      "title_en": "Chang Chia-chun mocked as 'not wanting a recount' after thank-you tour; KMT legislator: whom does an accurate count hurt?",
+      "url": "https://www.chinatimes.com/realtimenews/20261203004599-260407",
+      "date": "2026-12-03"
+    },
+    {
+      "n": 12,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "花驗票明早登場 張峻委任8律師進駐 游淑貞：尊重司法",
+      "title_en": "Hualien recount tomorrow morning; Chang Chun brings eight lawyers; Yu Shu-chen: I respect the courts",
+      "url": "https://www.chinatimes.com/realtimenews/20261203004352-260407",
+      "date": "2026-12-03"
+    },
+    {
+      "n": 13,
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "花蓮驗票發現彌封票袋被拆　張峻再爆料：監票員疑似整批換人",
+      "title_en": "Sealed ballot bags found opened in Hualien; Chang Chun alleges poll monitors were replaced en masse",
+      "url": "https://news.tvbs.com.tw/politics/4060075",
+      "date": "2026-12-03"
+    },
+    {
+      "n": 14,
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "雲林3袋消失用餘票尋獲2袋 選舉人名冊仍遺失",
+      "title_en": "Two of three missing bags of unused ballots found in Yunlin; voter registers still lost",
+      "url": "https://news.pts.org.tw/article/838528",
+      "date": "2026-12-03"
+    },
+    {
+      "n": 15,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "選前民調與選舉結果差異過大 內政部要出手修法了",
+      "title_en": "Polls far off the results: Interior Ministry moves toward legal changes",
+      "url": "https://www.chinatimes.com/realtimenews/20261203004371-260407",
+      "date": "2026-12-03"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "選舉人名冊",
+      "pinyin": "xuǎnjǔrén míngcè",
+      "zhuyin": "ㄒㄩㄢˇ ㄐㄩˇ ㄖㄣˊ ㄇㄧㄥˊ ㄘㄜˋ",
+      "en": "voter register",
+      "note": "The roll of eligible voters kept at each polling station."
+    },
+    {
+      "zh": "用餘票",
+      "pinyin": "yòngyúpiào",
+      "zhuyin": "ㄩㄥˋ ㄩˊ ㄆㄧㄠˋ",
+      "en": "unused ballots",
+      "note": "Blank ballots left over at a polling station, bagged and stored after counting."
+    },
+    {
+      "zh": "驗票",
+      "pinyin": "yàn piào",
+      "zhuyin": "ㄧㄢˋ ㄆㄧㄠˋ",
+      "en": "recount",
+      "note": "Inspection and recount of ballots, which a close runner-up can request from a court."
+    },
+    {
+      "zh": "張嘉郡",
+      "pinyin": "zhāng jiā jùn",
+      "zhuyin": "ㄓㄤ ㄐㄧㄚ ㄐㄩㄣˋ",
+      "en": "Chang Chia-chun",
+      "note": "Kuomintang candidate for Yunlin County magistrate in 2026."
+    },
+    {
+      "zh": "國民黨",
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "Kuomintang (KMT), the main opposition party (blue camp)."
+    },
+    {
+      "zh": "劉建國",
+      "pinyin": "liú jiàn guó",
+      "zhuyin": "ㄌㄧㄡˊ ㄐㄧㄢˋ ㄍㄨㄛˊ",
+      "en": "Liu Chien-kuo",
+      "note": "Democratic Progressive Party winner of the Yunlin County magistrate race in 2026."
+    },
+    {
+      "zh": "民進黨",
+      "pinyin": "mín jìn dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ",
+      "en": "Democratic Progressive Party",
+      "note": "Democratic Progressive Party, Taiwan's governing party (green camp)."
+    },
+    {
+      "zh": "雲林地方法院",
+      "pinyin": "Yúnlín Dìfāng Fǎyuàn",
+      "zhuyin": "ㄩㄣˊ ㄌㄧㄣˊ ㄉㄧˋ ㄈㄤ ㄈㄚˇ ㄩㄢˋ",
+      "en": "Yunlin District Court",
+      "note": "The district court handling the Yunlin magistrate recount."
+    },
+    {
+      "zh": "游淑貞",
+      "pinyin": "yóu shú zhēn",
+      "zhuyin": "ㄧㄡˊ ㄕㄨˊ ㄓㄣ",
+      "en": "Yu Shu-chen",
+      "note": "Kuomintang winner of the Hualien County magistrate race in 2026."
+    },
+    {
+      "zh": "張峻",
+      "pinyin": "zhāng jùn",
+      "zhuyin": "ㄓㄤ ㄐㄩㄣˋ",
+      "en": "Chang Chun",
+      "note": "Speaker of the Hualien County Council, independent candidate for magistrate in 2026."
+    },
+    {
+      "zh": "花蓮地方法院",
+      "pinyin": "Huālián Dìfāng Fǎyuàn",
+      "zhuyin": "ㄏㄨㄚ ㄌㄧㄢˊ ㄉㄧˋ ㄈㄤ ㄈㄚˇ ㄩㄢˋ",
+      "en": "Hualien District Court",
+      "note": "The court handling the Hualien recount."
+    },
+    {
+      "zh": "票袋",
+      "pinyin": "piào dài",
+      "zhuyin": "ㄆㄧㄠˋ ㄉㄞˋ",
+      "en": "ballot bag",
+      "note": "The sealed bag in which a polling station's ballots are stored after counting."
+    },
+    {
+      "zh": "卓榮泰",
+      "pinyin": "zhuó róng tài",
+      "zhuyin": "ㄓㄨㄛˊ ㄖㄨㄥˊ ㄊㄞˋ",
+      "en": "Cho Jung-tai",
+      "note": "Premier of Taiwan, Democratic Progressive Party."
+    },
+    {
+      "zh": "中選會",
+      "pinyin": "zhōng xuǎn huì",
+      "zhuyin": "ㄓㄨㄥ ㄒㄩㄢˇ ㄏㄨㄟˋ",
+      "en": "Central Election Commission",
+      "note": "Central Election Commission, which runs and certifies elections."
+    },
+    {
+      "zh": "行政疏失",
+      "pinyin": "xíngzhèng shūshī",
+      "zhuyin": "ㄒㄧㄥˊ ㄓㄥˋ ㄕㄨ ㄕ",
+      "en": "administrative negligence",
+      "note": "An official's lapse in carrying out procedures, a common charge after a bureaucratic error."
+    },
+    {
+      "zh": "游盈隆",
+      "pinyin": "Yóu Yínglóng",
+      "zhuyin": "ㄧㄡˊ ㄧㄥˊ ㄌㄨㄥˊ",
+      "en": "Michael You",
+      "note": "Chairman of the Central Election Commission."
+    },
+    {
+      "zh": "無效票",
+      "pinyin": "wúxiào piào",
+      "zhuyin": "ㄨˊ ㄒㄧㄠˋ ㄆㄧㄠˋ",
+      "en": "invalid ballot",
+      "note": "A ballot not counted because it is marked wrongly, often called 廢票 in speech."
+    },
+    {
+      "zh": "黃國昌",
+      "pinyin": "huáng guó chāng",
+      "zhuyin": "ㄏㄨㄤˊ ㄍㄨㄛˊ ㄔㄤ",
+      "en": "Huang Kuo-chang",
+      "note": "Chairman of the Taiwan People's Party."
+    },
+    {
+      "zh": "民眾黨",
+      "pinyin": "mín zhòng dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄓㄨㄥˋ ㄉㄤˇ",
+      "en": "Taiwan People's Party",
+      "note": "Taiwan People's Party (TPP), the smaller opposition party (white camp)."
+    },
+    {
+      "zh": "內政部",
+      "pinyin": "nèizhèngbù",
+      "zhuyin": "ㄋㄟˋ ㄓㄥˋ ㄅㄨˋ",
+      "en": "Ministry of the Interior",
+      "note": "The ministry in charge of police, household registration and election law."
+    },
+    {
+      "zh": "賄選",
+      "pinyin": "huì xuǎn",
+      "zhuyin": "ㄏㄨㄟˋ ㄒㄩㄢˇ",
+      "en": "vote-buying",
+      "note": "Buying votes, a criminal offense."
+    },
+    {
+      "zh": "法務部",
+      "pinyin": "fǎwùbù",
+      "zhuyin": "ㄈㄚˇ ㄨˋ ㄅㄨˋ",
+      "en": "Ministry of Justice",
+      "note": "The ministry that oversees prosecutors and prisons."
+    },
+    {
+      "zh": "民調",
+      "pinyin": "míndiào",
+      "zhuyin": "ㄇㄧㄣˊ ㄉㄧㄠˋ",
+      "en": "opinion poll",
+      "note": "Short for 民意調查, a public opinion survey."
+    },
+    {
+      "zh": "九合一",
+      "pinyin": "jiǔ hé yī",
+      "zhuyin": "ㄐㄧㄡˇ ㄏㄜˊ ㄧ",
+      "en": "nine-in-one",
+      "note": "The nine-in-one local elections, in which nine levels of local office are chosen on one day."
+    }
+  ],
+  "chart": null
+}

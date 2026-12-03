@@ -1,0 +1,383 @@
+{
+  "id": "beijing-taitung-fruit-after-vote",
+  "date": "2026-12-03",
+  "beat": "cross-strait",
+  "headline": "Taipei says Beijing timed new Taitung fruit approvals to the Kuomintang's win, as Kinmen and Shanghai links come under review",
+  "headline_zh": "選後中國增40家台東釋迦輸入名單　梁文傑：時機點巧妙",
+  "context": "Beijing has used access to its market for Taiwanese farm goods as a political lever, and Taitung's atemoya growers depend heavily on Chinese buyers.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Taiwan's 陸委會 (Mainland Affairs Council) said on Thursday that Beijing had timed its approval of more Taitung atemoya (鳳梨釋迦) growers for export to China to follow the Kuomintang's victory in the county, and warned farmers that such access could be withdrawn at any time. [1][4][12]",
+        "China's 海關總署 (General Administration of Customs) on Nov. 30 registered 39 orchards and one packing house, all in Taitung, the Liberty Times and Want Daily reported. [4][15] 朱鳳蓮 (Zhu Fenglian), spokeswoman for Beijing's 國台辦 (Taiwan Affairs Office), said the step answered growers' expectations and rested on the political basis of upholding the 1992 consensus (九二共識) and opposing Taiwan independence. [3]",
+        "梁文傑 (Liang Wen-chieh), the council's deputy head and spokesman, said the announcement was \"very cleverly timed\" and that \"if the Taitung County magistrate election had produced a different result, there might not have been such an announcement\" (translated). [1][12] He said Beijing blocks access, waits for political commitments, then releases it, and that \"what it gives you today could be taken away tomorrow\" (translated). [1][12] On Nov. 28 the 國民黨 (Kuomintang)'s 吳秀華 (Wu Hsiu-hua) won 61.35 percent of the vote against 36.39 percent for 陳瑩 (Chen Ying) of the 民進黨 (Democratic Progressive Party). [1]",
+        "Ms. Wu, now magistrate-elect, said a group from China's Hunan province planned to buy nine more containers, about 111 tonnes worth about NT$20.13 million, by January 2027, and that growers should not depend on a single market. [2] The Kuomintang's communications chief, 陳以信 (Chen Yi-hsin), said Mr. Liang should first reflect on his own remarks about the fruit in June, adding: \"Farmers need orders, the people need peace, voters need respect\" (translated). [6] The 農業部 (Ministry of Agriculture) said it had not been notified through the cross-strait channel and called the Chinese market highly risky. [5]",
+        "Mr. Liang also said Kinmen's Kuomintang magistrate-elect, 陳玉珍 (Chen Yu-jen), who met the Taiwan Affairs Office director 宋濤 (Song Tao) in Beijing after the vote, should not take up matters reserved for the central government, such as a Kinmen-Xiamen bridge (金廈大橋), which Ms. Zhu had promoted on Wednesday. [8][3]",
+        "On the Taipei-Shanghai Twin City Forum (雙城論壇), planned for mid- to late December, Mr. Liang said the Shanghai delegation list submitted by the 台北市政府 (Taipei City Government) was incomplete and would be reviewed next week. [9] The city said Shanghai would complete it on Friday. [10] Mr. Liang said the delegation's rank was unclear after Shanghai's Communist Party chief, 陳吉寧 (Chen Jining), came under investigation. [9][16]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "Beijing suspended imports of Taiwanese atemoyas in September 2021, citing pests, and partly resumed them in June 2023 for 25 orchards and three packing facilities in Taitung, Focus Taiwan reported; the Liberty Times said the resumption required accepting the 1992 consensus. [12][4] After the vote, the Taiwan Affairs Office said changes in Taiwan's politics could not stop \"reunification,\" Reuters reported. [13] On Wednesday it also called the legislator 沈伯洋 (Puma Shen) \"a pawn planted in Taiwan by external forces\" (translated). [3][11] Mr. Liang estimated that 85 percent of the more than two million trips this year on the mini three links (小三通) ferry routes were made by travelers from Taiwan going on to China. [14]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Mr. Liang said Beijing was choosing whom to win over and whom to hit with growing precision, that the council would keep watching, and urged farmers not to treat such access as a stable market. [1] The governing party's caucus whip, 莊瑞雄 (Chuang Jui-hsiung), called the move a two-handed strategy of buying fruit while sending military aircraft, and the legislator 許智傑 (Hsu Chih-chieh) said it followed the Communist Party's habitual pattern of \"nurture, trap, kill\" (養套殺), the Liberty Times reported. [7] The Taiwan Affairs Office said it would study requests raised by Kinmen's representatives and would deepen contacts with the Kuomintang and with counties on the basis of the 1992 consensus. [3] Mr. Chen of the Kuomintang said the council should help farmers sell fruit rather than read every sale politically. [6]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Who will lead Shanghai's delegation, and whether all its members will be admitted, depends on next week's review. [9] Ms. Wu said growers still face transport costs and tariffs. [2]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Stressed the political conditions Beijing attaches to the trade and gave space to governing-party lawmakers who called it a \"nurture, trap, kill\" tactic, along with the agriculture ministry's warning about the Chinese market."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, China Times (Want Daily), TVBS",
+      "text": "United Daily News led with the Kuomintang's rebuttal of Mr. Liang; China Times's Want Daily set out both Beijing's explanation and the council's criticism; TVBS headlined Beijing's statement that it was answering growers' expectations."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, PTS, Focus Taiwan",
+      "text": "Reported the council's remarks alongside the election figures and the 2021 ban, and grouped the fruit decision with Kinmen and the Shanghai forum."
+    },
+    {
+      "camp": "prc",
+      "outlets": "Taiwan Affairs Office",
+      "text": "Presented the approvals as a goodwill step for Taiwanese growers made on the basis of the 1992 consensus, and promoted a Kinmen-Xiamen bridge."
+    },
+    {
+      "camp": "international",
+      "outlets": "Reuters (as carried by Nikkei Asia)",
+      "text": "Framed Beijing's response to the election as a renewed call for unification after the governing party doubled its local seats."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "選後中國增40家台東釋迦輸入名單　梁文傑：時機點巧妙",
+      "title_en": "China adds 40 Taitung atemoya suppliers after the vote; Liang Wen-chieh: clever timing",
+      "url": "https://www.cna.com.tw/news/acn/202612030160.aspx",
+      "date": "2026-12-03"
+    },
+    {
+      "n": 2,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "吳秀華：中國採購台東鳳梨釋迦　訂單逾2000萬元",
+      "title_en": "Wu Hsiu-hua: Chinese buyer orders over NT$20 million of Taitung atemoya",
+      "url": "https://www.cna.com.tw/news/acn/202612030210.aspx",
+      "date": "2026-12-03"
+    },
+    {
+      "n": 3,
+      "outlet": "Taiwan Affairs Office",
+      "lean": "prc",
+      "title": "国务院台办新闻发布会辑录（2026-12-02）",
+      "title_en": "Transcript of the Taiwan Affairs Office news conference, Dec. 2, 2026",
+      "url": "https://www.gwytb.gov.cn/xwdt/xwfb/xwfbh/202612/t20261202_12827845.htm",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 4,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "選後中共增40台東釋迦果園准入 梁文傑酸：時間抓得非常巧妙",
+      "title_en": "After the vote, Beijing admits 40 more Taitung atemoya orchards; Liang Wen-chieh: very cleverly timed",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5661783",
+      "date": "2026-12-03"
+    },
+    {
+      "n": 5,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "中國選擇性開放特定釋迦果園與包裝場輸入 農業部籲回歸正式平台協商",
+      "title_en": "China selectively opens to certain atemoya orchards; agriculture ministry urges talks through the formal channel",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5660671",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 6,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "陸委會將釋迦銷陸掛鉤選舉 陳以信反嗆梁文傑：先檢討失言害慘陳瑩",
+      "title_en": "MAC ties fruit sales to the election; Chen Yi-hsin hits back at Liang: first reflect on the gaffe that hurt Chen Ying",
+      "url": "https://udn.com/news/story/6656/9918838",
+      "date": "2026-12-03"
+    },
+    {
+      "n": 7,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "中國推選後大禮包 綠委批兩手策略：「養套殺」故技重施",
+      "title_en": "China offers a post-election gift; DPP lawmakers call it a two-handed 'nurture, trap, kill' strategy",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5660771",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 8,
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "陳玉珍選後赴北京會宋濤 陸委會：盼交流兼顧國家利益",
+      "title_en": "Chen Yu-jen meets Song Tao in Beijing after the vote; MAC hopes exchanges respect national interests",
+      "url": "https://news.pts.org.tw/article/838526",
+      "date": "2026-12-03"
+    },
+    {
+      "n": 9,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "雙城論壇誰來台？陸委會：名單尚不完整　預計下週審查",
+      "title_en": "Who comes for the Twin City Forum? MAC: list incomplete, review next week",
+      "url": "https://www.cna.com.tw/news/acn/202612030114.aspx",
+      "date": "2026-12-03"
+    },
+    {
+      "n": 10,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "陸委會指雙城論壇訪團名單不完整 北市府：上海方明補齊",
+      "title_en": "MAC says forum delegation list incomplete; Taipei City: Shanghai will complete it tomorrow",
+      "url": "https://www.chinatimes.com/realtimenews/20261203004537-260407",
+      "date": "2026-12-03"
+    },
+    {
+      "n": 11,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "國台辦批沈伯洋是外部勢力棋子　梁文傑：典型說法勿隨中共起舞",
+      "title_en": "TAO calls Puma Shen a pawn of external forces; Liang: a typical line, don't dance to Beijing's tune",
+      "url": "https://www.cna.com.tw/news/acn/202612030133.aspx",
+      "date": "2026-12-03"
+    },
+    {
+      "n": 12,
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "MAC questions Beijing's motives behind Taitung fruit import measures",
+      "title_en": "MAC questions Beijing's motives behind Taitung fruit import measures",
+      "url": "https://focustaiwan.tw/politics/202612030018",
+      "date": "2026-12-03"
+    },
+    {
+      "n": 13,
+      "outlet": "Reuters (as carried by Nikkei Asia)",
+      "lean": "international",
+      "title": "China responds to Taiwan election with new call for 'reunification'",
+      "title_en": "China responds to Taiwan election with new call for 'reunification'",
+      "url": "https://asia.nikkei.com/politics/international-relations/taiwan-tensions/china-responds-to-taiwan-election-with-new-call-for-reunification",
+      "date": "2026-11-29"
+    },
+    {
+      "n": 14,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "小三通客運量創高　梁文傑：中轉赴陸旅遊占85%偏離設計原意",
+      "title_en": "Mini three links traffic hits record; Liang: 85% are transit trips to China, straying from the original purpose",
+      "url": "https://www.cna.com.tw/news/acn/202612030202.aspx",
+      "date": "2026-12-03"
+    },
+    {
+      "n": 15,
+      "outlet": "China Times (Want Daily)",
+      "lean": "blue",
+      "title": "陸選後放行40家台東釋迦果園  陸委會揭統戰套路",
+      "title_en": "Beijing clears 40 Taitung atemoya orchards after the vote; MAC lays out the united-front playbook",
+      "url": "https://www.chinatimes.com/realtimenews/20261203002925-260409",
+      "date": "2026-12-03"
+    },
+    {
+      "n": 16,
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Taiwan to review Shanghai delegation's visit for Twin-City Forum",
+      "title_en": "Taiwan to review Shanghai delegation's visit for Twin-City Forum",
+      "url": "https://focustaiwan.tw/politics/202612030011",
+      "date": "2026-12-03"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "陸委會",
+      "pinyin": "lù wěi huì",
+      "zhuyin": "ㄌㄨˋ ㄨㄟˇ ㄏㄨㄟˋ",
+      "en": "Mainland Affairs Council",
+      "note": "Mainland Affairs Council, the cabinet agency for China policy."
+    },
+    {
+      "zh": "鳳梨釋迦",
+      "pinyin": "fènglí shìjiā",
+      "zhuyin": "ㄈㄥˋ ㄌㄧˊ ㄕˋ ㄐㄧㄚ",
+      "en": "atemoya",
+      "note": "A cross of the sugar apple and the cherimoya grown mainly in Taitung, much of it sold to China."
+    },
+    {
+      "zh": "海關總署",
+      "pinyin": "hǎi guān zǒng shǔ",
+      "zhuyin": "ㄏㄞˇ ㄍㄨㄢ ㄗㄨㄥˇ ㄕㄨˇ",
+      "en": "General Administration of Customs",
+      "note": "China's customs agency, which decides which foreign farms may export to China."
+    },
+    {
+      "zh": "朱鳳蓮",
+      "pinyin": "zhū fèng lián",
+      "zhuyin": "ㄓㄨ ㄈㄥˋ ㄌㄧㄢˊ",
+      "en": "Zhu Fenglian",
+      "note": "Spokeswoman of China's Taiwan Affairs Office."
+    },
+    {
+      "zh": "國台辦",
+      "pinyin": "guó tái bàn",
+      "zhuyin": "ㄍㄨㄛˊ ㄊㄞˊ ㄅㄢˋ",
+      "en": "Taiwan Affairs Office",
+      "note": "Taiwan Affairs Office, Beijing's agency for Taiwan policy."
+    },
+    {
+      "zh": "九二共識",
+      "pinyin": "jiǔ èr gòngshì",
+      "zhuyin": "ㄐㄧㄡˇ ㄦˋ ㄍㄨㄥˋ ㄕˋ",
+      "en": "1992 consensus",
+      "note": "A disputed understanding on 'one China' that Beijing and the Kuomintang cite and the DPP rejects."
+    },
+    {
+      "zh": "梁文傑",
+      "pinyin": "Liáng Wénjié",
+      "zhuyin": "ㄌㄧㄤˊ ㄨㄣˊ ㄐㄧㄝˊ",
+      "en": "Liang Wen-chieh",
+      "note": "Deputy head and spokesman of the Mainland Affairs Council."
+    },
+    {
+      "zh": "國民黨",
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "Kuomintang (KMT), the main opposition party (blue camp)."
+    },
+    {
+      "zh": "吳秀華",
+      "pinyin": "Wú Xiùhuá",
+      "zhuyin": "ㄨˊ ㄒㄧㄡˋ ㄏㄨㄚˊ",
+      "en": "Wu Hsiu-hua",
+      "note": "Speaker of the Taitung County Council, Kuomintang, elected Taitung County magistrate in 2026."
+    },
+    {
+      "zh": "陳瑩",
+      "pinyin": "Chén Yíng",
+      "zhuyin": "ㄔㄣˊ ㄧㄥˊ",
+      "en": "Chen Ying",
+      "note": "Democratic Progressive Party legislator who lost the 2026 Taitung County magistrate race."
+    },
+    {
+      "zh": "民進黨",
+      "pinyin": "mín jìn dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ",
+      "en": "Democratic Progressive Party",
+      "note": "Democratic Progressive Party, Taiwan's governing party (green camp)."
+    },
+    {
+      "zh": "陳以信",
+      "pinyin": "Chén Yǐxìn",
+      "zhuyin": "ㄔㄣˊ ㄧˇ ㄒㄧㄣˋ",
+      "en": "Chen Yi-hsin",
+      "note": "Director of the Kuomintang's Culture and Communications Committee."
+    },
+    {
+      "zh": "農業部",
+      "pinyin": "nóng yè bù",
+      "zhuyin": "ㄋㄨㄥˊ ㄧㄝˋ ㄅㄨˋ",
+      "en": "Ministry of Agriculture",
+      "note": "Taiwan's farm ministry."
+    },
+    {
+      "zh": "陳玉珍",
+      "pinyin": "Chén Yùzhēn",
+      "zhuyin": "ㄔㄣˊ ㄩˋ ㄓㄣ",
+      "en": "Chen Yu-jen",
+      "note": "Kuomintang legislator for Kinmen, elected Kinmen County magistrate in 2026."
+    },
+    {
+      "zh": "宋濤",
+      "pinyin": "Sòng Tāo",
+      "zhuyin": "ㄙㄨㄥˋ ㄊㄠ",
+      "en": "Song Tao",
+      "note": "Director of China's Taiwan Affairs Office."
+    },
+    {
+      "zh": "金廈大橋",
+      "pinyin": "jīn xià dà qiáo",
+      "zhuyin": "ㄐㄧㄣ ㄒㄧㄚˋ ㄉㄚˋ ㄑㄧㄠˊ",
+      "en": "Kinmen-Xiamen bridge",
+      "note": "A bridge Beijing proposes to link Kinmen to Xiamen; Taiwan's government has not approved it."
+    },
+    {
+      "zh": "小三通",
+      "pinyin": "xiǎo sān tōng",
+      "zhuyin": "ㄒㄧㄠˇ ㄙㄢ ㄊㄨㄥ",
+      "en": "mini three links",
+      "note": "Direct ferry and trade links between Kinmen and Matsu and the nearby Chinese coast."
+    },
+    {
+      "zh": "雙城論壇",
+      "pinyin": "shuāng chéng lùn tán",
+      "zhuyin": "ㄕㄨㄤ ㄔㄥˊ ㄌㄨㄣˋ ㄊㄢˊ",
+      "en": "Twin City Forum",
+      "note": "The annual Taipei-Shanghai city forum."
+    },
+    {
+      "zh": "台北市政府",
+      "pinyin": "Táiběi Shì Zhèngfǔ",
+      "zhuyin": "ㄊㄞˊ ㄅㄟˇ ㄕˋ ㄓㄥˋ ㄈㄨˇ",
+      "en": "Taipei City Government",
+      "note": "The city administration led by the mayor of Taipei; often shortened to 北市府."
+    },
+    {
+      "zh": "陳吉寧",
+      "pinyin": "Chén Jíníng",
+      "zhuyin": "ㄔㄣˊ ㄐㄧˊ ㄋㄧㄥˊ",
+      "en": "Chen Jining",
+      "note": "Communist Party secretary of Shanghai and Politburo member, placed under investigation in November 2026."
+    },
+    {
+      "zh": "沈伯洋",
+      "pinyin": "shěn bó yáng",
+      "zhuyin": "ㄕㄣˇ ㄅㄛˊ ㄧㄤˊ",
+      "en": "Puma Shen",
+      "note": "Democratic Progressive Party legislator and the party's 2026 Taipei mayoral candidate."
+    },
+    {
+      "zh": "許智傑",
+      "pinyin": "Xǔ Zhìjié",
+      "zhuyin": "ㄒㄩˇ ㄓˋ ㄐㄧㄝˊ",
+      "en": "Hsu Chih-chieh",
+      "note": "Democratic Progressive Party legislator."
+    },
+    {
+      "zh": "莊瑞雄",
+      "pinyin": "Zhuāng Ruìxióng",
+      "zhuyin": "ㄓㄨㄤ ㄖㄨㄟˋ ㄒㄩㄥˊ",
+      "en": "Chuang Jui-hsiung",
+      "note": "Democratic Progressive Party legislator and the party caucus's secretary-general (whip)."
+    },
+    {
+      "zh": "養套殺",
+      "pinyin": "yǎng tào shā",
+      "zhuyin": "ㄧㄤˇ ㄊㄠˋ ㄕㄚ",
+      "en": "nurture, trap, kill",
+      "note": "A phrase used in Taiwan for a strategy of building dependence on the Chinese market and then cutting it off."
+    }
+  ],
+  "chart": null
+}
