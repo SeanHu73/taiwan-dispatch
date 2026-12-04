@@ -1,0 +1,297 @@
+{
+  "id": "hualien-recount-begins-yunlin-registers-found",
+  "date": "2026-12-04",
+  "beat": "politics",
+  "headline": "Hualien recount begins as Yunlin's missing voter registers turn up and Taitung's magistrate-elect is questioned",
+  "headline_zh": "花蓮縣長選舉驗票　截至中午張峻、游淑貞都有增加票數",
+  "context": "Two county magistrate races on Nov. 28 were decided by 357 votes in Hualien and 173 in Yunlin, and the runners-up asked courts to recount every ballot.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "A court began recounting (重新計票) the ballots in the Hualien County magistrate race on Friday, a Yunlin court found two voter registers (選舉人名冊) missing from its own disputed race, and Taitung prosecutors questioned that county's magistrate-elect as a defendant (被告). [1][2][6][9]",
+        "In Hualien, 游淑貞 (Yu Shu-chen) of the 國民黨 (Kuomintang) won 63,013 votes to 62,656 for 張峻 (Chang Chun), an independent, a margin of 357, SETN reported. [4] Eight teams from the 花蓮地方法院 (Hualien District Court), each including a judge and a lawyer for each candidate, are checking 344 ballot boxes (票匭) and ruling on nearly 170,000 ballots one by one. [1][2]",
+        "On the first day the court finished 52 polling stations and recorded problems including unsealed ballot bags and register counts that did not match the ballots, United Daily News reported. By midday, the campaigns said Mr. Chang had gained six votes and Ms. Yu two, the Central News Agency reported, but his lawyers later decided not to release figures until the recount ends. [1][5] One of his lawyers said at least two polling stations in Xincheng had one more ballot cast than voters recorded as collecting ballots. [4][5]",
+        "In Yunlin, where 劉建國 (Liu Chien-kuo) of the 民進黨 (Democratic Progressive Party) beat the Kuomintang's 張嘉郡 (Chang Chia-chun) by 173 votes, the 雲林地方法院 (Yunlin District Court) found the two registers in a bag of voter notices at the Douliu city office. [6][7] A court spokesman said workers may have mixed up bags of similar color. [6][8] One bag of unused ballots (用餘票) is still missing, and the recount begins on Monday, Dec. 7. [6] The county's magistrate, 張麗善 (Chang Li-shan), rejected suggestions that her government had interfered: \"If someone wanted to rig the vote, they would at least do it more cleverly. They would not rig it so that they lost\" (translated). [3]",
+        "In Taitung, the 台東地檢署 (Taitung District Prosecutors Office) questioned 吳秀華 (Wu Hsiu-hua), the county council speaker and the Kuomintang's magistrate-elect, as a defendant in an inquiry into whether the widening of a farm road illegally benefited (圖利) others, and released her without bail. [9][10][11] \"It is all part of the process. Explaining it clearly is enough,\" she said (translated). [10] Her brother, 吳俊立 (Wu Chun-li), a former magistrate, was released on bail in October. [9] Investigators said the inquiry could conclude as early as next week. [9]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The case began with an independent county councilor's allegation that the county government used public money to widen a road to a resort invested in by the Wu family from three meters to more than nine, occupying state land, the Central News Agency reported. [9]",
+        "The 中選會 (Central Election Commission) certified the winners of the Nov. 28 local races on Friday, listing Ms. Yu, Mr. Liu and Ms. Wu among the county magistrates-elect. [12]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Reports differ on when the Hualien recount will end. United Daily News said the court expects six working days, ending next Friday, while the Liberty Times said the court's initial estimate was Wednesday, Dec. 9; the law requires it to finish within 20 days. [2][5][1]",
+        "Mr. Chang's camp also says some ballot-bag seals were opened early and that people without staff badges entered a Xincheng polling station on voting day, and has asked prosecutors to investigate. [3][4] The cause of the extra ballots is not known. [5] Accounts of the Taitung road differ: TVBS reported critics' figure of eight meters against a seven-meter limit, while the Central News Agency cited the councilor's figure of more than nine. [11][9]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times, SETN",
+      "text": "Highlighted the irregularities raised by Mr. Chang's lawyers, with the Liberty Times headline calling the extra ballots suspicious."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, TVBS",
+      "text": "Led on the recovered Yunlin registers and the color mix-up, set out the Hualien court's procedures, and gave prominence to the questioning of Taitung's magistrate-elect."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Public Television Service",
+      "text": "Reported both camps' statements, the court's procedures and the Yunlin magistrate's rejection of interference claims."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "花蓮縣長選舉驗票　截至中午張峻、游淑貞都有增加票數",
+      "title_en": "Hualien magistrate recount: by noon both Chang Chun and Yu Shu-chen had gained votes",
+      "url": "https://www.cna.com.tw/news/asoc/202612040145.aspx",
+      "date": "2026-12-04"
+    },
+    {
+      "n": 2,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "花蓮縣長選舉重新計票！首日結果法院不公布 估下周五完成驗票",
+      "title_en": "Hualien recount: court will not publish first-day results, expects to finish next Friday",
+      "url": "https://udn.com/news/story/125082/9921071",
+      "date": "2026-12-04"
+    },
+    {
+      "n": 3,
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "花蓮縣長選舉重新計票啟動 張峻、游淑貞首日皆未現身",
+      "title_en": "Hualien recount starts; neither Chang Chun nor Yu Shu-chen appears on the first day",
+      "url": "https://news.pts.org.tw/article/838708",
+      "date": "2026-12-04"
+    },
+    {
+      "n": 4,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "花蓮縣長驗票　張峻陣營揭「2投開票所」有異：投票數竟比領票數還多",
+      "title_en": "Hualien recount: Chang camp says two polling stations had more ballots cast than collected",
+      "url": "https://www.setn.com/news/1949764",
+      "date": "2026-12-04"
+    },
+    {
+      "n": 5,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "有詭！花蓮新城鄉2投開票所驗票 「投票數比領票數多1張」",
+      "title_en": "Suspicious: two Xincheng polling stations had one more ballot cast than collected",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5663379",
+      "date": "2026-12-04"
+    },
+    {
+      "n": 6,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "雲林縣長選舉遺失2名冊　地院赴斗六公所存票處尋獲",
+      "title_en": "Yunlin's two missing registers found by the court at Douliu city office storage",
+      "url": "https://www.cna.com.tw/news/asoc/202612040109.aspx",
+      "date": "2026-12-04"
+    },
+    {
+      "n": 7,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "找到了！雲林縣長選舉遺失2本名冊 斗六公所存票處尋獲",
+      "title_en": "Found: Yunlin's two missing registers located at Douliu city office",
+      "url": "https://udn.com/news/story/125082/9919894",
+      "date": "2026-12-04"
+    },
+    {
+      "n": 8,
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "雲林縣長消失的選舉人名冊找到了　竟是「顏色太像」裝錯袋",
+      "title_en": "Yunlin's missing registers found, packed in the wrong bag because the colors were too similar",
+      "url": "https://news.tvbs.com.tw/politics/4060657",
+      "date": "2026-12-04"
+    },
+    {
+      "n": 9,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台東農路弊案吳秀華無保請回  近日將偵結",
+      "title_en": "Taitung farm road case: Wu Hsiu-hua released without bail; inquiry to conclude soon",
+      "url": "https://www.cna.com.tw/news/asoc/202612040234.aspx",
+      "date": "2026-12-04"
+    },
+    {
+      "n": 10,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台東農路案　台東縣長當選人吳秀華列被告訊後請回",
+      "title_en": "Taitung magistrate-elect Wu Hsiu-hua questioned as defendant in farm road case and released",
+      "url": "https://www.cna.com.tw/news/asoc/202612040118.aspx",
+      "date": "2026-12-04"
+    },
+    {
+      "n": 11,
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "剛當選縣長！　就職前先遭被告身分約談　吳秀華無保請回",
+      "title_en": "Newly elected magistrate questioned as defendant before taking office; Wu released without bail",
+      "url": "https://news.tvbs.com.tw/politics/4060853",
+      "date": "2026-12-04"
+    },
+    {
+      "n": 12,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "中選會公告115年直轄市長、縣市長、議員當選名單",
+      "title_en": "Central Election Commission announces the 2026 mayors, magistrates and councilors elected",
+      "url": "https://www.cna.com.tw/news/aipl/202612040238.aspx",
+      "date": "2026-12-04"
+    }
+  ],
+  "chart": null,
+  "terms": [
+    {
+      "zh": "重新計票",
+      "pinyin": "chóng xīn jì piào",
+      "zhuyin": "ㄔㄨㄥˊ ㄒㄧㄣ ㄐㄧˋ ㄆㄧㄠˋ",
+      "en": "recount",
+      "note": "A court-supervised recount of every ballot in an election."
+    },
+    {
+      "zh": "選舉人名冊",
+      "pinyin": "xuǎnjǔrén míngcè",
+      "zhuyin": "ㄒㄩㄢˇ ㄐㄩˇ ㄖㄣˊ ㄇㄧㄥˊ ㄘㄜˋ",
+      "en": "voter register",
+      "note": "The roll of eligible voters kept at each polling station."
+    },
+    {
+      "zh": "被告",
+      "pinyin": "bèi gào",
+      "zhuyin": "ㄅㄟˋ ㄍㄠˋ",
+      "en": "defendant",
+      "note": "A person formally named as a suspect or defendant in a case."
+    },
+    {
+      "zh": "游淑貞",
+      "pinyin": "yóu shú zhēn",
+      "zhuyin": "ㄧㄡˊ ㄕㄨˊ ㄓㄣ",
+      "en": "Yu Shu-chen",
+      "note": "Kuomintang candidate for Hualien County magistrate in 2026."
+    },
+    {
+      "zh": "國民黨",
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "Kuomintang (KMT), the main opposition party (blue camp)."
+    },
+    {
+      "zh": "張峻",
+      "pinyin": "zhāng jùn",
+      "zhuyin": "ㄓㄤ ㄐㄩㄣˋ",
+      "en": "Chang Chun",
+      "note": "Speaker of the Hualien County Council, independent candidate for magistrate."
+    },
+    {
+      "zh": "花蓮地方法院",
+      "pinyin": "Huālián Dìfāng Fǎyuàn",
+      "zhuyin": "ㄏㄨㄚ ㄌㄧㄢˊ ㄉㄧˋ ㄈㄤ ㄈㄚˇ ㄩㄢˋ",
+      "en": "Hualien District Court",
+      "note": "The court handling the Hualien recount."
+    },
+    {
+      "zh": "票匭",
+      "pinyin": "piàoguǐ",
+      "zhuyin": "ㄆㄧㄠˋ ㄍㄨㄟˇ",
+      "en": "ballot box",
+      "note": "Used for the boxes or sets of ballots from each polling station."
+    },
+    {
+      "zh": "劉建國",
+      "pinyin": "liú jiàn guó",
+      "zhuyin": "ㄌㄧㄡˊ ㄐㄧㄢˋ ㄍㄨㄛˊ",
+      "en": "Liu Chien-kuo",
+      "note": "Democratic Progressive Party legislator and candidate for Yunlin County magistrate in 2026."
+    },
+    {
+      "zh": "民進黨",
+      "pinyin": "mín jìn dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ",
+      "en": "Democratic Progressive Party",
+      "note": "Democratic Progressive Party, Taiwan's governing party (green camp)."
+    },
+    {
+      "zh": "張嘉郡",
+      "pinyin": "zhāng jiā jùn",
+      "zhuyin": "ㄓㄤ ㄐㄧㄚ ㄐㄩㄣˋ",
+      "en": "Chang Chia-chun",
+      "note": "Kuomintang candidate for Yunlin County magistrate in 2026."
+    },
+    {
+      "zh": "雲林地方法院",
+      "pinyin": "Yúnlín Dìfāng Fǎyuàn",
+      "zhuyin": "ㄩㄣˊ ㄌㄧㄣˊ ㄉㄧˋ ㄈㄤ ㄈㄚˇ ㄩㄢˋ",
+      "en": "Yunlin District Court",
+      "note": "The district court handling the Yunlin magistrate recount."
+    },
+    {
+      "zh": "用餘票",
+      "pinyin": "yòngyúpiào",
+      "zhuyin": "ㄩㄥˋ ㄩˊ ㄆㄧㄠˋ",
+      "en": "unused ballots",
+      "note": "Blank ballots left over at a polling station, bagged and stored after the count."
+    },
+    {
+      "zh": "張麗善",
+      "pinyin": "zhāng lì shàn",
+      "zhuyin": "ㄓㄤ ㄌㄧˋ ㄕㄢˋ",
+      "en": "Chang Li-shan",
+      "note": "Magistrate of Yunlin County, Kuomintang."
+    },
+    {
+      "zh": "台東地檢署",
+      "pinyin": "tái dōng dì jiǎn shǔ",
+      "zhuyin": "ㄊㄞˊ ㄉㄨㄥ ㄉㄧˋ ㄐㄧㄢˇ ㄕㄨˇ",
+      "en": "Taitung District Prosecutors Office",
+      "note": "The prosecutors' office for Taitung County."
+    },
+    {
+      "zh": "吳秀華",
+      "pinyin": "Wú Xiùhuá",
+      "zhuyin": "ㄨˊ ㄒㄧㄡˋ ㄏㄨㄚˊ",
+      "en": "Wu Hsiu-hua",
+      "note": "Speaker of the Taitung County Council, Kuomintang, elected Taitung County magistrate in 2026."
+    },
+    {
+      "zh": "圖利",
+      "pinyin": "tú lì",
+      "zhuyin": "ㄊㄨˊ ㄌㄧˋ",
+      "en": "illegal benefit",
+      "note": "The offence of an official illegally benefiting others or oneself."
+    },
+    {
+      "zh": "吳俊立",
+      "pinyin": "wú jùn lì",
+      "zhuyin": "ㄨˊ ㄐㄩㄣˋ ㄌㄧˋ",
+      "en": "Wu Chun-li",
+      "note": "Former Taitung County magistrate and brother of Wu Hsiu-hua."
+    },
+    {
+      "zh": "中選會",
+      "pinyin": "zhōng xuǎn huì",
+      "zhuyin": "ㄓㄨㄥ ㄒㄩㄢˇ ㄏㄨㄟˋ",
+      "en": "Central Election Commission",
+      "note": "Central Election Commission, which runs and certifies elections and referendums."
+    }
+  ]
+}

@@ -1,5 +1,6 @@
 {
   "editions": [
+    "2026-12-04",
     "2026-12-03",
     "2026-12-02",
     "2026-12-01",
@@ -9,6 +10,7 @@
     "2026-11-27"
   ],
   "linkdays": [
+    "2026-12-04",
     "2026-12-03",
     "2026-12-02",
     "2026-12-01",
@@ -69,6 +71,12 @@
       "us-section-301-overcapacity-tariff-15-percent",
       "new-taipei-psychiatric-nursing-homes-confinement",
       "taiwan-travelogue-waterstones-fiction-book-of-the-year"
+    ],
+    "2026-12-04": [
+      "cabinet-refuses-20000-handout",
+      "taiex-falls-record-november-outflows",
+      "nuclear-referendum-certified-restart-options",
+      "hualien-recount-begins-yunlin-registers-found"
     ]
   },
   "context": [

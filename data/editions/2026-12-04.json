@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-04",
+  "week": "2026-11-30",
+  "written_hour": 22,
+  "sentence": "The premier refuses to sign the opposition's NT$20,000 handout law, stocks slide as record November outflows are tallied, the nuclear referendum is certified, and Hualien's recount begins.",
+  "source_count": 90,
+  "blocked": [
+    "Liberty Times (ltn.com.tw) - HTTP 403 to direct requests; eight articles and two list or search pages read through a fetch tool that returned summaries rather than full text, and only claims in those summaries were used",
+    "Taipei Times (taipeitimes.com) - HTTP 403",
+    "FTV (ftvnews.com.tw) - HTTP 404 on its realtime list",
+    "The News Lens (thenewslens.com) and CommonWealth (cw.com.tw) - HTTP 403",
+    "Reuters (reuters.com) - HTTP 401; AP, The Guardian, The Diplomat, Financial Times and Bloomberg - HTTP 403",
+    "Nikkei Asia - articles open only to their opening paragraphs (subscription); BBC Taiwan topic link led to an unrelated page",
+    "No report from a listed international outlet was found on the day's four stories; U.S. coverage of the Nvidia hearing came from outlets not on the source list and was not used"
+  ],
+  "audit": {
+    "checked": 172,
+    "corrected": 11,
+    "removed": 4
+  },
+  "stories": [
+    {
+      "id": "cabinet-refuses-20000-handout",
+      "beat": "politics",
+      "headline": "Premier refuses to sign opposition's NT$20,000 cash handout law and offers NT$10,000 instead",
+      "headline_zh": "政院不副署普發2萬特別條例　藍：架空國會強烈譴責",
+      "context": "Taiwan's opposition holds a majority in the legislature, and the premier has repeatedly blocked its laws by declining to countersign them, which keeps them from being promulgated.",
+      "camps": [
+        "independent",
+        "green",
+        "blue"
+      ]
+    },
+    {
+      "id": "taiex-falls-record-november-outflows",
+      "beat": "economy",
+      "headline": "Taiwan stocks fall 2.6 percent as central bank reports record foreign outflows in November",
+      "headline_zh": "股災引爆外資匯出創紀錄　央行穩匯11月外匯存底連3降",
+      "context": "Taiwan's chip-heavy stock market has swung sharply since November, when Nvidia's chief executive, Jensen Huang, resigned for 11 days amid scrutiny of an affair and of chips reaching China.",
+      "camps": [
+        "independent",
+        "blue",
+        "green"
+      ]
+    },
+    {
+      "id": "nuclear-referendum-certified-restart-options",
+      "beat": "energy",
+      "headline": "Election body certifies vote to end 'nuclear-free homeland,' and premier says reactor restarts are options",
+      "headline_zh": "中選會公告　「廢除非核家園」案公投通過",
+      "context": "Taiwan shut its last working reactor in May 2025; on Nov. 28 voters approved an opposition referendum calling on the government to use nuclear power again.",
+      "camps": [
+        "independent",
+        "blue",
+        "green"
+      ]
+    },
+    {
+      "id": "hualien-recount-begins-yunlin-registers-found",
+      "beat": "politics",
+      "headline": "Hualien recount begins as Yunlin's missing voter registers turn up and Taitung's magistrate-elect is questioned",
+      "headline_zh": "花蓮縣長選舉驗票　截至中午張峻、游淑貞都有增加票數",
+      "context": "Two county magistrate races on Nov. 28 were decided by 357 votes in Hualien and 173 in Yunlin, and the runners-up asked courts to recount every ballot.",
+      "camps": [
+        "independent",
+        "blue",
+        "green"
+      ]
+    }
+  ]
+}

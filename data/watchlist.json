@@ -6,11 +6,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "economy",
-      "latest": "A House committee chairman said Nvidia's general counsel disclosed that the company agreed not to move key technology to the U.S. to win Chinese approval of its 2020 Mellanox purchase.",
+      "latest": "Taiwan stocks fell 2.57 percent on fears of tighter U.S. chip export scrutiny after Jensen Huang's Senate testimony.",
       "name": "AI supply chain and U.S. export controls",
       "priority": false,
       "status": "heating",
-      "updated": "2026-12-03",
+      "updated": "2026-12-04",
       "why": "AI server and chip exports are driving double-digit growth, and the statistics agency names new U.S. licensing rules as the main risk to its 2027 forecast."
     },
     {
@@ -19,11 +19,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "cross-strait",
-      "latest": "Beijing cleared 40 more Taitung atemoya suppliers after the vote, which the Mainland Affairs Council called calculated, and the Taiwan Affairs Office called Puma Shen a pawn of external forces.",
+      "latest": "Fifteen Chinese military aircraft crossed the median line in a joint combat readiness patrol, and four Chinese coast guard ships entered Kinmen's restricted waters.",
       "name": "Chinese pressure around the elections and PLA patrols",
       "priority": false,
       "status": "heating",
-      "updated": "2026-12-03",
+      "updated": "2026-12-04",
       "why": "Officials report state media campaigns against a Taipei candidate, and joint combat readiness patrols were reported twice in one week."
     },
     {
@@ -32,23 +32,23 @@
       "added_by": "claude",
       "ask": false,
       "beat": "politics",
-      "latest": "Hualien's recount begins Dec. 4 and Yunlin's on Dec. 7, with two voter registers and a bag of unused ballots still missing; the premier asked for a review of possible negligence.",
+      "latest": "Hualien's recount began Dec. 4, Yunlin's two missing registers were found before its Dec. 7 recount, and Taitung's magistrate-elect was questioned as a defendant.",
       "name": "Local election results and party fallout",
       "priority": false,
       "status": "heating",
-      "updated": "2026-12-03",
+      "updated": "2026-12-04",
       "why": "Counting begins at 4 p.m. on Nov. 28, and the outcomes in Taipei, New Taipei, Taichung and Kaohsiung will shape leadership questions in both major parties ahead of 2028."
     },
     {
       "id": "electricity-rate-review",
       "active": true,
       "added_by": "claude",
-      "ask": false,
+      "ask": true,
       "beat": "energy",
       "latest": "Economic Daily News says the economics ministry backs freezing household rates at the December review; nuclear restarts are now part of the cost debate.",
       "name": "December electricity rate review",
       "priority": false,
-      "status": "steady",
+      "status": "cooling",
       "updated": "2026-11-29",
       "why": "The rate committee meets in December to set prices from Jan. 1 after Taipower calculated a 12.83 percent increase and received a NT$71.1 billion subsidy."
     },
@@ -58,11 +58,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "politics",
-      "latest": "Chiang Wan-an said members want party reform as Kuomintang members float drafting Lu Shiow-yen and Han Kuo-yu; the DPP says it added 3,508 members in six days.",
+      "latest": "A former Kinmen magistrate said he will run for the Kinmen seat, and Kaohsiung's mayor-elect urged the DPP to field a strong candidate there.",
       "name": "Legislative by-elections after the local vote",
       "priority": false,
       "status": "heating",
-      "updated": "2026-12-03",
+      "updated": "2026-12-04",
       "why": "Eight district legislators won local posts, so by-elections are due within three months of the Dec. 25 inauguration and will test both parties' leadership before 2028."
     },
     {
@@ -82,13 +82,13 @@
       "id": "luzhou-nursing-homes-investigation",
       "active": true,
       "added_by": "claude",
-      "ask": true,
+      "ask": false,
       "beat": "society",
-      "latest": "New Taipei says it flagged one home in July and referred it to prosecutors in September; councilors demand past inspection records.",
+      "latest": "Disability groups urged reform of psychiatric home evaluations, and the health ministry said it would revise them and consider unannounced inspections.",
       "name": "New Taipei nursing homes investigation",
       "priority": false,
-      "status": "cooling",
-      "updated": "2026-11-28",
+      "status": "steady",
+      "updated": "2026-12-04",
       "why": "Prosecutors have yet to indict, the health ministry begins unannounced inspections of psychiatric nursing homes next week, and the city says it will seek repayment of placement fees."
     },
     {
@@ -97,11 +97,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "energy",
-      "latest": "Taipower says Maanshan's restart plan is approved pending its own safety checks and a Kuosheng plan is being prepared; the cabinet keeps its three principles.",
+      "latest": "The election commission certified the referendum on Dec. 4, and the premier said restarting Kuosheng and Maanshan and small modular reactors are all options.",
       "name": "Nuclear power referendum and restarts",
       "priority": false,
       "status": "heating",
-      "updated": "2026-11-29",
+      "updated": "2026-12-04",
       "why": "The Nov. 28 vote decides whether the government must abandon its nuclear-free policy, and any reactor restart would still need safety reviews."
     },
     {
@@ -123,11 +123,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "economy",
-      "latest": "Fubon Financial expects half-notch rate rises by year-end and in the first quarter of 2027; the Taiwan dollar weakened to 32.991.",
+      "latest": "Reserves fell US$6.8 billion in November as the central bank countered record foreign outflows; the Taiwan dollar closed at 32.981.",
       "name": "Central bank rates and the Taiwan dollar",
       "priority": false,
-      "status": "steady",
-      "updated": "2026-12-02",
+      "status": "heating",
+      "updated": "2026-12-04",
       "why": "The central bank meets in December with bankers split on a rate rise, while the Taiwan dollar has weakened despite record growth."
     },
     {
@@ -136,11 +136,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "cross-strait",
-      "latest": "The council says Shanghai's delegation list is incomplete and will be reviewed next week; Taipei says Shanghai will complete it on Dec. 4.",
+      "latest": "Taipei says Shanghai has completed its delegation list, which goes to the immigration agency for review on Dec. 7.",
       "name": "Taipei-Shanghai Twin City Forum",
       "priority": false,
-      "status": "heating",
-      "updated": "2026-12-03",
+      "status": "steady",
+      "updated": "2026-12-04",
       "why": "Taipei plans to host the forum in mid- to late December, and the Mainland Affairs Council says it will not approve Shanghai Taiwan affairs officials at deputy director level or above."
     },
     {
@@ -168,6 +168,19 @@
       "status": "new",
       "updated": "2026-12-03",
       "why": "A Hong Kong gang member was jailed for attacking Akio Yaita, and the cabinet is planning Anti-Infiltration Act amendments and studying a foreign agent registry."
+    },
+    {
+      "id": "cash-handout-and-countersignature",
+      "active": true,
+      "added_by": "claude",
+      "ask": false,
+      "beat": "politics",
+      "latest": "Premier Cho Jung-tai declined to countersign the NT$20,000 act, his 11th such refusal according to TVBS; the Kuomintang condemned it.",
+      "name": "Cash handout and the countersignature fight",
+      "priority": false,
+      "status": "new",
+      "updated": "2026-12-04",
+      "why": "The premier refused to sign the opposition's NT$20,000 handout, and the cabinet's NT$10,000 alternative depends on the legislature passing the 2027 budget by Jan. 5."
     }
   ]
 }

@@ -1,0 +1,271 @@
+{
+  "id": "nuclear-referendum-certified-restart-options",
+  "date": "2026-12-04",
+  "beat": "energy",
+  "headline": "Election body certifies vote to end 'nuclear-free homeland,' and premier says reactor restarts are options",
+  "headline_zh": "中選會公告　「廢除非核家園」案公投通過",
+  "context": "Taiwan shut its last working reactor in May 2025; on Nov. 28 voters approved an opposition referendum calling on the government to use nuclear power again.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Taiwan's 中選會 (Central Election Commission) formally certified on Friday that a referendum (公投) to abolish the government's \"nuclear-free homeland\" (非核家園) policy had passed, and Premier 卓榮泰 (Cho Jung-tai) said the cabinet was bound by the result and would respond, including by amending laws (修法). [1][2][4][6]",
+        "The commission said 7,434,677 voters backed the proposal and 4,557,768 opposed it. The yes votes equaled 37.17 percent of the 20,003,835 eligible voters, above the legal threshold of one-quarter of the electorate. [1] Turnout was 62.79 percent, TVBS reported. [2] The question asked: \"Do you support the government using 'nuclear power' to revive the economy, thereby abolishing the 'nuclear-free homeland' energy policy?\" (translated). [1] The law requires the result to be announced within seven days of the vote and sent to the cabinet. [1]",
+        "Answering 羅明才 (Lo Ming-tsai), a 國民黨 (Kuomintang) legislator, Mr. Cho said the options included restarting the 核二 (Kuosheng) and 核三 (Maanshan) plants or otherwise adding nuclear power. [2][4] Asked whether small modular reactors (小型模組化反應爐) were also an option, he replied, \"There are\" (translated). [3][4] \"The content of the amendments must have the consensus of society,\" he said (translated). [3]",
+        "A spokeswoman for 台電 (Taiwan Power Company) said the 核安會 (Nuclear Safety Commission) approved its plan to restart Maanshan on Sept. 24, and that Kuosheng is undergoing the utility's own safety checks. [3] Before Maanshan can run, Taipower must return the reactors to their original safe operating condition and submit a report on that work, the utility said. [3][5] Its general manager said, in remarks the Liberty Times reported on Wednesday, that it expects to submit a restart plan for Kuosheng to the regulator by the end of the year. [5]",
+        "李四川 (Lee Shu-chuan), the incoming mayor of New Taipei, where Kuosheng and the mothballed 核四 (Fourth Nuclear Power Plant) are located, said he would support restarting Kuosheng if it were safe, the Public Television Service reported. [3] The cabinet has said it will judge nuclear power by three conditions: that it is safe, that the waste problem is solved and that society agrees. [2][7]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The referendum was proposed by the Kuomintang caucus and approved for a vote by the legislature on Aug. 14. [2] An earlier referendum on restarting Maanshan, on Aug. 23, 2025, drew 4,341,432 yes votes against 1,511,693 no votes but failed because yes votes fell short of a quarter of the electorate; turnout was 29.53 percent, TVBS reported. [7] This year's yes vote was the highest of the four nuclear referendums in eight years, it said. [2]",
+        "The wording does not name a plant to be restarted or a site for new reactors. [7]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "A TVBS analysis argued that the result could give President 賴清德 (Lai Ching-te)'s government political cover to shift energy policy, since the referendum is policy guidance that does not force a specific restart, leaving the cabinet in control of the pace. It said the cabinet would still face pressure from industry and allies seeking stable low-carbon power, and from local governments over plant sites and nuclear waste. [8]",
+        "Environmental groups quoted by the Public Television Service said aging equipment, earthquake resistance and a site for nuclear waste would decide whether restarts happen, and the secretary-general of the Green Citizens' Action Alliance warned that without progress on waste, \"two years from now everything may still be standing still\" (translated). [3] The groups noted that no small modular reactor is yet in commercial operation anywhere. [3] An anti-nuclear group on the north coast said the referendum did not specify which plants it meant. [9]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The cabinet has not said which laws it will amend or when, and none of the day's reports gave a date for either plant to restart. [3][4] Whether Kuosheng's restart plan will be filed by the end of the year depends on Taipower's own checks. [5]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "blue",
+      "outlets": "TVBS",
+      "text": "Stressed the record yes vote and the premier opening the door to restarts and small reactors, and ran analysis that the vote gives the governing party a way out of its anti-nuclear stance."
+    },
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Emphasized that the cabinet is bound but that amendments need social consensus, and reported Taipower's progress on Maanshan and Kuosheng."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Public Television Service",
+      "text": "Reported the commission's certified figures and gave space to environmental groups' concerns about aging plants, earthquakes and waste."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "中選會公告　「廢除非核家園」案公投通過",
+      "title_en": "Central Election Commission announces the 'abolish nuclear-free homeland' referendum passed",
+      "url": "https://www.cna.com.tw/news/aipl/202612040217.aspx",
+      "date": "2026-12-04"
+    },
+    {
+      "n": 2,
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "廢非核家園公投通過！卓揆鬆口：重啟核二核三、SMR皆是選項",
+      "title_en": "Referendum passes; premier says restarting Kuosheng, Maanshan and SMRs are all options",
+      "url": "https://news.tvbs.com.tw/politics/4060693",
+      "date": "2026-12-04"
+    },
+    {
+      "n": 3,
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "因應公投卓揆指須凝聚共識修法 重啟核二、核三及SMR納選項",
+      "title_en": "Premier says amendments need consensus; Kuosheng and Maanshan restarts and SMRs among options",
+      "url": "https://news.pts.org.tw/article/838707",
+      "date": "2026-12-04"
+    },
+    {
+      "n": 4,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "廢除非核家園公投通過 卓榮泰：行政單位受約束、修法方向可討論",
+      "title_en": "Referendum passes; Cho says the executive is bound and the direction of amendments can be discussed",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5662826",
+      "date": "2026-12-04"
+    },
+    {
+      "n": 5,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "743萬票挺重啟 台電曝核二、核三最新進度 SMR也沒落後",
+      "title_en": "7.43 million votes back restarts; Taipower gives latest on Kuosheng and Maanshan",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5661129",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 6,
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "民進黨要拆神主牌？「廢非核家園」公投743萬票挺　中選會公告了",
+      "title_en": "Will the DPP drop a core tenet? Election commission certifies the referendum",
+      "url": "https://news.tvbs.com.tw/politics/4060875",
+      "date": "2026-12-04"
+    },
+    {
+      "n": 7,
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "廢除非核家園公投通過會怎樣？核三重啟時間？行政院3原則一次看",
+      "title_en": "What happens after the referendum? Maanshan restart timing and the cabinet's three principles",
+      "url": "https://news.tvbs.com.tw/politics/4058647",
+      "date": "2026-11-30"
+    },
+    {
+      "n": 8,
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "分析／廢除非核家園過關！反讓賴政府順水推舟發展核電　能源政策獲解套",
+      "title_en": "Analysis: passage may let the Lai government go with the flow on nuclear power",
+      "url": "https://news.tvbs.com.tw/politics/4052445",
+      "date": "2026-11-29"
+    },
+    {
+      "n": 9,
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "影音／核電公投過關「所在地同意」衝高 反核團體批：未明定修法目標",
+      "title_en": "Nuclear referendum passes with strong yes votes near plants; anti-nuclear groups say it set no legal target",
+      "url": "https://news.tvbs.com.tw/life/4058225",
+      "date": "2026-11-29"
+    }
+  ],
+  "chart": {
+    "title": "Yes votes far outnumbered no votes in the Nov. 28 nuclear referendum",
+    "subtitle": "Votes cast in national referendum No. 22, as certified Dec. 4, in millions",
+    "type": "bar",
+    "rows": [
+      {
+        "label": "Yes",
+        "value": 7.434677,
+        "party": null
+      },
+      {
+        "label": "No",
+        "value": 4.557768,
+        "party": null
+      },
+      {
+        "label": "Pass threshold (one-quarter of electorate)",
+        "value": 5.000959,
+        "party": null
+      }
+    ],
+    "source": "Central Election Commission, via Central News Agency and TVBS",
+    "source_url": "https://www.cna.com.tw/news/aipl/202612040217.aspx"
+  },
+  "terms": [
+    {
+      "zh": "中選會",
+      "pinyin": "zhōng xuǎn huì",
+      "zhuyin": "ㄓㄨㄥ ㄒㄩㄢˇ ㄏㄨㄟˋ",
+      "en": "Central Election Commission",
+      "note": "Central Election Commission, which runs and certifies elections and referendums."
+    },
+    {
+      "zh": "公投",
+      "pinyin": "gōng tóu",
+      "zhuyin": "ㄍㄨㄥ ㄊㄡˊ",
+      "en": "referendum",
+      "note": "Short for 公民投票, a national or local vote on a question."
+    },
+    {
+      "zh": "非核家園",
+      "pinyin": "fēi hé jiā yuán",
+      "zhuyin": "ㄈㄟ ㄏㄜˊ ㄐㄧㄚ ㄩㄢˊ",
+      "en": "nuclear-free homeland",
+      "note": "The policy goal of ending nuclear power in Taiwan."
+    },
+    {
+      "zh": "卓榮泰",
+      "pinyin": "zhuó róng tài",
+      "zhuyin": "ㄓㄨㄛˊ ㄖㄨㄥˊ ㄊㄞˋ",
+      "en": "Cho Jung-tai",
+      "note": "Premier of Taiwan, Democratic Progressive Party."
+    },
+    {
+      "zh": "修法",
+      "pinyin": "xiū fǎ",
+      "zhuyin": "ㄒㄧㄡ ㄈㄚˇ",
+      "en": "amend the law",
+      "note": "To amend existing legislation."
+    },
+    {
+      "zh": "羅明才",
+      "pinyin": "luó míng cái",
+      "zhuyin": "ㄌㄨㄛˊ ㄇㄧㄥˊ ㄘㄞˊ",
+      "en": "Lo Ming-tsai",
+      "note": "Kuomintang legislator and Central Standing Committee member."
+    },
+    {
+      "zh": "國民黨",
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "Kuomintang (KMT), the main opposition party (blue camp)."
+    },
+    {
+      "zh": "核二",
+      "pinyin": "hé èr",
+      "zhuyin": "ㄏㄜˊ ㄦˋ",
+      "en": "Kuosheng plant",
+      "note": "Short for the Second Nuclear Power Plant, Kuosheng, in New Taipei."
+    },
+    {
+      "zh": "核三",
+      "pinyin": "hé sān",
+      "zhuyin": "ㄏㄜˊ ㄙㄢ",
+      "en": "Maanshan plant",
+      "note": "Short for the Third Nuclear Power Plant, Maanshan, in Pingtung."
+    },
+    {
+      "zh": "小型模組化反應爐",
+      "pinyin": "xiǎo xíng mó zǔ huà fǎn yìng lú",
+      "zhuyin": "ㄒㄧㄠˇ ㄒㄧㄥˊ ㄇㄛˊ ㄗㄨˇ ㄏㄨㄚˋ ㄈㄢˇ ㄧㄥˋ ㄌㄨˊ",
+      "en": "small modular reactor",
+      "note": "A smaller, factory-built type of nuclear reactor, often abbreviated SMR."
+    },
+    {
+      "zh": "台電",
+      "pinyin": "tái diàn",
+      "zhuyin": "ㄊㄞˊ ㄉㄧㄢˋ",
+      "en": "Taiwan Power Company",
+      "note": "Taiwan Power Company (Taipower), the state-run electricity utility."
+    },
+    {
+      "zh": "核安會",
+      "pinyin": "hé ān huì",
+      "zhuyin": "ㄏㄜˊ ㄢ ㄏㄨㄟˋ",
+      "en": "Nuclear Safety Commission",
+      "note": "The nuclear regulator that reviews restart plans and issues licenses."
+    },
+    {
+      "zh": "李四川",
+      "pinyin": "lǐ sì chuān",
+      "zhuyin": "ㄌㄧˇ ㄙˋ ㄔㄨㄢ",
+      "en": "Lee Shu-chuan",
+      "note": "Kuomintang candidate for mayor of New Taipei."
+    },
+    {
+      "zh": "核四",
+      "pinyin": "hé sì",
+      "zhuyin": "ㄏㄜˊ ㄙˋ",
+      "en": "Fourth Nuclear Power Plant",
+      "note": "Short for the mothballed Fourth Nuclear Power Plant in New Taipei."
+    },
+    {
+      "zh": "賴清德",
+      "pinyin": "lài qīng dé",
+      "zhuyin": "ㄌㄞˋ ㄑㄧㄥ ㄉㄜˊ",
+      "en": "Lai Ching-te",
+      "note": "President of Taiwan and chairman of the Democratic Progressive Party."
+    }
+  ]
+}

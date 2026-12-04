@@ -122,7 +122,10 @@
         "2026-12-02--beijing-post-election-terms-kinmen-bridge",
         "2026-12-02--kmt-chair-apologizes-by-election-race",
         "2026-12-03--beijing-taitung-fruit-after-vote",
-        "2026-12-03--recounts-hualien-yunlin-missing-rolls"
+        "2026-12-03--recounts-hualien-yunlin-missing-rolls",
+        "2026-12-04--cabinet-refuses-20000-handout",
+        "2026-12-04--hualien-recount-begins-yunlin-registers-found",
+        "2026-12-04--nuclear-referendum-certified-restart-options"
       ]
     },
     "傅崐萁": {
@@ -361,7 +364,8 @@
       "note": "A cash handout paid to every citizen.",
       "first_seen": "2026-11-27",
       "stories": [
-        "2026-11-27--dgbas-raises-2026-growth-forecast"
+        "2026-11-27--dgbas-raises-2026-growth-forecast",
+        "2026-12-04--cabinet-refuses-20000-handout"
       ]
     },
     "民進黨": {
@@ -389,7 +393,9 @@
         "2026-12-02--kmt-chair-apologizes-by-election-race",
         "2026-12-03--beijing-taitung-fruit-after-vote",
         "2026-12-03--recounts-hualien-yunlin-missing-rolls",
-        "2026-12-03--yaita-assault-hong-kong-gang-sentence"
+        "2026-12-03--yaita-assault-hong-kong-gang-sentence",
+        "2026-12-04--cabinet-refuses-20000-handout",
+        "2026-12-04--hualien-recount-begins-yunlin-registers-found"
       ]
     },
     "蔣萬安": {
@@ -456,7 +462,8 @@
         "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit",
         "2026-11-30--kmt-review-calls-for-cheng-to-go",
         "2026-12-02--kmt-chair-apologizes-by-election-race",
-        "2026-12-03--recounts-hualien-yunlin-missing-rolls"
+        "2026-12-03--recounts-hualien-yunlin-missing-rolls",
+        "2026-12-04--cabinet-refuses-20000-handout"
       ]
     },
     "鄭麗文": {
@@ -490,7 +497,9 @@
         "2026-11-29--kmt-cheng-cancels-uk-trip-resignations",
         "2026-11-29--tao-unification-mac-reply",
         "2026-11-30--kmt-review-calls-for-cheng-to-go",
-        "2026-12-02--kmt-chair-apologizes-by-election-race"
+        "2026-12-02--kmt-chair-apologizes-by-election-race",
+        "2026-12-04--cabinet-refuses-20000-handout",
+        "2026-12-04--nuclear-referendum-certified-restart-options"
       ]
     },
     "蔡英文": {
@@ -521,7 +530,8 @@
       "note": "Kuomintang candidate for mayor of New Taipei.",
       "first_seen": "2026-11-27",
       "stories": [
-        "2026-11-27--election-eve-final-rallies"
+        "2026-11-27--election-eve-final-rallies",
+        "2026-12-04--nuclear-referendum-certified-restart-options"
       ]
     },
     "侯友宜": {
@@ -551,7 +561,9 @@
         "2026-11-29--nuclear-restart-next-steps",
         "2026-11-29--yunlin-hualien-recounts",
         "2026-12-01--recount-disputes-hualien-yunlin",
-        "2026-12-03--recounts-hualien-yunlin-missing-rolls"
+        "2026-12-03--recounts-hualien-yunlin-missing-rolls",
+        "2026-12-04--hualien-recount-begins-yunlin-registers-found",
+        "2026-12-04--nuclear-referendum-certified-restart-options"
       ]
     },
     "劉嘉薇": {
@@ -637,7 +649,8 @@
         "2026-11-27--election-eve-final-rallies",
         "2026-11-27--nuclear-free-homeland-referendum-eve",
         "2026-11-28--nuclear-free-homeland-referendum-passes",
-        "2026-11-29--nuclear-restart-next-steps"
+        "2026-11-29--nuclear-restart-next-steps",
+        "2026-12-04--nuclear-referendum-certified-restart-options"
       ]
     },
     "投票所": {
@@ -922,7 +935,8 @@
         "2026-11-27--nuclear-free-homeland-referendum-eve",
         "2026-11-27--us-section-301-overcapacity-tariff-15-percent",
         "2026-11-29--kmt-cheng-cancels-uk-trip-resignations",
-        "2026-11-30--kmt-review-calls-for-cheng-to-go"
+        "2026-11-30--kmt-review-calls-for-cheng-to-go",
+        "2026-12-04--cabinet-refuses-20000-handout"
       ]
     },
     "全國廢核行動平台": {
@@ -1016,7 +1030,8 @@
       "first_seen": "2026-11-27",
       "stories": [
         "2026-11-27--nuclear-free-homeland-referendum-eve",
-        "2026-11-29--nuclear-restart-next-steps"
+        "2026-11-29--nuclear-restart-next-steps",
+        "2026-12-04--nuclear-referendum-certified-restart-options"
       ]
     },
     "蘇彥圖": {
@@ -1050,7 +1065,8 @@
       "stories": [
         "2026-11-27--nuclear-free-homeland-referendum-eve",
         "2026-11-28--nuclear-free-homeland-referendum-passes",
-        "2026-11-29--nuclear-restart-next-steps"
+        "2026-11-29--nuclear-restart-next-steps",
+        "2026-12-04--nuclear-referendum-certified-restart-options"
       ]
     },
     "同意": {
@@ -1708,7 +1724,8 @@
         "2026-11-28--hualien-yunlin-too-close-to-call",
         "2026-11-29--yunlin-hualien-recounts",
         "2026-12-01--recount-disputes-hualien-yunlin",
-        "2026-12-03--recounts-hualien-yunlin-missing-rolls"
+        "2026-12-03--recounts-hualien-yunlin-missing-rolls",
+        "2026-12-04--hualien-recount-begins-yunlin-registers-found"
       ]
     },
     "張峻": {
@@ -1721,7 +1738,8 @@
         "2026-11-28--hualien-yunlin-too-close-to-call",
         "2026-11-29--yunlin-hualien-recounts",
         "2026-12-01--recount-disputes-hualien-yunlin",
-        "2026-12-03--recounts-hualien-yunlin-missing-rolls"
+        "2026-12-03--recounts-hualien-yunlin-missing-rolls",
+        "2026-12-04--hualien-recount-begins-yunlin-registers-found"
       ]
     },
     "張嘉郡": {
@@ -1734,7 +1752,8 @@
         "2026-11-28--hualien-yunlin-too-close-to-call",
         "2026-11-29--yunlin-hualien-recounts",
         "2026-12-01--recount-disputes-hualien-yunlin",
-        "2026-12-03--recounts-hualien-yunlin-missing-rolls"
+        "2026-12-03--recounts-hualien-yunlin-missing-rolls",
+        "2026-12-04--hualien-recount-begins-yunlin-registers-found"
       ]
     },
     "劉建國": {
@@ -1747,7 +1766,8 @@
         "2026-11-28--hualien-yunlin-too-close-to-call",
         "2026-11-29--yunlin-hualien-recounts",
         "2026-12-01--recount-disputes-hualien-yunlin",
-        "2026-12-03--recounts-hualien-yunlin-missing-rolls"
+        "2026-12-03--recounts-hualien-yunlin-missing-rolls",
+        "2026-12-04--hualien-recount-begins-yunlin-registers-found"
       ]
     },
     "徐榛蔚": {
@@ -2023,7 +2043,8 @@
       "stories": [
         "2026-11-28--nuclear-free-homeland-referendum-passes",
         "2026-11-29--nuclear-restart-next-steps",
-        "2026-12-03--yaita-assault-hong-kong-gang-sentence"
+        "2026-12-03--yaita-assault-hong-kong-gang-sentence",
+        "2026-12-04--cabinet-refuses-20000-handout"
       ]
     },
     "行政院": {
@@ -2035,7 +2056,8 @@
       "stories": [
         "2026-11-28--nuclear-free-homeland-referendum-passes",
         "2026-11-29--nuclear-restart-next-steps",
-        "2026-12-03--yaita-assault-hong-kong-gang-sentence"
+        "2026-12-03--yaita-assault-hong-kong-gang-sentence",
+        "2026-12-04--cabinet-refuses-20000-handout"
       ]
     },
     "卓榮泰": {
@@ -2046,7 +2068,10 @@
       "first_seen": "2026-11-28",
       "stories": [
         "2026-11-28--nuclear-free-homeland-referendum-passes",
-        "2026-12-03--recounts-hualien-yunlin-missing-rolls"
+        "2026-12-03--recounts-hualien-yunlin-missing-rolls",
+        "2026-12-04--cabinet-refuses-20000-handout",
+        "2026-12-04--nuclear-referendum-certified-restart-options",
+        "2026-12-04--taiex-falls-record-november-outflows"
       ]
     },
     "同意票": {
@@ -2353,7 +2378,8 @@
         "2026-11-29--gigabyte-gb300-malaysia-sample",
         "2026-11-30--taiex-rebound-central-bank-currency",
         "2026-12-01--nvidia-congress-taiwan-suppliers",
-        "2026-12-02--nvidia-huang-congress-taiwan-stocks"
+        "2026-12-02--nvidia-huang-congress-taiwan-stocks",
+        "2026-12-04--taiex-falls-record-november-outflows"
       ]
     },
     "聽證會": {
@@ -2467,7 +2493,8 @@
         "2026-11-29--kmt-cheng-cancels-uk-trip-resignations",
         "2026-11-30--kmt-review-calls-for-cheng-to-go",
         "2026-12-02--kmt-chair-apologizes-by-election-race",
-        "2026-12-03--beijing-taitung-fruit-after-vote"
+        "2026-12-03--beijing-taitung-fruit-after-vote",
+        "2026-12-04--cabinet-refuses-20000-handout"
       ]
     },
     "逼宮": {
@@ -2596,7 +2623,8 @@
       "note": "The nuclear regulator that reviews restart plans and issues licenses.",
       "first_seen": "2026-11-29",
       "stories": [
-        "2026-11-29--nuclear-restart-next-steps"
+        "2026-11-29--nuclear-restart-next-steps",
+        "2026-12-04--nuclear-referendum-certified-restart-options"
       ]
     },
     "再運轉計畫": {
@@ -3093,7 +3121,8 @@
       "stories": [
         "2026-11-29--yunlin-hualien-recounts",
         "2026-12-01--recount-disputes-hualien-yunlin",
-        "2026-12-03--recounts-hualien-yunlin-missing-rolls"
+        "2026-12-03--recounts-hualien-yunlin-missing-rolls",
+        "2026-12-04--hualien-recount-begins-yunlin-registers-found"
       ]
     },
     "查封": {
@@ -3113,7 +3142,8 @@
       "note": "Used for the boxes or sets of ballots from each polling station.",
       "first_seen": "2026-11-29",
       "stories": [
-        "2026-11-29--yunlin-hualien-recounts"
+        "2026-11-29--yunlin-hualien-recounts",
+        "2026-12-04--hualien-recount-begins-yunlin-registers-found"
       ]
     },
     "選舉人名冊": {
@@ -3125,7 +3155,8 @@
       "stories": [
         "2026-11-29--yunlin-hualien-recounts",
         "2026-12-01--recount-disputes-hualien-yunlin",
-        "2026-12-03--recounts-hualien-yunlin-missing-rolls"
+        "2026-12-03--recounts-hualien-yunlin-missing-rolls",
+        "2026-12-04--hualien-recount-begins-yunlin-registers-found"
       ]
     },
     "用餘票": {
@@ -3137,7 +3168,8 @@
       "stories": [
         "2026-11-29--yunlin-hualien-recounts",
         "2026-12-01--recount-disputes-hualien-yunlin",
-        "2026-12-03--recounts-hualien-yunlin-missing-rolls"
+        "2026-12-03--recounts-hualien-yunlin-missing-rolls",
+        "2026-12-04--hualien-recount-begins-yunlin-registers-found"
       ]
     },
     "雲林縣選委會": {
@@ -3190,7 +3222,8 @@
       "stories": [
         "2026-11-29--yunlin-hualien-recounts",
         "2026-12-01--recount-disputes-hualien-yunlin",
-        "2026-12-03--recounts-hualien-yunlin-missing-rolls"
+        "2026-12-03--recounts-hualien-yunlin-missing-rolls",
+        "2026-12-04--hualien-recount-begins-yunlin-registers-found"
       ]
     },
     "尹令瑛": {
@@ -3469,7 +3502,8 @@
       "note": "Taiwan's currency, written NT$.",
       "first_seen": "2026-11-30",
       "stories": [
-        "2026-11-30--taiex-rebound-central-bank-currency"
+        "2026-11-30--taiex-rebound-central-bank-currency",
+        "2026-12-04--taiex-falls-record-november-outflows"
       ]
     },
     "中央銀行": {
@@ -3479,7 +3513,8 @@
       "note": "Taiwan's central bank, usually shortened to 央行.",
       "first_seen": "2026-11-30",
       "stories": [
-        "2026-11-30--taiex-rebound-central-bank-currency"
+        "2026-11-30--taiex-rebound-central-bank-currency",
+        "2026-12-04--taiex-falls-record-november-outflows"
       ]
     },
     "利差": {
@@ -3499,7 +3534,8 @@
       "note": "Foreign institutional investors, whose buying and selling moves Taiwan's stock market.",
       "first_seen": "2026-11-30",
       "stories": [
-        "2026-11-30--taiex-rebound-central-bank-currency"
+        "2026-11-30--taiex-rebound-central-bank-currency",
+        "2026-12-04--taiex-falls-record-november-outflows"
       ]
     },
     "台積電": {
@@ -3511,7 +3547,8 @@
       "stories": [
         "2026-11-30--taiex-rebound-central-bank-currency",
         "2026-12-01--nvidia-congress-taiwan-suppliers",
-        "2026-12-02--nvidia-huang-congress-taiwan-stocks"
+        "2026-12-02--nvidia-huang-congress-taiwan-stocks",
+        "2026-12-04--taiex-falls-record-november-outflows"
       ]
     },
     "吳誠文": {
@@ -3583,7 +3620,8 @@
       "note": "Taiwan's financial regulator.",
       "first_seen": "2026-11-30",
       "stories": [
-        "2026-11-30--taiex-rebound-central-bank-currency"
+        "2026-11-30--taiex-rebound-central-bank-currency",
+        "2026-12-04--taiex-falls-record-november-outflows"
       ]
     },
     "升息": {
@@ -3593,7 +3631,8 @@
       "note": "Raising interest rates.",
       "first_seen": "2026-11-30",
       "stories": [
-        "2026-11-30--taiex-rebound-central-bank-currency"
+        "2026-11-30--taiex-rebound-central-bank-currency",
+        "2026-12-04--taiex-falls-record-november-outflows"
       ]
     },
     "半碼": {
@@ -4051,7 +4090,8 @@
       "note": "Kuomintang legislator and secretary-general of the party's legislative caucus.",
       "first_seen": "2026-12-01",
       "stories": [
-        "2026-12-01--recount-disputes-hualien-yunlin"
+        "2026-12-01--recount-disputes-hualien-yunlin",
+        "2026-12-04--cabinet-refuses-20000-handout"
       ]
     },
     "朱鳳蓮": {
@@ -4147,7 +4187,8 @@
       "stories": [
         "2026-12-02--beijing-post-election-terms-kinmen-bridge",
         "2026-12-02--kmt-chair-apologizes-by-election-race",
-        "2026-12-03--beijing-taitung-fruit-after-vote"
+        "2026-12-03--beijing-taitung-fruit-after-vote",
+        "2026-12-04--cabinet-refuses-20000-handout"
       ]
     },
     "蔡明芳": {
@@ -4188,7 +4229,8 @@
       "note": "Kuomintang legislator and Central Standing Committee member.",
       "first_seen": "2026-12-02",
       "stories": [
-        "2026-12-02--kmt-chair-apologizes-by-election-race"
+        "2026-12-02--kmt-chair-apologizes-by-election-race",
+        "2026-12-04--nuclear-referendum-certified-restart-options"
       ]
     },
     "五虎將": {
@@ -4288,7 +4330,8 @@
       "note": "The Taiwan Stock Exchange's main index, literally 'weighted index'.",
       "first_seen": "2026-12-02",
       "stories": [
-        "2026-12-02--nvidia-huang-congress-taiwan-stocks"
+        "2026-12-02--nvidia-huang-congress-taiwan-stocks",
+        "2026-12-04--taiex-falls-record-november-outflows"
       ]
     },
     "聯發科": {
@@ -4428,7 +4471,8 @@
       "note": "Speaker of the Taitung County Council, Kuomintang, elected Taitung County magistrate in 2026.",
       "first_seen": "2026-12-03",
       "stories": [
-        "2026-12-03--beijing-taitung-fruit-after-vote"
+        "2026-12-03--beijing-taitung-fruit-after-vote",
+        "2026-12-04--hualien-recount-begins-yunlin-registers-found"
       ]
     },
     "陳瑩": {
@@ -4660,6 +4704,216 @@
       "first_seen": "2026-12-03",
       "stories": [
         "2026-12-03--yaita-assault-hong-kong-gang-sentence"
+      ]
+    },
+    "副署": {
+      "pinyin": "fù shǔ",
+      "zhuyin": "ㄈㄨˋ ㄕㄨˇ",
+      "en": "countersign",
+      "note": "The premier's signature that a law needs before the president can promulgate it; withholding it blocks the law.",
+      "first_seen": "2026-12-04",
+      "stories": [
+        "2026-12-04--cabinet-refuses-20000-handout"
+      ]
+    },
+    "權力分立": {
+      "pinyin": "quán lì fēn lì",
+      "zhuyin": "ㄑㄩㄢˊ ㄌㄧˋ ㄈㄣ ㄌㄧˋ",
+      "en": "separation of powers",
+      "note": "The division of authority among branches of government, often invoked in cabinet-legislature disputes.",
+      "first_seen": "2026-12-04",
+      "stories": [
+        "2026-12-04--cabinet-refuses-20000-handout"
+      ]
+    },
+    "歲計賸餘": {
+      "pinyin": "suì jì shèng yú",
+      "zhuyin": "ㄙㄨㄟˋ ㄐㄧˋ ㄕㄥˋ ㄩˊ",
+      "en": "budget surplus",
+      "note": "Accumulated surpluses from past budget years that the government can draw on.",
+      "first_seen": "2026-12-04",
+      "stories": [
+        "2026-12-04--cabinet-refuses-20000-handout"
+      ]
+    },
+    "舉債": {
+      "pinyin": "jǔ zhài",
+      "zhuyin": "ㄐㄩˇ ㄓㄞˋ",
+      "en": "borrowing",
+      "note": "Government borrowing to pay for spending, a recurring point in budget fights.",
+      "first_seen": "2026-12-04",
+      "stories": [
+        "2026-12-04--cabinet-refuses-20000-handout"
+      ]
+    },
+    "總預算": {
+      "pinyin": "zǒng yù suàn",
+      "zhuyin": "ㄗㄨㄥˇ ㄩˋ ㄙㄨㄢˋ",
+      "en": "general budget",
+      "note": "The central government's annual budget, which the legislature must approve.",
+      "first_seen": "2026-12-04",
+      "stories": [
+        "2026-12-04--cabinet-refuses-20000-handout"
+      ]
+    },
+    "覆議": {
+      "pinyin": "fù yì",
+      "zhuyin": "ㄈㄨˋ ㄧˋ",
+      "en": "reconsideration",
+      "note": "A cabinet request that the legislature vote again on a bill it objects to.",
+      "first_seen": "2026-12-04",
+      "stories": [
+        "2026-12-04--cabinet-refuses-20000-handout"
+      ]
+    },
+    "重新計票": {
+      "pinyin": "chóng xīn jì piào",
+      "zhuyin": "ㄔㄨㄥˊ ㄒㄧㄣ ㄐㄧˋ ㄆㄧㄠˋ",
+      "en": "recount",
+      "note": "A court-supervised recount of every ballot in an election.",
+      "first_seen": "2026-12-04",
+      "stories": [
+        "2026-12-04--hualien-recount-begins-yunlin-registers-found"
+      ]
+    },
+    "被告": {
+      "pinyin": "bèi gào",
+      "zhuyin": "ㄅㄟˋ ㄍㄠˋ",
+      "en": "defendant",
+      "note": "A person formally named as a suspect or defendant in a case.",
+      "first_seen": "2026-12-04",
+      "stories": [
+        "2026-12-04--hualien-recount-begins-yunlin-registers-found"
+      ]
+    },
+    "張麗善": {
+      "pinyin": "zhāng lì shàn",
+      "zhuyin": "ㄓㄤ ㄌㄧˋ ㄕㄢˋ",
+      "en": "Chang Li-shan",
+      "note": "Magistrate of Yunlin County, Kuomintang.",
+      "first_seen": "2026-12-04",
+      "stories": [
+        "2026-12-04--hualien-recount-begins-yunlin-registers-found"
+      ]
+    },
+    "台東地檢署": {
+      "pinyin": "tái dōng dì jiǎn shǔ",
+      "zhuyin": "ㄊㄞˊ ㄉㄨㄥ ㄉㄧˋ ㄐㄧㄢˇ ㄕㄨˇ",
+      "en": "Taitung District Prosecutors Office",
+      "note": "The prosecutors' office for Taitung County.",
+      "first_seen": "2026-12-04",
+      "stories": [
+        "2026-12-04--hualien-recount-begins-yunlin-registers-found"
+      ]
+    },
+    "圖利": {
+      "pinyin": "tú lì",
+      "zhuyin": "ㄊㄨˊ ㄌㄧˋ",
+      "en": "illegal benefit",
+      "note": "The offence of an official illegally benefiting others or oneself.",
+      "first_seen": "2026-12-04",
+      "stories": [
+        "2026-12-04--hualien-recount-begins-yunlin-registers-found"
+      ]
+    },
+    "吳俊立": {
+      "pinyin": "wú jùn lì",
+      "zhuyin": "ㄨˊ ㄐㄩㄣˋ ㄌㄧˋ",
+      "en": "Wu Chun-li",
+      "note": "Former Taitung County magistrate and brother of Wu Hsiu-hua.",
+      "first_seen": "2026-12-04",
+      "stories": [
+        "2026-12-04--hualien-recount-begins-yunlin-registers-found"
+      ]
+    },
+    "修法": {
+      "pinyin": "xiū fǎ",
+      "zhuyin": "ㄒㄧㄡ ㄈㄚˇ",
+      "en": "amend the law",
+      "note": "To amend existing legislation.",
+      "first_seen": "2026-12-04",
+      "stories": [
+        "2026-12-04--nuclear-referendum-certified-restart-options"
+      ]
+    },
+    "核二": {
+      "pinyin": "hé èr",
+      "zhuyin": "ㄏㄜˊ ㄦˋ",
+      "en": "Kuosheng plant",
+      "note": "Short for the Second Nuclear Power Plant, Kuosheng, in New Taipei.",
+      "first_seen": "2026-12-04",
+      "stories": [
+        "2026-12-04--nuclear-referendum-certified-restart-options"
+      ]
+    },
+    "核三": {
+      "pinyin": "hé sān",
+      "zhuyin": "ㄏㄜˊ ㄙㄢ",
+      "en": "Maanshan plant",
+      "note": "Short for the Third Nuclear Power Plant, Maanshan, in Pingtung.",
+      "first_seen": "2026-12-04",
+      "stories": [
+        "2026-12-04--nuclear-referendum-certified-restart-options"
+      ]
+    },
+    "小型模組化反應爐": {
+      "pinyin": "xiǎo xíng mó zǔ huà fǎn yìng lú",
+      "zhuyin": "ㄒㄧㄠˇ ㄒㄧㄥˊ ㄇㄛˊ ㄗㄨˇ ㄏㄨㄚˋ ㄈㄢˇ ㄧㄥˋ ㄌㄨˊ",
+      "en": "small modular reactor",
+      "note": "A smaller, factory-built type of nuclear reactor, often abbreviated SMR.",
+      "first_seen": "2026-12-04",
+      "stories": [
+        "2026-12-04--nuclear-referendum-certified-restart-options"
+      ]
+    },
+    "核四": {
+      "pinyin": "hé sì",
+      "zhuyin": "ㄏㄜˊ ㄙˋ",
+      "en": "Fourth Nuclear Power Plant",
+      "note": "Short for the mothballed Fourth Nuclear Power Plant in New Taipei.",
+      "first_seen": "2026-12-04",
+      "stories": [
+        "2026-12-04--nuclear-referendum-certified-restart-options"
+      ]
+    },
+    "賣超": {
+      "pinyin": "mài chāo",
+      "zhuyin": "ㄇㄞˋ ㄔㄠ",
+      "en": "net selling",
+      "note": "When an investor group sells more shares than it buys in a session.",
+      "first_seen": "2026-12-04",
+      "stories": [
+        "2026-12-04--taiex-falls-record-november-outflows"
+      ]
+    },
+    "外匯存底": {
+      "pinyin": "wài huì cún dǐ",
+      "zhuyin": "ㄨㄞˋ ㄏㄨㄟˋ ㄘㄨㄣˊ ㄉㄧˇ",
+      "en": "foreign-exchange reserves",
+      "note": "The central bank's holdings of foreign currency assets, reported monthly.",
+      "first_seen": "2026-12-04",
+      "stories": [
+        "2026-12-04--taiex-falls-record-november-outflows"
+      ]
+    },
+    "淨匯出": {
+      "pinyin": "jìng huì chū",
+      "zhuyin": "ㄐㄧㄥˋ ㄏㄨㄟˋ ㄔㄨ",
+      "en": "net outflow",
+      "note": "Money remitted out of Taiwan minus money remitted in.",
+      "first_seen": "2026-12-04",
+      "stories": [
+        "2026-12-04--taiex-falls-record-november-outflows"
+      ]
+    },
+    "國安基金": {
+      "pinyin": "guó ān jī jīn",
+      "zhuyin": "ㄍㄨㄛˊ ㄢ ㄐㄧ ㄐㄧㄣ",
+      "en": "National Financial Stabilization Fund",
+      "note": "A government fund set up in 2000 that can buy shares to steady the stock market.",
+      "first_seen": "2026-12-04",
+      "stories": [
+        "2026-12-04--taiex-falls-record-november-outflows"
       ]
     }
   }

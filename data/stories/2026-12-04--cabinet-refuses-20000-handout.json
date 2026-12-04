@@ -1,0 +1,289 @@
+{
+  "id": "cabinet-refuses-20000-handout",
+  "date": "2026-12-04",
+  "beat": "politics",
+  "headline": "Premier refuses to sign opposition's NT$20,000 cash handout law and offers NT$10,000 instead",
+  "headline_zh": "政院不副署普發2萬特別條例　藍：架空國會強烈譴責",
+  "context": "Taiwan's opposition holds a majority in the legislature, and the premier has repeatedly blocked its laws by declining to countersign them, which keeps them from being promulgated.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Premier 卓榮泰 (Cho Jung-tai) said on Friday that his 行政院 (cabinet) would not countersign (副署) a law passed by the opposition-controlled 立法院 (Legislative Yuan) that orders a universal cash payment (普發現金) of NT$20,000, about US$607, to everyone in Taiwan. [1][2]",
+        "\"The NT$20,000 handout violates the separation of powers (權力分立) and undermines the country's fiscal discipline, so the cabinet will today decide not to countersign,\" Mr. Cho told lawmakers, according to TVBS (translated). [5][4] TVBS reported that it was the 11th law he had declined to countersign. [5]",
+        "The cabinet spokeswoman, 李慧芝 (Michelle Lee), gave three reasons, the Liberty Times reported: the handout would cost more than NT$470 billion while only NT$85.7 billion of accumulated budget surpluses (歲計賸餘) can be used, so it would require borrowing (舉債) and infringes the cabinet's power to draw up budgets; debt would shift the burden to future generations; and the bill was rushed through without committee review. [3][1]",
+        "The law, a special act on sharing the gains of economic growth, passed on Nov. 20 in a majority vote secured by the 國民黨 (Kuomintang) caucus while 13 legislators of the governing 民進黨 (Democratic Progressive Party) were absent, Focus Taiwan reported. [2] The cabinet has instead put a NT$10,000 payment into the 2027 general budget (總預算), which it says extra tax revenue from the technology boom would cover. Ms. Lee said that if lawmakers approve it by Jan. 5 and the president promulgates the budget by Jan. 20, people could be paid before the Lunar New Year without new borrowing. [2][3]",
+        "許宇甄 (Hsu Yu-chen), secretary-general of the Kuomintang caucus, said the caucus strongly condemned the decision and accused Mr. Cho of once again using a refusal to countersign to hollow out a decision of the legislature. [1] 陳以信 (Chen Yi-hsin), who heads the Kuomintang's culture and communications committee, said this year's tax revenue could exceed the original estimate by as much as NT$1 trillion and that \"the power to countersign is not a veto\" (translated). [6][11]",
+        "莊瑞雄 (Chuang Jui-hsiung), the Democratic Progressive Party's caucus whip, said the NT$20,000 payment would force the government to borrow NT$380 billion, the Liberty Times reported. [8] The smaller 民眾黨 (Taiwan People's Party) opposed the handout as debt-financed but questioned the premier's authority to refuse, the Liberty Times reported. [9] A Taiwan People's Party legislator applauded Mr. Cho's announcement, United Daily News reported. [4]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "A law passed by the legislature cannot be promulgated without the premier's countersignature, which is why Mr. Chen urged Mr. Cho to ask the legislature to reconsider (覆議) the bill instead. [11] Earlier refusals included subsidies for older people's health insurance and elderly farmers, Mr. Chen said. [6]",
+        "Mr. Cho has not always refused: in October, United Daily News noted that he had countersigned an opposition drone-industry act on Sept. 11 and a special budget with a NT$10,000 handout passed at the end of 2025, which the cabinet had called unconstitutional. [10]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "The dispute now moves to the 2027 budget. Ms. Hsu said the Kuomintang caucus would not decide in advance on the cabinet's NT$10,000 item and would weigh the cabinet's explanation of funding and its respect for laws the legislature has passed, the Central News Agency reported. [1] The Taiwan People's Party plans to amend the Budget Act to set rules for surplus tax revenue and cash handouts, the Liberty Times reported. [9]",
+        "Before the Nov. 28 local elections, a United Daily News political analysis argued that the label of a premier who does not countersign was becoming a political burden for President 賴清德 (Lai Ching-te). [10] Mr. Chuang said the Democratic Progressive Party's position was that the government should not borrow money for handouts. [8]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The two sides cite different numbers for the money available. The cabinet says only NT$85.7 billion of surpluses can be used; Kuomintang figures say this year's tax revenue could exceed the original budget by up to NT$1 trillion, and Mr. Chen said the surplus figure is not the same thing as excess tax revenue. [3][6][7]",
+        "The Taiwan People's Party caucus asked who had given the premier the power to refuse, and the Kuomintang says it is not a veto; the cabinet says it is exercising its constitutional authority. [9][6][2]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Led with the cabinet's three reasons and the governing party's figure of NT$380 billion in new borrowing, and also reported the Taiwan People's Party's criticism of both sides."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, TVBS",
+      "text": "Gave prominence to Kuomintang attacks on the premier and its argument that tax revenue is far above plan, and noted that a Taiwan People's Party legislator applauded the decision."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Focus Taiwan",
+      "text": "Set out the cabinet's reasons, the Kuomintang's condemnation and the timetable for the alternative NT$10,000 payment."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "政院不副署普發2萬特別條例　藍：架空國會強烈譴責",
+      "title_en": "Cabinet will not countersign NT$20,000 handout act; KMT condemns it for sidelining the legislature",
+      "url": "https://www.cna.com.tw/news/aipl/202612040185.aspx",
+      "date": "2026-12-04"
+    },
+    {
+      "n": 2,
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Premier says he will not countersign NT$20,000 cash handout bill",
+      "title_en": "Premier says he will not countersign NT$20,000 cash handout bill",
+      "url": "https://focustaiwan.tw/politics/202612040006",
+      "date": "2026-12-04"
+    },
+    {
+      "n": 3,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "行政院不副署普發2萬三理由曝 推明年農曆春節前發1萬",
+      "title_en": "Cabinet's three reasons for not countersigning NT$20,000 handout; it pushes NT$10,000 before Lunar New Year",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5662815",
+      "date": "2026-12-04"
+    },
+    {
+      "n": 4,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "卓榮泰表態普發現金2萬不副署 白委聽聞大力鼓掌",
+      "title_en": "Cho says he will not countersign NT$20,000 handout; TPP legislator applauds",
+      "url": "https://udn.com/news/story/6656/9919540",
+      "date": "2026-12-04"
+    },
+    {
+      "n": 5,
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "普發2萬掰了！卓榮泰斥破壞國家財政紀律：行政院不副署",
+      "title_en": "Goodbye to NT$20,000: Cho says it undermines fiscal discipline and the cabinet will not countersign",
+      "url": "https://news.tvbs.com.tw/politics/4060516",
+      "date": "2026-12-04"
+    },
+    {
+      "n": 6,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "卓榮泰不副署普發2萬 陳以信：非要跟人民過不去",
+      "title_en": "Cho won't countersign NT$20,000; Chen Yi-hsin: why set yourself against the people",
+      "url": "https://udn.com/news/story/6656/9920973",
+      "date": "2026-12-04"
+    },
+    {
+      "n": 7,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "普發2萬政院喊歲計賸餘僅857億 藍批有錢擴編卻哭窮拒還稅於民",
+      "title_en": "Cabinet says only NT$85.7 billion surplus for NT$20,000; KMT says it pleads poverty while expanding",
+      "url": "https://udn.com/news/story/6656/9918728",
+      "date": "2026-12-03"
+    },
+    {
+      "n": 8,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "卓榮泰不副署普發2萬 民進黨團：不必舉債3800億發紅包",
+      "title_en": "Cho won't countersign NT$20,000; DPP caucus: no need to borrow NT$380 billion for handouts",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5662877",
+      "date": "2026-12-04"
+    },
+    {
+      "n": 9,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "卓榮泰不副署普發2萬元 民眾黨問「這是誰給的權力」",
+      "title_en": "Cho won't countersign NT$20,000; TPP asks 'who gave this power'",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5662753",
+      "date": "2026-12-04"
+    },
+    {
+      "n": 10,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "卓院長面臨的副署僵局 老福法、普發2萬難抗拒",
+      "title_en": "Premier Cho's countersignature deadlock: elder welfare law and NT$20,000 handout hard to resist",
+      "url": "https://udn.com/news/story/6656/9831687",
+      "date": "2026-10-22"
+    },
+    {
+      "n": 11,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "批政院拿歲計賸餘偷換概念 陳以信籲卓榮泰懸崖勒馬：儘速副署普發2萬",
+      "title_en": "Chen Yi-hsin says cabinet confuses surplus with excess tax, urges Cho to countersign",
+      "url": "https://udn.com/news/story/6656/9919500",
+      "date": "2026-12-04"
+    }
+  ],
+  "chart": null,
+  "terms": [
+    {
+      "zh": "卓榮泰",
+      "pinyin": "zhuó róng tài",
+      "zhuyin": "ㄓㄨㄛˊ ㄖㄨㄥˊ ㄊㄞˋ",
+      "en": "Cho Jung-tai",
+      "note": "Premier of Taiwan, Democratic Progressive Party."
+    },
+    {
+      "zh": "行政院",
+      "pinyin": "xíng zhèng yuàn",
+      "zhuyin": "ㄒㄧㄥˊ ㄓㄥˋ ㄩㄢˋ",
+      "en": "cabinet",
+      "note": "Executive Yuan, Taiwan's cabinet, headed by the premier."
+    },
+    {
+      "zh": "副署",
+      "pinyin": "fù shǔ",
+      "zhuyin": "ㄈㄨˋ ㄕㄨˇ",
+      "en": "countersign",
+      "note": "The premier's signature that a law needs before the president can promulgate it; withholding it blocks the law."
+    },
+    {
+      "zh": "立法院",
+      "pinyin": "lì fǎ yuàn",
+      "zhuyin": "ㄌㄧˋ ㄈㄚˇ ㄩㄢˋ",
+      "en": "Legislative Yuan",
+      "note": "Legislative Yuan, Taiwan's parliament."
+    },
+    {
+      "zh": "普發現金",
+      "pinyin": "pǔ fā xiàn jīn",
+      "zhuyin": "ㄆㄨˇ ㄈㄚ ㄒㄧㄢˋ ㄐㄧㄣ",
+      "en": "universal cash payment",
+      "note": "A cash handout paid to every citizen."
+    },
+    {
+      "zh": "權力分立",
+      "pinyin": "quán lì fēn lì",
+      "zhuyin": "ㄑㄩㄢˊ ㄌㄧˋ ㄈㄣ ㄌㄧˋ",
+      "en": "separation of powers",
+      "note": "The division of authority among branches of government, often invoked in cabinet-legislature disputes."
+    },
+    {
+      "zh": "李慧芝",
+      "pinyin": "lǐ huì zhī",
+      "zhuyin": "ㄌㄧˇ ㄏㄨㄟˋ ㄓ",
+      "en": "Michelle Lee",
+      "note": "Spokeswoman for the Executive Yuan (cabinet)."
+    },
+    {
+      "zh": "歲計賸餘",
+      "pinyin": "suì jì shèng yú",
+      "zhuyin": "ㄙㄨㄟˋ ㄐㄧˋ ㄕㄥˋ ㄩˊ",
+      "en": "budget surplus",
+      "note": "Accumulated surpluses from past budget years that the government can draw on."
+    },
+    {
+      "zh": "舉債",
+      "pinyin": "jǔ zhài",
+      "zhuyin": "ㄐㄩˇ ㄓㄞˋ",
+      "en": "borrowing",
+      "note": "Government borrowing to pay for spending, a recurring point in budget fights."
+    },
+    {
+      "zh": "國民黨",
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "Kuomintang (KMT), the main opposition party (blue camp)."
+    },
+    {
+      "zh": "民進黨",
+      "pinyin": "mín jìn dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ",
+      "en": "Democratic Progressive Party",
+      "note": "Democratic Progressive Party, Taiwan's governing party (green camp)."
+    },
+    {
+      "zh": "總預算",
+      "pinyin": "zǒng yù suàn",
+      "zhuyin": "ㄗㄨㄥˇ ㄩˋ ㄙㄨㄢˋ",
+      "en": "general budget",
+      "note": "The central government's annual budget, which the legislature must approve."
+    },
+    {
+      "zh": "許宇甄",
+      "pinyin": "Xǔ Yǔzhēn",
+      "zhuyin": "ㄒㄩˇ ㄩˇ ㄓㄣ",
+      "en": "Hsu Yu-chen",
+      "note": "Kuomintang legislator and secretary-general of the party's legislative caucus."
+    },
+    {
+      "zh": "陳以信",
+      "pinyin": "Chén Yǐxìn",
+      "zhuyin": "ㄔㄣˊ ㄧˇ ㄒㄧㄣˋ",
+      "en": "Chen Yi-hsin",
+      "note": "Director of the Kuomintang's Culture and Communications Committee."
+    },
+    {
+      "zh": "莊瑞雄",
+      "pinyin": "zhuāng ruì xióng",
+      "zhuyin": "ㄓㄨㄤ ㄖㄨㄟˋ ㄒㄩㄥˊ",
+      "en": "Chuang Jui-hsiung",
+      "note": "Democratic Progressive Party legislator and caucus leader."
+    },
+    {
+      "zh": "民眾黨",
+      "pinyin": "mín zhòng dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄓㄨㄥˋ ㄉㄤˇ",
+      "en": "Taiwan People's Party",
+      "note": "Taiwan People's Party (TPP), the smaller opposition party (white camp)."
+    },
+    {
+      "zh": "覆議",
+      "pinyin": "fù yì",
+      "zhuyin": "ㄈㄨˋ ㄧˋ",
+      "en": "reconsideration",
+      "note": "A cabinet request that the legislature vote again on a bill it objects to."
+    },
+    {
+      "zh": "賴清德",
+      "pinyin": "lài qīng dé",
+      "zhuyin": "ㄌㄞˋ ㄑㄧㄥ ㄉㄜˊ",
+      "en": "Lai Ching-te",
+      "note": "President of Taiwan and chairman of the Democratic Progressive Party."
+    }
+  ]
+}

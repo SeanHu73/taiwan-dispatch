@@ -1,0 +1,746 @@
+{
+  "date": "2026-12-04",
+  "week": "2026-11-30",
+  "summaries": {
+    "all": "The day's links cover the cabinet's refusal to sign the NT$20,000 handout, the stock sell-off and record November outflows, the certified nuclear referendum and the recounts, plus the defence budget fight, Chinese aircraft and coast guard activity, and health and labour items.",
+    "politics": "The handout dispute, the Hualien and Yunlin recounts, the Taitung inquiry, the defence budget review and early moves for legislative by-elections.",
+    "cross-strait": "Fifteen Chinese aircraft crossed the median line, four coast guard ships entered Kinmen waters, and Shanghai completed its twin-city forum list.",
+    "economy": "Stocks fell 2.57 percent as official data showed record November outflows; TSMC and Hon Hai expansion items.",
+    "energy": "The nuclear referendum was certified and the premier named restarts and small reactors as options; rooftop solar passed 10 GW.",
+    "society": "Psychiatric nursing home oversight, a drug price cut that may cause shortages, a money-laundering case and parental leave rules.",
+    "culture": "Honours for Taiwanese opera star Yang Li-hua, help for the literary magazine Wenhsun and a documentary on democracy.",
+    "world": "Background on the U.S. inquiries into Nvidia's Jensen Huang that are moving Taiwan's chip stocks."
+  },
+  "links": [
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "政院不副署普發2萬特別條例　藍：架空國會強烈譴責",
+      "title_en": "Cabinet will not countersign NT$20,000 handout act; KMT condemns it for sidelining the legislature",
+      "url": "https://www.cna.com.tw/news/aipl/202612040185.aspx",
+      "date": "2026-12-04",
+      "note": "Source for: Premier refuses to sign opposition's NT$20,000 cash handout law and offers NT$10,000 instead"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Premier says he will not countersign NT$20,000 cash handout bill",
+      "title_en": "Premier says he will not countersign NT$20,000 cash handout bill",
+      "url": "https://focustaiwan.tw/politics/202612040006",
+      "date": "2026-12-04",
+      "note": "Source for: Premier refuses to sign opposition's NT$20,000 cash handout law and offers NT$10,000 instead"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "行政院不副署普發2萬三理由曝 推明年農曆春節前發1萬",
+      "title_en": "Cabinet's three reasons for not countersigning NT$20,000 handout; it pushes NT$10,000 before Lunar New Year",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5662815",
+      "date": "2026-12-04",
+      "note": "Source for: Premier refuses to sign opposition's NT$20,000 cash handout law and offers NT$10,000 instead"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "卓榮泰表態普發現金2萬不副署 白委聽聞大力鼓掌",
+      "title_en": "Cho says he will not countersign NT$20,000 handout; TPP legislator applauds",
+      "url": "https://udn.com/news/story/6656/9919540",
+      "date": "2026-12-04",
+      "note": "Source for: Premier refuses to sign opposition's NT$20,000 cash handout law and offers NT$10,000 instead"
+    },
+    {
+      "beat": "politics",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "普發2萬掰了！卓榮泰斥破壞國家財政紀律：行政院不副署",
+      "title_en": "Goodbye to NT$20,000: Cho says it undermines fiscal discipline and the cabinet will not countersign",
+      "url": "https://news.tvbs.com.tw/politics/4060516",
+      "date": "2026-12-04",
+      "note": "Source for: Premier refuses to sign opposition's NT$20,000 cash handout law and offers NT$10,000 instead"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "卓榮泰不副署普發2萬 陳以信：非要跟人民過不去",
+      "title_en": "Cho won't countersign NT$20,000; Chen Yi-hsin: why set yourself against the people",
+      "url": "https://udn.com/news/story/6656/9920973",
+      "date": "2026-12-04",
+      "note": "Source for: Premier refuses to sign opposition's NT$20,000 cash handout law and offers NT$10,000 instead"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "普發2萬政院喊歲計賸餘僅857億 藍批有錢擴編卻哭窮拒還稅於民",
+      "title_en": "Cabinet says only NT$85.7 billion surplus for NT$20,000; KMT says it pleads poverty while expanding",
+      "url": "https://udn.com/news/story/6656/9918728",
+      "date": "2026-12-03",
+      "note": "Source for: Premier refuses to sign opposition's NT$20,000 cash handout law and offers NT$10,000 instead"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "卓榮泰不副署普發2萬 民進黨團：不必舉債3800億發紅包",
+      "title_en": "Cho won't countersign NT$20,000; DPP caucus: no need to borrow NT$380 billion for handouts",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5662877",
+      "date": "2026-12-04",
+      "note": "Source for: Premier refuses to sign opposition's NT$20,000 cash handout law and offers NT$10,000 instead"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "卓榮泰不副署普發2萬元 民眾黨問「這是誰給的權力」",
+      "title_en": "Cho won't countersign NT$20,000; TPP asks 'who gave this power'",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5662753",
+      "date": "2026-12-04",
+      "note": "Source for: Premier refuses to sign opposition's NT$20,000 cash handout law and offers NT$10,000 instead"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "卓院長面臨的副署僵局 老福法、普發2萬難抗拒",
+      "title_en": "Premier Cho's countersignature deadlock: elder welfare law and NT$20,000 handout hard to resist",
+      "url": "https://udn.com/news/story/6656/9831687",
+      "date": "2026-10-22",
+      "note": "Source for: Premier refuses to sign opposition's NT$20,000 cash handout law and offers NT$10,000 instead"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "批政院拿歲計賸餘偷換概念 陳以信籲卓榮泰懸崖勒馬：儘速副署普發2萬",
+      "title_en": "Chen Yi-hsin says cabinet confuses surplus with excess tax, urges Cho to countersign",
+      "url": "https://udn.com/news/story/6656/9919500",
+      "date": "2026-12-04",
+      "note": "Source for: Premier refuses to sign opposition's NT$20,000 cash handout law and offers NT$10,000 instead"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Taiex plunges over 1,000 points amid fears of tighter U.S. export controls",
+      "title_en": "Taiex plunges over 1,000 points amid fears of tighter U.S. export controls",
+      "url": "https://focustaiwan.tw/business/202612040013",
+      "date": "2026-12-04",
+      "note": "Source for: Taiwan stocks fall 2.6 percent as central bank reports record foreign outflows in November"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "新台幣貶值3.5分　央行：待美國升息強勢美元將見頂",
+      "title_en": "Taiwan dollar weakens; central bank says dollar strength will peak after U.S. rate rises",
+      "url": "https://www.cna.com.tw/news/afe/202612040251.aspx",
+      "date": "2026-12-04",
+      "note": "Source for: Taiwan stocks fall 2.6 percent as central bank reports record foreign outflows in November"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "股災引爆外資匯出創紀錄　央行穩匯11月外匯存底連3降",
+      "title_en": "Stock rout drives record foreign outflow; reserves fall a third month as central bank steadies currency",
+      "url": "https://www.cna.com.tw/news/afe/202612040244.aspx",
+      "date": "2026-12-04",
+      "note": "Source for: Taiwan stocks fall 2.6 percent as central bank reports record foreign outflows in November"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "外陸資11月淨匯出82.78億美元　創單月新高",
+      "title_en": "Foreign and Chinese investors' net outflow of US$8.278 billion in November is a monthly record",
+      "url": "https://www.cna.com.tw/news/afe/202612040274.aspx",
+      "date": "2026-12-04",
+      "note": "Source for: Taiwan stocks fall 2.6 percent as central bank reports record foreign outflows in November"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "11月外資淨匯出逾兆 加重台幣貶值壓力",
+      "title_en": "November foreign outflows add pressure on the Taiwan dollar",
+      "url": "https://news.pts.org.tw/article/838703",
+      "date": "2026-12-04",
+      "note": "Source for: Taiwan stocks fall 2.6 percent as central bank reports record foreign outflows in November"
+    },
+    {
+      "beat": "economy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "外資一直賣超台積電的原因找到了 分析師：可以用兩方式來買進",
+      "title_en": "Why foreign investors keep selling TSMC; analyst suggests two ways to buy",
+      "url": "https://udn.com/news/story/7251/9919954",
+      "date": "2026-12-04",
+      "note": "Source for: Taiwan stocks fall 2.6 percent as central bank reports record foreign outflows in November"
+    },
+    {
+      "beat": "economy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "OpenAI營收踩剎車…那斯達克疲弱 台指期夜盤逆勢翻紅",
+      "title_en": "OpenAI revenue stalls, Nasdaq weak, but Taiwan index futures turn higher at night",
+      "url": "https://udn.com/news/story/7255/9921067",
+      "date": "2026-12-04",
+      "note": "Source for: Taiwan stocks fall 2.6 percent as central bank reports record foreign outflows in November"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "外資賣超412億卻偷偷買它！台股重挫1079點 「這檔」竟連4買掃貨2.67萬張",
+      "title_en": "Foreign investors sell NT$41.2 billion but quietly buy one stock as Taiex drops 1,079 points",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5663185",
+      "date": "2026-12-04",
+      "note": "Source for: Taiwan stocks fall 2.6 percent as central bank reports record foreign outflows in November"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Cabinet open to expanding stabilization fund's scale to NT$2 trillion",
+      "title_en": "Cabinet open to expanding stabilization fund's scale to NT$2 trillion",
+      "url": "https://focustaiwan.tw/business/202612040019",
+      "date": "2026-12-04",
+      "note": "Source for: Taiwan stocks fall 2.6 percent as central bank reports record foreign outflows in November"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "黃仁勳認與黃樂婚外情持續年餘 否認提供敏感資訊",
+      "title_en": "Jensen Huang admits affair lasted over a year, denies giving sensitive information",
+      "url": "https://news.pts.org.tw/article/838570",
+      "date": "2026-12-04",
+      "note": "Source for: Taiwan stocks fall 2.6 percent as central bank reports record foreign outflows in November"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "外資賣超412億　調節主動中信台灣收益逾12萬張居冠",
+      "title_en": "Foreign investors net sell NT$41.2 billion; an active ETF tops the list",
+      "url": "https://www.cna.com.tw/news/afe/202612040240.aspx",
+      "date": "2026-12-04",
+      "note": "Source for: Taiwan stocks fall 2.6 percent as central bank reports record foreign outflows in November"
+    },
+    {
+      "beat": "energy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "中選會公告　「廢除非核家園」案公投通過",
+      "title_en": "Central Election Commission announces the 'abolish nuclear-free homeland' referendum passed",
+      "url": "https://www.cna.com.tw/news/aipl/202612040217.aspx",
+      "date": "2026-12-04",
+      "note": "Source for: Election body certifies vote to end 'nuclear-free homeland,' and premier says reactor restarts are options"
+    },
+    {
+      "beat": "energy",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "廢非核家園公投通過！卓揆鬆口：重啟核二核三、SMR皆是選項",
+      "title_en": "Referendum passes; premier says restarting Kuosheng, Maanshan and SMRs are all options",
+      "url": "https://news.tvbs.com.tw/politics/4060693",
+      "date": "2026-12-04",
+      "note": "Source for: Election body certifies vote to end 'nuclear-free homeland,' and premier says reactor restarts are options"
+    },
+    {
+      "beat": "energy",
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "因應公投卓揆指須凝聚共識修法 重啟核二、核三及SMR納選項",
+      "title_en": "Premier says amendments need consensus; Kuosheng and Maanshan restarts and SMRs among options",
+      "url": "https://news.pts.org.tw/article/838707",
+      "date": "2026-12-04",
+      "note": "Source for: Election body certifies vote to end 'nuclear-free homeland,' and premier says reactor restarts are options"
+    },
+    {
+      "beat": "energy",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "廢除非核家園公投通過 卓榮泰：行政單位受約束、修法方向可討論",
+      "title_en": "Referendum passes; Cho says the executive is bound and the direction of amendments can be discussed",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5662826",
+      "date": "2026-12-04",
+      "note": "Source for: Election body certifies vote to end 'nuclear-free homeland,' and premier says reactor restarts are options"
+    },
+    {
+      "beat": "energy",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "743萬票挺重啟 台電曝核二、核三最新進度 SMR也沒落後",
+      "title_en": "7.43 million votes back restarts; Taipower gives latest on Kuosheng and Maanshan",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5661129",
+      "date": "2026-12-02",
+      "note": "Source for: Election body certifies vote to end 'nuclear-free homeland,' and premier says reactor restarts are options"
+    },
+    {
+      "beat": "energy",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "民進黨要拆神主牌？「廢非核家園」公投743萬票挺　中選會公告了",
+      "title_en": "Will the DPP drop a core tenet? Election commission certifies the referendum",
+      "url": "https://news.tvbs.com.tw/politics/4060875",
+      "date": "2026-12-04",
+      "note": "Source for: Election body certifies vote to end 'nuclear-free homeland,' and premier says reactor restarts are options"
+    },
+    {
+      "beat": "energy",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "廢除非核家園公投通過會怎樣？核三重啟時間？行政院3原則一次看",
+      "title_en": "What happens after the referendum? Maanshan restart timing and the cabinet's three principles",
+      "url": "https://news.tvbs.com.tw/politics/4058647",
+      "date": "2026-11-30",
+      "note": "Source for: Election body certifies vote to end 'nuclear-free homeland,' and premier says reactor restarts are options"
+    },
+    {
+      "beat": "energy",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "分析／廢除非核家園過關！反讓賴政府順水推舟發展核電　能源政策獲解套",
+      "title_en": "Analysis: passage may let the Lai government go with the flow on nuclear power",
+      "url": "https://news.tvbs.com.tw/politics/4052445",
+      "date": "2026-11-29",
+      "note": "Source for: Election body certifies vote to end 'nuclear-free homeland,' and premier says reactor restarts are options"
+    },
+    {
+      "beat": "energy",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "影音／核電公投過關「所在地同意」衝高 反核團體批：未明定修法目標",
+      "title_en": "Nuclear referendum passes with strong yes votes near plants; anti-nuclear groups say it set no legal target",
+      "url": "https://news.tvbs.com.tw/life/4058225",
+      "date": "2026-11-29",
+      "note": "Source for: Election body certifies vote to end 'nuclear-free homeland,' and premier says reactor restarts are options"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "花蓮縣長選舉驗票　截至中午張峻、游淑貞都有增加票數",
+      "title_en": "Hualien magistrate recount: by noon both Chang Chun and Yu Shu-chen had gained votes",
+      "url": "https://www.cna.com.tw/news/asoc/202612040145.aspx",
+      "date": "2026-12-04",
+      "note": "Source for: Hualien recount begins as Yunlin's missing voter registers turn up and Taitung's magistrate-elect is questioned"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "花蓮縣長選舉重新計票！首日結果法院不公布 估下周五完成驗票",
+      "title_en": "Hualien recount: court will not publish first-day results, expects to finish next Friday",
+      "url": "https://udn.com/news/story/125082/9921071",
+      "date": "2026-12-04",
+      "note": "Source for: Hualien recount begins as Yunlin's missing voter registers turn up and Taitung's magistrate-elect is questioned"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "花蓮縣長選舉重新計票啟動 張峻、游淑貞首日皆未現身",
+      "title_en": "Hualien recount starts; neither Chang Chun nor Yu Shu-chen appears on the first day",
+      "url": "https://news.pts.org.tw/article/838708",
+      "date": "2026-12-04",
+      "note": "Source for: Hualien recount begins as Yunlin's missing voter registers turn up and Taitung's magistrate-elect is questioned"
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "花蓮縣長驗票　張峻陣營揭「2投開票所」有異：投票數竟比領票數還多",
+      "title_en": "Hualien recount: Chang camp says two polling stations had more ballots cast than collected",
+      "url": "https://www.setn.com/news/1949764",
+      "date": "2026-12-04",
+      "note": "Source for: Hualien recount begins as Yunlin's missing voter registers turn up and Taitung's magistrate-elect is questioned"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "有詭！花蓮新城鄉2投開票所驗票 「投票數比領票數多1張」",
+      "title_en": "Suspicious: two Xincheng polling stations had one more ballot cast than collected",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5663379",
+      "date": "2026-12-04",
+      "note": "Source for: Hualien recount begins as Yunlin's missing voter registers turn up and Taitung's magistrate-elect is questioned"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "雲林縣長選舉遺失2名冊　地院赴斗六公所存票處尋獲",
+      "title_en": "Yunlin's two missing registers found by the court at Douliu city office storage",
+      "url": "https://www.cna.com.tw/news/asoc/202612040109.aspx",
+      "date": "2026-12-04",
+      "note": "Source for: Hualien recount begins as Yunlin's missing voter registers turn up and Taitung's magistrate-elect is questioned"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "找到了！雲林縣長選舉遺失2本名冊 斗六公所存票處尋獲",
+      "title_en": "Found: Yunlin's two missing registers located at Douliu city office",
+      "url": "https://udn.com/news/story/125082/9919894",
+      "date": "2026-12-04",
+      "note": "Source for: Hualien recount begins as Yunlin's missing voter registers turn up and Taitung's magistrate-elect is questioned"
+    },
+    {
+      "beat": "politics",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "雲林縣長消失的選舉人名冊找到了　竟是「顏色太像」裝錯袋",
+      "title_en": "Yunlin's missing registers found, packed in the wrong bag because the colors were too similar",
+      "url": "https://news.tvbs.com.tw/politics/4060657",
+      "date": "2026-12-04",
+      "note": "Source for: Hualien recount begins as Yunlin's missing voter registers turn up and Taitung's magistrate-elect is questioned"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台東農路弊案吳秀華無保請回  近日將偵結",
+      "title_en": "Taitung farm road case: Wu Hsiu-hua released without bail; inquiry to conclude soon",
+      "url": "https://www.cna.com.tw/news/asoc/202612040234.aspx",
+      "date": "2026-12-04",
+      "note": "Source for: Hualien recount begins as Yunlin's missing voter registers turn up and Taitung's magistrate-elect is questioned"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台東農路案　台東縣長當選人吳秀華列被告訊後請回",
+      "title_en": "Taitung magistrate-elect Wu Hsiu-hua questioned as defendant in farm road case and released",
+      "url": "https://www.cna.com.tw/news/asoc/202612040118.aspx",
+      "date": "2026-12-04",
+      "note": "Source for: Hualien recount begins as Yunlin's missing voter registers turn up and Taitung's magistrate-elect is questioned"
+    },
+    {
+      "beat": "politics",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "剛當選縣長！　就職前先遭被告身分約談　吳秀華無保請回",
+      "title_en": "Newly elected magistrate questioned as defendant before taking office; Wu released without bail",
+      "url": "https://news.tvbs.com.tw/politics/4060853",
+      "date": "2026-12-04",
+      "note": "Source for: Hualien recount begins as Yunlin's missing voter registers turn up and Taitung's magistrate-elect is questioned"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "中選會公告115年直轄市長、縣市長、議員當選名單",
+      "title_en": "Central Election Commission announces the 2026 mayors, magistrates and councilors elected",
+      "url": "https://www.cna.com.tw/news/aipl/202612040238.aspx",
+      "date": "2026-12-04",
+      "note": "Source for: Hualien recount begins as Yunlin's missing voter registers turn up and Taitung's magistrate-elect is questioned"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "15架次共機越中線配合共艦擾台　國軍嚴密掌握應處",
+      "title_en": "15 Chinese military aircraft cross the median line alongside warships",
+      "url": "https://www.cna.com.tw/news/aipl/202612040245.aspx",
+      "date": "2026-12-04",
+      "note": "The defence ministry detected 19 Chinese aircraft from 2:17 p.m., 15 of which crossed the median line in a 'joint combat readiness patrol.'"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "中國海警船侵擾金門水域　海巡：全天候掌握動態捍衛國家主權",
+      "title_en": "Chinese coast guard ships enter Kinmen waters; Taiwan's coast guard monitors",
+      "url": "https://www.cna.com.tw/news/acn/202612040171.aspx",
+      "date": "2026-12-04",
+      "note": "Four Chinese coast guard ships entered Kinmen's restricted waters for about two hours in pairs before leaving."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "雙城論壇陸方訪團名單補齊 北市府：移民署下周一審查",
+      "title_en": "Shanghai completes its forum delegation list; Taipei says immigration review on Monday",
+      "url": "https://www.chinatimes.com/realtimenews/20261204004239-260407",
+      "date": "2026-12-04",
+      "note": "Taipei says Shanghai has completed its delegation list for the mid-December twin-city forum, to be sent for review Monday."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "民進黨批藍委刪凍國防預算　馬文君：難道立院問錢怎麼花都不行嗎",
+      "title_en": "DPP accuses KMT legislator of cutting defence budget; Ma Wen-chun says lawmakers may ask how money is spent",
+      "url": "https://www.cna.com.tw/news/aipl/202612040124.aspx",
+      "date": "2026-12-04",
+      "note": "First-round committee review of the 2027 defence budget: about NT$76.4 million cut and NT$21.45 billion frozen, by the Kuomintang legislator's count."
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "馬文君提266案刪凍預算國防預算 卓榮泰：每一條都全刪無法接受",
+      "title_en": "Ma Wen-chun's 266 motions on defence budget; Cho says cutting every item is unacceptable",
+      "url": "https://udn.com/news/story/6656/9920765",
+      "date": "2026-12-04",
+      "note": "The premier said wholesale cuts would hollow out defence, citing the U.S. Congress's questioning of Jensen Huang on national security."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "國防預算議題槓上　沈伯洋、黃國昌交鋒",
+      "title_en": "Puma Shen and Huang Kuo-chang clash over defence budget figures",
+      "url": "https://www.cna.com.tw/news/aipl/202612040184.aspx",
+      "date": "2026-12-04",
+      "note": "The DPP legislator and the TPP chairman dispute how much of the defence budget has been cut or frozen."
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "羅智強：捐鍋32元被判刑   多付8000萬元是「行政疏失」？",
+      "title_en": "Lo Chih-chiang attacks army overpayment on Apache simulator contract",
+      "url": "https://www.chinatimes.com/realtimenews/20261204004208-260407",
+      "date": "2026-12-04",
+      "note": "The defence ministry called an NT$86.75 million payment against a NT$148,000 appropriation an administrative error; the KMT legislator calls it arrogance."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "人工智慧實驗室報告　揭「藍色天空」選前抹黑手法",
+      "title_en": "Taiwan AI Labs report on pre-election smear site",
+      "url": "https://www.cna.com.tw/news/aipl/202612040268.aspx",
+      "date": "2026-12-04",
+      "note": "Taiwan AI Labs found no Chinese state media accounts in the anonymous 'Blue Sky' smear campaign, which peaked in the final three days."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "民主基金會擱置鄭習會經費補助案　藍綠交鋒",
+      "title_en": "Taiwan Foundation for Democracy shelves funding for KMT chair's Beijing trip",
+      "url": "https://www.cna.com.tw/news/aipl/202612040220.aspx",
+      "date": "2026-12-04",
+      "note": "The foundation's chairman, Han Kuo-yu, shelved the KMT's NT$4.8 million subsidy request for Cheng Li-wun's April trip to China."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "前金門縣長楊鎮浯表態補選立委　李文良、梁文韜評估中",
+      "title_en": "Former Kinmen magistrate to run in legislative by-election",
+      "url": "https://www.cna.com.tw/news/aipl/202612040125.aspx",
+      "date": "2026-12-04",
+      "note": "Early candidates line up for the Kinmen seat vacated by the new county magistrate."
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "藍九合一挫敗 藍委喊話黨主席：成專職「造王者」  總統人選年後拍板",
+      "title_en": "After local losses, KMT legislators urge chair to be a kingmaker; presidential pick after New Year",
+      "url": "https://www.chinatimes.com/realtimenews/20261204004074-260407",
+      "date": "2026-12-04",
+      "note": "Kuomintang legislators discuss the party's 2028 presidential nomination timetable."
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "美麗島最新民調曝！賴清德11月滿意度近5成 九合一選後調查數據驚人",
+      "title_en": "My-Formosa poll: Lai's November approval near 50 percent",
+      "url": "https://www.chinatimes.com/realtimenews/20261204004281-260407",
+      "date": "2026-12-04",
+      "note": "A monthly poll after the local elections shows President Lai's approval near half."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "DPP's local election gains could give Lai more room on defense: Scholar",
+      "title_en": "DPP's local election gains could give Lai more room on defense: Scholar",
+      "url": "https://focustaiwan.tw/politics/202612040007",
+      "date": "2026-12-04",
+      "note": "Scholars Liao Hsiao-chuan and Hsiao Yi-ching on what the Nov. 28 results mean for Washington, Beijing and the parties."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Nikkei Asia",
+      "lean": "international",
+      "title": "Analysis: Taiwan's 'ocean current' threatens KMT's 2028 hopes",
+      "title_en": "Analysis: Taiwan's 'ocean current' threatens KMT's 2028 hopes",
+      "url": "https://asia.nikkei.com/editor-s-picks/china-up-close/analysis-taiwan-s-ocean-current-threatens-kmt-s-2028-hopes",
+      "date": "2026-12-03",
+      "note": "Nikkei's Katsuji Nakazawa on the youth-led movement around Puma Shen (subscription; opening only read)."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "TSMC to continue site search after Cabinet approves Longtan expansion",
+      "title_en": "TSMC to continue site search after Cabinet approves Longtan expansion",
+      "url": "https://focustaiwan.tw/business/202612040011",
+      "date": "2026-12-04",
+      "note": "The cabinet approved the Longtan expansion, and TSMC will keep searching for other sites."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "TSMC obtains approval to invest US$1.88 billion in Sony joint venture",
+      "title_en": "TSMC obtains approval to invest US$1.88 billion in Sony joint venture",
+      "url": "https://focustaiwan.tw/business/202612040021",
+      "date": "2026-12-04",
+      "note": "Regulators approved TSMC's US$1.88 billion investment in its joint venture with Sony."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "鴻海取鈺德桃園廠房使用權　估擴AI伺服器生產",
+      "title_en": "Hon Hai takes over a Taoyuan plant, likely for AI servers",
+      "url": "https://www.cna.com.tw/news/afe/202612040265.aspx",
+      "date": "2026-12-04",
+      "note": "Hon Hai secured the right to use a Taoyuan factory, expected to expand AI server output."
+    },
+    {
+      "beat": "economy",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "缺油、基本工資夾殺！手搖飲、Buffet接力喊漲 業者預警明年更慘",
+      "title_en": "Cooking-oil shortage and minimum wage push up drink and buffet prices",
+      "url": "https://www.chinatimes.com/realtimenews/20261204004150-260405",
+      "date": "2026-12-04",
+      "note": "Restaurants raise prices citing cooking oil and next year's minimum wage increase."
+    },
+    {
+      "beat": "energy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "屋頂光電已逾10GW　能源署：盼持續擴大設置",
+      "title_en": "Rooftop solar passes 10 gigawatts",
+      "url": "https://www.cna.com.tw/news/afe/202612040237.aspx",
+      "date": "2026-12-04",
+      "note": "The Energy Administration says rooftop solar capacity has passed 10 GW."
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "民團籲檢討精神護理機構評鑑　衛福部允調整、無預警查核納參考",
+      "title_en": "Groups urge review of psychiatric nursing home evaluations; health ministry agrees to adjust",
+      "url": "https://www.cna.com.tw/news/aipl/202612040122.aspx",
+      "date": "2026-12-04",
+      "note": "After two New Taipei homes were found holding over 100 residents, the ministry says it will revise evaluations and consider surprise inspections."
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "防中風藥普栓達藥價砍近7成恐缺　健保署：可申請調高",
+      "title_en": "Stroke-prevention drug price cut may cause shortage",
+      "url": "https://www.cna.com.tw/news/ahel/202612040273.aspx",
+      "date": "2026-12-04",
+      "note": "Pharmacists warn a near-70 percent price cut may cause shortages; the insurer says suppliers can apply for a higher price."
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "會計師事務所2人涉助博弈洗錢63億　中檢聲押禁見獲准",
+      "title_en": "Two at accounting firm detained over alleged NT$6.3 billion gambling money laundering",
+      "url": "https://www.cna.com.tw/news/asoc/202612040276.aspx",
+      "date": "2026-12-04",
+      "note": "Taichung prosecutors won detention of two people suspected of helping a gambling ring launder money."
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "育兒留停津貼6+3　7種無法共同撫育子女樣態也適用",
+      "title_en": "Parental leave allowance rules cover seven single-carer situations",
+      "url": "https://www.cna.com.tw/news/ahel/202612040230.aspx",
+      "date": "2026-12-04",
+      "note": "Details of the parental leave allowance extension for parents who cannot share child care."
+    },
+    {
+      "beat": "society",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "美光工會串聯卡關擬絕食！桃市勞動局駁拖延：籲以健康為重",
+      "title_en": "Micron union talks stall; members consider hunger strike",
+      "url": "https://www.chinatimes.com/realtimenews/20261204004179-260405",
+      "date": "2026-12-04",
+      "note": "Labour dispute at Micron's Taoyuan operations; the city labour bureau denies stalling."
+    },
+    {
+      "beat": "society",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "3 in intensive care after New Taipei gas explosion",
+      "title_en": "3 in intensive care after New Taipei gas explosion",
+      "url": "https://focustaiwan.tw/society/202612040016",
+      "date": "2026-12-04",
+      "note": "Follow-up on the Yonghe gas explosion."
+    },
+    {
+      "beat": "culture",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "賴總統頒一等景星勳章　讚楊麗花是台灣國寶",
+      "title_en": "President Lai decorates Taiwanese opera star Yang Li-hua",
+      "url": "https://www.cna.com.tw/news/aipl/202612040186.aspx",
+      "date": "2026-12-04",
+      "note": "The Taiwanese opera performer received the Order of Brilliant Star, First Class."
+    },
+    {
+      "beat": "culture",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "「文訊」面臨搬遷危機　童子賢捐1200萬元相助",
+      "title_en": "Literary magazine Wenhsun gets NT$12 million donation amid relocation",
+      "url": "https://www.cna.com.tw/news/acul/202612040277.aspx",
+      "date": "2026-12-04",
+      "note": "A NT$12 million donation helps the literary magazine, which must move."
+    },
+    {
+      "beat": "culture",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Taiwan filmmaker chronicles democracy through mentors' photos",
+      "title_en": "Taiwan filmmaker chronicles democracy through mentors' photos",
+      "url": "https://focustaiwan.tw/culture/202612040014",
+      "date": "2026-12-04",
+      "note": "A filmmaker traces Taiwan's democratization through photographs by the filmmaker's mentors."
+    },
+    {
+      "beat": "world",
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "美議員指黃仁勳改變說詞 坦承知悉有晶片轉運中國",
+      "title_en": "U.S. lawmaker says Jensen Huang changed his account, admitting chips were transshipped to China",
+      "url": "https://news.pts.org.tw/article/838341",
+      "date": "2026-12-02",
+      "note": "The House session that preceded Mr. Huang's Senate testimony."
+    },
+    {
+      "beat": "world",
+      "outlet": "Nikkei Asia",
+      "lean": "international",
+      "title": "Nvidia's Jensen problem set to become one for AI supply chain",
+      "title_en": "Nvidia's Jensen problem set to become one for AI supply chain",
+      "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-s-jensen-problem-set-to-become-one-for-ai-supply-chain",
+      "date": "2026-11-13",
+      "note": "Background: Asian suppliers' worries after Mr. Huang's resignation (subscription; opening only read)."
+    }
+  ]
+}

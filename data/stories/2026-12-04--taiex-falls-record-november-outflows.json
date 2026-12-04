@@ -1,0 +1,254 @@
+{
+  "id": "taiex-falls-record-november-outflows",
+  "date": "2026-12-04",
+  "beat": "economy",
+  "headline": "Taiwan stocks fall 2.6 percent as central bank reports record foreign outflows in November",
+  "headline_zh": "股災引爆外資匯出創紀錄　央行穩匯11月外匯存底連3降",
+  "context": "Taiwan's chip-heavy stock market has swung sharply since November, when Nvidia's chief executive, Jensen Huang, resigned for 11 days amid scrutiny of an affair and of chips reaching China.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Taiwan's main stock index, the 加權指數 (Taiex), fell 1,079.63 points, or 2.57 percent, to 40,963.46 on Friday, and the 中央銀行 (central bank) said foreign investors had moved a record US$35 billion out of Taiwan in November. [1][2][3]",
+        "After rising to 42,466.63, the index turned lower. Dealers attributed the fall to fears of tighter U.S. scrutiny of chip exports after 黃仁勳 (Jensen Huang), the chief executive of Nvidia, was questioned at a Senate hearing, Focus Taiwan reported. [1] \"Huang's testimony renewed concerns over potential U.S. regulatory restrictions on AI chip exports to China, with possible implications for the global supply chain, including Taiwanese suppliers,\" said Kevin Su, an analyst at Hua Nan Securities. [1] Shares of 台積電 (Taiwan Semiconductor Manufacturing Co.) fell 2.38 percent to NT$2,260, and foreign investors (外資) were net sellers (賣超) of NT$41.22 billion of shares. [1][8][11]",
+        "At the hearing, Mr. Huang said that President Trump had called him twice while he was out of the chief executive's job, and he acknowledged an extramarital affair with a former executive of Megaspeed, a Singapore data-center company, while denying that he had passed her sensitive information, the Public Television Service reported. [10] The Justice Department's inquiry is continuing, it said. [10]",
+        "The central bank said foreign-exchange reserves (外匯存底) stood at US$589.64 billion at the end of November, down US$6.80 billion from a month earlier, the third monthly fall and the lowest level since May of last year. [3] The head of its foreign-exchange department said the bank had stepped in to steady the currency as foreign investors sold heavily. He blamed a global correction in technology shares and portfolio rebalancing rather than interest-rate gaps, pointing to the Democrats' landslide in the U.S. midterm elections, Mr. Huang's resignation and U.S. tariffs. [3]",
+        "The 金管會 (Financial Supervisory Commission) published a different measure: a net outflow (淨匯出) of US$8.28 billion by foreign and Chinese investors in November, the largest for any month on record, and net selling of NT$990.6 billion of listed and over-the-counter shares, the most in five years. [4] For the year through November, it said, they still had a net inflow of US$93.65 billion. [4]",
+        "The 新台幣 (Taiwan dollar) closed at 32.981 to the U.S. dollar on Friday, after touching 33.074 during the day. [2] It lost 0.468 in November, the central bank said. [3][5] Premier 卓榮泰 (Cho Jung-tai) told lawmakers that the cabinet was open to quadrupling the 國安基金 (National Financial Stabilization Fund) to NT$2 trillion from NT$500 billion, though he said the fund had enough resources for now. [9]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The Taiex set a record of 49,968.92 on Oct. 6, and Taiwan Semiconductor reached its own record of NT$2,590 the same day, United Daily News reported. [6] Foreign investors have sold more than 1.2 million lots of the chipmaker's shares this year, cutting their stake from 72.74 percent on Jan. 2 to 67.59 percent on Dec. 3, while domestic funds, insurers and the stabilization fund have bought, the newspaper said. [6]",
+        "The legislature's finance committee is to review bills on Dec. 7 that would raise the stabilization fund's borrowing ceiling to NT$1 trillion or NT$2 trillion. [9]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "The central bank's foreign-exchange chief said the dollar's strength should peak once the U.S. Federal Reserve raises rates (升息) once or twice more, the Central News Agency reported. [2] The chief economist of Cathay United Bank told the Public Television Service that the central bank had grounds for a half-notch rate increase at its fourth-quarter board meeting. [5]",
+        "Mr. Su of Hua Nan Securities said investors were waiting for the Fed's policy meeting next week. [1] Market analysts quoted by United Daily News said the index was likely to keep swinging and could fall back to test its annual moving average if it fell below its 20-day average. [7] A securities analyst quoted by the same newspaper said Taiwan Semiconductor's fall had made it a buying opportunity. [6]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The two official outflow figures differ widely. The central bank's US$35 billion includes dividends paid out to foreign investors, while the Financial Supervisory Commission's US$8.28 billion counts net remittances by foreign and Chinese investors; neither release explained the gap. [3][4]",
+        "Whether the Nvidia inquiries will lead to new U.S. export restrictions that reach Taiwanese suppliers remains unknown. [1][10]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Focus Taiwan, Public Television Service",
+      "text": "Reported the official reserve and outflow figures and tied the sell-off to the Nvidia hearing, quoting the central bank and analysts."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News",
+      "text": "Focused on market technicals and on Taiwan Semiconductor as a buying opportunity after foreign selling."
+    },
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Coverage was similar, reporting the fall and foreign selling and highlighting foreign buying of Chunghwa Telecom as a safe haven."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Taiex plunges over 1,000 points amid fears of tighter U.S. export controls",
+      "title_en": "Taiex plunges over 1,000 points amid fears of tighter U.S. export controls",
+      "url": "https://focustaiwan.tw/business/202612040013",
+      "date": "2026-12-04"
+    },
+    {
+      "n": 2,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "新台幣貶值3.5分　央行：待美國升息強勢美元將見頂",
+      "title_en": "Taiwan dollar weakens; central bank says dollar strength will peak after U.S. rate rises",
+      "url": "https://www.cna.com.tw/news/afe/202612040251.aspx",
+      "date": "2026-12-04"
+    },
+    {
+      "n": 3,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "股災引爆外資匯出創紀錄　央行穩匯11月外匯存底連3降",
+      "title_en": "Stock rout drives record foreign outflow; reserves fall a third month as central bank steadies currency",
+      "url": "https://www.cna.com.tw/news/afe/202612040244.aspx",
+      "date": "2026-12-04"
+    },
+    {
+      "n": 4,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "外陸資11月淨匯出82.78億美元　創單月新高",
+      "title_en": "Foreign and Chinese investors' net outflow of US$8.278 billion in November is a monthly record",
+      "url": "https://www.cna.com.tw/news/afe/202612040274.aspx",
+      "date": "2026-12-04"
+    },
+    {
+      "n": 5,
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "11月外資淨匯出逾兆 加重台幣貶值壓力",
+      "title_en": "November foreign outflows add pressure on the Taiwan dollar",
+      "url": "https://news.pts.org.tw/article/838703",
+      "date": "2026-12-04"
+    },
+    {
+      "n": 6,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "外資一直賣超台積電的原因找到了 分析師：可以用兩方式來買進",
+      "title_en": "Why foreign investors keep selling TSMC; analyst suggests two ways to buy",
+      "url": "https://udn.com/news/story/7251/9919954",
+      "date": "2026-12-04"
+    },
+    {
+      "n": 7,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "OpenAI營收踩剎車…那斯達克疲弱 台指期夜盤逆勢翻紅",
+      "title_en": "OpenAI revenue stalls, Nasdaq weak, but Taiwan index futures turn higher at night",
+      "url": "https://udn.com/news/story/7255/9921067",
+      "date": "2026-12-04"
+    },
+    {
+      "n": 8,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "外資賣超412億卻偷偷買它！台股重挫1079點 「這檔」竟連4買掃貨2.67萬張",
+      "title_en": "Foreign investors sell NT$41.2 billion but quietly buy one stock as Taiex drops 1,079 points",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5663185",
+      "date": "2026-12-04"
+    },
+    {
+      "n": 9,
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Cabinet open to expanding stabilization fund's scale to NT$2 trillion",
+      "title_en": "Cabinet open to expanding stabilization fund's scale to NT$2 trillion",
+      "url": "https://focustaiwan.tw/business/202612040019",
+      "date": "2026-12-04"
+    },
+    {
+      "n": 10,
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "黃仁勳認與黃樂婚外情持續年餘 否認提供敏感資訊",
+      "title_en": "Jensen Huang admits affair lasted over a year, denies giving sensitive information",
+      "url": "https://news.pts.org.tw/article/838570",
+      "date": "2026-12-04"
+    },
+    {
+      "n": 11,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "外資賣超412億　調節主動中信台灣收益逾12萬張居冠",
+      "title_en": "Foreign investors net sell NT$41.2 billion; an active ETF tops the list",
+      "url": "https://www.cna.com.tw/news/afe/202612040240.aspx",
+      "date": "2026-12-04"
+    }
+  ],
+  "chart": null,
+  "terms": [
+    {
+      "zh": "加權指數",
+      "pinyin": "jiā quán zhǐ shù",
+      "zhuyin": "ㄐㄧㄚ ㄑㄩㄢˊ ㄓˇ ㄕㄨˋ",
+      "en": "Taiex",
+      "note": "The Taiwan Stock Exchange's main index, literally 'weighted index'."
+    },
+    {
+      "zh": "中央銀行",
+      "pinyin": "zhōng yāng yín háng",
+      "zhuyin": "ㄓㄨㄥ ㄧㄤ ㄧㄣˊ ㄏㄤˊ",
+      "en": "Central Bank",
+      "note": "Taiwan's central bank, usually shortened to 央行."
+    },
+    {
+      "zh": "黃仁勳",
+      "pinyin": "Huáng Rénxūn",
+      "zhuyin": "ㄏㄨㄤˊ ㄖㄣˊ ㄒㄩㄣ",
+      "en": "Jensen Huang",
+      "note": "Taiwan-born chief executive of Nvidia."
+    },
+    {
+      "zh": "台積電",
+      "pinyin": "tái jī diàn",
+      "zhuyin": "ㄊㄞˊ ㄐㄧ ㄉㄧㄢˋ",
+      "en": "Taiwan Semiconductor Manufacturing Co.",
+      "note": "The world's largest contract chipmaker and the biggest stock on Taiwan's market."
+    },
+    {
+      "zh": "外資",
+      "pinyin": "wài zī",
+      "zhuyin": "ㄨㄞˋ ㄗ",
+      "en": "foreign investors",
+      "note": "Foreign institutional investors, whose buying and selling moves Taiwan's stock market."
+    },
+    {
+      "zh": "賣超",
+      "pinyin": "mài chāo",
+      "zhuyin": "ㄇㄞˋ ㄔㄠ",
+      "en": "net selling",
+      "note": "When an investor group sells more shares than it buys in a session."
+    },
+    {
+      "zh": "外匯存底",
+      "pinyin": "wài huì cún dǐ",
+      "zhuyin": "ㄨㄞˋ ㄏㄨㄟˋ ㄘㄨㄣˊ ㄉㄧˇ",
+      "en": "foreign-exchange reserves",
+      "note": "The central bank's holdings of foreign currency assets, reported monthly."
+    },
+    {
+      "zh": "金管會",
+      "pinyin": "jīn guǎn huì",
+      "zhuyin": "ㄐㄧㄣ ㄍㄨㄢˇ ㄏㄨㄟˋ",
+      "en": "Financial Supervisory Commission",
+      "note": "Taiwan's financial regulator."
+    },
+    {
+      "zh": "淨匯出",
+      "pinyin": "jìng huì chū",
+      "zhuyin": "ㄐㄧㄥˋ ㄏㄨㄟˋ ㄔㄨ",
+      "en": "net outflow",
+      "note": "Money remitted out of Taiwan minus money remitted in."
+    },
+    {
+      "zh": "新台幣",
+      "pinyin": "xīn tái bì",
+      "zhuyin": "ㄒㄧㄣ ㄊㄞˊ ㄅㄧˋ",
+      "en": "New Taiwan dollar",
+      "note": "Taiwan's currency, written NT$."
+    },
+    {
+      "zh": "卓榮泰",
+      "pinyin": "zhuó róng tài",
+      "zhuyin": "ㄓㄨㄛˊ ㄖㄨㄥˊ ㄊㄞˋ",
+      "en": "Cho Jung-tai",
+      "note": "Premier of Taiwan, Democratic Progressive Party."
+    },
+    {
+      "zh": "國安基金",
+      "pinyin": "guó ān jī jīn",
+      "zhuyin": "ㄍㄨㄛˊ ㄢ ㄐㄧ ㄐㄧㄣ",
+      "en": "National Financial Stabilization Fund",
+      "note": "A government fund set up in 2000 that can buy shares to steady the stock market."
+    },
+    {
+      "zh": "升息",
+      "pinyin": "shēng xí",
+      "zhuyin": "ㄕㄥ ㄒㄧˊ",
+      "en": "rate increase",
+      "note": "Raising interest rates."
+    }
+  ]
+}
