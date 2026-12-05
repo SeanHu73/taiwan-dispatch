@@ -1,0 +1,284 @@
+{
+  "beat": "politics",
+  "chart": null,
+  "context": "The Kuomintang lost Taichung and other local seats in the Nov. 28 elections, and Mayor Lu Shiow-yen, long seen as its likely 2028 presidential candidate, leaves office on Dec. 25.",
+  "date": "2026-12-05",
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Reported Ms. Lu's call for a decision but also carried a legislator's mockery of her pledge to fight air pollution after leaving office, and commentary that alliance-building is no substitute for policy."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, TVBS",
+      "text": "Gave room to the internal blame dispute over Taichung, the reported 2028 offices and advice on how Ms. Lu could recover."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency",
+      "text": "Reported the statements of Ms. Lu and Ms. Wang straightforwardly, without commentary on the party's prospects."
+    }
+  ],
+  "headline": "Taichung's outgoing mayor says the Kuomintang must decide on a TPP alliance, as reports of 2028 offices stir the party",
+  "headline_zh": "盧秀燕談路線檢討：眼前最大問題是要不要藍白合",
+  "id": "lu-shiow-yen-kmt-tpp-question-2028",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "盧秀燕 (Lu Shiow-yen), the mayor of Taichung, said on Saturday that the biggest question of direction (路線) facing the 國民黨 (Kuomintang) was whether to form an alliance with the 民眾黨 (Taiwan People's Party), known as blue-white cooperation (藍白合). [1] With legislative by-elections (補選) approaching and the 2028 presidential and legislative elections to follow, the party should discuss the matter and settle it, or risk confusion during the campaigns, she told reporters, the Central News Agency and the Liberty Times reported. [1][2]",
+        "Ms. Lu was responding to calls inside the party for a review (檢討) after the Nov. 28 local elections. She was also asked about a claim by 陳學聖 (Chen Hsueh-sheng), a former Kuomintang legislator who moved to Taichung this year to work in the city, that she had already set up offices in Taipei and Taichung to prepare for the 2028 presidential election (總統大選). [3] Ms. Lu said she had 20 days left in office, would work until the last minute and would report on her plans later. [1][3]",
+        "Mr. Chen, in a Facebook post on Saturday, wrote that a very senior party official had told him that 江啟臣 (Chiang Chi-chen), the Kuomintang's losing Taichung candidate, bore 60 percent of the blame and Ms. Lu 40 percent. [5] He wrote that party headquarters had ignored calls from Ms. Lu and Mr. Chiang for an early Taichung primary and had barred Kuomintang figures from campaigning with the People's Party there, and asked why it was now disowning those decisions. [5]",
+        "王鴻薇 (Wang Hung-wei), a Kuomintang legislator, said the party's elders and its leading figures, often called its \"suns\" (太陽), should state their intentions early, the Central News Agency reported. She said the 民進黨 (Democratic Progressive Party) was already in position with President 賴清德 (Lai Ching-te) certain to seek re-election, and that further delay could cost the Kuomintang the initiative. [4]",
+        "The party chair, 鄭麗文 (Cheng Li-wun), told an army alumni gathering in Taichung that she did not weigh her personal fortunes and that the party \"can only win, not lose\" in 2028 (translated), the United Daily News reported. [6] Ms. Lu spoke at the same venue separately; the two did not meet. [6] Ms. Lu told a military academy alumni group that defending the Republic of China and opposing Taiwan independence would remain her life's work whether or not she held office. [7] Asked about days of smog in Taichung, she said she would become a lifelong volunteer against air pollution; a Democratic Progressive Party legislator quoted by the Liberty Times asked whether she had been idle for her eight years as mayor. [1][10]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The Kuomintang held Taipei, New Taipei, Keelung and Taoyuan in the local elections but lost Taichung to the Democratic Progressive Party's 何欣純 (Ho Hsin-chun). [3][5] The Liberty Times reported that eight district legislative by-elections are coming. [2]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Commentators in different camps read the moment differently. 鈕則勳 (Niu Tse-hsun), a professor at Chinese Culture University, told TVBS that the defeat had hurt Ms. Lu's 2028 prospects but that she could recover by sharing in party decisions with Ms. Cheng and by keeping the backing of Taipei's mayor, 蔣萬安 (Chiang Wan-an), among other steps. [8]",
+        "In the Liberty Times, the media commentator 吳靜怡 (Wu Ching-yi) argued that a Kuomintang-People's Party alliance was only electoral arithmetic, and that without a change in its national strategy the Kuomintang would struggle to win power even with one. [9]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Ms. Lu has neither confirmed nor denied the offices Mr. Chen described. [3] Accounts of the Kuomintang's losses differ: the Liberty Times said it lost five local governments, while TVBS said six counties and cities. [2][3]"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "date": "2026-12-05",
+      "lean": "independent",
+      "n": 1,
+      "outlet": "Central News Agency",
+      "title": "盧秀燕談路線檢討：眼前最大問題是要不要藍白合",
+      "title_en": "Lu Shiow-yen on the party line: the biggest question now is whether to ally with the TPP",
+      "url": "https://www.cna.com.tw/news/aipl/202612050090.aspx"
+    },
+    {
+      "date": "2026-12-05",
+      "lean": "green",
+      "n": 2,
+      "outlet": "Liberty Times",
+      "title": "盧秀燕：立委補選與2028大選 藍白合或不合應趕快確立",
+      "title_en": "Lu: for the by-elections and 2028, whether to ally with the TPP should be settled quickly",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5663722"
+    },
+    {
+      "date": "2026-12-05",
+      "lean": "blue",
+      "n": 3,
+      "outlet": "TVBS",
+      "title": "爆台中、台北設辦公室備戰2028？　盧秀燕回1句藏玄機",
+      "title_en": "Offices in Taichung and Taipei for 2028? Lu Shiow-yen's one-line reply",
+      "url": "https://news.tvbs.com.tw/politics/4061243"
+    },
+    {
+      "date": "2026-12-05",
+      "lean": "independent",
+      "n": 4,
+      "outlet": "Central News Agency",
+      "title": "傳盧秀燕北中設辦公室　藍委籲黨內太陽及早表態勿失先機",
+      "title_en": "Lu reported to have offices in Taipei and Taichung; KMT legislator urges party heavyweights to declare early",
+      "url": "https://www.cna.com.tw/news/aipl/202612050208.aspx"
+    },
+    {
+      "date": "2026-12-05",
+      "lean": "blue",
+      "n": 5,
+      "outlet": "United Daily News",
+      "title": "曝黨高層指台中敗責全怪盧秀燕、江啟臣 陳學聖：初選拖延、禁藍白合全推乾淨",
+      "title_en": "Chen Hsueh-sheng says a senior KMT official blamed Lu and Chiang for Taichung, while the party ducks its own delays and ban on TPP cooperation",
+      "url": "https://udn.com/news/story/125082/9922091"
+    },
+    {
+      "date": "2026-12-05",
+      "lean": "blue",
+      "n": 6,
+      "outlet": "United Daily News",
+      "title": "影／選後主席現況？鄭麗文高呼不計個人榮辱「2028不能輸」：打贏歷史聖戰",
+      "title_en": "How is the chair? Cheng Li-wun says she sets aside personal fortunes: 'We cannot lose 2028'",
+      "url": "https://udn.com/news/story/125082/9922164"
+    },
+    {
+      "date": "2026-12-05",
+      "lean": "independent",
+      "n": 7,
+      "outlet": "Central News Agency",
+      "title": "盧秀燕出席陸官校友會活動　喊捍衛中華民國、反台獨",
+      "title_en": "Lu at army academy alumni event vows to defend the Republic of China and oppose independence",
+      "url": "https://www.cna.com.tw/news/aipl/202612050156.aspx"
+    },
+    {
+      "date": "2026-12-05",
+      "lean": "blue",
+      "n": 8,
+      "outlet": "TVBS",
+      "title": "挫敗賴清德連任之路？他曝藍逆轉勝「3大絕招」：這大咖翻盤有望",
+      "title_en": "Stopping Lai's re-election? Scholar lists three moves for a KMT comeback",
+      "url": "https://news.tvbs.com.tw/politics/4061258"
+    },
+    {
+      "date": "2026-12-05",
+      "lean": "green",
+      "n": 9,
+      "outlet": "Liberty Times",
+      "title": "科技戰略牽動選票！吳靜怡：國民黨路線若不改藍白合也難執政",
+      "title_en": "Tech strategy moves votes: Wu Ching-yi says without a new line, even a KMT-TPP alliance will struggle to win power",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5663654"
+    },
+    {
+      "date": "2026-12-05",
+      "lean": "green",
+      "n": 10,
+      "outlet": "Liberty Times",
+      "title": "台中連日空汙！盧秀燕喊卸任當反空汙志工 他諷：8年都在混嗎",
+      "title_en": "Days of smog in Taichung: Lu vows to volunteer against pollution after leaving office; critic asks what she did for eight years",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5664240"
+    }
+  ],
+  "terms": [
+    {
+      "en": "Lu Shiow-yen",
+      "note": "Mayor of Taichung, Kuomintang.",
+      "pinyin": "lú xiù yàn",
+      "zh": "盧秀燕",
+      "zhuyin": "ㄌㄨˊ ㄒㄧㄡˋ ㄧㄢˋ"
+    },
+    {
+      "en": "Kuomintang",
+      "note": "Kuomintang (KMT), the main opposition party (blue camp).",
+      "pinyin": "guó mín dǎng",
+      "zh": "國民黨",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ"
+    },
+    {
+      "en": "Taiwan People's Party",
+      "note": "Taiwan People's Party (TPP), the smaller opposition party (white camp).",
+      "pinyin": "mín zhòng dǎng",
+      "zh": "民眾黨",
+      "zhuyin": "ㄇㄧㄣˊ ㄓㄨㄥˋ ㄉㄤˇ"
+    },
+    {
+      "en": "Democratic Progressive Party",
+      "note": "Democratic Progressive Party, Taiwan's governing party (green camp).",
+      "pinyin": "mín jìn dǎng",
+      "zh": "民進黨",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ"
+    },
+    {
+      "en": "Chen Hsueh-sheng",
+      "note": "Former Kuomintang legislator who works in Taichung and is close to Mayor Lu Shiow-yen.",
+      "pinyin": "chén xué shèng",
+      "zh": "陳學聖",
+      "zhuyin": "ㄔㄣˊ ㄒㄩㄝˊ ㄕㄥˋ"
+    },
+    {
+      "en": "Chiang Chi-chen",
+      "note": "Kuomintang candidate for mayor of Taichung in 2026.",
+      "pinyin": "jiāng qǐ chén",
+      "zh": "江啟臣",
+      "zhuyin": "ㄐㄧㄤ ㄑㄧˇ ㄔㄣˊ"
+    },
+    {
+      "en": "Wang Hung-wei",
+      "note": "Kuomintang legislator.",
+      "pinyin": "Wáng Hóngwēi",
+      "zh": "王鴻薇",
+      "zhuyin": "ㄨㄤˊ ㄏㄨㄥˊ ㄨㄟ"
+    },
+    {
+      "en": "Lai Ching-te",
+      "note": "President of Taiwan and chairman of the Democratic Progressive Party.",
+      "pinyin": "lài qīng dé",
+      "zh": "賴清德",
+      "zhuyin": "ㄌㄞˋ ㄑㄧㄥ ㄉㄜˊ"
+    },
+    {
+      "en": "Cheng Li-wun",
+      "note": "Chairwoman of the Kuomintang.",
+      "pinyin": "zhèng lì wén",
+      "zh": "鄭麗文",
+      "zhuyin": "ㄓㄥˋ ㄌㄧˋ ㄨㄣˊ"
+    },
+    {
+      "en": "Ho Hsin-chun",
+      "note": "Democratic Progressive Party legislator and candidate for mayor of Taichung in 2026.",
+      "pinyin": "hé xīn chún",
+      "zh": "何欣純",
+      "zhuyin": "ㄏㄜˊ ㄒㄧㄣ ㄔㄨㄣˊ"
+    },
+    {
+      "en": "Niu Tse-hsun",
+      "note": "Professor of advertising at Chinese Culture University and political commentator.",
+      "pinyin": "niǔ zé xūn",
+      "zh": "鈕則勳",
+      "zhuyin": "ㄋㄧㄡˇ ㄗㄜˊ ㄒㄩㄣ"
+    },
+    {
+      "en": "Chiang Wan-an",
+      "note": "Mayor of Taipei, Kuomintang.",
+      "pinyin": "jiǎng wàn ān",
+      "zh": "蔣萬安",
+      "zhuyin": "ㄐㄧㄤˇ ㄨㄢˋ ㄢ"
+    },
+    {
+      "en": "Wu Ching-yi",
+      "note": "Media commentator who writes on politics.",
+      "pinyin": "wú jìng yí",
+      "zh": "吳靜怡",
+      "zhuyin": "ㄨˊ ㄐㄧㄥˋ ㄧˊ"
+    },
+    {
+      "en": "blue-white cooperation",
+      "note": "Alliance of the Kuomintang (blue) and the Taiwan People's Party (white).",
+      "pinyin": "lán bái hé",
+      "zh": "藍白合",
+      "zhuyin": "ㄌㄢˊ ㄅㄞˊ ㄏㄜˊ"
+    },
+    {
+      "en": "line, direction",
+      "note": "Literally 'route'; a party's political line or strategy.",
+      "pinyin": "lù xiàn",
+      "zh": "路線",
+      "zhuyin": "ㄌㄨˋ ㄒㄧㄢˋ"
+    },
+    {
+      "en": "by-election",
+      "note": "An election to fill a vacant seat.",
+      "pinyin": "bǔ xuǎn",
+      "zh": "補選",
+      "zhuyin": "ㄅㄨˇ ㄒㄩㄢˇ"
+    },
+    {
+      "en": "review",
+      "note": "A post-defeat review of what went wrong.",
+      "pinyin": "jiǎn tǎo",
+      "zh": "檢討",
+      "zhuyin": "ㄐㄧㄢˇ ㄊㄠˇ"
+    },
+    {
+      "en": "presidential election",
+      "note": "Taiwan's presidential election, next held in January 2028.",
+      "pinyin": "zǒng tǒng dà xuǎn",
+      "zh": "總統大選",
+      "zhuyin": "ㄗㄨㄥˇ ㄊㄨㄥˇ ㄉㄚˋ ㄒㄩㄢˇ"
+    },
+    {
+      "en": "suns",
+      "note": "Literally 'sun'; press shorthand for a party's leading potential presidential candidates.",
+      "pinyin": "tài yáng",
+      "zh": "太陽",
+      "zhuyin": "ㄊㄞˋ ㄧㄤˊ"
+    }
+  ]
+}

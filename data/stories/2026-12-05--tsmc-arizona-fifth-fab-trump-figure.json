@@ -1,0 +1,234 @@
+{
+  "beat": "world",
+  "chart": null,
+  "context": "TSMC makes most of the world's advanced chips in Taiwan; under U.S. pressure it has pledged to build a cluster of factories in Phoenix, Arizona.",
+  "date": "2026-12-05",
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Put TSMC's correction in the headline and noted Jensen Huang's absence, treating the event chiefly as a fact-check of the president's figure."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News",
+      "text": "Gave weight to Mr. Lutnick's remark that the U.S. had become dependent on Taiwan and to New York Times reporting that Arizona will not soon reduce that dependence."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Focus Taiwan",
+      "text": "Published a first-hand account of how the US$365 billion figure spread, and linked the day to the pending arms sale."
+    }
+  ],
+  "headline": "Trump breaks ground at TSMC's fifth Arizona fab, overstates its investment by US$100 billion and says an arms-sale decision is coming",
+  "headline_zh": "川普稱台積電對美投資承諾增至3650億美元 台積電澄清：仍是2650億",
+  "id": "tsmc-arizona-fifth-fab-trump-figure",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "President Trump attended a groundbreaking (動土) on Friday, Dec. 4, for the fifth wafer fab (晶圓廠) of 台積電 (Taiwan Semiconductor Manufacturing Co.) in Phoenix, and told the audience the company's U.S. investment had reached US$365 billion. [1][2] TSMC said afterward that its announced total remained US$265 billion, the Central News Agency and the Liberty Times reported. [1][2]",
+        "The confusion began when TSMC's chairman, 魏哲家 (C.C. Wei), recounted the company's pledges and said, \"Today I'm here to announce another 100 billion,\" according to Focus Taiwan; the sum was an expansion TSMC had already announced on July 16, the Central News Agency reported. [1][3] Mr. Trump then added that sum again. A Central News Agency reporter at the event wrote that Reuters sent a flash saying TSMC had added US$100 billion, that more than five U.S. outlets used the US$365 billion figure, and that Reuters issued a clarification at 6:45 p.m., more than five hours later. [3] The Commerce Department also repeated the higher figure in a post shared by Commerce Secretary Howard Lutnick, who wrote that past U.S. leaders had let chip plants move to Taiwan, the United Daily News reported. [4] Taiwan's 經濟部 (Ministry of Economic Affairs) said investment figures should come from the company, which had clarified (澄清) them. [5]",
+        "Mr. Trump also announced a 900-acre south campus and said the fifth fab would make 1.4-nanometer chips, Focus Taiwan reported. [1] Mr. Wei said the US$265 billion program would create about 40,000 construction jobs, 18,000 TSMC jobs and 20,000 indirect jobs. [1] Executives of Apple, AMD, Broadcom and Qualcomm attended, and several asked for more capacity. \"C.C., I can't leave this stage without asking you for more wafers,\" said 蘇姿丰 (Lisa Su), AMD's chief executive. [1][6] Nvidia's chief executive, 黃仁勳 (Jensen Huang), did not attend; the company said senior executives represented it. [1][2]",
+        "Later on Friday, at the Reagan presidential library in California, Mr. Trump was asked when he would decide on a pending US$14 billion arms sale (軍售) to Taiwan. \"We'll make a decision,\" he said, Focus Taiwan reported. [7]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "Mr. Trump said after meeting 習近平 (Xi Jinping) in Beijing in May that a decision on the package would come soon; the two leaders met again in September and November, and Mr. Xi is expected in Florida in mid-December for the Group of 20 summit, the Central News Agency reported. [7][10] The administration last approved arms sales to Taiwan in December 2025, a package worth US$11 billion. [7][10]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "劉佩真 (Liu Pei-chen) of the 台灣經濟研究院 (Taiwan Institute of Economic Research) told the Central News Agency that a division of labor was taking shape, with the newest processes developed and first mass-produced in Taiwan and U.S. plants adding capacity later. [8] An unnamed analyst quoted by the agency said overseas plants account for under 10 percent of TSMC's capacity, and that if that share rose to 30 or 40 percent, customers might depend less on Taiwan; higher U.S. costs would also weigh on margins. [8]",
+        "The United Daily News, citing The New York Times, reported the research firm head Handel Jones's estimate that Arizona supplies about 10 to 12 percent of TSMC's global output, about two generations behind Taiwan's most advanced lines. [9]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Whether Mr. Trump meant the higher figure seriously is unclear: the Central News Agency's reporter described his gestures toward Mr. Wei as teasing, but the Commerce Department repeated the figure. [3][4] Mr. Trump gave no date for the arms-sale decision. [7]"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "date": "2026-12-05",
+      "lean": "independent",
+      "n": 1,
+      "outlet": "Focus Taiwan",
+      "title": "TSMC clarifies U.S. investment remains at US$265 billion",
+      "title_en": "TSMC clarifies U.S. investment remains at US$265 billion",
+      "url": "https://focustaiwan.tw/business/202612050002"
+    },
+    {
+      "date": "2026-12-05",
+      "lean": "green",
+      "n": 2,
+      "outlet": "Liberty Times",
+      "title": "川普稱台積電對美投資承諾增至3650億美元 台積電澄清：仍是2650億",
+      "title_en": "Trump says TSMC's U.S. pledge rises to US$365 billion; TSMC says it is still US$265 billion",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5663561"
+    },
+    {
+      "date": "2026-12-05",
+      "lean": "independent",
+      "n": 3,
+      "outlet": "Central News Agency",
+      "title": "採訪側記／川普替台積電「加碼」1千億　玩笑話與烏龍消息一線之隔",
+      "title_en": "Reporter's notebook: Trump 'adds' US$100 billion for TSMC, a fine line between a joke and a false report",
+      "url": "https://www.cna.com.tw/news/aopl/202612050116.aspx"
+    },
+    {
+      "date": "2026-12-05",
+      "lean": "blue",
+      "n": 4,
+      "outlet": "United Daily News",
+      "title": "「過去政治領袖睡大覺」盧特尼克談台積電擴廠：導致美國受制台灣",
+      "title_en": "Lutnick on TSMC expansion: past political leaders slept, leaving the U.S. dependent on Taiwan",
+      "url": "https://udn.com/news/story/6811/9922313"
+    },
+    {
+      "date": "2026-12-05",
+      "lean": "blue",
+      "n": 5,
+      "outlet": "United Daily News",
+      "title": "川普稱台積電赴美投資再加碼至3,650億美元？經濟部說話了",
+      "title_en": "Trump says TSMC's U.S. investment rises to US$365 billion? The economics ministry responds",
+      "url": "https://udn.com/news/story/7238/9922333"
+    },
+    {
+      "date": "2026-12-05",
+      "lean": "blue",
+      "n": 6,
+      "outlet": "United Daily News",
+      "title": "台積電亞利桑納P5新廠動土 庫克、蘇姿丰都想喊話更多產能",
+      "title_en": "TSMC breaks ground on Arizona P5 fab; Cook and Su both ask for more capacity",
+      "url": "https://udn.com/news/story/6811/9921771"
+    },
+    {
+      "date": "2026-12-05",
+      "lean": "independent",
+      "n": 7,
+      "outlet": "Focus Taiwan",
+      "title": "Trump says decision will be made on US$14 billion Taiwan arms sale",
+      "title_en": "Trump says decision will be made on US$14 billion Taiwan arms sale",
+      "url": "https://focustaiwan.tw/politics/202612050004"
+    },
+    {
+      "date": "2026-12-05",
+      "lean": "independent",
+      "n": 8,
+      "outlet": "Central News Agency",
+      "title": "台積電亞利桑那州廠擴建　專家：台灣研發、美國擴產互補模式成形",
+      "title_en": "TSMC Arizona expansion: experts see a model of research in Taiwan and expansion in the U.S.",
+      "url": "https://www.cna.com.tw/news/afe/202612050105.aspx"
+    },
+    {
+      "date": "2026-12-05",
+      "lean": "blue",
+      "n": 9,
+      "outlet": "United Daily News",
+      "title": "紐時：輝達、蘋果仍仰賴台製晶片 台積電亞利桑那廠難改變現況",
+      "title_en": "NYT: Nvidia and Apple still rely on Taiwan-made chips; Arizona fabs unlikely to change that",
+      "url": "https://udn.com/news/story/6811/9922217"
+    },
+    {
+      "date": "2026-12-05",
+      "lean": "independent",
+      "n": 10,
+      "outlet": "Central News Agency",
+      "title": "對台140億美元軍售案　川普：將作出決定",
+      "title_en": "On the US$14 billion Taiwan arms package, Trump says a decision will be made",
+      "url": "https://www.cna.com.tw/news/aipl/202612050053.aspx"
+    }
+  ],
+  "terms": [
+    {
+      "en": "Taiwan Semiconductor Manufacturing Co.",
+      "note": "The world's largest contract chipmaker and the biggest stock on Taiwan's market.",
+      "pinyin": "tái jī diàn",
+      "zh": "台積電",
+      "zhuyin": "ㄊㄞˊ ㄐㄧ ㄉㄧㄢˋ"
+    },
+    {
+      "en": "C.C. Wei",
+      "note": "Chairman and chief executive of TSMC.",
+      "pinyin": "wèi zhé jiā",
+      "zh": "魏哲家",
+      "zhuyin": "ㄨㄟˋ ㄓㄜˊ ㄐㄧㄚ"
+    },
+    {
+      "en": "Lisa Su",
+      "note": "Taiwan-born chief executive of AMD.",
+      "pinyin": "sū zī fēng",
+      "zh": "蘇姿丰",
+      "zhuyin": "ㄙㄨ ㄗ ㄈㄥ"
+    },
+    {
+      "en": "Jensen Huang",
+      "note": "Taiwan-born chief executive of Nvidia.",
+      "pinyin": "Huáng Rénxūn",
+      "zh": "黃仁勳",
+      "zhuyin": "ㄏㄨㄤˊ ㄖㄣˊ ㄒㄩㄣ"
+    },
+    {
+      "en": "Xi Jinping",
+      "note": "Leader of China and the Chinese Communist Party.",
+      "pinyin": "xí jìn píng",
+      "zh": "習近平",
+      "zhuyin": "ㄒㄧˊ ㄐㄧㄣˋ ㄆㄧㄥˊ"
+    },
+    {
+      "en": "Ministry of Economic Affairs",
+      "note": "Ministry of Economic Affairs.",
+      "pinyin": "jīng jì bù",
+      "zh": "經濟部",
+      "zhuyin": "ㄐㄧㄥ ㄐㄧˋ ㄅㄨˋ"
+    },
+    {
+      "en": "Liu Pei-chen",
+      "note": "Researcher who heads the industry database at the Taiwan Institute of Economic Research.",
+      "pinyin": "liú pèi zhēn",
+      "zh": "劉佩真",
+      "zhuyin": "ㄌㄧㄡˊ ㄆㄟˋ ㄓㄣ"
+    },
+    {
+      "en": "Taiwan Institute of Economic Research",
+      "note": "Private economic think tank in Taipei, often shortened to 台經院.",
+      "pinyin": "tái wān jīng jì yán jiù yuàn",
+      "zh": "台灣經濟研究院",
+      "zhuyin": "ㄊㄞˊ ㄨㄢ ㄐㄧㄥ ㄐㄧˋ ㄧㄢˊ ㄐㄧㄡˋ ㄩㄢˋ"
+    },
+    {
+      "en": "groundbreaking",
+      "note": "Literally 'move earth'; the ceremony that starts construction.",
+      "pinyin": "dòng tǔ",
+      "zh": "動土",
+      "zhuyin": "ㄉㄨㄥˋ ㄊㄨˇ"
+    },
+    {
+      "en": "wafer fab",
+      "note": "A chip factory that processes silicon wafers.",
+      "pinyin": "jīng yuán chǎng",
+      "zh": "晶圓廠",
+      "zhuyin": "ㄐㄧㄥ ㄩㄢˊ ㄔㄤˇ"
+    },
+    {
+      "en": "to clarify",
+      "note": "Common word for an official correction of a report or rumor.",
+      "pinyin": "chéng qīng",
+      "zh": "澄清",
+      "zhuyin": "ㄔㄥˊ ㄑㄧㄥ"
+    },
+    {
+      "en": "arms sale",
+      "note": "Sales of U.S. weapons to Taiwan, which Washington approves package by package.",
+      "pinyin": "jūn shòu",
+      "zh": "軍售",
+      "zhuyin": "ㄐㄩㄣ ㄕㄡˋ"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "audit": {
+    "checked": 105,
+    "corrected": 7,
+    "removed": 1
+  },
+  "blocked": [
+    "Liberty Times (ltn.com.tw) - HTTP 403 to direct requests; six articles and four list pages read through a fetch tool that returned summaries rather than full text, and only claims in those summaries were used",
+    "Taipei Times (taipeitimes.com) - HTTP 403 to direct requests; only its front-page list was read through a fetch tool",
+    "FTV (ftvnews.com.tw) - realtime list HTTP 404 and an article page returned no text",
+    "SETN (setn.com) - list page reached but no relevant articles found; its search page returned nothing",
+    "United Daily News opinion piece (udn.com/news/story/6656/9921444) - body not served",
+    "No page of a listed international outlet was opened directly; Reuters material was used only as carried by the Central News Agency"
+  ],
+  "date": "2026-12-05",
+  "sentence": "Nvidia delays its quarterly filing and re-examines shipments to Taiwan, Trump overstates TSMC's Arizona investment and says an arms decision is coming, and Lu Shiow-yen presses the Kuomintang on a TPP alliance.",
+  "source_count": 50,
+  "stories": [
+    {
+      "beat": "economy",
+      "camps": [
+        "independent",
+        "green",
+        "blue",
+        "international"
+      ],
+      "context": "Nvidia's chief executive, Jensen Huang, resigned in November over an affair with a woman U.S. officials link to Chinese intelligence and was reinstated within two weeks.",
+      "headline": "Nvidia delays its quarterly report and re-examines chip shipments to Taiwan, unsettling the island's server makers",
+      "headline_zh": "輝達重查出貨　專家：台積電影響小、組裝廠防庫存",
+      "id": "nvidia-reexamines-taiwan-shipments"
+    },
+    {
+      "beat": "world",
+      "camps": [
+        "independent",
+        "green",
+        "blue"
+      ],
+      "context": "TSMC makes most of the world's advanced chips in Taiwan; under U.S. pressure it has pledged to build a cluster of factories in Phoenix, Arizona.",
+      "headline": "Trump breaks ground at TSMC's fifth Arizona fab, overstates its investment by US$100 billion and says an arms-sale decision is coming",
+      "headline_zh": "川普稱台積電對美投資承諾增至3650億美元 台積電澄清：仍是2650億",
+      "id": "tsmc-arizona-fifth-fab-trump-figure"
+    },
+    {
+      "beat": "politics",
+      "camps": [
+        "independent",
+        "green",
+        "blue"
+      ],
+      "context": "The Kuomintang lost Taichung and other local seats in the Nov. 28 elections, and Mayor Lu Shiow-yen, long seen as its likely 2028 presidential candidate, leaves office on Dec. 25.",
+      "headline": "Taichung's outgoing mayor says the Kuomintang must decide on a TPP alliance, as reports of 2028 offices stir the party",
+      "headline_zh": "盧秀燕談路線檢討：眼前最大問題是要不要藍白合",
+      "id": "lu-shiow-yen-kmt-tpp-question-2028"
+    }
+  ],
+  "week": "2026-11-30",
+  "written_hour": 22
+}

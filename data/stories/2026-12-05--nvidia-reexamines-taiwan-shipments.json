@@ -1,0 +1,260 @@
+{
+  "beat": "economy",
+  "chart": null,
+  "context": "Nvidia's chief executive, Jensen Huang, resigned in November over an affair with a woman U.S. officials link to Chinese intelligence and was reinstated within two weeks.",
+  "date": "2026-12-05",
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Led with chips reaching China, the Gigabyte rack in Shanghai and reports that Compal and Asus were told to pause shipments, and put a figure on revenue at risk."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News",
+      "text": "Gave the fullest account of the filing and the investigation of Mr. Huang, and carried suppliers' assurances that most shipments continue normally."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency",
+      "text": "Centred on analysts who said TSMC would be little affected and the risk lay with server assemblers, and reported Beijing's low-key response."
+    },
+    {
+      "camp": "international",
+      "outlets": "Reuters (via CNA)",
+      "text": "Reuters' summary of the House transcript stressed Mr. Huang's admission that smuggling occurred and his many answers that he did not recall."
+    }
+  ],
+  "headline": "Nvidia delays its quarterly report and re-examines chip shipments to Taiwan, unsettling the island's server makers",
+  "headline_zh": "輝達重查出貨　專家：台積電影響小、組裝廠防庫存",
+  "id": "nvidia-reexamines-taiwan-shipments",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "輝達 (Nvidia) told U.S. securities regulators on Friday, Dec. 4, that it would delay its quarterly report (季報) and that it was re-evaluating whether some shipments of controlled products (受管制產品) to Taiwan complied with U.S. law, the United Daily News and the Central News Agency reported. [1][2] Nvidia's shares fell 7.8 percent to US$138.81 that day, and the American depositary receipts of 台積電 (Taiwan Semiconductor Manufacturing Co.) fell 4.7 percent, the United Daily News reported. [3]",
+        "In the filing, Nvidia's board said senior management had failed to report personal relationships as its conflict-of-interest rules required and that the company had a material weakness in its internal controls (內控), according to the United Daily News. [1] It said 黃仁勳 (Jensen Huang), the chief executive, and a former executive vice president, Jay Puri, were subjects of an independent investigation run by outside lawyers. Nvidia said it planned to file within a five-day grace period that ends Wednesday. [1]",
+        "The review matters to Taiwan because of how much of Nvidia's business runs through the island. In the quarter ended Oct. 25, customers headquartered in Taiwan accounted for about US$30.3 billion of Nvidia's US$115.8 billion in revenue, more than a quarter, the United Daily News reported; the Central News Agency put the share at 26.2 percent. [1][2] Most chips sold to Taiwan-based customers end up in data centers and devices elsewhere, the United Daily News noted. [1]",
+        "Reports differed on how far the review had reached Taiwan's factories. The Liberty Times, citing the website Crypto Briefing, reported that Nvidia had asked 仁寶 (Compal) and 華碩 (Asus) to pause some AI server shipments; it also cited Chinese regulatory documents showing Nvidia Blackwell chips in a Shanghai data center in a rack traceable to 技嘉 (Gigabyte Technology), which said it had shipped the equipment under a Taiwanese export license to a Malaysian customer. [5] The United Daily News quoted unnamed supply-chain companies as saying shipments had stopped only to customers of concern while others continued normally. [4] 廣達 (Quanta) and 緯創 (Wistron) said their operations were unaffected, and Gigabyte said some orders were on hold while it awaited export licenses, the Liberty Times reported. [6]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The filing came a day after Mr. Huang testified before the Senate. A transcript of his closed-door House interview, summarized by Reuters and carried by the Central News Agency, showed him acknowledging that chip smuggling and transshipment occurred while insisting that Nvidia complied with export controls (出口管制). [7] The U.S. Commerce Department has also begun requiring licenses for advanced chips shipped to Singapore, Malaysia, Thailand, Indonesia and Brazil, the United Daily News reported. [4] China's foreign ministry spokeswoman, 毛寧 (Mao Ning), said on Dec. 3 that she was not aware of the specifics of Mr. Huang's admission, the Central News Agency reported (translated). [8]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Analysts quoted by the Central News Agency said the main risk was delayed shipments rather than lost demand: 劉佩真 (Liu Pei-chen) of the 台灣經濟研究院 (Taiwan Institute of Economic Research) said stricter checks would push back Taiwanese firms' shipments and revenue, while demand from cloud companies and other chip customers should keep TSMC's advanced lines busy. [2] Server assemblers that depend heavily on Nvidia face the most pressure on inventory and cash, an investment adviser told the agency. [2]",
+        "The Liberty Times reported estimates that Taiwan's supply chain could face US$3 billion to US$4 billion in revenue at risk each quarter if shipments are delayed. [5] Mohamed El-Erian, Allianz's chief economic adviser, was quoted by the United Daily News as saying U.S. technology restrictions on China were bound to tighten and that more investigations would follow in the coming months. [10]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Nvidia has not said which shipments, or how many, are under review, or whether any broke U.S. rules. [5] It is also unclear whether the review covers last year's change in how Nvidia attributes revenue by region, which moved sales from Singapore into the Taiwan figure, the United Daily News reported. [9] Reports that whole supply lines had paused rest on outside websites and were disputed by suppliers. [4][5]"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "date": "2026-12-05",
+      "lean": "blue",
+      "n": 1,
+      "outlet": "United Daily News",
+      "title": "黃仁勳風波燒進財報！輝達董事會認內控重大缺失 延交季報重查台灣出貨",
+      "title_en": "Huang affair reaches the accounts: Nvidia board admits material control weakness, delays quarterly report and re-examines Taiwan shipments",
+      "url": "https://udn.com/news/story/125066/9921603"
+    },
+    {
+      "date": "2026-12-05",
+      "lean": "independent",
+      "n": 2,
+      "outlet": "Central News Agency",
+      "title": "輝達重查出貨　專家：台積電影響小、組裝廠防庫存",
+      "title_en": "Nvidia re-examines shipments; experts say TSMC little affected, assemblers wary of inventory",
+      "url": "https://www.cna.com.tw/news/afe/202612050183.aspx"
+    },
+    {
+      "date": "2026-12-05",
+      "lean": "blue",
+      "n": 3,
+      "outlet": "United Daily News",
+      "title": "美股展望／費半重挫6.4%！輝達吐光復職行情 下周博通財報考驗AI信心",
+      "title_en": "U.S. stocks outlook: chip index falls 6.4%, Nvidia gives up its reinstatement rally",
+      "url": "https://udn.com/news/story/6811/9921896"
+    },
+    {
+      "date": "2026-12-05",
+      "lean": "blue",
+      "n": 4,
+      "outlet": "United Daily News",
+      "title": "傳輝達AI供應鏈出貨踩煞車？少數有疑慮客戶停止出貨 其他正常出貨",
+      "title_en": "Nvidia AI supply chain hits the brakes? Shipments stopped only to a few customers of concern, others normal",
+      "url": "https://udn.com/news/story/7240/9922321"
+    },
+    {
+      "date": "2026-12-05",
+      "lean": "green",
+      "n": 5,
+      "outlet": "Liberty Times",
+      "title": "晶片流入中國疑雲重重！輝達突查台灣AI供應鏈 傳2廠被要求暫停出貨",
+      "title_en": "Doubts over chips reaching China: Nvidia suddenly reviews Taiwan AI supply chain; two firms reportedly told to pause shipments",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5664129"
+    },
+    {
+      "date": "2026-12-05",
+      "lean": "green",
+      "n": 6,
+      "outlet": "Liberty Times",
+      "title": "美擴大管制AI晶片出口 台代工廠出貨影響一次看",
+      "title_en": "U.S. widens AI chip export controls: what it means for Taiwan's contract manufacturers",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5664097"
+    },
+    {
+      "date": "2026-12-05",
+      "lean": "international",
+      "n": 7,
+      "outlet": "Reuters (as carried by Central News Agency)",
+      "title": "黃仁勳眾院作證逐字稿重點一次看　坦承存在晶片走私轉運",
+      "title_en": "Key points of Huang's House transcript: he acknowledges chip smuggling and transshipment",
+      "url": "https://www.cna.com.tw/news/aopl/202612050074.aspx"
+    },
+    {
+      "date": "2026-12-05",
+      "lean": "independent",
+      "n": 8,
+      "outlet": "Central News Agency",
+      "title": "黃仁勳面對美國國會聽證　中國官方低調切割",
+      "title_en": "As Huang faces Congress, Chinese officials keep their distance",
+      "url": "https://www.cna.com.tw/news/acn/202612050119.aspx"
+    },
+    {
+      "date": "2026-12-05",
+      "lean": "blue",
+      "n": 9,
+      "outlet": "United Daily News",
+      "title": "輝達重查台灣出貨 究竟查什麼？將攸關單季來自台灣303億美元營收",
+      "title_en": "What is Nvidia's Taiwan shipment review looking at? US$30.3 billion in quarterly revenue at stake",
+      "url": "https://udn.com/news/story/6811/9922175"
+    },
+    {
+      "date": "2026-12-05",
+      "lean": "blue",
+      "n": 10,
+      "outlet": "United Daily News",
+      "title": "科技股算總帳日來了？黃仁勳參院作證、輝達財報出包 可能影響曝光",
+      "title_en": "Reckoning for tech stocks? Huang's Senate testimony and Nvidia's filing problem",
+      "url": "https://udn.com/news/story/125066/9922316"
+    }
+  ],
+  "terms": [
+    {
+      "en": "Nvidia",
+      "note": "The U.S. maker of AI chips, whose servers are largely assembled by Taiwanese firms.",
+      "pinyin": "huī dá",
+      "zh": "輝達",
+      "zhuyin": "ㄏㄨㄟ ㄉㄚˊ"
+    },
+    {
+      "en": "Jensen Huang",
+      "note": "Taiwan-born chief executive of Nvidia.",
+      "pinyin": "Huáng Rénxūn",
+      "zh": "黃仁勳",
+      "zhuyin": "ㄏㄨㄤˊ ㄖㄣˊ ㄒㄩㄣ"
+    },
+    {
+      "en": "Taiwan Semiconductor Manufacturing Co.",
+      "note": "The world's largest contract chipmaker and the biggest stock on Taiwan's market.",
+      "pinyin": "tái jī diàn",
+      "zh": "台積電",
+      "zhuyin": "ㄊㄞˊ ㄐㄧ ㄉㄧㄢˋ"
+    },
+    {
+      "en": "Gigabyte Technology",
+      "note": "Taiwanese maker of motherboards and AI servers.",
+      "pinyin": "Jìjiā",
+      "zh": "技嘉",
+      "zhuyin": "ㄐㄧˋ ㄐㄧㄚ"
+    },
+    {
+      "en": "Compal Electronics",
+      "note": "Taiwanese contract maker of laptops and servers.",
+      "pinyin": "rén bǎo",
+      "zh": "仁寶",
+      "zhuyin": "ㄖㄣˊ ㄅㄠˇ"
+    },
+    {
+      "en": "Asus",
+      "note": "Taiwanese maker of computers, motherboards and servers.",
+      "pinyin": "huá shuò",
+      "zh": "華碩",
+      "zhuyin": "ㄏㄨㄚˊ ㄕㄨㄛˋ"
+    },
+    {
+      "en": "Mao Ning",
+      "note": "Spokeswoman for China's foreign ministry.",
+      "pinyin": "máo níng",
+      "zh": "毛寧",
+      "zhuyin": "ㄇㄠˊ ㄋㄧㄥˊ"
+    },
+    {
+      "en": "Liu Pei-chen",
+      "note": "Researcher who heads the industry database at the Taiwan Institute of Economic Research.",
+      "pinyin": "liú pèi zhēn",
+      "zh": "劉佩真",
+      "zhuyin": "ㄌㄧㄡˊ ㄆㄟˋ ㄓㄣ"
+    },
+    {
+      "en": "Taiwan Institute of Economic Research",
+      "note": "Private economic think tank in Taipei, often shortened to 台經院.",
+      "pinyin": "tái wān jīng jì yán jiù yuàn",
+      "zh": "台灣經濟研究院",
+      "zhuyin": "ㄊㄞˊ ㄨㄢ ㄐㄧㄥ ㄐㄧˋ ㄧㄢˊ ㄐㄧㄡˋ ㄩㄢˋ"
+    },
+    {
+      "en": "quarterly report",
+      "note": "A listed company's quarterly financial filing; for U.S. companies, the 10-Q.",
+      "pinyin": "jì bào",
+      "zh": "季報",
+      "zhuyin": "ㄐㄧˋ ㄅㄠˋ"
+    },
+    {
+      "en": "controlled products",
+      "note": "Goods whose export needs government approval, such as advanced AI chips.",
+      "pinyin": "shòu guǎn zhì chǎn pǐn",
+      "zh": "受管制產品",
+      "zhuyin": "ㄕㄡˋ ㄍㄨㄢˇ ㄓˋ ㄔㄢˇ ㄆㄧㄣˇ"
+    },
+    {
+      "en": "internal controls",
+      "note": "Short for 內部控制, a company's checks on its own reporting and conduct.",
+      "pinyin": "nèi kòng",
+      "zh": "內控",
+      "zhuyin": "ㄋㄟˋ ㄎㄨㄥˋ"
+    },
+    {
+      "en": "export controls",
+      "note": "Government limits on selling certain goods abroad, such as U.S. rules on AI chips.",
+      "pinyin": "chū kǒu guǎn zhì",
+      "zh": "出口管制",
+      "zhuyin": "ㄔㄨ ㄎㄡˇ ㄍㄨㄢˇ ㄓˋ"
+    },
+    {
+      "en": "Quanta Computer",
+      "note": "Taiwanese contract maker of servers and laptops.",
+      "pinyin": "guǎng dá",
+      "zh": "廣達",
+      "zhuyin": "ㄍㄨㄤˇ ㄉㄚˊ"
+    },
+    {
+      "en": "Wistron",
+      "note": "Taiwanese electronics and AI server maker.",
+      "pinyin": "Wěichuàng",
+      "zh": "緯創",
+      "zhuyin": "ㄨㄟˇ ㄔㄨㄤˋ"
+    }
+  ]
+}
