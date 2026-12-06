@@ -1,0 +1,294 @@
+{
+  "id": "kmt-tpp-alliance-strains-vote-count-questions",
+  "date": "2026-12-06",
+  "beat": "politics",
+  "headline": "TPP says the Kuomintang has not answered on a 2028 alliance, as vote-count questions spread after the local elections",
+  "headline_zh": "黃國昌：國民黨2028若要繼續合作　說到做到才是重點",
+  "context": "The Kuomintang and the Taiwan People's Party cooperated in some Nov. 28 races and clashed in others; recounts are under way in two close county races.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "黃國昌 (Huang Kuo-chang), the chairman of the opposition 民眾黨 (Taiwan People's Party), said on Sunday that the larger opposition 國民黨 (Kuomintang) had not answered questions he raised a week earlier about whether the two parties would keep cooperating toward the 2028 elections, and had not contacted his party about the coming legislative by-elections (立委補選). [1][2] \"For the KMT, the key issue regarding potential cooperation in 2028, and whether to pursue it at all, is how to convince everyone that they will actually follow through on their word,\" he said, according to Focus Taiwan's translation. [2]",
+        "鄭麗文 (Cheng Li-wun), the Kuomintang's chairwoman, had said before the Nov. 28 vote that the party would review how it cooperated with allied parties afterward. [1][2] Eight by-elections will be held by late March to replace legislators elected as mayors or county magistrates, Focus Taiwan reported. [2]",
+        "柯文哲 (Ko Wen-je), the People's Party's founder, said the right term was not blue-white cooperation (藍白合) but \"joint governance\" or a coalition government, and that the Kuomintang must first decide which model it wanted: the close cooperation in Taipei and New Taipei, the split in Hsinchu County, or Taichung, where the People's Party fielded no challenger but the Kuomintang chose not to campaign with it. [1][2]",
+        "Hours later, 許宇甄 (Hsu Yu-chen), the secretary-general of the Kuomintang's legislative caucus, said in a statement that cooperation in some counties had produced \"some cracks\" (裂痕) and suggested the parties make their consultation mechanism more formal and regular. [3] 陳以信 (Chen I-hsin), the Kuomintang's culture and communications chief, said reviewing the model of cooperation did not mean rejecting it, PTS reported. [4]",
+        "In Taichung, 江啟臣 (Chiang Chi-chen), the Kuomintang's defeated mayoral candidate, asked the 中選會 (Central Election Commission) on Sunday evening to investigate and explain after internet users noticed that he and 何欣純 (Ho Hsin-chun) of the 民進黨 (Democratic Progressive Party) had received identical totals at 13 polling stations, 4,598 votes each in all. [5][6] Ms. Ho won with 776,310 votes to Mr. Chiang's 741,231. [5][7] The city election commission said counting was public and watched by party monitors (監票), and that the ties showed the two had equal support there. [5][7] China Times reported a People's Party official's calculation that, among the city's 1,980 polling stations, at least 13 ties was almost certain. [8]",
+        "Recounts (驗票) continue elsewhere. The Yunlin District Court will begin recounting the county magistrate race on Monday with up to 13 teams; 張嘉郡 (Chang Chia-chun) of the Kuomintang lost to 劉建國 (Liu Chien-kuo) of the Democratic Progressive Party by 173 votes. [9] In Hualien, 傅崐萁 (Fu Kun-chi), the Kuomintang caucus leader, said the first day of recounting, covering 52 of 344 polling stations, had found a difference of five ballots, SETN reported, citing the Liberty Times. [10] In Taipei, the Da'an district office said a ballot bag found on a sidewalk in New Taipei was an unused spare that never held ballots, and that it would find out how it got there. [11]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Ms. Hsu said opposition unity was needed to change the ruling party in 2028 and called the by-elections and the coming votes for county council speakers chances to rebuild trust. [3] 李彥秀 (Lee Yen-hsiu), a Kuomintang legislator, said the two parties should start talks early, PTS reported. [4] Mr. Huang said the People's Party would weigh running its own by-election candidates district by district. [1][2] Mr. Chiang wrote that if disputes over election administration multiplied and affected the fairness of elections, they would shake the foundations of the country's democracy (translated). [5][6]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The Central Election Commission had not responded to Mr. Chiang's request in the reports read for this edition. Mr. Fu's five-ballot figure is his own account of the first day in Hualien; he said he expected the recount to finish around Dec. 11. [10]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "blue",
+      "outlets": "China Times, TVBS",
+      "text": "Led with Mr. Chiang's call for an investigation and listed every tied polling station, while China Times also carried the People's Party official's explanation that ties were statistically expected."
+    },
+    {
+      "camp": "green",
+      "outlets": "SETN",
+      "text": "Reported the Taichung ties alongside the election commission's reply, carried Mr. Fu's account of the Hualien recount and commentary critical of the Kuomintang's 2028 maneuvering."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Focus Taiwan, PTS",
+      "text": "Gave the fullest account of the exchange between the People's Party and the Kuomintang and of the Yunlin recount preparations."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "黃國昌：國民黨2028若要繼續合作　說到做到才是重點",
+      "title_en": "Huang Kuo-chang: if the KMT wants to keep cooperating in 2028, delivering on its word is what matters",
+      "url": "https://www.cna.com.tw/news/aipl/202612060028.aspx",
+      "date": "2026-12-06"
+    },
+    {
+      "n": 2,
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "TPP still waiting to hear from KMT on 2028 cooperation: Huang Kuo-chang",
+      "title_en": "TPP still waiting to hear from KMT on 2028 cooperation: Huang Kuo-chang",
+      "url": "https://focustaiwan.tw/politics/202612060005",
+      "date": "2026-12-06"
+    },
+    {
+      "n": 3,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "許宇甄：藍白合出現裂痕　可思考將兩黨磋商機制規範化",
+      "title_en": "Hsu Yu-chen: blue-white cooperation has cracks; the parties could formalize their consultation mechanism",
+      "url": "https://www.cna.com.tw/news/aipl/202612060160.aspx",
+      "date": "2026-12-06"
+    },
+    {
+      "n": 4,
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "選後立委補選是否藍白合成焦點 綠委內閣改組將隨情勢討論中",
+      "title_en": "After the election, KMT-TPP cooperation in by-elections becomes the focus; DPP legislator says a cabinet reshuffle is under discussion",
+      "url": "https://news.pts.org.tw/article/838825",
+      "date": "2026-12-06"
+    },
+    {
+      "n": 5,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "台中13處投開票所  票數與何欣純相同  江啟臣喊話中選會",
+      "title_en": "Thirteen Taichung polling stations show the same totals as Ho Hsin-chun; Chiang Chi-chen calls on the election commission",
+      "url": "https://www.chinatimes.com/realtimenews/20261206002747-260407",
+      "date": "2026-12-06"
+    },
+    {
+      "n": 6,
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "快訊／13票所票數與何欣純相同！江啟臣要求：中選會調查",
+      "title_en": "Breaking: 13 polling stations tied with Ho Hsin-chun; Chiang Chi-chen asks election commission to investigate",
+      "url": "https://news.tvbs.com.tw/politics/4061666",
+      "date": "2026-12-06"
+    },
+    {
+      "n": 7,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "何欣純翻轉台中！13投開票所「與江啟臣同票」　中市選委會發聲",
+      "title_en": "Ho Hsin-chun flips Taichung; 13 polling stations tied with Chiang Chi-chen, city election commission responds",
+      "url": "https://www.setn.com/news/1950504",
+      "date": "2026-12-06"
+    },
+    {
+      "n": 8,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "何欣純、江啟臣13個投開票所票數相同 翟本喬解謎",
+      "title_en": "Ho and Chiang tied at 13 polling stations; a TPP official explains the math",
+      "url": "https://www.chinatimes.com/realtimenews/20261206002888-260407",
+      "date": "2026-12-06"
+    },
+    {
+      "n": 9,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "雲林縣長選舉驗票12/7展開　藍綠陣營盼公平公正公開",
+      "title_en": "Yunlin magistrate recount starts Dec. 7; both camps call for fairness",
+      "url": "https://www.cna.com.tw/news/asoc/202612060089.aspx",
+      "date": "2026-12-06"
+    },
+    {
+      "n": 10,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "花蓮縣長驗票完成15％…「僅5票差距」傅崐萁曝1情況「順利接班」：恭喜",
+      "title_en": "Hualien recount 15 percent done with 'only a five-vote difference,' Fu Kun-chi says",
+      "url": "https://www.setn.com/news/1950436",
+      "date": "2026-12-06"
+    },
+    {
+      "n": 11,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "有效票袋掉新北市街頭　大安區公所：未裝過任何選舉票備用袋",
+      "title_en": "Valid-ballot bag found on a New Taipei street; Da'an district office says it was an unused spare",
+      "url": "https://www.cna.com.tw/news/aloc/202612060022.aspx",
+      "date": "2026-12-06"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "黃國昌",
+      "pinyin": "huáng guó chāng",
+      "zhuyin": "ㄏㄨㄤˊ ㄍㄨㄛˊ ㄔㄤ",
+      "en": "Huang Kuo-chang",
+      "note": "Chairman of the Taiwan People's Party."
+    },
+    {
+      "zh": "民眾黨",
+      "pinyin": "mín zhòng dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄓㄨㄥˋ ㄉㄤˇ",
+      "en": "Taiwan People's Party",
+      "note": "Taiwan People's Party (TPP), the smaller opposition party (white camp)."
+    },
+    {
+      "zh": "國民黨",
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "Kuomintang (KMT), the main opposition party (blue camp)."
+    },
+    {
+      "zh": "立委補選",
+      "pinyin": "lì wěi bǔ xuǎn",
+      "zhuyin": "ㄌㄧˋ ㄨㄟˇ ㄅㄨˇ ㄒㄩㄢˇ",
+      "en": "legislative by-election",
+      "note": "A by-election to fill a vacant seat in the Legislative Yuan."
+    },
+    {
+      "zh": "鄭麗文",
+      "pinyin": "zhèng lì wén",
+      "zhuyin": "ㄓㄥˋ ㄌㄧˋ ㄨㄣˊ",
+      "en": "Cheng Li-wun",
+      "note": "Chairwoman of the Kuomintang."
+    },
+    {
+      "zh": "柯文哲",
+      "pinyin": "kē wén zhé",
+      "zhuyin": "ㄎㄜ ㄨㄣˊ ㄓㄜˊ",
+      "en": "Ko Wen-je",
+      "note": "Founder of the Taiwan People's Party and former mayor of Taipei."
+    },
+    {
+      "zh": "藍白合",
+      "pinyin": "lán bái hé",
+      "zhuyin": "ㄌㄢˊ ㄅㄞˊ ㄏㄜˊ",
+      "en": "blue-white cooperation",
+      "note": "Cooperation between the Kuomintang (blue) and the Taiwan People's Party (white)."
+    },
+    {
+      "zh": "許宇甄",
+      "pinyin": "xǔ yǔ zhēn",
+      "zhuyin": "ㄒㄩˇ ㄩˇ ㄓㄣ",
+      "en": "Hsu Yu-chen",
+      "note": "Kuomintang legislator and secretary-general of its legislative caucus."
+    },
+    {
+      "zh": "裂痕",
+      "pinyin": "liè hén",
+      "zhuyin": "ㄌㄧㄝˋ ㄏㄣˊ",
+      "en": "crack, rift",
+      "note": "Common word in political reporting for a rift between allies."
+    },
+    {
+      "zh": "陳以信",
+      "pinyin": "chén yǐ xìn",
+      "zhuyin": "ㄔㄣˊ ㄧˇ ㄒㄧㄣˋ",
+      "en": "Chen I-hsin",
+      "note": "Head of the Kuomintang's culture and communications committee."
+    },
+    {
+      "zh": "江啟臣",
+      "pinyin": "jiāng qǐ chén",
+      "zhuyin": "ㄐㄧㄤ ㄑㄧˇ ㄔㄣˊ",
+      "en": "Chiang Chi-chen",
+      "note": "Kuomintang legislator who lost the 2026 Taichung mayoral race."
+    },
+    {
+      "zh": "中選會",
+      "pinyin": "zhōng xuǎn huì",
+      "zhuyin": "ㄓㄨㄥ ㄒㄩㄢˇ ㄏㄨㄟˋ",
+      "en": "Central Election Commission",
+      "note": "Taiwan's national election authority."
+    },
+    {
+      "zh": "何欣純",
+      "pinyin": "hé xīn chún",
+      "zhuyin": "ㄏㄜˊ ㄒㄧㄣ ㄔㄨㄣˊ",
+      "en": "Ho Hsin-chun",
+      "note": "Democratic Progressive Party legislator elected mayor of Taichung."
+    },
+    {
+      "zh": "民進黨",
+      "pinyin": "mín jìn dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ",
+      "en": "Democratic Progressive Party",
+      "note": "Taiwan's governing party (green camp)."
+    },
+    {
+      "zh": "監票",
+      "pinyin": "jiān piào",
+      "zhuyin": "ㄐㄧㄢ ㄆㄧㄠˋ",
+      "en": "vote monitoring",
+      "note": "Watching the count at a polling station, done by party monitors and the public."
+    },
+    {
+      "zh": "驗票",
+      "pinyin": "yàn piào",
+      "zhuyin": "ㄧㄢˋ ㄆㄧㄠˋ",
+      "en": "recount",
+      "note": "A court-supervised re-examination of ballots after a close result."
+    },
+    {
+      "zh": "張嘉郡",
+      "pinyin": "zhāng jiā jùn",
+      "zhuyin": "ㄓㄤ ㄐㄧㄚ ㄐㄩㄣˋ",
+      "en": "Chang Chia-chun",
+      "note": "Kuomintang legislator who narrowly lost the Yunlin magistrate race."
+    },
+    {
+      "zh": "劉建國",
+      "pinyin": "liú jiàn guó",
+      "zhuyin": "ㄌㄧㄡˊ ㄐㄧㄢˋ ㄍㄨㄛˊ",
+      "en": "Liu Chien-kuo",
+      "note": "Democratic Progressive Party winner of the Yunlin magistrate race, pending recount."
+    },
+    {
+      "zh": "傅崐萁",
+      "pinyin": "fù kūn qí",
+      "zhuyin": "ㄈㄨˋ ㄎㄨㄣ ㄑㄧˊ",
+      "en": "Fu Kun-chi",
+      "note": "Kuomintang caucus leader in the Legislative Yuan, from Hualien."
+    },
+    {
+      "zh": "李彥秀",
+      "pinyin": "lǐ yàn xiù",
+      "zhuyin": "ㄌㄧˇ ㄧㄢˋ ㄒㄧㄡˋ",
+      "en": "Lee Yen-hsiu",
+      "note": "Kuomintang legislator."
+    }
+  ],
+  "chart": null
+}

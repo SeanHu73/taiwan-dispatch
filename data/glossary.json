@@ -25,7 +25,8 @@
       "stories": [
         "2026-11-27--china-interference-warnings-election-eve",
         "2026-11-28--china-weibo-limits-taiwan-election-talk",
-        "2026-11-29--tao-unification-mac-reply"
+        "2026-11-29--tao-unification-mac-reply",
+        "2026-12-06--china-coast-guard-pratas-govern-before-unification"
       ]
     },
     "央視": {
@@ -126,7 +127,8 @@
         "2026-12-04--cabinet-refuses-20000-handout",
         "2026-12-04--hualien-recount-begins-yunlin-registers-found",
         "2026-12-04--nuclear-referendum-certified-restart-options",
-        "2026-12-05--lu-shiow-yen-kmt-tpp-question-2028"
+        "2026-12-05--lu-shiow-yen-kmt-tpp-question-2028",
+        "2026-12-06--kmt-tpp-alliance-strains-vote-count-questions"
       ]
     },
     "傅崐萁": {
@@ -137,7 +139,8 @@
       "first_seen": "2026-11-27",
       "stories": [
         "2026-11-27--china-interference-warnings-election-eve",
-        "2026-11-28--hualien-yunlin-too-close-to-call"
+        "2026-11-28--hualien-yunlin-too-close-to-call",
+        "2026-12-06--kmt-tpp-alliance-strains-vote-count-questions"
       ]
     },
     "中山大學": {
@@ -162,7 +165,8 @@
         "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit",
         "2026-12-01--kinmen-magistrate-elect-beijing-visit",
         "2026-12-02--beijing-post-election-terms-kinmen-bridge",
-        "2026-12-03--beijing-taitung-fruit-after-vote"
+        "2026-12-03--beijing-taitung-fruit-after-vote",
+        "2026-12-06--china-coast-guard-pratas-govern-before-unification"
       ]
     },
     "國安局": {
@@ -346,7 +350,8 @@
         "2026-11-29--gigabyte-gb300-malaysia-sample",
         "2026-12-01--nvidia-congress-taiwan-suppliers",
         "2026-12-02--nvidia-huang-congress-taiwan-stocks",
-        "2026-12-05--nvidia-reexamines-taiwan-shipments"
+        "2026-12-05--nvidia-reexamines-taiwan-shipments",
+        "2026-12-06--moea-weighs-wider-chip-export-controls"
       ]
     },
     "景氣燈號": {
@@ -398,7 +403,9 @@
         "2026-12-03--yaita-assault-hong-kong-gang-sentence",
         "2026-12-04--cabinet-refuses-20000-handout",
         "2026-12-04--hualien-recount-begins-yunlin-registers-found",
-        "2026-12-05--lu-shiow-yen-kmt-tpp-question-2028"
+        "2026-12-05--lu-shiow-yen-kmt-tpp-question-2028",
+        "2026-12-06--china-coast-guard-pratas-govern-before-unification",
+        "2026-12-06--kmt-tpp-alliance-strains-vote-count-questions"
       ]
     },
     "蔣萬安": {
@@ -469,7 +476,8 @@
         "2026-12-02--kmt-chair-apologizes-by-election-race",
         "2026-12-03--recounts-hualien-yunlin-missing-rolls",
         "2026-12-04--cabinet-refuses-20000-handout",
-        "2026-12-05--lu-shiow-yen-kmt-tpp-question-2028"
+        "2026-12-05--lu-shiow-yen-kmt-tpp-question-2028",
+        "2026-12-06--kmt-tpp-alliance-strains-vote-count-questions"
       ]
     },
     "鄭麗文": {
@@ -488,7 +496,8 @@
         "2026-11-29--tao-unification-mac-reply",
         "2026-11-30--kmt-review-calls-for-cheng-to-go",
         "2026-12-02--kmt-chair-apologizes-by-election-race",
-        "2026-12-05--lu-shiow-yen-kmt-tpp-question-2028"
+        "2026-12-05--lu-shiow-yen-kmt-tpp-question-2028",
+        "2026-12-06--kmt-tpp-alliance-strains-vote-count-questions"
       ]
     },
     "賴清德": {
@@ -571,7 +580,8 @@
         "2026-12-01--recount-disputes-hualien-yunlin",
         "2026-12-03--recounts-hualien-yunlin-missing-rolls",
         "2026-12-04--hualien-recount-begins-yunlin-registers-found",
-        "2026-12-04--nuclear-referendum-certified-restart-options"
+        "2026-12-04--nuclear-referendum-certified-restart-options",
+        "2026-12-06--kmt-tpp-alliance-strains-vote-count-questions"
       ]
     },
     "劉嘉薇": {
@@ -1158,7 +1168,8 @@
       "stories": [
         "2026-11-27--taiwan-travelogue-waterstones-fiction-book-of-the-year",
         "2026-11-28--dpp-gains-kmt-holds-north",
-        "2026-12-05--lu-shiow-yen-kmt-tpp-question-2028"
+        "2026-12-05--lu-shiow-yen-kmt-tpp-question-2028",
+        "2026-12-06--kmt-tpp-alliance-strains-vote-count-questions"
       ]
     },
     "連鎖書店": {
@@ -1251,7 +1262,8 @@
         "2026-11-27--us-section-301-overcapacity-tariff-15-percent",
         "2026-11-29--gigabyte-gb300-malaysia-sample",
         "2026-11-29--nuclear-restart-next-steps",
-        "2026-12-05--tsmc-arizona-fifth-fab-trump-figure"
+        "2026-12-05--tsmc-arizona-fifth-fab-trump-figure",
+        "2026-12-06--moea-weighs-wider-chip-export-controls"
       ]
     },
     "龔明鑫": {
@@ -1343,7 +1355,8 @@
       "note": "The Taiwan-U.S. trade agreement known as ART.",
       "first_seen": "2026-11-27",
       "stories": [
-        "2026-11-27--us-section-301-overcapacity-tariff-15-percent"
+        "2026-11-27--us-section-301-overcapacity-tariff-15-percent",
+        "2026-12-06--moea-weighs-wider-chip-export-controls"
       ]
     },
     "豁免": {
@@ -1404,7 +1417,8 @@
       "first_seen": "2026-11-28",
       "stories": [
         "2026-11-28--china-weibo-limits-taiwan-election-talk",
-        "2026-12-05--tsmc-arizona-fifth-fab-trump-figure"
+        "2026-12-05--tsmc-arizona-fifth-fab-trump-figure",
+        "2026-12-06--china-coast-guard-pratas-govern-before-unification"
       ]
     },
     "王智盛": {
@@ -1473,7 +1487,8 @@
         "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit",
         "2026-12-01--kinmen-magistrate-elect-beijing-visit",
         "2026-12-02--beijing-post-election-terms-kinmen-bridge",
-        "2026-12-03--beijing-taitung-fruit-after-vote"
+        "2026-12-03--beijing-taitung-fruit-after-vote",
+        "2026-12-06--china-coast-guard-pratas-govern-before-unification"
       ]
     },
     "認知作戰": {
@@ -1555,7 +1570,8 @@
       "stories": [
         "2026-11-28--dpp-gains-kmt-holds-north",
         "2026-11-30--kmt-review-calls-for-cheng-to-go",
-        "2026-12-05--lu-shiow-yen-kmt-tpp-question-2028"
+        "2026-12-05--lu-shiow-yen-kmt-tpp-question-2028",
+        "2026-12-06--kmt-tpp-alliance-strains-vote-count-questions"
       ]
     },
     "王美惠": {
@@ -1672,7 +1688,8 @@
         "2026-11-28--hualien-yunlin-too-close-to-call",
         "2026-11-29--yunlin-hualien-recounts",
         "2026-12-01--recount-disputes-hualien-yunlin",
-        "2026-12-03--recounts-hualien-yunlin-missing-rolls"
+        "2026-12-03--recounts-hualien-yunlin-missing-rolls",
+        "2026-12-06--kmt-tpp-alliance-strains-vote-count-questions"
       ]
     },
     "自行宣布當選": {
@@ -1765,7 +1782,8 @@
         "2026-11-29--yunlin-hualien-recounts",
         "2026-12-01--recount-disputes-hualien-yunlin",
         "2026-12-03--recounts-hualien-yunlin-missing-rolls",
-        "2026-12-04--hualien-recount-begins-yunlin-registers-found"
+        "2026-12-04--hualien-recount-begins-yunlin-registers-found",
+        "2026-12-06--kmt-tpp-alliance-strains-vote-count-questions"
       ]
     },
     "劉建國": {
@@ -1779,7 +1797,8 @@
         "2026-11-29--yunlin-hualien-recounts",
         "2026-12-01--recount-disputes-hualien-yunlin",
         "2026-12-03--recounts-hualien-yunlin-missing-rolls",
-        "2026-12-04--hualien-recount-begins-yunlin-registers-found"
+        "2026-12-04--hualien-recount-begins-yunlin-registers-found",
+        "2026-12-06--kmt-tpp-alliance-strains-vote-count-questions"
       ]
     },
     "徐榛蔚": {
@@ -1875,7 +1894,8 @@
         "2026-11-28--kmt-review-tpp-gains-by-elections",
         "2026-11-28--taipei-chiang-reelected-shen-concedes",
         "2026-12-02--kmt-chair-apologizes-by-election-race",
-        "2026-12-03--recounts-hualien-yunlin-missing-rolls"
+        "2026-12-03--recounts-hualien-yunlin-missing-rolls",
+        "2026-12-06--kmt-tpp-alliance-strains-vote-count-questions"
       ]
     },
     "法務部": {
@@ -2176,7 +2196,8 @@
       "first_seen": "2026-11-28",
       "stories": [
         "2026-11-28--taipei-chiang-reelected-shen-concedes",
-        "2026-11-29--yunlin-hualien-recounts"
+        "2026-11-29--yunlin-hualien-recounts",
+        "2026-12-06--kmt-tpp-alliance-strains-vote-count-questions"
       ]
     },
     "戴錫欽": {
@@ -2350,7 +2371,8 @@
       "first_seen": "2026-11-29",
       "stories": [
         "2026-11-29--gigabyte-gb300-malaysia-sample",
-        "2026-12-02--nvidia-huang-congress-taiwan-stocks"
+        "2026-12-02--nvidia-huang-congress-taiwan-stocks",
+        "2026-12-06--moea-weighs-wider-chip-export-controls"
       ]
     },
     "陳俊聖": {
@@ -2511,7 +2533,8 @@
         "2026-11-30--kmt-review-calls-for-cheng-to-go",
         "2026-12-02--kmt-chair-apologizes-by-election-race",
         "2026-12-03--beijing-taitung-fruit-after-vote",
-        "2026-12-04--cabinet-refuses-20000-handout"
+        "2026-12-04--cabinet-refuses-20000-handout",
+        "2026-12-06--kmt-tpp-alliance-strains-vote-count-questions"
       ]
     },
     "逼宮": {
@@ -2621,7 +2644,8 @@
       "stories": [
         "2026-11-29--kmt-cheng-cancels-uk-trip-resignations",
         "2026-11-30--kmt-review-calls-for-cheng-to-go",
-        "2026-12-05--lu-shiow-yen-kmt-tpp-question-2028"
+        "2026-12-05--lu-shiow-yen-kmt-tpp-question-2028",
+        "2026-12-06--kmt-tpp-alliance-strains-vote-count-questions"
       ]
     },
     "核三廠": {
@@ -3354,7 +3378,8 @@
       "note": "Taiwan's coast guard.",
       "first_seen": "2026-11-30",
       "stories": [
-        "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit"
+        "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit",
+        "2026-12-06--china-coast-guard-pratas-govern-before-unification"
       ]
     },
     "限制水域": {
@@ -3364,7 +3389,8 @@
       "note": "Waters around Kinmen and Matsu that Taiwan bars Chinese vessels from entering without permission.",
       "first_seen": "2026-11-30",
       "stories": [
-        "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit"
+        "2026-11-30--china-coast-guard-patrols-kmt-beijing-visit",
+        "2026-12-06--china-coast-guard-pratas-govern-before-unification"
       ]
     },
     "海委會": {
@@ -3602,7 +3628,8 @@
         "2026-11-30--taiex-rebound-central-bank-currency",
         "2026-12-01--nvidia-congress-taiwan-suppliers",
         "2026-12-02--nvidia-huang-congress-taiwan-stocks",
-        "2026-12-05--nvidia-reexamines-taiwan-shipments"
+        "2026-12-05--nvidia-reexamines-taiwan-shipments",
+        "2026-12-06--moea-weighs-wider-chip-export-controls"
       ]
     },
     "楊金龍": {
@@ -3929,7 +3956,8 @@
       "note": "Minister of the Mainland Affairs Council.",
       "first_seen": "2026-12-01",
       "stories": [
-        "2026-12-01--kinmen-magistrate-elect-beijing-visit"
+        "2026-12-01--kinmen-magistrate-elect-beijing-visit",
+        "2026-12-06--china-coast-guard-pratas-govern-before-unification"
       ]
     },
     "兩岸人民關係條例": {
@@ -4114,7 +4142,8 @@
       "first_seen": "2026-12-01",
       "stories": [
         "2026-12-01--recount-disputes-hualien-yunlin",
-        "2026-12-04--cabinet-refuses-20000-handout"
+        "2026-12-04--cabinet-refuses-20000-handout",
+        "2026-12-06--kmt-tpp-alliance-strains-vote-count-questions"
       ]
     },
     "朱鳳蓮": {
@@ -5006,7 +5035,8 @@
       "note": "Taiwanese contract maker of laptops and servers.",
       "first_seen": "2026-12-05",
       "stories": [
-        "2026-12-05--nvidia-reexamines-taiwan-shipments"
+        "2026-12-05--nvidia-reexamines-taiwan-shipments",
+        "2026-12-06--moea-weighs-wider-chip-export-controls"
       ]
     },
     "華碩": {
@@ -5016,7 +5046,8 @@
       "note": "Taiwanese maker of computers, motherboards and servers.",
       "first_seen": "2026-12-05",
       "stories": [
-        "2026-12-05--nvidia-reexamines-taiwan-shipments"
+        "2026-12-05--nvidia-reexamines-taiwan-shipments",
+        "2026-12-06--moea-weighs-wider-chip-export-controls"
       ]
     },
     "毛寧": {
@@ -5058,7 +5089,8 @@
       "note": "A listed company's quarterly financial filing; for U.S. companies, the 10-Q.",
       "first_seen": "2026-12-05",
       "stories": [
-        "2026-12-05--nvidia-reexamines-taiwan-shipments"
+        "2026-12-05--nvidia-reexamines-taiwan-shipments",
+        "2026-12-06--moea-weighs-wider-chip-export-controls"
       ]
     },
     "受管制產品": {
@@ -5149,6 +5181,186 @@
       "first_seen": "2026-12-05",
       "stories": [
         "2026-12-05--tsmc-arizona-fifth-fab-trump-figure"
+      ]
+    },
+    "中國海警": {
+      "pinyin": "zhōng guó hǎi jǐng",
+      "zhuyin": "ㄓㄨㄥ ㄍㄨㄛˊ ㄏㄞˇ ㄐㄧㄥˇ",
+      "en": "China Coast Guard",
+      "note": "China's maritime law enforcement force; Taiwan's blue-leaning press often writes 大陸海警.",
+      "first_seen": "2026-12-06",
+      "stories": [
+        "2026-12-06--china-coast-guard-pratas-govern-before-unification"
+      ]
+    },
+    "東沙": {
+      "pinyin": "dōng shā",
+      "zhuyin": "ㄉㄨㄥ ㄕㄚ",
+      "en": "Pratas",
+      "note": "The Pratas (Dongsha) Islands, administered by Taiwan.",
+      "first_seen": "2026-12-06",
+      "stories": [
+        "2026-12-06--china-coast-guard-pratas-govern-before-unification"
+      ]
+    },
+    "暗船": {
+      "pinyin": "àn chuán",
+      "zhuyin": "ㄢˋ ㄔㄨㄢˊ",
+      "en": "dark ship",
+      "note": "A ship sailing with its identification transponder switched off.",
+      "first_seen": "2026-12-06",
+      "stories": [
+        "2026-12-06--china-coast-guard-pratas-govern-before-unification"
+      ]
+    },
+    "未統先治": {
+      "pinyin": "wèi tǒng xiān zhì",
+      "zhuyin": "ㄨㄟˋ ㄊㄨㄥˇ ㄒㄧㄢ ㄓˋ",
+      "en": "governing before unification",
+      "note": "Mainland Affairs Council term for Beijing acting as if it already governs Taiwan before any unification.",
+      "first_seen": "2026-12-06",
+      "stories": [
+        "2026-12-06--china-coast-guard-pratas-govern-before-unification"
+      ]
+    },
+    "跨國鎮壓": {
+      "pinyin": "kuà guó zhèn yā",
+      "zhuyin": "ㄎㄨㄚˋ ㄍㄨㄛˊ ㄓㄣˋ ㄧㄚ",
+      "en": "transnational repression",
+      "note": "A state's intimidation or attacks on critics living outside its borders.",
+      "first_seen": "2026-12-06",
+      "stories": [
+        "2026-12-06--china-coast-guard-pratas-govern-before-unification"
+      ]
+    },
+    "介選": {
+      "pinyin": "jiè xuǎn",
+      "zhuyin": "ㄐㄧㄝˋ ㄒㄩㄢˇ",
+      "en": "election interference",
+      "note": "Short for interfering in an election, usually said of China.",
+      "first_seen": "2026-12-06",
+      "stories": [
+        "2026-12-06--china-coast-guard-pratas-govern-before-unification"
+      ]
+    },
+    "余宗基": {
+      "pinyin": "yú zōng jī",
+      "zhuyin": "ㄩˊ ㄗㄨㄥ ㄐㄧ",
+      "en": "Yu Tsung-chi",
+      "note": "Former head of the political warfare college of Taiwan's National Defense University.",
+      "first_seen": "2026-12-06",
+      "stories": [
+        "2026-12-06--china-coast-guard-pratas-govern-before-unification"
+      ]
+    },
+    "立委補選": {
+      "pinyin": "lì wěi bǔ xuǎn",
+      "zhuyin": "ㄌㄧˋ ㄨㄟˇ ㄅㄨˇ ㄒㄩㄢˇ",
+      "en": "legislative by-election",
+      "note": "A by-election to fill a vacant seat in the Legislative Yuan.",
+      "first_seen": "2026-12-06",
+      "stories": [
+        "2026-12-06--kmt-tpp-alliance-strains-vote-count-questions"
+      ]
+    },
+    "裂痕": {
+      "pinyin": "liè hén",
+      "zhuyin": "ㄌㄧㄝˋ ㄏㄣˊ",
+      "en": "crack, rift",
+      "note": "Common word in political reporting for a rift between allies.",
+      "first_seen": "2026-12-06",
+      "stories": [
+        "2026-12-06--kmt-tpp-alliance-strains-vote-count-questions"
+      ]
+    },
+    "監票": {
+      "pinyin": "jiān piào",
+      "zhuyin": "ㄐㄧㄢ ㄆㄧㄠˋ",
+      "en": "vote monitoring",
+      "note": "Watching the count at a polling station, done by party monitors and the public.",
+      "first_seen": "2026-12-06",
+      "stories": [
+        "2026-12-06--kmt-tpp-alliance-strains-vote-count-questions"
+      ]
+    },
+    "李彥秀": {
+      "pinyin": "lǐ yàn xiù",
+      "zhuyin": "ㄌㄧˇ ㄧㄢˋ ㄒㄧㄡˋ",
+      "en": "Lee Yen-hsiu",
+      "note": "Kuomintang legislator.",
+      "first_seen": "2026-12-06",
+      "stories": [
+        "2026-12-06--kmt-tpp-alliance-strains-vote-count-questions"
+      ]
+    },
+    "貿易法": {
+      "pinyin": "mào yì fǎ",
+      "zhuyin": "ㄇㄠˋ ㄧˋ ㄈㄚˇ",
+      "en": "Foreign Trade Act",
+      "note": "Taiwan's main law on imports and exports, which gives the economics ministry power to control exports.",
+      "first_seen": "2026-12-06",
+      "stories": [
+        "2026-12-06--moea-weighs-wider-chip-export-controls"
+      ]
+    },
+    "留政鈺": {
+      "pinyin": "liú zhèng yù",
+      "zhuyin": "ㄌㄧㄡˊ ㄓㄥˋ ㄩˋ",
+      "en": "Liu Cheng-yu",
+      "note": "Chairman of the Mega financial group's investment consultancy.",
+      "first_seen": "2026-12-06",
+      "stories": [
+        "2026-12-06--moea-weighs-wider-chip-export-controls"
+      ]
+    },
+    "兆豐": {
+      "pinyin": "zhào fēng",
+      "zhuyin": "ㄓㄠˋ ㄈㄥ",
+      "en": "Mega",
+      "note": "Mega Financial Holding, a Taiwanese financial group.",
+      "first_seen": "2026-12-06",
+      "stories": [
+        "2026-12-06--moea-weighs-wider-chip-export-controls"
+      ]
+    },
+    "台股": {
+      "pinyin": "tái gǔ",
+      "zhuyin": "ㄊㄞˊ ㄍㄨˇ",
+      "en": "Taiwan stocks",
+      "note": "Shorthand for the Taiwan stock market and its main index.",
+      "first_seen": "2026-12-06",
+      "stories": [
+        "2026-12-06--moea-weighs-wider-chip-export-controls"
+      ]
+    },
+    "實體清單": {
+      "pinyin": "shí tǐ qīng dān",
+      "zhuyin": "ㄕˊ ㄊㄧˇ ㄑㄧㄥ ㄉㄢ",
+      "en": "Entity List",
+      "note": "U.S. Commerce Department list of companies that need licenses to receive American technology.",
+      "first_seen": "2026-12-06",
+      "stories": [
+        "2026-12-06--moea-weighs-wider-chip-export-controls"
+      ]
+    },
+    "黎方國": {
+      "pinyin": "lí fāng guó",
+      "zhuyin": "ㄌㄧˊ ㄈㄤ ㄍㄨㄛˊ",
+      "en": "Li Fang-kuo",
+      "note": "Chairman of the Uni-President group's investment consultancy.",
+      "first_seen": "2026-12-06",
+      "stories": [
+        "2026-12-06--moea-weighs-wider-chip-export-controls"
+      ]
+    },
+    "統一": {
+      "pinyin": "tǒng yī",
+      "zhuyin": "ㄊㄨㄥˇ ㄧ",
+      "en": "Uni-President",
+      "note": "Taiwanese conglomerate whose name is also the word for unification.",
+      "first_seen": "2026-12-06",
+      "stories": [
+        "2026-12-06--moea-weighs-wider-chip-export-controls"
       ]
     }
   }

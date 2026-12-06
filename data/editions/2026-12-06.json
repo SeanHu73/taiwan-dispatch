@@ -1,0 +1,59 @@
+{
+  "audit": {
+    "checked": 158,
+    "corrected": 16,
+    "removed": 1
+  },
+  "blocked": [
+    "Liberty Times (ltn.com.tw) - HTTP 403 to direct requests; its Hualien recount report was used only as carried by SETN",
+    "Taipei Times (taipeitimes.com) - HTTP 403 to direct requests",
+    "FTV (ftvnews.com.tw) - home page returned HTTP 404",
+    "The News Lens (thenewslens.com) - HTTP 403",
+    "Nikkei Asia - two Taiwan articles are paywalled; only the headline and opening lines were read and used",
+    "The Guardian, The Diplomat and BBC Taiwan pages - no Taiwan article from Dec. 5-6 found on their section pages; no Reuters, AP or AFP report on the day's stories was opened"
+  ],
+  "date": "2026-12-06",
+  "sentence": "A Chinese coast guard ship enters Pratas waters with its transponder off, Taiwan weighs wider chip export controls after Nvidia's review, and the TPP says the Kuomintang has not answered on 2028.",
+  "source_count": 65,
+  "stories": [
+    {
+      "beat": "cross-strait",
+      "camps": [
+        "blue",
+        "independent",
+        "green"
+      ],
+      "context": "Taiwan says it has administered the Pratas Islands for more than 70 years; Chinese coast guard ships have entered their restricted waters repeatedly this year.",
+      "headline": "Chinese coast guard ship turns off its transponder to enter Pratas waters as Taipei warns of 'governing before unification'",
+      "headline_zh": "大選剛結束大陸海警就關AIS闖東沙群島 還嗆「中華民國不存在」",
+      "id": "china-coast-guard-pratas-govern-before-unification"
+    },
+    {
+      "beat": "economy",
+      "camps": [
+        "independent",
+        "blue",
+        "green",
+        "international"
+      ],
+      "context": "Nvidia said on Dec. 4 that it would delay its quarterly filing and re-examine AI servers exported from Taiwan to confirm they comply with U.S. export controls.",
+      "headline": "Taiwan weighs wider chip export controls as Nvidia's shipment review unsettles its server makers",
+      "headline_zh": "經濟部：研議擴大高階晶片等出口管制配套作法",
+      "id": "moea-weighs-wider-chip-export-controls"
+    },
+    {
+      "beat": "politics",
+      "camps": [
+        "independent",
+        "blue",
+        "green"
+      ],
+      "context": "The Kuomintang and the Taiwan People's Party cooperated in some Nov. 28 races and clashed in others; recounts are under way in two close county races.",
+      "headline": "TPP says the Kuomintang has not answered on a 2028 alliance, as vote-count questions spread after the local elections",
+      "headline_zh": "黃國昌：國民黨2028若要繼續合作　說到做到才是重點",
+      "id": "kmt-tpp-alliance-strains-vote-count-questions"
+    }
+  ],
+  "week": "2026-11-30",
+  "written_hour": 22
+}

@@ -1,0 +1,258 @@
+{
+  "id": "china-coast-guard-pratas-govern-before-unification",
+  "date": "2026-12-06",
+  "beat": "cross-strait",
+  "headline": "Chinese coast guard ship turns off its transponder to enter Pratas waters as Taipei warns of 'governing before unification'",
+  "headline_zh": "大選剛結束大陸海警就關AIS闖東沙群島 還嗆「中華民國不存在」",
+  "context": "Taiwan says it has administered the Pratas Islands for more than 70 years; Chinese coast guard ships have entered their restricted waters repeatedly this year.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "A 中國海警 (China Coast Guard) ship, the 3101, entered the restricted waters (限制水域) around the 東沙 (Pratas) Islands on Sunday afternoon after switching off its automatic identification system, and was still in a standoff with a Taiwanese patrol ship at about 8 p.m., Taiwan's 海巡署 (Coast Guard Administration) said, according to the United Daily News and China Times. [1][2]",
+        "The agency said its Pratas command detected the 3101 by radar at about 11 a.m. and sent the patrol ship Tainan. At about 3 p.m. the Chinese ship turned off its transponder and entered the restricted waters 25.9 nautical miles northwest of Dongsha Island, sailing as a \"dark ship\" (暗船). The two ships came within one nautical mile of each other. [1][2]",
+        "By radio, the Chinese ship said, \"Your so-called Republic of China does not exist,\" and that patrolling the waters of Taiwan and its affiliated islands was \"perfectly justified, reasonable and lawful,\" the United Daily News reported (translated). [1] The Tainan replied in Chinese and English that \"the Republic of China (Taiwan) is a sovereign, independent country, not subordinate to the People's Republic of China\" (translated). [1][2] The agency said it had driven Chinese coast guard ships out of Pratas waters 14 times this year, involving 17 ship visits. [1][2]",
+        "Earlier on Sunday, 邱垂正 (Chiu Chui-cheng), the minister of the 陸委會 (Mainland Affairs Council), told a national security forum in Taipei that if 習近平 (Xi Jinping) secured a fourth term at the Chinese Communist Party's 21st congress in the second half of next year, Beijing's approach to Taiwan would no longer be confined to a choice between peaceful and armed unification. [3][4] He said it would instead push a more aggressive strategy of \"governing before unification\" (未統先治), changing the status quo through unilateral steps (translated). [3]",
+        "Mr. Chiu listed four strands: building a claim to administrative and judicial jurisdiction through routine coast guard and research ship activity in Taiwan's waters; squeezing Taiwan's international space; transnational repression (跨國鎮壓) of people Beijing calls separatists; and offers of \"national treatment\" and infrastructure such as water, power, gas, bridges and airports to Taiwan's outlying islands. [3][4]",
+        "He said a joint review panel would examine Shanghai's delegation to the 雙城論壇 (Twin City Forum) on Tuesday if the Taipei city government submitted the full list, and would weigh China's past conduct toward Taiwan. [5]",
+        "Separately, the governing 民進黨 (Democratic Progressive Party)'s China affairs department said that Chinese interference in the elections (介選) on Nov. 28 had come in three stages: covert influence through exchanges, money and organization; open pressure on supporters and candidates; and, at the end, online spreading of negative messages using resources from outside Taiwan. [6] The 國防部 (Ministry of National Defense) reported seven Chinese warships, one government ship and two aircraft sorties around Taiwan in the 24 hours to 6 a.m. Sunday. [7]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "On Oct. 31 another Chinese coast guard ship, the 3102, entered the Pratas restricted waters with its transponder off, and the coast guard agency said China was trying to create an appearance of jurisdiction through \"fake law enforcement, real expansion of power\" (translated), the Central News Agency reported. [8]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Mr. Chiu said Mr. Xi's sense of urgency to achieve unification would grow with a fourth term, and that the government would answer by strengthening defense and economic security while keeping exchanges with Beijing \"de-united-fronted\" and lower-risk (translated). [3] The Democratic Progressive Party said the government should trace who directed and funded the interference and that platforms should preserve evidence. [6]",
+        "On defense, 余宗基 (Yu Tsung-chi), a former head of the military's political warfare college, said the defense ministry's plan to train more reservists in 2027 was not necessarily aimed at the \"Davidson window,\" a then U.S. Indo-Pacific commander's 2021 warning that China could be able to attack Taiwan by 2027, and that some experts now think Mr. Xi's purges of the military could push that date back. [9][10]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The coast guard agency had not said by Sunday night whether the 3101 had left. [1][2] Beijing had not commented on the incident in the reports read for this edition."
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, China Times",
+      "text": "Reported the Pratas standoff in detail from the coast guard's account; the United Daily News headline noted it came just after the election and quoted the Chinese ship's claim that the Republic of China does not exist."
+    },
+    {
+      "camp": "green",
+      "outlets": "SETN",
+      "text": "Gave prominence to Mr. Chiu's description of Mr. Xi's rule as a \"new totalitarianism\" and his four strands of 'governing before unification.'"
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Focus Taiwan",
+      "text": "Carried Mr. Chiu's speech, the Twin City Forum review, the governing party's interference statement and the defense ministry's daily count."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "大選剛結束大陸海警就關AIS闖東沙群島 還嗆「中華民國不存在」",
+      "title_en": "Right after the election, a mainland coast guard ship turns off AIS to enter the Pratas Islands and says 'the Republic of China does not exist'",
+      "url": "https://udn.com/news/story/10930/9923728",
+      "date": "2026-12-06"
+    },
+    {
+      "n": 2,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "大陸海警侵擾東沙水域 台南艦執行強勢驅離",
+      "title_en": "Mainland coast guard intrudes into Pratas waters; the Tainan drives it off",
+      "url": "https://www.chinatimes.com/realtimenews/20261206002794-260402",
+      "date": "2026-12-06"
+    },
+    {
+      "n": 3,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "陸委會：習近平第4任期　對台將採「未統先治」策略",
+      "title_en": "Mainland Affairs Council: in Xi's fourth term, Beijing will adopt a 'govern before unification' strategy toward Taiwan",
+      "url": "https://www.cna.com.tw/news/acn/202612060112.aspx",
+      "date": "2026-12-06"
+    },
+    {
+      "n": 4,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "習近平政權走向新極權主義　邱垂正揭「未統先治」4大途徑",
+      "title_en": "Xi's regime moves to new totalitarianism; Chiu Chui-cheng sets out four routes of 'govern before unification'",
+      "url": "https://www.setn.com/news/1950477",
+      "date": "2026-12-06"
+    },
+    {
+      "n": 5,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "雙城論壇將舉行　邱垂正：參考過去兩岸情勢作為審查依據",
+      "title_en": "Twin City Forum to go ahead; Chiu says past cross-strait conduct will inform the review",
+      "url": "https://www.cna.com.tw/news/acn/202612060084.aspx",
+      "date": "2026-12-06"
+    },
+    {
+      "n": 6,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "民進黨指中國介選3大階段　盼政府民間共築國安防線",
+      "title_en": "DPP says Chinese election interference came in three stages, urges joint national security defense",
+      "url": "https://www.cna.com.tw/news/aipl/202612060098.aspx",
+      "date": "2026-12-06"
+    },
+    {
+      "n": 7,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "7艘共艦1艘公務船擾台　國軍嚴密監控",
+      "title_en": "Seven Chinese warships and one government ship around Taiwan; military monitoring closely",
+      "url": "https://www.cna.com.tw/news/aipl/202612060015.aspx",
+      "date": "2026-12-06"
+    },
+    {
+      "n": 8,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "中國海警以「暗船」闖東沙限制水域　海巡併航驅離",
+      "title_en": "Chinese coast guard enters Pratas restricted waters as a 'dark ship'; Taiwan's coast guard shadows and expels it",
+      "url": "https://www.cna.com.tw/news/asoc/202610310133.aspx",
+      "date": "2026-10-31"
+    },
+    {
+      "n": 9,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "教召擴大　軍事專家余宗基：未必針對戴維森窗口",
+      "title_en": "Reservist call-ups expanded; military expert Yu Tsung-chi says not necessarily aimed at the 'Davidson window'",
+      "url": "https://www.cna.com.tw/news/acn/202612060164.aspx",
+      "date": "2026-12-06"
+    },
+    {
+      "n": 10,
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "MND to train more reservists in 2027, keep 14-day program",
+      "title_en": "MND to train more reservists in 2027, keep 14-day program",
+      "url": "https://focustaiwan.tw/politics/202612060007",
+      "date": "2026-12-06"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "中國海警",
+      "pinyin": "zhōng guó hǎi jǐng",
+      "zhuyin": "ㄓㄨㄥ ㄍㄨㄛˊ ㄏㄞˇ ㄐㄧㄥˇ",
+      "en": "China Coast Guard",
+      "note": "China's maritime law enforcement force; Taiwan's blue-leaning press often writes 大陸海警."
+    },
+    {
+      "zh": "東沙",
+      "pinyin": "dōng shā",
+      "zhuyin": "ㄉㄨㄥ ㄕㄚ",
+      "en": "Pratas",
+      "note": "The Pratas (Dongsha) Islands, administered by Taiwan."
+    },
+    {
+      "zh": "海巡署",
+      "pinyin": "hǎi xún shǔ",
+      "zhuyin": "ㄏㄞˇ ㄒㄩㄣˊ ㄕㄨˇ",
+      "en": "Coast Guard Administration",
+      "note": "Taiwan's coast guard agency."
+    },
+    {
+      "zh": "限制水域",
+      "pinyin": "xiàn zhì shuǐ yù",
+      "zhuyin": "ㄒㄧㄢˋ ㄓˋ ㄕㄨㄟˇ ㄩˋ",
+      "en": "restricted waters",
+      "note": "Waters around Taiwan's outlying islands that foreign or Chinese ships may not enter without permission."
+    },
+    {
+      "zh": "暗船",
+      "pinyin": "àn chuán",
+      "zhuyin": "ㄢˋ ㄔㄨㄢˊ",
+      "en": "dark ship",
+      "note": "A ship sailing with its identification transponder switched off."
+    },
+    {
+      "zh": "邱垂正",
+      "pinyin": "qiū chuí zhèng",
+      "zhuyin": "ㄑㄧㄡ ㄔㄨㄟˊ ㄓㄥˋ",
+      "en": "Chiu Chui-cheng",
+      "note": "Minister of the Mainland Affairs Council."
+    },
+    {
+      "zh": "陸委會",
+      "pinyin": "lù wěi huì",
+      "zhuyin": "ㄌㄨˋ ㄨㄟˇ ㄏㄨㄟˋ",
+      "en": "Mainland Affairs Council",
+      "note": "Taiwan's cabinet-level agency for China policy."
+    },
+    {
+      "zh": "習近平",
+      "pinyin": "xí jìn píng",
+      "zhuyin": "ㄒㄧˊ ㄐㄧㄣˋ ㄆㄧㄥˊ",
+      "en": "Xi Jinping",
+      "note": "China's leader and general secretary of the Chinese Communist Party."
+    },
+    {
+      "zh": "未統先治",
+      "pinyin": "wèi tǒng xiān zhì",
+      "zhuyin": "ㄨㄟˋ ㄊㄨㄥˇ ㄒㄧㄢ ㄓˋ",
+      "en": "governing before unification",
+      "note": "Mainland Affairs Council term for Beijing acting as if it already governs Taiwan before any unification."
+    },
+    {
+      "zh": "跨國鎮壓",
+      "pinyin": "kuà guó zhèn yā",
+      "zhuyin": "ㄎㄨㄚˋ ㄍㄨㄛˊ ㄓㄣˋ ㄧㄚ",
+      "en": "transnational repression",
+      "note": "A state's intimidation or attacks on critics living outside its borders."
+    },
+    {
+      "zh": "雙城論壇",
+      "pinyin": "shuāng chéng lùn tán",
+      "zhuyin": "ㄕㄨㄤ ㄔㄥˊ ㄌㄨㄣˋ ㄊㄢˊ",
+      "en": "Twin City Forum",
+      "note": "Annual exchange between the city governments of Taipei and Shanghai."
+    },
+    {
+      "zh": "民進黨",
+      "pinyin": "mín jìn dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ",
+      "en": "Democratic Progressive Party",
+      "note": "Taiwan's governing party (green camp)."
+    },
+    {
+      "zh": "介選",
+      "pinyin": "jiè xuǎn",
+      "zhuyin": "ㄐㄧㄝˋ ㄒㄩㄢˇ",
+      "en": "election interference",
+      "note": "Short for interfering in an election, usually said of China."
+    },
+    {
+      "zh": "國防部",
+      "pinyin": "guó fáng bù",
+      "zhuyin": "ㄍㄨㄛˊ ㄈㄤˊ ㄅㄨˋ",
+      "en": "Ministry of National Defense",
+      "note": "Taiwan's defense ministry, which reports Chinese military activity daily."
+    },
+    {
+      "zh": "余宗基",
+      "pinyin": "yú zōng jī",
+      "zhuyin": "ㄩˊ ㄗㄨㄥ ㄐㄧ",
+      "en": "Yu Tsung-chi",
+      "note": "Former head of the political warfare college of Taiwan's National Defense University."
+    }
+  ],
+  "chart": null
+}

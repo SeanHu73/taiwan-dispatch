@@ -1,0 +1,252 @@
+{
+  "id": "moea-weighs-wider-chip-export-controls",
+  "date": "2026-12-06",
+  "beat": "economy",
+  "headline": "Taiwan weighs wider chip export controls as Nvidia's shipment review unsettles its server makers",
+  "headline_zh": "經濟部：研議擴大高階晶片等出口管制配套作法",
+  "context": "Nvidia said on Dec. 4 that it would delay its quarterly filing and re-examine AI servers exported from Taiwan to confirm they comply with U.S. export controls.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Taiwan's 經濟部 (Ministry of Economic Affairs) said on Sunday that it was studying measures to widen export controls (出口管制) on high-end chips and other high-technology goods, and was discussing them with the companies involved, the Central News Agency reported. [1] The ministry said it was acting on Taiwan's commitments under its 對等貿易協定 (Agreement on Reciprocal Trade) with the United States and on its authority under the 貿易法 (Foreign Trade Act). [1]",
+        "The ministry said it was cooperating with the United States on possible cases of high-end AI servers being transshipped (轉運) illegally through third places to China and was helping prosecutors, and that several cases had entered judicial investigation. [1]",
+        "The statement came two days after 輝達 (Nvidia) said it would delay filing its quarterly report (季報) with the U.S. Securities and Exchange Commission, disclosed a \"material weakness\" in its internal financial controls and said it would step up its review of AI servers exported from Taiwan to confirm they complied with U.S. export controls. [2][4]",
+        "On Sunday, two Taiwanese server makers that foreign media had named as having paused shipments denied it. 仁寶 (Compal Electronics) said Nvidia had not asked it to stop shipping servers that carry Nvidia chips and urged the media to verify reports before publishing them, and 華碩 (Asus) said its server business was operating normally, the Central News Agency and the United Daily News reported. [2][3] Nikkei Asia reported on Dec. 2 that shipments in Nvidia's supply chain were \"grinding to a halt\" under checks to ensure no advanced chips or servers were bound for China. [8]",
+        "People in the supply chain told the Central News Agency that the review mainly meant halting shipments to customers about which Nvidia had doubts, while others were supplied as usual. [4] 留政鈺 (Liu Cheng-yu), chairman of the investment consultancy of the 兆豐 (Mega) financial group, said orders already approved but not yet shipped might also have to pass Nvidia's trade compliance review again, which requires customers to have independent accountants show that their funding and corporate structure have no links to Chinese capital, a process he said usually takes more than eight weeks. [4]",
+        "Taiwan's main stock index fell 2.57 percent on Friday to 40,963.46, and the Philadelphia Semiconductor Index fell 6.4 percent in New York that day. [5][6] Brokers quoted by the Central News Agency said Taiwan stocks (台股) could test the 40,000 level this week, with the U.S. Federal Reserve widely expected to raise rates by a quarter point in a decision due early on Dec. 10, Taiwan time. [5]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The U.S. Commerce Department's Bureau of Industry and Security announced rules in mid-November requiring licenses to export advanced semiconductors to Indonesia, Malaysia, Singapore, Thailand and Brazil, the Central News Agency reported. [4] On Nov. 24 it added seven entities in Singapore, Malaysia and Thailand to its Entity List (實體清單), among them Megaspeed, a Singapore company that the Chinese business publication Caixin reported had rented computing power in Southeast Asian data centers to Chinese companies. [9]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Mr. Liu said the effect would fall most directly on server assembly and on rack parts such as cooling, rails, chassis, power supplies and circuit boards, depending on how long shipments stop, while the custom-chip (ASIC) supply chain, including cloud providers such as Amazon Web Services and Google, would be relatively unaffected. [4] 黎方國 (Li Fang-kuo), chairman of the investment consultancy of the 統一 (Uni-President) group, said he expected Washington to keep tightening AI chip controls, which would \"definitely\" affect Taiwan's supply chain, and that Taiwan's growth now relied almost entirely on AI and its ties to Nvidia (translated). [2] SETN, citing The Wall Street Journal, reported that the affair had strengthened China hawks in Congress and that stricter controls were expected to top next year's agenda if current efforts failed. [7]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Whether Nvidia asked Taiwanese assemblers to stop shipments is disputed: Nikkei Asia described shipments grinding to a halt, while Compal and Asus denied pausing. [2][3][8] The ministry did not say which goods or measures the wider controls would cover or when they would take effect. [1]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "SETN",
+      "text": "Focused on market risk before Monday's open and carried The Wall Street Journal's account of China hawks in Congress gaining ground against Mr. Trump's approach to Beijing."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News",
+      "text": "Led with the Asus and Compal denials and their call for investors to rely on company filings."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency",
+      "text": "Carried the ministry's statement and a range of analysts on which parts of the supply chain are exposed."
+    },
+    {
+      "camp": "international",
+      "outlets": "Nikkei Asia",
+      "text": "Described the new U.S. compliance checks as bringing Nvidia's supply-chain shipments to a halt."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "經濟部：研議擴大高階晶片等出口管制配套作法",
+      "title_en": "Economics ministry: studying measures to expand export controls on high-end chips",
+      "url": "https://www.cna.com.tw/news/afe/202612060178.aspx",
+      "date": "2026-12-06"
+    },
+    {
+      "n": 2,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "輝達加強出口審查　仁寶華碩否認暫停出貨",
+      "title_en": "Nvidia tightens export review; Compal and Asus deny pausing shipments",
+      "url": "https://www.cna.com.tw/news/afe/202612060063.aspx",
+      "date": "2026-12-06"
+    },
+    {
+      "n": 3,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "輝達AI伺服器暫停出貨？華碩與仁寶回應了",
+      "title_en": "Nvidia AI server shipments paused? Asus and Compal respond",
+      "url": "https://udn.com/news/story/7240/9923251",
+      "date": "2026-12-06"
+    },
+    {
+      "n": 4,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "輝達重查出貨震動供應鏈　法人估影響伺服器組裝、ASIC無礙",
+      "title_en": "Nvidia's shipment review shakes supply chain; analysts see server assembly hit, ASICs unaffected",
+      "url": "https://www.cna.com.tw/news/afe/202612060122.aspx",
+      "date": "2026-12-06"
+    },
+    {
+      "n": 5,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "輝達延遲季報及升息預期　法人：台股恐回測4萬點",
+      "title_en": "Nvidia's delayed filing and rate-rise expectations: brokers say Taiwan stocks may retest 40,000",
+      "url": "https://www.cna.com.tw/news/afe/202612060045.aspx",
+      "date": "2026-12-06"
+    },
+    {
+      "n": 6,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "輝達延後財報空頭警報？　明開盤前三風險",
+      "title_en": "Nvidia's delayed filing a bear warning? Three risks before Monday's open",
+      "url": "https://www.setn.com/news/1950608",
+      "date": "2026-12-06"
+    },
+    {
+      "n": 7,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "輝達醜聞壯大美國會對中鷹派聲勢　考驗川普休戰路線",
+      "title_en": "Nvidia scandal emboldens China hawks in Congress, testing Trump's truce line",
+      "url": "https://www.setn.com/news/1950591",
+      "date": "2026-12-06"
+    },
+    {
+      "n": 8,
+      "outlet": "Nikkei Asia",
+      "lean": "international",
+      "title": "Nvidia's AI supply chain stretched to limit by latest US export controls",
+      "title_en": "Nvidia's AI supply chain stretched to limit by latest US export controls",
+      "url": "https://asia.nikkei.com/business/technology/tech-asia/nvidia-s-ai-supply-chain-stretched-to-limit-by-latest-us-export-controls",
+      "date": "2026-12-02"
+    },
+    {
+      "n": 9,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "財新：Megaspeed崛起　源於中國對於高階算力需求",
+      "title_en": "Caixin: Megaspeed's rise came from China's demand for high-end computing power",
+      "url": "https://www.cna.com.tw/news/acn/202612060092.aspx",
+      "date": "2026-12-06"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "經濟部",
+      "pinyin": "jīng jì bù",
+      "zhuyin": "ㄐㄧㄥ ㄐㄧˋ ㄅㄨˋ",
+      "en": "Ministry of Economic Affairs",
+      "note": "Taiwan's economics ministry, which oversees trade and export controls."
+    },
+    {
+      "zh": "出口管制",
+      "pinyin": "chū kǒu guǎn zhì",
+      "zhuyin": "ㄔㄨ ㄎㄡˇ ㄍㄨㄢˇ ㄓˋ",
+      "en": "export controls",
+      "note": "Rules restricting which goods may be shipped abroad and to whom."
+    },
+    {
+      "zh": "對等貿易協定",
+      "pinyin": "duì děng mào yì xié dìng",
+      "zhuyin": "ㄉㄨㄟˋ ㄉㄥˇ ㄇㄠˋ ㄧˋ ㄒㄧㄝˊ ㄉㄧㄥˋ",
+      "en": "Agreement on Reciprocal Trade",
+      "note": "Taiwan's trade agreement with the United States."
+    },
+    {
+      "zh": "貿易法",
+      "pinyin": "mào yì fǎ",
+      "zhuyin": "ㄇㄠˋ ㄧˋ ㄈㄚˇ",
+      "en": "Foreign Trade Act",
+      "note": "Taiwan's main law on imports and exports, which gives the economics ministry power to control exports."
+    },
+    {
+      "zh": "轉運",
+      "pinyin": "zhuǎn yùn",
+      "zhuyin": "ㄓㄨㄢˇ ㄩㄣˋ",
+      "en": "transshipment",
+      "note": "Routing goods through a third place, the usual way restricted chips are said to reach China."
+    },
+    {
+      "zh": "輝達",
+      "pinyin": "huī dá",
+      "zhuyin": "ㄏㄨㄟ ㄉㄚˊ",
+      "en": "Nvidia",
+      "note": "U.S. maker of AI chips whose servers are largely assembled in Taiwan."
+    },
+    {
+      "zh": "季報",
+      "pinyin": "jì bào",
+      "zhuyin": "ㄐㄧˋ ㄅㄠˋ",
+      "en": "quarterly report",
+      "note": "A company's quarterly financial filing."
+    },
+    {
+      "zh": "仁寶",
+      "pinyin": "rén bǎo",
+      "zhuyin": "ㄖㄣˊ ㄅㄠˇ",
+      "en": "Compal Electronics",
+      "note": "Taiwanese electronics and server maker."
+    },
+    {
+      "zh": "華碩",
+      "pinyin": "huá shuò",
+      "zhuyin": "ㄏㄨㄚˊ ㄕㄨㄛˋ",
+      "en": "Asus",
+      "note": "Taiwanese computer and server maker."
+    },
+    {
+      "zh": "留政鈺",
+      "pinyin": "liú zhèng yù",
+      "zhuyin": "ㄌㄧㄡˊ ㄓㄥˋ ㄩˋ",
+      "en": "Liu Cheng-yu",
+      "note": "Chairman of the Mega financial group's investment consultancy."
+    },
+    {
+      "zh": "兆豐",
+      "pinyin": "zhào fēng",
+      "zhuyin": "ㄓㄠˋ ㄈㄥ",
+      "en": "Mega",
+      "note": "Mega Financial Holding, a Taiwanese financial group."
+    },
+    {
+      "zh": "台股",
+      "pinyin": "tái gǔ",
+      "zhuyin": "ㄊㄞˊ ㄍㄨˇ",
+      "en": "Taiwan stocks",
+      "note": "Shorthand for the Taiwan stock market and its main index."
+    },
+    {
+      "zh": "實體清單",
+      "pinyin": "shí tǐ qīng dān",
+      "zhuyin": "ㄕˊ ㄊㄧˇ ㄑㄧㄥ ㄉㄢ",
+      "en": "Entity List",
+      "note": "U.S. Commerce Department list of companies that need licenses to receive American technology."
+    },
+    {
+      "zh": "黎方國",
+      "pinyin": "lí fāng guó",
+      "zhuyin": "ㄌㄧˊ ㄈㄤ ㄍㄨㄛˊ",
+      "en": "Li Fang-kuo",
+      "note": "Chairman of the Uni-President group's investment consultancy."
+    },
+    {
+      "zh": "統一",
+      "pinyin": "tǒng yī",
+      "zhuyin": "ㄊㄨㄥˇ ㄧ",
+      "en": "Uni-President",
+      "note": "Taiwanese conglomerate whose name is also the word for unification."
+    }
+  ],
+  "chart": null
+}

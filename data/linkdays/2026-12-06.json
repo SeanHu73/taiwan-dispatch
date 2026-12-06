@@ -1,0 +1,626 @@
+{
+  "date": "2026-12-06",
+  "links": [
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-06",
+      "lean": "blue",
+      "note": "Source for: Chinese coast guard ship turns off its transponder to enter Pratas waters as Taipei warns of 'governing before unification'",
+      "outlet": "United Daily News",
+      "title": "大選剛結束大陸海警就關AIS闖東沙群島 還嗆「中華民國不存在」",
+      "title_en": "Right after the election, a mainland coast guard ship turns off AIS to enter the Pratas Islands and says 'the Republic of China does not exist'",
+      "url": "https://udn.com/news/story/10930/9923728"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-06",
+      "lean": "blue",
+      "note": "Source for: Chinese coast guard ship turns off its transponder to enter Pratas waters as Taipei warns of 'governing before unification'",
+      "outlet": "China Times",
+      "title": "大陸海警侵擾東沙水域 台南艦執行強勢驅離",
+      "title_en": "Mainland coast guard intrudes into Pratas waters; the Tainan drives it off",
+      "url": "https://www.chinatimes.com/realtimenews/20261206002794-260402"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-06",
+      "lean": "independent",
+      "note": "Source for: Chinese coast guard ship turns off its transponder to enter Pratas waters as Taipei warns of 'governing before unification'",
+      "outlet": "Central News Agency",
+      "title": "陸委會：習近平第4任期　對台將採「未統先治」策略",
+      "title_en": "Mainland Affairs Council: in Xi's fourth term, Beijing will adopt a 'govern before unification' strategy toward Taiwan",
+      "url": "https://www.cna.com.tw/news/acn/202612060112.aspx"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-06",
+      "lean": "green",
+      "note": "Source for: Chinese coast guard ship turns off its transponder to enter Pratas waters as Taipei warns of 'governing before unification'",
+      "outlet": "SETN",
+      "title": "習近平政權走向新極權主義　邱垂正揭「未統先治」4大途徑",
+      "title_en": "Xi's regime moves to new totalitarianism; Chiu Chui-cheng sets out four routes of 'govern before unification'",
+      "url": "https://www.setn.com/news/1950477"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-06",
+      "lean": "independent",
+      "note": "Source for: Chinese coast guard ship turns off its transponder to enter Pratas waters as Taipei warns of 'governing before unification'",
+      "outlet": "Central News Agency",
+      "title": "雙城論壇將舉行　邱垂正：參考過去兩岸情勢作為審查依據",
+      "title_en": "Twin City Forum to go ahead; Chiu says past cross-strait conduct will inform the review",
+      "url": "https://www.cna.com.tw/news/acn/202612060084.aspx"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-06",
+      "lean": "independent",
+      "note": "Source for: Chinese coast guard ship turns off its transponder to enter Pratas waters as Taipei warns of 'governing before unification'",
+      "outlet": "Central News Agency",
+      "title": "民進黨指中國介選3大階段　盼政府民間共築國安防線",
+      "title_en": "DPP says Chinese election interference came in three stages, urges joint national security defense",
+      "url": "https://www.cna.com.tw/news/aipl/202612060098.aspx"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-06",
+      "lean": "independent",
+      "note": "Source for: Chinese coast guard ship turns off its transponder to enter Pratas waters as Taipei warns of 'governing before unification'",
+      "outlet": "Central News Agency",
+      "title": "7艘共艦1艘公務船擾台　國軍嚴密監控",
+      "title_en": "Seven Chinese warships and one government ship around Taiwan; military monitoring closely",
+      "url": "https://www.cna.com.tw/news/aipl/202612060015.aspx"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-10-31",
+      "lean": "independent",
+      "note": "Source for: Chinese coast guard ship turns off its transponder to enter Pratas waters as Taipei warns of 'governing before unification'",
+      "outlet": "Central News Agency",
+      "title": "中國海警以「暗船」闖東沙限制水域　海巡併航驅離",
+      "title_en": "Chinese coast guard enters Pratas restricted waters as a 'dark ship'; Taiwan's coast guard shadows and expels it",
+      "url": "https://www.cna.com.tw/news/asoc/202610310133.aspx"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-06",
+      "lean": "independent",
+      "note": "Source for: Chinese coast guard ship turns off its transponder to enter Pratas waters as Taipei warns of 'governing before unification'",
+      "outlet": "Central News Agency",
+      "title": "教召擴大　軍事專家余宗基：未必針對戴維森窗口",
+      "title_en": "Reservist call-ups expanded; military expert Yu Tsung-chi says not necessarily aimed at the 'Davidson window'",
+      "url": "https://www.cna.com.tw/news/acn/202612060164.aspx"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-06",
+      "lean": "independent",
+      "note": "Source for: Chinese coast guard ship turns off its transponder to enter Pratas waters as Taipei warns of 'governing before unification'",
+      "outlet": "Focus Taiwan",
+      "title": "MND to train more reservists in 2027, keep 14-day program",
+      "title_en": "MND to train more reservists in 2027, keep 14-day program",
+      "url": "https://focustaiwan.tw/politics/202612060007"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-06",
+      "lean": "independent",
+      "note": "Source for: Taiwan weighs wider chip export controls as Nvidia's shipment review unsettles its server makers",
+      "outlet": "Central News Agency",
+      "title": "經濟部：研議擴大高階晶片等出口管制配套作法",
+      "title_en": "Economics ministry: studying measures to expand export controls on high-end chips",
+      "url": "https://www.cna.com.tw/news/afe/202612060178.aspx"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-06",
+      "lean": "independent",
+      "note": "Source for: Taiwan weighs wider chip export controls as Nvidia's shipment review unsettles its server makers",
+      "outlet": "Central News Agency",
+      "title": "輝達加強出口審查　仁寶華碩否認暫停出貨",
+      "title_en": "Nvidia tightens export review; Compal and Asus deny pausing shipments",
+      "url": "https://www.cna.com.tw/news/afe/202612060063.aspx"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-06",
+      "lean": "blue",
+      "note": "Source for: Taiwan weighs wider chip export controls as Nvidia's shipment review unsettles its server makers",
+      "outlet": "United Daily News",
+      "title": "輝達AI伺服器暫停出貨？華碩與仁寶回應了",
+      "title_en": "Nvidia AI server shipments paused? Asus and Compal respond",
+      "url": "https://udn.com/news/story/7240/9923251"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-06",
+      "lean": "independent",
+      "note": "Source for: Taiwan weighs wider chip export controls as Nvidia's shipment review unsettles its server makers",
+      "outlet": "Central News Agency",
+      "title": "輝達重查出貨震動供應鏈　法人估影響伺服器組裝、ASIC無礙",
+      "title_en": "Nvidia's shipment review shakes supply chain; analysts see server assembly hit, ASICs unaffected",
+      "url": "https://www.cna.com.tw/news/afe/202612060122.aspx"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-06",
+      "lean": "independent",
+      "note": "Source for: Taiwan weighs wider chip export controls as Nvidia's shipment review unsettles its server makers",
+      "outlet": "Central News Agency",
+      "title": "輝達延遲季報及升息預期　法人：台股恐回測4萬點",
+      "title_en": "Nvidia's delayed filing and rate-rise expectations: brokers say Taiwan stocks may retest 40,000",
+      "url": "https://www.cna.com.tw/news/afe/202612060045.aspx"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-06",
+      "lean": "green",
+      "note": "Source for: Taiwan weighs wider chip export controls as Nvidia's shipment review unsettles its server makers",
+      "outlet": "SETN",
+      "title": "輝達延後財報空頭警報？　明開盤前三風險",
+      "title_en": "Nvidia's delayed filing a bear warning? Three risks before Monday's open",
+      "url": "https://www.setn.com/news/1950608"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-06",
+      "lean": "green",
+      "note": "Source for: Taiwan weighs wider chip export controls as Nvidia's shipment review unsettles its server makers",
+      "outlet": "SETN",
+      "title": "輝達醜聞壯大美國會對中鷹派聲勢　考驗川普休戰路線",
+      "title_en": "Nvidia scandal emboldens China hawks in Congress, testing Trump's truce line",
+      "url": "https://www.setn.com/news/1950591"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-02",
+      "lean": "international",
+      "note": "Source for: Taiwan weighs wider chip export controls as Nvidia's shipment review unsettles its server makers",
+      "outlet": "Nikkei Asia",
+      "title": "Nvidia's AI supply chain stretched to limit by latest US export controls",
+      "title_en": "Nvidia's AI supply chain stretched to limit by latest US export controls",
+      "url": "https://asia.nikkei.com/business/technology/tech-asia/nvidia-s-ai-supply-chain-stretched-to-limit-by-latest-us-export-controls"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-06",
+      "lean": "independent",
+      "note": "Source for: Taiwan weighs wider chip export controls as Nvidia's shipment review unsettles its server makers",
+      "outlet": "Central News Agency",
+      "title": "財新：Megaspeed崛起　源於中國對於高階算力需求",
+      "title_en": "Caixin: Megaspeed's rise came from China's demand for high-end computing power",
+      "url": "https://www.cna.com.tw/news/acn/202612060092.aspx"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-06",
+      "lean": "independent",
+      "note": "Source for: TPP says the Kuomintang has not answered on a 2028 alliance, as vote-count questions spread after the local elections",
+      "outlet": "Central News Agency",
+      "title": "黃國昌：國民黨2028若要繼續合作　說到做到才是重點",
+      "title_en": "Huang Kuo-chang: if the KMT wants to keep cooperating in 2028, delivering on its word is what matters",
+      "url": "https://www.cna.com.tw/news/aipl/202612060028.aspx"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-06",
+      "lean": "independent",
+      "note": "Source for: TPP says the Kuomintang has not answered on a 2028 alliance, as vote-count questions spread after the local elections",
+      "outlet": "Focus Taiwan",
+      "title": "TPP still waiting to hear from KMT on 2028 cooperation: Huang Kuo-chang",
+      "title_en": "TPP still waiting to hear from KMT on 2028 cooperation: Huang Kuo-chang",
+      "url": "https://focustaiwan.tw/politics/202612060005"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-06",
+      "lean": "independent",
+      "note": "Source for: TPP says the Kuomintang has not answered on a 2028 alliance, as vote-count questions spread after the local elections",
+      "outlet": "Central News Agency",
+      "title": "許宇甄：藍白合出現裂痕　可思考將兩黨磋商機制規範化",
+      "title_en": "Hsu Yu-chen: blue-white cooperation has cracks; the parties could formalize their consultation mechanism",
+      "url": "https://www.cna.com.tw/news/aipl/202612060160.aspx"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-06",
+      "lean": "independent",
+      "note": "Source for: TPP says the Kuomintang has not answered on a 2028 alliance, as vote-count questions spread after the local elections",
+      "outlet": "PTS",
+      "title": "選後立委補選是否藍白合成焦點 綠委內閣改組將隨情勢討論中",
+      "title_en": "After the election, KMT-TPP cooperation in by-elections becomes the focus; DPP legislator says a cabinet reshuffle is under discussion",
+      "url": "https://news.pts.org.tw/article/838825"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-06",
+      "lean": "blue",
+      "note": "Source for: TPP says the Kuomintang has not answered on a 2028 alliance, as vote-count questions spread after the local elections",
+      "outlet": "China Times",
+      "title": "台中13處投開票所  票數與何欣純相同  江啟臣喊話中選會",
+      "title_en": "Thirteen Taichung polling stations show the same totals as Ho Hsin-chun; Chiang Chi-chen calls on the election commission",
+      "url": "https://www.chinatimes.com/realtimenews/20261206002747-260407"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-06",
+      "lean": "blue",
+      "note": "Source for: TPP says the Kuomintang has not answered on a 2028 alliance, as vote-count questions spread after the local elections",
+      "outlet": "TVBS",
+      "title": "快訊／13票所票數與何欣純相同！江啟臣要求：中選會調查",
+      "title_en": "Breaking: 13 polling stations tied with Ho Hsin-chun; Chiang Chi-chen asks election commission to investigate",
+      "url": "https://news.tvbs.com.tw/politics/4061666"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-06",
+      "lean": "green",
+      "note": "Source for: TPP says the Kuomintang has not answered on a 2028 alliance, as vote-count questions spread after the local elections",
+      "outlet": "SETN",
+      "title": "何欣純翻轉台中！13投開票所「與江啟臣同票」　中市選委會發聲",
+      "title_en": "Ho Hsin-chun flips Taichung; 13 polling stations tied with Chiang Chi-chen, city election commission responds",
+      "url": "https://www.setn.com/news/1950504"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-06",
+      "lean": "blue",
+      "note": "Source for: TPP says the Kuomintang has not answered on a 2028 alliance, as vote-count questions spread after the local elections",
+      "outlet": "China Times",
+      "title": "何欣純、江啟臣13個投開票所票數相同 翟本喬解謎",
+      "title_en": "Ho and Chiang tied at 13 polling stations; a TPP official explains the math",
+      "url": "https://www.chinatimes.com/realtimenews/20261206002888-260407"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-06",
+      "lean": "independent",
+      "note": "Source for: TPP says the Kuomintang has not answered on a 2028 alliance, as vote-count questions spread after the local elections",
+      "outlet": "Central News Agency",
+      "title": "雲林縣長選舉驗票12/7展開　藍綠陣營盼公平公正公開",
+      "title_en": "Yunlin magistrate recount starts Dec. 7; both camps call for fairness",
+      "url": "https://www.cna.com.tw/news/asoc/202612060089.aspx"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-06",
+      "lean": "green",
+      "note": "Source for: TPP says the Kuomintang has not answered on a 2028 alliance, as vote-count questions spread after the local elections",
+      "outlet": "SETN",
+      "title": "花蓮縣長驗票完成15％…「僅5票差距」傅崐萁曝1情況「順利接班」：恭喜",
+      "title_en": "Hualien recount 15 percent done with 'only a five-vote difference,' Fu Kun-chi says",
+      "url": "https://www.setn.com/news/1950436"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-06",
+      "lean": "independent",
+      "note": "Source for: TPP says the Kuomintang has not answered on a 2028 alliance, as vote-count questions spread after the local elections",
+      "outlet": "Central News Agency",
+      "title": "有效票袋掉新北市街頭　大安區公所：未裝過任何選舉票備用袋",
+      "title_en": "Valid-ballot bag found on a New Taipei street; Da'an district office says it was an unused spare",
+      "url": "https://www.cna.com.tw/news/aloc/202612060022.aspx"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-06",
+      "lean": "independent",
+      "note": "Taipei's mayor says the cabinet's refusal to countersign the handout law puts executive power above the legislature.",
+      "outlet": "Central News Agency",
+      "title": "政院不副署普發2萬元特別條例　蔣萬安：凌駕立法權",
+      "title_en": "Cabinet won't countersign NT$20,000 handout act; Chiang Wan-an says executive overrides legislature",
+      "url": "https://www.cna.com.tw/news/aipl/202612060055.aspx"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-06",
+      "lean": "blue",
+      "note": "United Daily News account of Mr. Chiang's Facebook post on the Taichung ties.",
+      "outlet": "United Daily News",
+      "title": "台中市長開票13投票所竟同票 江啟臣：中選會有義務逐一調查並說明",
+      "title_en": "Taichung mayoral count tied at 13 stations; Chiang says election commission must investigate",
+      "url": "https://udn.com/news/story/125082/9923699"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-06",
+      "lean": "green",
+      "note": "SETN on the Taichung tied counts and Mr. Chiang's response.",
+      "outlet": "SETN",
+      "title": "13處投開票所「票數和何欣純一樣」　江啟臣回應了",
+      "title_en": "13 polling stations with the same count as Ho Hsin-chun; Chiang responds",
+      "url": "https://www.setn.com/news/1950587"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-06",
+      "lean": "green",
+      "note": "SETN carries the KMT caucus secretary-general's statement on the alliance.",
+      "outlet": "SETN",
+      "title": "許宇甄：藍白合出現裂痕　可思考將兩黨磋商機制規範化",
+      "title_en": "Hsu Yu-chen: cracks in KMT-TPP cooperation; consultation could be formalized",
+      "url": "https://www.setn.com/news/1950590"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-06",
+      "lean": "green",
+      "note": "Green-leaning commentary criticizing reports that Taichung's mayor is preparing a 2028 run.",
+      "outlet": "SETN",
+      "title": "國民黨敗選檢討還沒完！盧秀燕傳布局2028　詹凌瑀開轟：選民看膩",
+      "title_en": "KMT review not over as Lu Shiow-yen reportedly prepares for 2028; commentator says voters are tired of it",
+      "url": "https://www.setn.com/news/1950573"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-06",
+      "lean": "green",
+      "note": "Commentary suggesting the Kuomintang may focus on keeping control of the legislature in 2028.",
+      "outlet": "SETN",
+      "title": "國民黨2028目標不在總統？吳嘉隆揭「背後盤算」：架空賴清德",
+      "title_en": "Is the KMT's 2028 target not the presidency? A commentator's theory",
+      "url": "https://www.setn.com/news/1950567"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-05",
+      "lean": "independent",
+      "note": "Kuomintang legislator Wang Hung-wei urges would-be 2028 candidates to declare.",
+      "outlet": "Central News Agency",
+      "title": "傳盧秀燕北中設辦公室　藍委籲黨內太陽及早表態勿失先機",
+      "title_en": "Lu reportedly sets up offices; KMT legislator urges party heavyweights to declare early",
+      "url": "https://www.cna.com.tw/news/aipl/202612050208.aspx"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-05",
+      "lean": "independent",
+      "note": "How the Taipei ballot-bag story began, with the election commission's first reply.",
+      "outlet": "Central News Agency",
+      "title": "北市里長選舉票袋現蹤新北林口　選委會稱應是備用票袋",
+      "title_en": "Taipei ballot bag found in Linkou; election commission says it was a spare",
+      "url": "https://www.cna.com.tw/news/aloc/202612050209.aspx"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-04",
+      "lean": "independent",
+      "note": "Background to the Yunlin recount: missing voter registers and unused ballots.",
+      "outlet": "PTS",
+      "title": "雲林再找回2本選舉名冊 剩1袋用餘票仍未尋獲",
+      "title_en": "Two more Yunlin voter registers found; one bag of unused ballots still missing",
+      "url": "https://news.pts.org.tw/article/838573"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-06",
+      "lean": "independent",
+      "note": "Public broadcaster's summary of the week's main events.",
+      "outlet": "PTS",
+      "title": "一週大事／普發2萬元政院不副署 黃仁勳出席聽證會2026.11.30-12.06）",
+      "title_en": "Week in review: cabinet refuses NT$20,000 handout; Jensen Huang at hearing",
+      "url": "https://news.pts.org.tw/article/838823"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-06",
+      "lean": "independent",
+      "note": "Former President Chen Shui-bian's book is reissued with new material.",
+      "outlet": "Central News Agency",
+      "title": "陳水扁「台灣的十字架」再版　新增「天牢狂想」詩文",
+      "title_en": "Chen Shui-bian's book reissued with new poems",
+      "url": "https://www.cna.com.tw/news/aipl/202612060076.aspx"
+    },
+    {
+      "beat": "world",
+      "date": "2026-12-06",
+      "lean": "independent",
+      "note": "A cross-party Czech parliamentary delegation visits; President Lai is to receive it on Dec. 7.",
+      "outlet": "Central News Agency",
+      "title": "捷克國會議員訪台　府：台捷是彼此信賴民主盟友",
+      "title_en": "Czech lawmakers visit; Presidential Office calls the two trusted democratic allies",
+      "url": "https://www.cna.com.tw/news/aipl/202612060163.aspx"
+    },
+    {
+      "beat": "world",
+      "date": "2026-12-06",
+      "lean": "independent",
+      "note": "Diplomatic appointments, including Taiwan's new representative to Greece.",
+      "outlet": "Central News Agency",
+      "title": "政院核定孫儉元調升駐希臘代表　林東亨任領務局長",
+      "title_en": "Cabinet names new representative to Greece and consular affairs chief",
+      "url": "https://www.cna.com.tw/news/aipl/202612060079.aspx"
+    },
+    {
+      "beat": "world",
+      "date": "2026-12-06",
+      "lean": "blue",
+      "note": "Senator Mike Rounds at the Reagan defense forum on deterrence and strategic ambiguity.",
+      "outlet": "China Times",
+      "title": "派兵協防台灣？美參議員朗茲：絕不排除 但戰略模糊不能丟",
+      "title_en": "Send troops to defend Taiwan? U.S. Senator Rounds: not ruled out, but keep strategic ambiguity",
+      "url": "https://www.chinatimes.com/realtimenews/20261206002808-260408"
+    },
+    {
+      "beat": "world",
+      "date": "2026-12-06",
+      "lean": "independent",
+      "note": "A scholar argues TSMC's U.S. plants will not soon reduce American reliance on Taiwan.",
+      "outlet": "Focus Taiwan",
+      "title": "TSMC expansion won't ease U.S. reliance on Taiwan during Trump term: Scholar",
+      "title_en": "TSMC expansion won't ease U.S. reliance on Taiwan during Trump term: Scholar",
+      "url": "https://focustaiwan.tw/politics/202612060008"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-06",
+      "lean": "independent",
+      "note": "A prosecutor calls for amending the Anti-Infiltration Act against transnational repression.",
+      "outlet": "Central News Agency",
+      "title": "防範跨國鎮壓  檢察官林達：政府應盡速修反滲透法",
+      "title_en": "To counter transnational repression, prosecutor says anti-infiltration law should be amended quickly",
+      "url": "https://www.cna.com.tw/news/acn/202612060149.aspx"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-06",
+      "lean": "independent",
+      "note": "A prosecutor says residency applicants such as the Chinese spouse known as Yaya should be strictly vetted.",
+      "outlet": "Central News Agency",
+      "title": "談陸配亞亞案　檢察官林達：應嚴格審查",
+      "title_en": "Prosecutor on the Yaya case: Chinese spouses should be strictly vetted",
+      "url": "https://www.cna.com.tw/news/acn/202612060103.aspx"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-06",
+      "lean": "independent",
+      "note": "China's stock market slump this year.",
+      "outlet": "Central News Agency",
+      "title": "陸股跌跌不休  2026年8成股民虧損、人均賠10萬元",
+      "title_en": "Chinese stocks keep falling; 80% of investors lost money in 2026",
+      "url": "https://www.cna.com.tw/news/acn/202612060140.aspx"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-06",
+      "lean": "blue",
+      "note": "What U.S. markets are watching this week, from the Nvidia inquiry to tariffs.",
+      "outlet": "United Daily News",
+      "title": "黃仁勳調查進展成焦點！本周美股迎六大變數 川普關稅動向仍需緊盯",
+      "title_en": "Huang inquiry in focus as U.S. stocks face six variables this week",
+      "url": "https://udn.com/news/story/6811/9923429"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-05",
+      "lean": "independent",
+      "note": "Foreign exchange reserves fall again as the central bank supports the Taiwan dollar.",
+      "outlet": "Focus Taiwan",
+      "title": "Central bank intervention sends Taiwan's forex reserves down for 3rd straight month",
+      "title_en": "Central bank intervention sends Taiwan's forex reserves down for 3rd straight month",
+      "url": "https://focustaiwan.tw/business/202612050007"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-05",
+      "lean": "independent",
+      "note": "Hon Hai (Foxconn) posts record revenue through November, led by cloud networking products.",
+      "outlet": "Central News Agency",
+      "title": "鴻海前11月營收創高突破10兆　第4季估強勁成長",
+      "title_en": "Hon Hai's revenue through November tops NT$10 trillion",
+      "url": "https://www.cna.com.tw/news/afe/202612050152.aspx"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-06",
+      "lean": "independent",
+      "note": "A cybersecurity incident at Taiwan Life Insurance exposes customer data.",
+      "outlet": "Central News Agency",
+      "title": "台壽資安事件涉客戶個資　籲民眾留意冒名聯繫或詐騙",
+      "title_en": "Taiwan Life data breach involves customer data; public warned of scams",
+      "url": "https://www.cna.com.tw/news/afe/202612060114.aspx"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-06",
+      "lean": "independent",
+      "note": "Financial regulator orders insurers to review identity verification after breaches.",
+      "outlet": "PTS",
+      "title": "台灣人壽、新光人壽爆資安異常 金管會要求檢討身分驗證機制",
+      "title_en": "Taiwan Life and Shin Kong Life report security anomalies; regulator orders review",
+      "url": "https://news.pts.org.tw/article/838826"
+    },
+    {
+      "beat": "energy",
+      "date": "2026-12-05",
+      "lean": "independent",
+      "note": "Taipower disputes claims that the Taichung coal plant ran at full output.",
+      "outlet": "Central News Agency",
+      "title": "中火燃煤機組4日全開？台電澄清：全天減發3091萬度約3成",
+      "title_en": "Were all Taichung coal units running Dec. 4? Taipower says output was cut about 30%",
+      "url": "https://www.cna.com.tw/news/afe/202612050133.aspx"
+    },
+    {
+      "beat": "society",
+      "date": "2026-12-06",
+      "lean": "independent",
+      "note": "Prosecutors seek to detain a suspect after a temple committee chairman is shot dead in Taoyuan.",
+      "outlet": "Central News Agency",
+      "title": "桃園市竹圍福海宮主委遭槍擊身亡　檢聲押呂姓嫌犯",
+      "title_en": "Taoyuan temple chairman shot dead; prosecutors seek detention of suspect",
+      "url": "https://www.cna.com.tw/news/asoc/202612060142.aspx"
+    },
+    {
+      "beat": "society",
+      "date": "2026-12-06",
+      "lean": "independent",
+      "note": "Taichung prosecutors search 13 sites in a vehicle-inspection bribery case.",
+      "outlet": "Central News Agency",
+      "title": "汽車代檢廠檢驗員涉收賄  中檢搜索13處2人羈押禁見",
+      "title_en": "Vehicle inspectors suspected of taking bribes; two detained",
+      "url": "https://www.cna.com.tw/news/asoc/202612060143.aspx"
+    },
+    {
+      "beat": "society",
+      "date": "2026-12-05",
+      "lean": "independent",
+      "note": "Women won more than 40 percent of local council seats for the first time, women's groups say.",
+      "outlet": "Central News Agency",
+      "title": "婦團肯定女性議員當選比例首破4成  盼縮小城鄉差距",
+      "title_en": "Women's groups welcome women passing 40% of council seats for the first time",
+      "url": "https://www.cna.com.tw/news/ahel/202612050162.aspx"
+    },
+    {
+      "beat": "society",
+      "date": "2026-12-06",
+      "lean": "independent",
+      "note": "Freeway towing fees go up for the first time in 30 years.",
+      "outlet": "PTS",
+      "title": "國道拖吊費30年首調漲 2027年元旦起漲10%至20%",
+      "title_en": "Freeway towing fees to rise 10-20% from Jan. 1, the first rise in 30 years",
+      "url": "https://news.pts.org.tw/article/838857"
+    },
+    {
+      "beat": "society",
+      "date": "2026-12-06",
+      "lean": "independent",
+      "note": "A drone developed by the military research institute with a U.S. firm makes its first flight.",
+      "outlet": "PTS",
+      "title": "中科院與美商合作研製 勁蜂四型無人機完成首次試飛",
+      "title_en": "NCSIST-U.S. joint drone completes first flight",
+      "url": "https://news.pts.org.tw/article/838818"
+    },
+    {
+      "beat": "culture",
+      "date": "2026-12-06",
+      "lean": "independent",
+      "note": "Taiwan Ocean, the CPBL's combined squad, beats a Japanese pro team 3-2 for the CPBL's first Asia Winter League title.",
+      "outlet": "Central News Agency",
+      "title": "台灣海洋奪中職聯軍冬盟首冠　高國輝成台灣教頭第3人",
+      "title_en": "Taiwan Ocean wins the CPBL's first winter league title",
+      "url": "https://www.cna.com.tw/news/aspt/202612060185.aspx"
+    },
+    {
+      "beat": "culture",
+      "date": "2026-12-06",
+      "lean": "independent",
+      "note": "A Taiwanese documentary on folk religion screens in Singapore.",
+      "outlet": "Central News Agency",
+      "title": "台灣紀錄片登新加坡影展　呈現民間信仰與人情",
+      "title_en": "Taiwanese documentary screens at Singapore film festival",
+      "url": "https://www.cna.com.tw/news/amov/202612060182.aspx"
+    }
+  ],
+  "summaries": {
+    "all": "A quiet Sunday dominated by post-election disputes, a Chinese coast guard incursion at Pratas and Taiwan's response to the Nvidia export-control affair. The links also cover diplomacy, crime, insurance data breaches and sport.",
+    "cross-strait": "The Pratas standoff, the Mainland Affairs Council's warning on Xi's fourth term, and prosecutors on transnational repression.",
+    "culture": "A first winter-league title for Taiwan's baseball all-stars and a documentary in Singapore.",
+    "economy": "The economics ministry on chip export controls, Asus and Compal denials, market outlooks and insurer data breaches.",
+    "energy": "Taipower on coal output at the Taichung plant.",
+    "politics": "The opposition alliance, the Taichung tied counts, the Yunlin and Hualien recounts and Taipei's mayor on the cash handout.",
+    "society": "A temple shooting in Taoyuan, a bribery case, women's share of council seats and towing fees.",
+    "world": "A Czech delegation, new envoys, and U.S. views on defending Taiwan and TSMC."
+  },
+  "week": "2026-11-30"
+}
