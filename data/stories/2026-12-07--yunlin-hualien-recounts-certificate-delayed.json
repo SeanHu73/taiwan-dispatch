@@ -1,0 +1,298 @@
+{
+  "id": "yunlin-hualien-recounts-certificate-delayed",
+  "date": "2026-12-07",
+  "beat": "politics",
+  "headline": "Yunlin recount finds boxes with more ballots than voters, and the election commission holds back the winner's certificate",
+  "headline_zh": "雲林縣長選舉驗票首日　藍指3票匭有溢領票、綠不臆測",
+  "context": "Courts are recounting two county magistrate races decided by fewer than 400 votes in the Nov. 28 local elections; Yunlin's new magistrate is due to take office on Dec. 25.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "A court recount (重新計票) of the Yunlin County magistrate race began on Monday, and a lawyer for the losing candidate of the 國民黨 (Kuomintang), 張嘉郡 (Chang Chia-chun), said three ballot boxes held more ballots than the number of voters recorded on the voter roll (選舉人名冊) as having collected them, one of them by 17. [1][2][4][17] The camp of the winner, 劉建國 (Liu Chien-kuo) of the 民進黨 (Democratic Progressive Party), said both candidates' totals had fallen under stricter checks but the gap was little changed, and that it would leave the questions to the court. [1][2] Mr. Liu won by 173 votes. [1]",
+        "The 雲林地方法院 (Yunlin District Court) said it had recounted 81 of the county's 638 polling stations, or 46,665 ballots, about 12.7 percent of the work, and would publish only its progress, not the candidates' totals, until its panel ruled. [3][5] It said the extra ballots (溢領票) had been confirmed by both sides on the spot and recorded. [3] China Times reported that 371,358 ballots were cast in the race, 362,473 of them valid. [4] Ms. Chang's camp also asked the court to preserve video recordings from polling stations. [1]",
+        "The 中選會 (Central Election Commission) called off, about 30 minutes beforehand, a 1 p.m. ceremony to deliver Mr. Liu's certificate of election (當選證書). [6][8] The commission said it would deliver the certificate on another day out of respect for the court's recount, that the same applied in Hualien, that the law sets no deadline and that the handover of office does not depend on the certificate. [7] Mr. Liu said the commission had already confirmed his election and was legally obliged to issue the certificate. \"The independence of an independent agency should be within what the law allows, not acting however it pleases,\" he said (translated). [8][9] The Yunlin court said the commission had not informed it and that it had given no instruction, United Daily News reported. [3]",
+        "In Hualien County, where 張峻 (Chang Chun), an independent, lost to 游淑貞 (Yu Shu-chen) of the Kuomintang by 357 votes, the 花蓮地方法院 (Hualien District Court) recounted 59 more polling stations on Monday, the second day of work. [10][11] The court listed five problems found in sealed materials: a referendum voter roll in a magistrate-race roll bag, leftover township-chief ballots in a magistrate-race bag, incompletely sealed bags, rolls whose recorded number of voters did not match the ballots counted, and a village-chief ballot among valid magistrate ballots in Yuli Township. [11][12] The court expects to finish all 344 polling stations, nearly 170,000 ballots, by Dec. 11. [13]",
+        "In Taichung, the city election commission said that identical totals for the two mayoral candidates at 13 of 1,980 polling stations could not by themselves show that results had been altered, and noted that the margin was too wide for a legal recount. [14][15] In Yilan County's Datong Township, a recount on Monday confirmed a two-vote win, 1,934 to 1,932. [16]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Mr. Liu's campaign said the delay held up the transition and the naming of his cabinet before his Dec. 25 inauguration. [6] The Yunlin recount is expected to take at least a week, the Public Television Service reported. [9] The Taichung commission said anyone disputing that result could still file suit to annul the election within 15 days of the official announcement. [14]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Neither court has released candidate totals, and the figures given by each camp are their own counts. [1][3] How the Yunlin court will treat the extra ballots has not been decided. [1][3]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, China Times",
+      "text": "Led with the Kuomintang lawyer's finding of extra ballots and listed every procedural error found in Hualien."
+    },
+    {
+      "camp": "green",
+      "outlets": "Liberty Times, SETN",
+      "text": "Reported the same findings in similar detail, including the extra ballots and the Hualien errors, alongside the governing party's call to leave them to the court."
+    },
+    {
+      "camp": "independent",
+      "outlets": "CNA, PTS, Focus Taiwan",
+      "text": "Gave both camps' accounts and the election commission's legal explanation for delaying the certificate."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "雲林縣長選舉驗票首日　藍指3票匭有溢領票、綠不臆測",
+      "title_en": "First day of Yunlin recount: KMT says 3 boxes held excess ballots; DPP declines to speculate",
+      "url": "https://www.cna.com.tw/news/asoc/202612070266.aspx",
+      "date": "2026-12-07"
+    },
+    {
+      "n": 2,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "雲林縣長驗票首日 張嘉郡律師指至少3票匭溢領、劉建國陣營曝票數減少",
+      "title_en": "Yunlin recount day one: Chang's lawyer cites at least 3 boxes with excess ballots; Liu's camp says totals fell",
+      "url": "https://udn.com/news/story/125082/9925591",
+      "date": "2026-12-07"
+    },
+    {
+      "n": 3,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "雲林縣長驗票發現溢領選票 雲林法院驗票小組發話了",
+      "title_en": "Excess ballots found in Yunlin recount; the court's recount team responds",
+      "url": "https://udn.com/news/story/125082/9925807",
+      "date": "2026-12-07"
+    },
+    {
+      "n": 4,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "雲林縣長選舉首日驗票  3票匭出現溢領票  雙方得票數均下修",
+      "title_en": "Yunlin recount day one: 3 boxes hold excess ballots; both candidates' totals revised down",
+      "url": "https://www.chinatimes.com/realtimenews/20261207003845-260407",
+      "date": "2026-12-07"
+    },
+    {
+      "n": 5,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "雲林首日驗票結束！81票匭有3箱票數多於領票人 最多高達17張",
+      "title_en": "Yunlin's first recount day ends: 3 of 81 boxes held more ballots than voters, up to 17",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5665803",
+      "date": "2026-12-07"
+    },
+    {
+      "n": 6,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "中選會頒發當選證書臨時延期　劉建國競辦錯愕",
+      "title_en": "Election commission abruptly postpones certificate; Liu Chien-kuo's campaign stunned",
+      "url": "https://www.cna.com.tw/news/aipl/202612070132.aspx",
+      "date": "2026-12-07"
+    },
+    {
+      "n": 7,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "中選會：尊重雲林花蓮法院驗票　縣長當選證書擇日致送、不影響交接",
+      "title_en": "Election commission: respecting the Yunlin and Hualien recounts, certificates to be delivered later without affecting handovers",
+      "url": "https://www.cna.com.tw/news/aipl/202612070219.aspx",
+      "date": "2026-12-07"
+    },
+    {
+      "n": 8,
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "頒當選證書前30分鐘突然喊卡！劉建國無奈：中選會有義務說清楚",
+      "title_en": "Certificate ceremony called off 30 minutes before; Liu: the commission owes an explanation",
+      "url": "https://news.tvbs.com.tw/politics/4061985",
+      "date": "2026-12-07"
+    },
+    {
+      "n": 9,
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "劉建國當選證書臨時延期頒發 中選會：尊重驗票、擇日致送",
+      "title_en": "Liu Chien-kuo's certificate postponed; commission says it respects the recount",
+      "url": "https://news.pts.org.tw/article/839019",
+      "date": "2026-12-07"
+    },
+    {
+      "n": 10,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "花蓮縣長選舉驗票第2天　完成59票箱查驗",
+      "title_en": "Hualien recount day two: 59 ballot boxes checked",
+      "url": "https://www.cna.com.tw/news/aipl/202612070257.aspx",
+      "date": "2026-12-07"
+    },
+    {
+      "n": 11,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "花蓮驗票第2天  出現5項選務問題  縣長票袋驚見里長票",
+      "title_en": "Hualien recount day two: five administrative problems, a village-chief ballot in a magistrate bag",
+      "url": "https://www.chinatimes.com/realtimenews/20261207004104-260407",
+      "date": "2026-12-07"
+    },
+    {
+      "n": 12,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "花蓮縣長驗票第2天爆「5大離譜疏失」！地院：將依法辦理",
+      "title_en": "Hualien recount day two turns up five errors; court says it will proceed by law",
+      "url": "https://www.setn.com/news/1951156",
+      "date": "2026-12-07"
+    },
+    {
+      "n": 13,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "花蓮縣長選舉驗票再生波瀾　豐濱鄉公所用餘票放錯袋",
+      "title_en": "New snag in Hualien recount: Fengbin township office put leftover ballots in the wrong bag",
+      "url": "https://www.cna.com.tw/news/aipl/202612070144.aspx",
+      "date": "2026-12-07"
+    },
+    {
+      "n": 14,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "13投開票所何欣純江啟臣同票　台中市選委會澄清無不法情事",
+      "title_en": "Ho and Chiang tied at 13 polling stations; Taichung election commission says nothing unlawful",
+      "url": "https://www.cna.com.tw/news/aipl/202612070094.aspx",
+      "date": "2026-12-07"
+    },
+    {
+      "n": 15,
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "No irregularities in Taichung polling precincts: Commission",
+      "title_en": "No irregularities in Taichung polling precincts: Commission",
+      "url": "https://focustaiwan.tw/society/202612070012",
+      "date": "2026-12-07"
+    },
+    {
+      "n": 16,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "宜蘭大同鄉長選舉重新計票　各增2張無效票賴正蘭勝出",
+      "title_en": "Datong township recount adds two invalid ballots for each candidate; the winner keeps a two-vote lead",
+      "url": "https://www.cna.com.tw/news/aipl/202612070181.aspx",
+      "date": "2026-12-07"
+    },
+    {
+      "n": 17,
+      "outlet": "CNA (as carried by SETN)",
+      "lean": "independent",
+      "title": "雲林縣長首日驗票！藍律師曝3票匭「票數多於領票人」　溢領票最多17張",
+      "title_en": "Yunlin recount day one: KMT lawyer says 3 boxes held more ballots than voters, up to 17",
+      "url": "https://www.setn.com/news/1951116",
+      "date": "2026-12-07"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "重新計票",
+      "pinyin": "chóng xīn jì piào",
+      "zhuyin": "ㄔㄨㄥˊ ㄒㄧㄣ ㄐㄧˋ ㄆㄧㄠˋ",
+      "en": "recount",
+      "note": "A court-supervised recount of every ballot in an election."
+    },
+    {
+      "zh": "國民黨",
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "Kuomintang (KMT), the main opposition party (blue camp)."
+    },
+    {
+      "zh": "張嘉郡",
+      "pinyin": "zhāng jiā jùn",
+      "zhuyin": "ㄓㄤ ㄐㄧㄚ ㄐㄩㄣˋ",
+      "en": "Chang Chia-chun",
+      "note": "Kuomintang candidate for Yunlin County magistrate in 2026."
+    },
+    {
+      "zh": "選舉人名冊",
+      "pinyin": "xuǎnjǔrén míngcè",
+      "zhuyin": "ㄒㄩㄢˇ ㄐㄩˇ ㄖㄣˊ ㄇㄧㄥˊ ㄘㄜˋ",
+      "en": "voter register",
+      "note": "The roll of eligible voters kept at each polling station."
+    },
+    {
+      "zh": "劉建國",
+      "pinyin": "liú jiàn guó",
+      "zhuyin": "ㄌㄧㄡˊ ㄐㄧㄢˋ ㄍㄨㄛˊ",
+      "en": "Liu Chien-kuo",
+      "note": "Democratic Progressive Party legislator and candidate for Yunlin County magistrate in 2026."
+    },
+    {
+      "zh": "民進黨",
+      "pinyin": "mín jìn dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ",
+      "en": "Democratic Progressive Party",
+      "note": "Democratic Progressive Party, Taiwan's governing party (green camp)."
+    },
+    {
+      "zh": "雲林地方法院",
+      "pinyin": "Yúnlín Dìfāng Fǎyuàn",
+      "zhuyin": "ㄩㄣˊ ㄌㄧㄣˊ ㄉㄧˋ ㄈㄤ ㄈㄚˇ ㄩㄢˋ",
+      "en": "Yunlin District Court",
+      "note": "The district court handling the Yunlin magistrate recount."
+    },
+    {
+      "zh": "溢領票",
+      "pinyin": "yì lǐng piào",
+      "zhuyin": "ㄧˋ ㄌㄧㄥˇ ㄆㄧㄠˋ",
+      "en": "excess ballots",
+      "note": "Ballots found in a box beyond the number of voters recorded as having collected one."
+    },
+    {
+      "zh": "中選會",
+      "pinyin": "zhōng xuǎn huì",
+      "zhuyin": "ㄓㄨㄥ ㄒㄩㄢˇ ㄏㄨㄟˋ",
+      "en": "Central Election Commission",
+      "note": "Central Election Commission, which runs and certifies elections and referendums."
+    },
+    {
+      "zh": "當選證書",
+      "pinyin": "dāng xuǎn zhèng shū",
+      "zhuyin": "ㄉㄤ ㄒㄩㄢˇ ㄓㄥˋ ㄕㄨ",
+      "en": "certificate of election",
+      "note": "The document an election commission issues to a winning candidate."
+    },
+    {
+      "zh": "張峻",
+      "pinyin": "zhāng jùn",
+      "zhuyin": "ㄓㄤ ㄐㄩㄣˋ",
+      "en": "Chang Chun",
+      "note": "Speaker of the Hualien County Council, independent candidate for magistrate."
+    },
+    {
+      "zh": "游淑貞",
+      "pinyin": "yóu shú zhēn",
+      "zhuyin": "ㄧㄡˊ ㄕㄨˊ ㄓㄣ",
+      "en": "Yu Shu-chen",
+      "note": "Kuomintang candidate for Hualien County magistrate in 2026."
+    },
+    {
+      "zh": "花蓮地方法院",
+      "pinyin": "Huālián Dìfāng Fǎyuàn",
+      "zhuyin": "ㄏㄨㄚ ㄌㄧㄢˊ ㄉㄧˋ ㄈㄤ ㄈㄚˇ ㄩㄢˋ",
+      "en": "Hualien District Court",
+      "note": "The court handling the Hualien recount."
+    }
+  ],
+  "chart": null
+}

@@ -1,0 +1,766 @@
+{
+  "date": "2026-12-07",
+  "week": "2026-12-07",
+  "summaries": {
+    "all": "The day's links follow the stock market's fourth-largest point drop and the fight over the stabilization fund, the TPP's 2028 proposal, the Yunlin and Hualien recounts, and the Shanghai leadership change ahead of the Twin City Forum. They also cover a feed-in tariff hearing for floating wind, visiting Czech lawmakers, the Luzhou nursing homes and an EVA Air pilots' dispute.",
+    "economy": "Coverage of the Taiex plunge, institutional selling, the Taiwan dollar and a bank's 2027 outlook.",
+    "politics": "The recounts, the TPP's poll proposal, a foreign agent registry, a complaint against the premier and council speaker races.",
+    "cross-strait": "Shanghai's new party chief, the Twin City Forum review, rules on China tours and legislators' trips, and an audit of Apache spending.",
+    "world": "Visits by Czech and Japanese groups, demining aid with Lithuania and a new deputy foreign minister.",
+    "energy": "A floating offshore wind tariff, small modular reactor research and energy savings figures.",
+    "society": "Another death linked to the Luzhou nursing homes, an EVA Air labor dispute, a trade-secrets case and record December heat.",
+    "culture": "A Taiwanese community performance in London."
+  },
+  "links": [
+    {
+      "beat": "economy",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "台積電收史上第3大跌點　台股重挫2077點失守39000點",
+      "title_en": "TSMC posts its third-largest point drop; Taiex plunges 2,077 points and loses 39,000",
+      "url": "https://www.cna.com.tw/news/afe/202612070138.aspx",
+      "date": "2026-12-07",
+      "note": "Source for: Taiwan stocks post their fourth-largest point drop as Nvidia and AI doubts hit chipmakers"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Taiex posts 4th steepest daily fall amid U.S. chip export concerns",
+      "title_en": "Taiex posts 4th steepest daily fall amid U.S. chip export concerns",
+      "url": "https://focustaiwan.tw/business/202612070013",
+      "date": "2026-12-07",
+      "note": "Source for: Taiwan stocks post their fourth-largest point drop as Nvidia and AI doubts hit chipmakers"
+    },
+    {
+      "beat": "economy",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "AI疑慮引發科技股持續震盪　亞股多收低",
+      "title_en": "AI doubts keep tech stocks volatile; most Asian markets close lower",
+      "url": "https://www.cna.com.tw/news/afe/202612070202.aspx",
+      "date": "2026-12-07",
+      "note": "Source for: Taiwan stocks post their fourth-largest point drop as Nvidia and AI doubts hit chipmakers"
+    },
+    {
+      "beat": "economy",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "台股重挫2077點 跌破年線收3萬8886點",
+      "title_en": "Taiex plunges 2,077 points, breaks its 240-day average to close at 38,886",
+      "url": "https://news.pts.org.tw/article/839022",
+      "date": "2026-12-07",
+      "note": "Source for: Taiwan stocks post their fourth-largest point drop as Nvidia and AI doubts hit chipmakers"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "台股崩跌2077點史上第4！外資竟鎖定「這檔」電子 反手狂買1.61萬張",
+      "title_en": "Taiex crashes 2,077 points, fourth-worst ever; foreign investors buy 16,100 lots of one electronics stock",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5665682",
+      "date": "2026-12-07",
+      "note": "Source for: Taiwan stocks post their fourth-largest point drop as Nvidia and AI doubts hit chipmakers"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Taiex plunges more than 2,000 points amid Nvidia probe, new trading rules",
+      "title_en": "Taiex plunges more than 2,000 points amid Nvidia probe, new trading rules",
+      "url": "https://focustaiwan.tw/business/202612070006",
+      "date": "2026-12-07",
+      "note": "Source for: Taiwan stocks post their fourth-largest point drop as Nvidia and AI doubts hit chipmakers"
+    },
+    {
+      "beat": "economy",
+      "outlet": "CNA (as carried by TVBS)",
+      "lean": "independent",
+      "title": "國安基金規模衝1兆或2兆元？朝野吵翻卡關　下週舉辦公聽會",
+      "title_en": "Stabilization fund to NT$1 trillion or NT$2 trillion? Parties clash; public hearing next week",
+      "url": "https://news.tvbs.com.tw/money/4061851",
+      "date": "2026-12-07",
+      "note": "Source for: Taiwan stocks post their fourth-largest point drop as Nvidia and AI doubts hit chipmakers"
+    },
+    {
+      "beat": "economy",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "綠：支持國安基金規模提高　但不宜擴大動用勞保勞退",
+      "title_en": "DPP backs a bigger stabilization fund but not more use of labor insurance and pension money",
+      "url": "https://www.cna.com.tw/news/aipl/202612070145.aspx",
+      "date": "2026-12-07",
+      "note": "Source for: Taiwan stocks post their fourth-largest point drop as Nvidia and AI doubts hit chipmakers"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Economic Daily News",
+      "lean": "blue",
+      "title": "AI 成長動能減緩？ 林啟超：台股2027年仍有機會上看5.4萬點",
+      "title_en": "AI growth slowing? Lin Chi-chao: Taiex could still reach 54,000 in 2027",
+      "url": "https://money.udn.com/money/story/5607/9925580",
+      "date": "2026-12-07",
+      "note": "Source for: Taiwan stocks post their fourth-largest point drop as Nvidia and AI doubts hit chipmakers"
+    },
+    {
+      "beat": "economy",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "國泰世華銀：台灣年底具升息條件　明年經濟成長率有望挑戰7%",
+      "title_en": "Cathay United Bank: Taiwan has grounds for a year-end rate rise; growth could reach 7% next year",
+      "url": "https://www.cna.com.tw/news/afe/202612070188.aspx",
+      "date": "2026-12-07",
+      "note": "Source for: Taiwan stocks post their fourth-largest point drop as Nvidia and AI doubts hit chipmakers"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Nikkei Asia",
+      "lean": "international",
+      "title": "Asia's AI dependent markets move to defend stock prices",
+      "title_en": "Asia's AI dependent markets move to defend stock prices",
+      "url": "https://asia.nikkei.com/business/markets/trading-asia/asia-s-ai-dependent-markets-move-to-defend-stock-prices",
+      "date": "2026-12-07",
+      "note": "Source for: Taiwan stocks post their fourth-largest point drop as Nvidia and AI doubts hit chipmakers"
+    },
+    {
+      "beat": "economy",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "英業達11月營收創同期高　評估輝達加強審查無影響",
+      "title_en": "Inventec's November revenue is a record for the month; it expects no effect from Nvidia's tighter review",
+      "url": "https://www.cna.com.tw/news/afe/202612070274.aspx",
+      "date": "2026-12-07",
+      "note": "Source for: Taiwan stocks post their fourth-largest point drop as Nvidia and AI doubts hit chipmakers"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Commercial Times",
+      "lean": "blue",
+      "title": "無懼台股暴跌  新台幣反向升值  穩守32元價位",
+      "title_en": "Undeterred by the stock plunge, the Taiwan dollar rises and holds the 32 level",
+      "url": "https://www.chinatimes.com/realtimenews/20261207003865-260410",
+      "date": "2026-12-07",
+      "note": "Source for: Taiwan stocks post their fourth-largest point drop as Nvidia and AI doubts hit chipmakers"
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "黃國昌拋2028總統大選藍白比民調　白挑戰綠現任區域立委",
+      "title_en": "Huang Kuo-chang proposes a KMT-TPP poll for 2028; TPP to challenge DPP district incumbents",
+      "url": "https://www.cna.com.tw/news/aipl/202612070149.aspx",
+      "date": "2026-12-07",
+      "note": "Source for: TPP leader proposes a poll to decide a joint 2028 ticket with the Kuomintang, which says every option is open"
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "黃國昌拋總統人選比民調　藍：任何合作形式都可討論",
+      "title_en": "Huang proposes a poll for the presidential pick; KMT says any form of cooperation can be discussed",
+      "url": "https://www.cna.com.tw/news/aipl/202612070153.aspx",
+      "date": "2026-12-07",
+      "note": "Source for: TPP leader proposes a poll to decide a joint 2028 ticket with the Kuomintang, which says every option is open"
+    },
+    {
+      "beat": "politics",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "黃國昌拋2028藍白各推總統人選 由民調決定正副",
+      "title_en": "Huang proposes that KMT and TPP each name 2028 candidates and let a poll decide the ticket",
+      "url": "https://news.pts.org.tw/article/839013",
+      "date": "2026-12-07",
+      "note": "Source for: TPP leader proposes a poll to decide a joint 2028 ticket with the Kuomintang, which says every option is open"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "黃國昌拋2028藍白比民調 李彥秀：合則兩立、分則兩害",
+      "title_en": "Huang proposes a 2028 poll; Lee Yen-hsiu: together both stand, apart both lose",
+      "url": "https://udn.com/news/story/6656/9925316",
+      "date": "2026-12-07",
+      "note": "Source for: TPP leader proposes a poll to decide a joint 2028 ticket with the Kuomintang, which says every option is open"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "黃國昌拋2028藍白合方案 藍委：正面看待、盼公平機制避免重蹈覆轍",
+      "title_en": "Huang floats a 2028 cooperation plan; KMT legislators welcome it and seek a fair mechanism",
+      "url": "https://udn.com/news/story/6656/9925197",
+      "date": "2026-12-07",
+      "note": "Source for: TPP leader proposes a poll to decide a joint 2028 ticket with the Kuomintang, which says every option is open"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "黃國昌拋2028藍白比民調！林俊憲：像恐嚇、小黨囂張都是蔣萬安造成",
+      "title_en": "Huang proposes a 2028 poll; Lin Chun-hsien: it sounds like intimidation, and Chiang Wan-an emboldened the small party",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5665781",
+      "date": "2026-12-07",
+      "note": "Source for: TPP leader proposes a poll to decide a joint 2028 ticket with the Kuomintang, which says every option is open"
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "雲林縣長選舉驗票首日　藍指3票匭有溢領票、綠不臆測",
+      "title_en": "First day of Yunlin recount: KMT says 3 boxes held excess ballots; DPP declines to speculate",
+      "url": "https://www.cna.com.tw/news/asoc/202612070266.aspx",
+      "date": "2026-12-07",
+      "note": "Source for: Yunlin recount finds boxes with more ballots than voters, and the election commission holds back the winner's certificate"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "雲林縣長驗票首日 張嘉郡律師指至少3票匭溢領、劉建國陣營曝票數減少",
+      "title_en": "Yunlin recount day one: Chang's lawyer cites at least 3 boxes with excess ballots; Liu's camp says totals fell",
+      "url": "https://udn.com/news/story/125082/9925591",
+      "date": "2026-12-07",
+      "note": "Source for: Yunlin recount finds boxes with more ballots than voters, and the election commission holds back the winner's certificate"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "雲林縣長驗票發現溢領選票 雲林法院驗票小組發話了",
+      "title_en": "Excess ballots found in Yunlin recount; the court's recount team responds",
+      "url": "https://udn.com/news/story/125082/9925807",
+      "date": "2026-12-07",
+      "note": "Source for: Yunlin recount finds boxes with more ballots than voters, and the election commission holds back the winner's certificate"
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "雲林縣長選舉首日驗票  3票匭出現溢領票  雙方得票數均下修",
+      "title_en": "Yunlin recount day one: 3 boxes hold excess ballots; both candidates' totals revised down",
+      "url": "https://www.chinatimes.com/realtimenews/20261207003845-260407",
+      "date": "2026-12-07",
+      "note": "Source for: Yunlin recount finds boxes with more ballots than voters, and the election commission holds back the winner's certificate"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "雲林首日驗票結束！81票匭有3箱票數多於領票人 最多高達17張",
+      "title_en": "Yunlin's first recount day ends: 3 of 81 boxes held more ballots than voters, up to 17",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5665803",
+      "date": "2026-12-07",
+      "note": "Source for: Yunlin recount finds boxes with more ballots than voters, and the election commission holds back the winner's certificate"
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "中選會頒發當選證書臨時延期　劉建國競辦錯愕",
+      "title_en": "Election commission abruptly postpones certificate; Liu Chien-kuo's campaign stunned",
+      "url": "https://www.cna.com.tw/news/aipl/202612070132.aspx",
+      "date": "2026-12-07",
+      "note": "Source for: Yunlin recount finds boxes with more ballots than voters, and the election commission holds back the winner's certificate"
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "中選會：尊重雲林花蓮法院驗票　縣長當選證書擇日致送、不影響交接",
+      "title_en": "Election commission: respecting the Yunlin and Hualien recounts, certificates to be delivered later without affecting handovers",
+      "url": "https://www.cna.com.tw/news/aipl/202612070219.aspx",
+      "date": "2026-12-07",
+      "note": "Source for: Yunlin recount finds boxes with more ballots than voters, and the election commission holds back the winner's certificate"
+    },
+    {
+      "beat": "politics",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "頒當選證書前30分鐘突然喊卡！劉建國無奈：中選會有義務說清楚",
+      "title_en": "Certificate ceremony called off 30 minutes before; Liu: the commission owes an explanation",
+      "url": "https://news.tvbs.com.tw/politics/4061985",
+      "date": "2026-12-07",
+      "note": "Source for: Yunlin recount finds boxes with more ballots than voters, and the election commission holds back the winner's certificate"
+    },
+    {
+      "beat": "politics",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "劉建國當選證書臨時延期頒發 中選會：尊重驗票、擇日致送",
+      "title_en": "Liu Chien-kuo's certificate postponed; commission says it respects the recount",
+      "url": "https://news.pts.org.tw/article/839019",
+      "date": "2026-12-07",
+      "note": "Source for: Yunlin recount finds boxes with more ballots than voters, and the election commission holds back the winner's certificate"
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "花蓮縣長選舉驗票第2天　完成59票箱查驗",
+      "title_en": "Hualien recount day two: 59 ballot boxes checked",
+      "url": "https://www.cna.com.tw/news/aipl/202612070257.aspx",
+      "date": "2026-12-07",
+      "note": "Source for: Yunlin recount finds boxes with more ballots than voters, and the election commission holds back the winner's certificate"
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "花蓮驗票第2天  出現5項選務問題  縣長票袋驚見里長票",
+      "title_en": "Hualien recount day two: five administrative problems, a village-chief ballot in a magistrate bag",
+      "url": "https://www.chinatimes.com/realtimenews/20261207004104-260407",
+      "date": "2026-12-07",
+      "note": "Source for: Yunlin recount finds boxes with more ballots than voters, and the election commission holds back the winner's certificate"
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "花蓮縣長驗票第2天爆「5大離譜疏失」！地院：將依法辦理",
+      "title_en": "Hualien recount day two turns up five errors; court says it will proceed by law",
+      "url": "https://www.setn.com/news/1951156",
+      "date": "2026-12-07",
+      "note": "Source for: Yunlin recount finds boxes with more ballots than voters, and the election commission holds back the winner's certificate"
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "花蓮縣長選舉驗票再生波瀾　豐濱鄉公所用餘票放錯袋",
+      "title_en": "New snag in Hualien recount: Fengbin township office put leftover ballots in the wrong bag",
+      "url": "https://www.cna.com.tw/news/aipl/202612070144.aspx",
+      "date": "2026-12-07",
+      "note": "Source for: Yunlin recount finds boxes with more ballots than voters, and the election commission holds back the winner's certificate"
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "13投開票所何欣純江啟臣同票　台中市選委會澄清無不法情事",
+      "title_en": "Ho and Chiang tied at 13 polling stations; Taichung election commission says nothing unlawful",
+      "url": "https://www.cna.com.tw/news/aipl/202612070094.aspx",
+      "date": "2026-12-07",
+      "note": "Source for: Yunlin recount finds boxes with more ballots than voters, and the election commission holds back the winner's certificate"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "No irregularities in Taichung polling precincts: Commission",
+      "title_en": "No irregularities in Taichung polling precincts: Commission",
+      "url": "https://focustaiwan.tw/society/202612070012",
+      "date": "2026-12-07",
+      "note": "Source for: Yunlin recount finds boxes with more ballots than voters, and the election commission holds back the winner's certificate"
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "宜蘭大同鄉長選舉重新計票　各增2張無效票賴正蘭勝出",
+      "title_en": "Datong township recount adds two invalid ballots for each candidate; the winner keeps a two-vote lead",
+      "url": "https://www.cna.com.tw/news/aipl/202612070181.aspx",
+      "date": "2026-12-07",
+      "note": "Source for: Yunlin recount finds boxes with more ballots than voters, and the election commission holds back the winner's certificate"
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA (as carried by SETN)",
+      "lean": "independent",
+      "title": "雲林縣長首日驗票！藍律師曝3票匭「票數多於領票人」　溢領票最多17張",
+      "title_en": "Yunlin recount day one: KMT lawyer says 3 boxes held more ballots than voters, up to 17",
+      "url": "https://www.setn.com/news/1951116",
+      "date": "2026-12-07",
+      "note": "Source for: Yunlin recount finds boxes with more ballots than voters, and the election commission holds back the winner's certificate"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "陳吉寧落馬　中國副總理張國清兼任上海市委書記",
+      "title_en": "After Chen Jining's fall, Vice Premier Zhang Guoqing named Shanghai party secretary",
+      "url": "https://www.cna.com.tw/news/acn/202612070246.aspx",
+      "date": "2026-12-07",
+      "note": "Source for: Beijing names a vice premier to run Shanghai as Taiwan prepares to review the city's delegation to the Twin City Forum"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "陳吉寧落馬近2周 大陸宣布由副總理張國清兼任上海市委書記",
+      "title_en": "Nearly two weeks after Chen Jining's fall, China names Vice Premier Zhang Guoqing Shanghai party secretary",
+      "url": "https://udn.com/news/story/7331/9925535",
+      "date": "2026-12-07",
+      "note": "Source for: Beijing names a vice premier to run Shanghai as Taiwan prepares to review the city's delegation to the Twin City Forum"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "張國清兼任上海市委書記　分析：「入常」機率升",
+      "title_en": "Zhang Guoqing takes Shanghai post; analyst says his chance of joining the Standing Committee rises",
+      "url": "https://www.cna.com.tw/news/acn/202612070275.aspx",
+      "date": "2026-12-07",
+      "note": "Source for: Beijing names a vice premier to run Shanghai as Taiwan prepares to review the city's delegation to the Twin City Forum"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Want Daily (China Times)",
+      "lean": "blue",
+      "title": "快評》張國清出任上海一把手  過渡安排還是明年續任？",
+      "title_en": "Quick take: Zhang Guoqing takes over Shanghai - a stopgap or to stay on next year?",
+      "url": "https://www.chinatimes.com/realtimenews/20261207003837-260409",
+      "date": "2026-12-07",
+      "note": "Source for: Beijing names a vice premier to run Shanghai as Taiwan prepares to review the city's delegation to the Twin City Forum"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "分析》張國清接掌上海耐人尋味  純粹救火或將蓄勢攀峰？",
+      "title_en": "Analysis: Zhang Guoqing's Shanghai appointment - firefighter or climber?",
+      "url": "https://www.chinatimes.com/realtimenews/20261207003911-260409",
+      "date": "2026-12-07",
+      "note": "Source for: Beijing names a vice premier to run Shanghai as Taiwan prepares to review the city's delegation to the Twin City Forum"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "雙城論壇  邱垂正：依照2024年慣例處理",
+      "title_en": "Twin City Forum: Chiu Chui-cheng says the 2024 practice will be followed",
+      "url": "https://www.cna.com.tw/news/acn/202612070087.aspx",
+      "date": "2026-12-07",
+      "note": "Source for: Beijing names a vice premier to run Shanghai as Taiwan prepares to review the city's delegation to the Twin City Forum"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Taiwan to weigh security issues in review of Shanghai delegation visit",
+      "title_en": "Taiwan to weigh security issues in review of Shanghai delegation visit",
+      "url": "https://focustaiwan.tw/politics/202612070014",
+      "date": "2026-12-07",
+      "note": "Source for: Beijing names a vice premier to run Shanghai as Taiwan prepares to review the city's delegation to the Twin City Forum"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "禁上海台辦副主任來台？ 邱垂正：中共也不准陸委會處長去",
+      "title_en": "Barring Shanghai's deputy Taiwan affairs director? Chiu: Beijing won't let council division chiefs go either",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5665282",
+      "date": "2026-12-07",
+      "note": "Source for: Beijing names a vice premier to run Shanghai as Taiwan prepares to review the city's delegation to the Twin City Forum"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "雙城論壇如期登場？蔣萬安曝進度 殷瑋：民進黨曾說樂觀其成",
+      "title_en": "Will the forum go ahead on time? Chiang gives an update; Yin Wei: the DPP once welcomed it",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5665194",
+      "date": "2026-12-07",
+      "note": "Source for: Beijing names a vice premier to run Shanghai as Taiwan prepares to review the city's delegation to the Twin City Forum"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "擋上海市長來台參加雙城論壇？ 梁文傑：上海市委書記都被抓了",
+      "title_en": "Blocking Shanghai's mayor from the forum? Liang Wen-chieh: Shanghai's party secretary has been detained",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5661738",
+      "date": "2026-12-03",
+      "note": "Source for: Beijing names a vice premier to run Shanghai as Taiwan prepares to review the city's delegation to the Twin City Forum"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "林楚茵批刪陸委會預算替陸省力 王鴻薇酸：免得梁文傑又去澳門",
+      "title_en": "DPP legislator says cutting the council's budget helps Beijing; KMT legislator retorts",
+      "url": "https://udn.com/news/story/6656/9925740",
+      "date": "2026-12-07",
+      "note": "Source for: Beijing names a vice premier to run Shanghai as Taiwan prepares to review the city's delegation to the Twin City Forum"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "減列陸委會預算 王鴻薇曝刪除考量：不准梁文傑再去澳門",
+      "title_en": "Wang Hung-wei explains her proposed cuts to the council's budget",
+      "url": "https://www.chinatimes.com/realtimenews/20261207003964-260407",
+      "date": "2026-12-07",
+      "note": "Source for: Beijing names a vice premier to run Shanghai as Taiwan prepares to review the city's delegation to the Twin City Forum"
+    },
+    {
+      "beat": "energy",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "浮式風電費率出爐業者喊過低　能源署：將納意見送審定會",
+      "title_en": "Floating offshore wind tariff set; developers say it is too low",
+      "url": "https://www.cna.com.tw/news/afe/202612070201.aspx",
+      "date": "2026-12-07",
+      "note": "The draft 2027 feed-in tariff adds a floating offshore wind rate of NT$8.4266 per kWh, which developers called too low at a hearing."
+    },
+    {
+      "beat": "energy",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "核安會：預計119年完成SMR技術文件　作為政策參考",
+      "title_en": "Nuclear Safety Commission expects SMR technical documents by 2030",
+      "url": "https://www.cna.com.tw/news/afe/202612070270.aspx",
+      "date": "2026-12-07",
+      "note": "The nuclear regulator told legislators it aims to finish technical documents on small modular reactors in 2030 as a policy reference."
+    },
+    {
+      "beat": "energy",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "經長：113年至今節電160億度　相當398萬戶年用電量",
+      "title_en": "Economics minister: 16 billion kWh saved since 2024",
+      "url": "https://www.cna.com.tw/news/afe/202612070220.aspx",
+      "date": "2026-12-07",
+      "note": "Minister Kung Ming-hsin said energy-saving programs have saved 16 billion kWh toward a 20.6 billion kWh target for 2024-2027."
+    },
+    {
+      "beat": "world",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "台灣立陶宛合作助烏排雷　多用途救護車啟運支援人道行動",
+      "title_en": "Taiwan and Lithuania cooperate on demining aid to Ukraine",
+      "url": "https://www.cna.com.tw/news/aopl/202612070283.aspx",
+      "date": "2026-12-07",
+      "note": "Ambulances bought with a US$2 million Taiwanese donation through Lithuania head to humanitarian demining in Ukraine."
+    },
+    {
+      "beat": "world",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "接見捷克國會議員　總統盼深化合作、共促民主和平繁榮",
+      "title_en": "President meets Czech lawmakers, seeks deeper cooperation",
+      "url": "https://www.cna.com.tw/news/aipl/202612070083.aspx",
+      "date": "2026-12-07",
+      "note": "President Lai received a cross-party Czech parliamentary delegation."
+    },
+    {
+      "beat": "world",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Czech ex-minister advocates more exchanges with Taiwan on civic resilience",
+      "title_en": "Czech ex-minister advocates more exchanges with Taiwan on civic resilience",
+      "url": "https://focustaiwan.tw/politics/202612070008",
+      "date": "2026-12-07",
+      "note": "Former Czech interior minister Vit Rakusan described his ministry's 72-hour household preparedness handbook."
+    },
+    {
+      "beat": "world",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "總統接見日本李登輝之友會　盼提升台日產業合作創造福祉",
+      "title_en": "President meets Japan's Lee Teng-hui Friendship Association",
+      "url": "https://www.cna.com.tw/news/aipl/202612070221.aspx",
+      "date": "2026-12-07",
+      "note": "President Lai called for closer Taiwan-Japan industrial cooperation."
+    },
+    {
+      "beat": "world",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "行政院核定　駐泰國代表藍夏禮將接任外交部常次",
+      "title_en": "Envoy to Thailand named administrative deputy foreign minister",
+      "url": "https://www.cna.com.tw/news/aipl/202612070236.aspx",
+      "date": "2026-12-07",
+      "note": "The cabinet approved the representative to Thailand as the next administrative deputy foreign minister."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "阿帕契模擬器維護預算超支　審計部：行文國防部查明",
+      "title_en": "Audit office queries Apache simulator overspending",
+      "url": "https://www.cna.com.tw/news/aipl/202612070167.aspx",
+      "date": "2026-12-07",
+      "note": "The National Audit Office asked the defense ministry to explain why the army paid far more than the legislature approved for an Apache simulator."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "中國海警釣魚台海域驅離日船後　再赴周邊巡航",
+      "title_en": "China coast guard patrols Diaoyutai waters again after expelling a Japanese boat",
+      "url": "https://www.cna.com.tw/news/acn/202612070258.aspx",
+      "date": "2026-12-07",
+      "note": "The China Coast Guard announced another patrol inside the territorial waters it claims around the disputed islands."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Amid group tour ban, MAC confirms self-organized China tours allowed",
+      "title_en": "Amid group tour ban, MAC confirms self-organized China tours allowed",
+      "url": "https://focustaiwan.tw/politics/202612070022",
+      "date": "2026-12-07",
+      "note": "The Mainland Affairs Council said travel agencies may run China trips commissioned by travelers but may not solicit customers."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "立委赴中納管　陸委會盼兩岸條例修法盡速付委審查",
+      "title_en": "Council urges review of bill requiring approval for legislators' China trips",
+      "url": "https://www.cna.com.tw/news/acn/202612070034.aspx",
+      "date": "2026-12-07",
+      "note": "The council wants legislators' trips to China vetted like those of county chiefs, after Kinmen's magistrate-elect met Beijing's top Taiwan official."
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "行政院擬研議外國代理人登記制度　綠表態支持",
+      "title_en": "DPP backs cabinet study of a foreign agent registry",
+      "url": "https://www.cna.com.tw/news/aipl/202612070115.aspx",
+      "date": "2026-12-07",
+      "note": "The cabinet is considering a foreign agent registration system in amendments to the Anti-Infiltration Act."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "翁曉玲赴北檢告發卓榮泰瀆職 控違憲亂政架空國會",
+      "title_en": "KMT legislator files complaint accusing the premier of dereliction of duty",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5665722",
+      "date": "2026-12-07",
+      "note": "Weng Hsiao-ling accused Premier Cho Jung-tai over his refusal to countersign 11 bills passed by the legislature."
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "民眾黨團擬成立曠世智能調查委員會　蘇巧慧：有問題就去告",
+      "title_en": "TPP caucus plans an inquiry committee on an AI company",
+      "url": "https://www.cna.com.tw/news/aipl/202612070093.aspx",
+      "date": "2026-12-07",
+      "note": "The TPP caucus wants an inquiry into state venture investments in a firm on whose board a DPP legislator's sister sits."
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "新竹縣正副議長選戰　藍營推王炳漢、張良印角逐",
+      "title_en": "KMT names candidates for Hsinchu County council speaker posts",
+      "url": "https://www.cna.com.tw/news/aipl/202612070154.aspx",
+      "date": "2026-12-07",
+      "note": "Council speaker races are the next test of KMT-TPP cooperation after the local elections."
+    },
+    {
+      "beat": "politics",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "選後立委補選是否藍白合成焦點 綠委內閣改組將隨情勢討論中",
+      "title_en": "By-election cooperation in focus; DPP says cabinet reshuffle under discussion",
+      "url": "https://news.pts.org.tw/article/838825",
+      "date": "2026-12-07",
+      "note": "Background on the by-elections and the possible cabinet reshuffle after the Nov. 28 vote."
+    },
+    {
+      "beat": "politics",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "派陳世軒參戰立委？黃國昌點頭曝「唯一前提」　再鬆口2028規劃",
+      "title_en": "Huang says a top-polling TPP councilor could run for the legislature if willing",
+      "url": "https://news.tvbs.com.tw/politics/4061957",
+      "date": "2026-12-07",
+      "note": "Huang Kuo-chang on possible TPP candidates for legislative races."
+    },
+    {
+      "beat": "economy",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "外資賣超107億調節主動ETF　台指期淨空單跌破10萬口",
+      "title_en": "Foreign investors sell NT$10.7 billion, trimming active ETFs",
+      "url": "https://www.cna.com.tw/news/afe/202612070229.aspx",
+      "date": "2026-12-07",
+      "note": "Breakdown of institutional selling on the day of the plunge."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Economic Daily News",
+      "lean": "blue",
+      "title": "台積電第三度跌破年線 投信賣超直逼外資 成交值排行有三檔摜跌停",
+      "title_en": "TSMC breaks its 240-day average for the third time as trusts sell",
+      "url": "https://money.udn.com/money/story/5607/9925382",
+      "date": "2026-12-07",
+      "note": "Investment trusts sold TSMC for a fifth straight day, nearly matching foreign selling."
+    },
+    {
+      "beat": "economy",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "台股今重挫！專家點「2大核彈」影響籲：別恐慌砍在阿呆股",
+      "title_en": "Taiex plunges; commentator names two shocks and urges calm",
+      "url": "https://news.tvbs.com.tw/money/4061838",
+      "date": "2026-12-07",
+      "note": "A finance commentator links the fall to Nvidia's delayed filing and doubts about OpenAI revenue."
+    },
+    {
+      "beat": "society",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "4個月瘦成皮包骨！蘆洲惡質護理之家再添一死 家屬淚訴疑遭凌虐",
+      "title_en": "Another death linked to the Luzhou nursing homes; autopsy set for Dec. 11",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5665758",
+      "date": "2026-12-07",
+      "note": "Prosecutors and police will perform an autopsy on a third resident who died after a stay at the closed Luzhou homes."
+    },
+    {
+      "beat": "society",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Pilots' union urges government action over EVA Air labor dispute",
+      "title_en": "Pilots' union urges government action over EVA Air labor dispute",
+      "url": "https://focustaiwan.tw/society/202612070019",
+      "date": "2026-12-07",
+      "note": "The pilots' union says EVA Air does not count some foreign pilots' early years of service."
+    },
+    {
+      "beat": "society",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Man indicted over theft of trade secrets shared with Chinese company",
+      "title_en": "Man indicted over theft of trade secrets shared with Chinese company",
+      "url": "https://focustaiwan.tw/society/202612070016",
+      "date": "2026-12-07",
+      "note": "Yunlin prosecutors indicted a man over copper-foil trade secrets passed to a Chinese employer."
+    },
+    {
+      "beat": "society",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Taipei records 3 straight days of 30°C or higher, eyes record 4th day",
+      "title_en": "Taipei records 3 straight days of 30°C or higher, eyes record 4th day",
+      "url": "https://focustaiwan.tw/society/202612070021",
+      "date": "2026-12-07",
+      "note": "Taipei matched its December record for consecutive days at 30 degrees or more."
+    },
+    {
+      "beat": "culture",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "英國台灣社群倫敦匯演　台日變裝皇后、台英樂團展現自由多元",
+      "title_en": "Taiwanese community in Britain stages London show",
+      "url": "https://www.cna.com.tw/news/acul/202612070027.aspx",
+      "date": "2026-12-07",
+      "note": "Drag performers and bands from Taiwan, Japan and Britain at a London community show."
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA (as carried by SETN)",
+      "lean": "independent",
+      "title": "雲林縣長證書延期致送！中選會：尊重雲林花蓮法院驗票",
+      "title_en": "Yunlin certificate postponed; commission cites respect for the recounts",
+      "url": "https://www.setn.com/news/1951082",
+      "date": "2026-12-07",
+      "note": "The election commission's legal explanation for delaying certificates."
+    }
+  ]
+}

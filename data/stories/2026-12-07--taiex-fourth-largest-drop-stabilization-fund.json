@@ -1,0 +1,295 @@
+{
+  "id": "taiex-fourth-largest-drop-stabilization-fund",
+  "date": "2026-12-07",
+  "beat": "economy",
+  "headline": "Taiwan stocks post their fourth-largest point drop as Nvidia and AI doubts hit chipmakers",
+  "headline_zh": "台積電收史上第3大跌點　台股重挫2077點失守39000點",
+  "context": "Taiwan's market is dominated by chip and AI server makers, and Nvidia said on Dec. 4 it would re-examine AI servers exported from Taiwan.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Taiwan's main stock index, the 加權指數 (Taiex), fell 2,077.18 points, or 5.07 percent, on Monday to close at its low of the day, 38,886.28, as a sell-off in American chip and artificial intelligence shares on Friday reached Taipei. [1][2] It was the fourth-largest one-day point drop in the index's history, the Central News Agency and Focus Taiwan reported. [1][2]",
+        "台積電 (Taiwan Semiconductor Manufacturing Co.), which accounts for more than 40 percent of the market's value, fell 5.31 percent to NT$2,140, its third-largest closing point drop, and lost NT$3.11 trillion in market value, the Central News Agency reported. [1][2] Foreign investors (外資) sold a net NT$10.71 billion of shares on the main board. [2][5] Markets in Tokyo and Seoul fell less than 1 percent, the Public Television Service reported. [4] The Taiwan dollar rose slightly against the U.S. dollar, which currency dealers quoted by Commercial Times attributed to relatively limited foreign selling. [13]",
+        "The Central News Agency and a fund manager it quoted linked the fall to news from the United States on Friday: 輝達 (Nvidia) said it was delaying its quarterly filing and re-examining AI servers exported from Taiwan for compliance with U.S. export controls, The Wall Street Journal reported that OpenAI's annualized revenue was nearly 20 percent below its internal target, and figures showed American employers cut 6,000 jobs in November. [1][3][6] \"There was speculation over the weekend that some Taiwanese firms face tighter internal oversight by Nvidia Corp. over their AI server shipments in a bid to prevent them diverting chips to China,\" Adam Lin, an analyst at Moore Securities Investment Consulting, told Focus Taiwan. [2]",
+        "The fall came as legislators argued over enlarging the 國安基金 (National Financial Stabilization Fund), which can buy shares to steady the market. The fund can now use NT$500 billion, part of it drawn from postal savings and from labor and civil-service pension funds, said 莊瑞雄 (Chuang Jui-hsiung), the caucus whip of the governing 民進黨 (Democratic Progressive Party) in the 立法院 (Legislative Yuan). [8] Bills from legislators of both main parties would raise the limit to NT$1 trillion or NT$2 trillion. [7]",
+        "At a finance committee meeting on Monday, a legislator of the 民眾黨 (Taiwan People's Party) moved that a public hearing (公聽會) be held first, and the committee put off its review; the Public Television Service reported that the hearing was set for Dec. 14. [4][7] 莊翠雲 (Chuang Tsui-yun), the finance minister, said the market's value had grown 15.57-fold since the fund was created in 2000, to NT$143 trillion at the end of November, and that its purpose was \"not to speculate in stocks\" (translated). [7] 賴士葆 (Lai Shyh-bao), a legislator of the 國民黨 (Kuomintang), said he had first opposed the change but now backed raising the limit to NT$1 trillion or more. [7] Mr. Chuang said his party supported a larger fund but that the labor and civil-service pension money in it should not be used further. [8]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "林啟超 (Lin Chi-chao), chief economist of 國泰世華銀行 (Cathay United Bank), said the market was now pricing in doubts about corporate profits in 2028 as AI data-center construction slows, which he called a delay rather than a disappearance of demand, and put the Taiex in a range of 48,000 to 54,000 points in 2027, Economic Daily News reported. [9] He said Taiwan's central bank (央行) had grounds to raise its rate by an eighth of a percentage point at the end of this year or in the first quarter of next year, but might weigh recent market turbulence. [10] The U.S. Federal Reserve is widely expected to raise its rate by a quarter point after its Dec. 8-9 meeting, the Central News Agency reported. [3] Nikkei Asia reported that markets from South Korea to Taiwan were taking steps to shore up stock prices. [11]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "How far Nvidia's review will reach Taiwan's server makers is unclear. 英業達 (Inventec) told the Central News Agency that Southeast Asian clients took less than 5 percent of its server shipments and that it expected no effect. [12] The size of an enlarged stabilization fund, and where its money would come from, will not be settled before the Dec. 14 hearing. [4][7][8]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Framed the fall around suspicion that Nvidia's advanced chips had flowed to China, and pointed out that foreign investors bought United Microelectronics while selling the market."
+    },
+    {
+      "camp": "blue",
+      "outlets": "Economic Daily News, TVBS, Commercial Times",
+      "text": "Focused on institutional selling of TSMC and on analysts who called the market oversold, and noted that the Taiwan dollar rose despite the fall."
+    },
+    {
+      "camp": "independent",
+      "outlets": "CNA, Focus Taiwan, PTS",
+      "text": "Gave the fullest account of the U.S. triggers and of the legislative fight over the stabilization fund."
+    },
+    {
+      "camp": "international",
+      "outlets": "Nikkei Asia",
+      "text": "Placed Taiwan among AI-dependent Asian markets moving to defend share prices; its full article is behind a paywall."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "台積電收史上第3大跌點　台股重挫2077點失守39000點",
+      "title_en": "TSMC posts its third-largest point drop; Taiex plunges 2,077 points and loses 39,000",
+      "url": "https://www.cna.com.tw/news/afe/202612070138.aspx",
+      "date": "2026-12-07"
+    },
+    {
+      "n": 2,
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Taiex posts 4th steepest daily fall amid U.S. chip export concerns",
+      "title_en": "Taiex posts 4th steepest daily fall amid U.S. chip export concerns",
+      "url": "https://focustaiwan.tw/business/202612070013",
+      "date": "2026-12-07"
+    },
+    {
+      "n": 3,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "AI疑慮引發科技股持續震盪　亞股多收低",
+      "title_en": "AI doubts keep tech stocks volatile; most Asian markets close lower",
+      "url": "https://www.cna.com.tw/news/afe/202612070202.aspx",
+      "date": "2026-12-07"
+    },
+    {
+      "n": 4,
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "台股重挫2077點 跌破年線收3萬8886點",
+      "title_en": "Taiex plunges 2,077 points, breaks its 240-day average to close at 38,886",
+      "url": "https://news.pts.org.tw/article/839022",
+      "date": "2026-12-07"
+    },
+    {
+      "n": 5,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "台股崩跌2077點史上第4！外資竟鎖定「這檔」電子 反手狂買1.61萬張",
+      "title_en": "Taiex crashes 2,077 points, fourth-worst ever; foreign investors buy 16,100 lots of one electronics stock",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5665682",
+      "date": "2026-12-07"
+    },
+    {
+      "n": 6,
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Taiex plunges more than 2,000 points amid Nvidia probe, new trading rules",
+      "title_en": "Taiex plunges more than 2,000 points amid Nvidia probe, new trading rules",
+      "url": "https://focustaiwan.tw/business/202612070006",
+      "date": "2026-12-07"
+    },
+    {
+      "n": 7,
+      "outlet": "CNA (as carried by TVBS)",
+      "lean": "independent",
+      "title": "國安基金規模衝1兆或2兆元？朝野吵翻卡關　下週舉辦公聽會",
+      "title_en": "Stabilization fund to NT$1 trillion or NT$2 trillion? Parties clash; public hearing next week",
+      "url": "https://news.tvbs.com.tw/money/4061851",
+      "date": "2026-12-07"
+    },
+    {
+      "n": 8,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "綠：支持國安基金規模提高　但不宜擴大動用勞保勞退",
+      "title_en": "DPP backs a bigger stabilization fund but not more use of labor insurance and pension money",
+      "url": "https://www.cna.com.tw/news/aipl/202612070145.aspx",
+      "date": "2026-12-07"
+    },
+    {
+      "n": 9,
+      "outlet": "Economic Daily News",
+      "lean": "blue",
+      "title": "AI 成長動能減緩？ 林啟超：台股2027年仍有機會上看5.4萬點",
+      "title_en": "AI growth slowing? Lin Chi-chao: Taiex could still reach 54,000 in 2027",
+      "url": "https://money.udn.com/money/story/5607/9925580",
+      "date": "2026-12-07"
+    },
+    {
+      "n": 10,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "國泰世華銀：台灣年底具升息條件　明年經濟成長率有望挑戰7%",
+      "title_en": "Cathay United Bank: Taiwan has grounds for a year-end rate rise; growth could reach 7% next year",
+      "url": "https://www.cna.com.tw/news/afe/202612070188.aspx",
+      "date": "2026-12-07"
+    },
+    {
+      "n": 11,
+      "outlet": "Nikkei Asia",
+      "lean": "international",
+      "title": "Asia's AI dependent markets move to defend stock prices",
+      "title_en": "Asia's AI dependent markets move to defend stock prices",
+      "url": "https://asia.nikkei.com/business/markets/trading-asia/asia-s-ai-dependent-markets-move-to-defend-stock-prices",
+      "date": "2026-12-07"
+    },
+    {
+      "n": 12,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "英業達11月營收創同期高　評估輝達加強審查無影響",
+      "title_en": "Inventec's November revenue is a record for the month; it expects no effect from Nvidia's tighter review",
+      "url": "https://www.cna.com.tw/news/afe/202612070274.aspx",
+      "date": "2026-12-07"
+    },
+    {
+      "n": 13,
+      "outlet": "Commercial Times",
+      "lean": "blue",
+      "title": "無懼台股暴跌  新台幣反向升值  穩守32元價位",
+      "title_en": "Undeterred by the stock plunge, the Taiwan dollar rises and holds the 32 level",
+      "url": "https://www.chinatimes.com/realtimenews/20261207003865-260410",
+      "date": "2026-12-07"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "加權指數",
+      "pinyin": "jiā quán zhǐ shù",
+      "zhuyin": "ㄐㄧㄚ ㄑㄩㄢˊ ㄓˇ ㄕㄨˋ",
+      "en": "Taiex",
+      "note": "The Taiwan Stock Exchange's main index, literally 'weighted index'."
+    },
+    {
+      "zh": "台積電",
+      "pinyin": "tái jī diàn",
+      "zhuyin": "ㄊㄞˊ ㄐㄧ ㄉㄧㄢˋ",
+      "en": "Taiwan Semiconductor Manufacturing Co.",
+      "note": "The world's largest contract chipmaker and the biggest stock on Taiwan's market."
+    },
+    {
+      "zh": "外資",
+      "pinyin": "wài zī",
+      "zhuyin": "ㄨㄞˋ ㄗ",
+      "en": "foreign investors",
+      "note": "Foreign institutional investors, whose buying and selling moves Taiwan's stock market."
+    },
+    {
+      "zh": "輝達",
+      "pinyin": "huī dá",
+      "zhuyin": "ㄏㄨㄟ ㄉㄚˊ",
+      "en": "Nvidia",
+      "note": "The U.S. maker of AI chips, whose servers are largely assembled by Taiwanese firms."
+    },
+    {
+      "zh": "國安基金",
+      "pinyin": "guó ān jī jīn",
+      "zhuyin": "ㄍㄨㄛˊ ㄢ ㄐㄧ ㄐㄧㄣ",
+      "en": "National Financial Stabilization Fund",
+      "note": "A government fund set up in 2000 that can buy shares to steady the stock market."
+    },
+    {
+      "zh": "莊瑞雄",
+      "pinyin": "zhuāng ruì xióng",
+      "zhuyin": "ㄓㄨㄤ ㄖㄨㄟˋ ㄒㄩㄥˊ",
+      "en": "Chuang Jui-hsiung",
+      "note": "Democratic Progressive Party legislator and caucus leader."
+    },
+    {
+      "zh": "民進黨",
+      "pinyin": "mín jìn dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ",
+      "en": "Democratic Progressive Party",
+      "note": "Democratic Progressive Party, Taiwan's governing party (green camp)."
+    },
+    {
+      "zh": "立法院",
+      "pinyin": "lì fǎ yuàn",
+      "zhuyin": "ㄌㄧˋ ㄈㄚˇ ㄩㄢˋ",
+      "en": "Legislative Yuan",
+      "note": "Legislative Yuan, Taiwan's parliament."
+    },
+    {
+      "zh": "民眾黨",
+      "pinyin": "mín zhòng dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄓㄨㄥˋ ㄉㄤˇ",
+      "en": "Taiwan People's Party",
+      "note": "Taiwan People's Party (TPP), the smaller opposition party (white camp)."
+    },
+    {
+      "zh": "公聽會",
+      "pinyin": "gōng tīng huì",
+      "zhuyin": "ㄍㄨㄥ ㄊㄧㄥ ㄏㄨㄟˋ",
+      "en": "public hearing",
+      "note": "A hearing at which the public can comment on a proposal."
+    },
+    {
+      "zh": "莊翠雲",
+      "pinyin": "zhuāng cuì yún",
+      "zhuyin": "ㄓㄨㄤ ㄘㄨㄟˋ ㄩㄣˊ",
+      "en": "Chuang Tsui-yun",
+      "note": "Minister of Finance."
+    },
+    {
+      "zh": "賴士葆",
+      "pinyin": "Lài Shìbǎo",
+      "zhuyin": "ㄌㄞˋ ㄕˋ ㄅㄠˇ",
+      "en": "Lai Shyh-bao",
+      "note": "Kuomintang legislator."
+    },
+    {
+      "zh": "國民黨",
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "Kuomintang (KMT), the main opposition party (blue camp)."
+    },
+    {
+      "zh": "林啟超",
+      "pinyin": "lín qǐ chāo",
+      "zhuyin": "ㄌㄧㄣˊ ㄑㄧˇ ㄔㄠ",
+      "en": "Lin Chi-chao",
+      "note": "Chief economist of Cathay United Bank."
+    },
+    {
+      "zh": "國泰世華銀行",
+      "pinyin": "guó tài shì huá yín háng",
+      "zhuyin": "ㄍㄨㄛˊ ㄊㄞˋ ㄕˋ ㄏㄨㄚˊ ㄧㄣˊ ㄏㄤˊ",
+      "en": "Cathay United Bank",
+      "note": "A large commercial bank owned by Cathay Financial Holdings."
+    },
+    {
+      "zh": "央行",
+      "pinyin": "yāng háng",
+      "zhuyin": "ㄧㄤ ㄏㄤˊ",
+      "en": "central bank",
+      "note": "Short for 中央銀行, the Central Bank of the Republic of China (Taiwan), which sets interest rates."
+    },
+    {
+      "zh": "英業達",
+      "pinyin": "yīng yè dá",
+      "zhuyin": "ㄧㄥ ㄧㄝˋ ㄉㄚˊ",
+      "en": "Inventec",
+      "note": "Taiwanese contract maker of servers and notebook computers."
+    }
+  ],
+  "chart": null
+}

@@ -1,0 +1,70 @@
+{
+  "audit": {
+    "checked": 186,
+    "corrected": 11,
+    "removed": 1
+  },
+  "blocked": [
+    "Liberty Times (ltn.com.tw) - HTTP 403 to direct requests; its articles were read through the WebFetch tool as summaries, so no Liberty Times wording is quoted",
+    "Taipei Times (taipeitimes.com) - HTTP 403 to direct requests",
+    "FTV (ftvnews.com.tw) - realtime page returned HTTP 404",
+    "Reuters (HTTP 401), AP (HTTP 403), The Guardian (HTTP 403) and The Diplomat (HTTP 403) - section pages refused; no Reuters, AP, AFP or BBC report on the day's stories was read",
+    "Nikkei Asia - paywalled; only the opening lines of its Dec. 7 markets article were read and used"
+  ],
+  "date": "2026-12-07",
+  "sentence": "Taiwan stocks post their fourth-largest point drop, the TPP proposes a poll for a joint 2028 ticket, recounts find ballot errors, and Beijing names a new Shanghai party chief before the forum review.",
+  "source_count": 75,
+  "stories": [
+    {
+      "beat": "economy",
+      "camps": [
+        "blue",
+        "green",
+        "independent",
+        "international"
+      ],
+      "context": "Taiwan's market is dominated by chip and AI server makers, and Nvidia said on Dec. 4 it would re-examine AI servers exported from Taiwan.",
+      "headline": "Taiwan stocks post their fourth-largest point drop as Nvidia and AI doubts hit chipmakers",
+      "headline_zh": "台積電收史上第3大跌點　台股重挫2077點失守39000點",
+      "id": "taiex-fourth-largest-drop-stabilization-fund"
+    },
+    {
+      "beat": "politics",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ],
+      "context": "The Kuomintang and the Taiwan People's Party cooperated unevenly in the Nov. 28 local elections; eight legislative by-elections are due before the 2028 national vote.",
+      "headline": "TPP leader proposes a poll to decide a joint 2028 ticket with the Kuomintang, which says every option is open",
+      "headline_zh": "黃國昌拋2028總統大選藍白比民調　白挑戰綠現任區域立委",
+      "id": "huang-kuo-chang-poll-plan-2028"
+    },
+    {
+      "beat": "politics",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ],
+      "context": "Courts are recounting two county magistrate races decided by fewer than 400 votes in the Nov. 28 local elections; Yunlin's new magistrate is due to take office on Dec. 25.",
+      "headline": "Yunlin recount finds boxes with more ballots than voters, and the election commission holds back the winner's certificate",
+      "headline_zh": "雲林縣長選舉驗票首日　藍指3票匭有溢領票、綠不臆測",
+      "id": "yunlin-hualien-recounts-certificate-delayed"
+    },
+    {
+      "beat": "cross-strait",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ],
+      "context": "Taipei and Shanghai hold an annual Twin City Forum, one of the few official cross-strait channels left; this year Shanghai's delegation is due in Taipei in December.",
+      "headline": "Beijing names a vice premier to run Shanghai as Taiwan prepares to review the city's delegation to the Twin City Forum",
+      "headline_zh": "陳吉寧落馬　中國副總理張國清兼任上海市委書記",
+      "id": "shanghai-party-chief-twin-city-forum-review"
+    }
+  ],
+  "week": "2026-12-07",
+  "written_hour": 22
+}

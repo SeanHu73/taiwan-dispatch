@@ -1,0 +1,226 @@
+{
+  "id": "huang-kuo-chang-poll-plan-2028",
+  "date": "2026-12-07",
+  "beat": "politics",
+  "headline": "TPP leader proposes a poll to decide a joint 2028 ticket with the Kuomintang, which says every option is open",
+  "headline_zh": "黃國昌拋2028總統大選藍白比民調　白挑戰綠現任區域立委",
+  "context": "The Kuomintang and the Taiwan People's Party cooperated unevenly in the Nov. 28 local elections; eight legislative by-elections are due before the 2028 national vote.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "黃國昌 (Huang Kuo-chang), the chairman of the opposition 民眾黨 (Taiwan People's Party), proposed on Monday that his party and the larger 國民黨 (Kuomintang) each put forward their strongest candidate for the 2028 presidential election and settle the joint ticket by an opinion poll (民調), with the winner running for president and the loser for vice president. [1][3] In legislative races, he said, his party would not run candidates where Kuomintang legislators were seeking re-election and would challenge the seats of incumbents from the governing 民進黨 (Democratic Progressive Party). [1]",
+        "Mr. Huang, speaking in an interview on an online program, said the plan had been in his mind from the start, but added: \"Whether it can be carried out next year, I have a huge question mark\" (translated). [1] He said it would first need the agreement of party supporters and officials. [1] He is the only candidate in his party's chairmanship election on Dec. 19, the Central News Agency reported. [1]",
+        "He renewed his criticism of 鄭麗文 (Cheng Li-wun), the Kuomintang chairwoman, who said in an interview before the Nov. 28 vote that the party would review how it cooperated with allied parties. \"We were fighting at the front until we were exhausted, and then someone set a fire behind us,\" he said (translated), adding that any cooperation would have to \"start over.\" [1] Ms. Cheng has not raised blue-white cooperation (藍白合) since the election, Mr. Huang said. [1]",
+        "許宇甄 (Hsu Yu-chen), the secretary-general of the Kuomintang's legislative caucus, said in a statement that any form of cooperation was open to discussion and that Mr. Huang's idea could be one direction for talks, but that a poll raised technical questions: when it would be held, whether candidates would be measured against a rival or against each other, and how to treat a result within the margin of error. [2][3] 蕭旭岑 (Hsiao Hsu-tsen), a Kuomintang vice chairman, said Ms. Cheng had been misread and meant to review cooperation, not end it, and invited the People's Party to propose candidates for the coming legislative by-elections (立委補選). [2] 李彥秀 (Lee Yen-hsiu), a Kuomintang legislator, said the two parties needed a party agreement, a complete procedure and a coalition government (聯合政府). [4] Two other Kuomintang legislators said the party should view the idea positively and set fair, transparent rules through formal talks, United Daily News reported. [5]",
+        "林俊憲 (Lin Chun-hsien), a Democratic Progressive Party legislator, said Mr. Huang's tone sounded like intimidation and questioned whether the Kuomintang would give up the nomination if it lost such a poll, the Liberty Times reported. [6]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The two parties tried a poll to pick a joint ticket before the 2024 presidential election. It collapsed in a dispute over how to read the results, 侯友宜 (Hou Yu-ih) of the Kuomintang and 柯文哲 (Ko Wen-je) of the People's Party ran separately, and the Democratic Progressive Party's 賴清德 (Lai Ching-te) won, the Public Television Service recalled. [3]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "The Public Television Service reported that seven of the eight seats in the by-elections were left by Democratic Progressive Party legislators, and that the Kuomintang would hold a majority in the legislature on its own if it won at least four. [3] Mr. Huang said his party would not wait for the Kuomintang's answer before preparing for district races. [1] Mr. Hsiao said the local results showed that without cooperation many races, including New Taipei, would have been at risk. [2] Liberty Times reported Mr. Lin's view that the People's Party's harder line was a cost of Kuomintang reliance on its support in the Taipei mayoral race. [6]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Mr. Huang did not say whether he would seek the nomination himself, the Liberty Times reported. [6] Ms. Cheng had not responded publicly to the proposal in the reports read for this edition."
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "blue",
+      "outlets": "United Daily News",
+      "text": "Led with Kuomintang legislators who welcomed the proposal as a basis for formal talks and stressed opposition unity against the governing party."
+    },
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Gave space to Democratic Progressive Party criticism that the plan was intimidation and carried Mr. Lin's reminder that the People's Party had walked away from the 2024 poll arrangement."
+    },
+    {
+      "camp": "independent",
+      "outlets": "CNA, PTS",
+      "text": "Reported the plan and both parties' responses, and set it against the 2024 collapse and the arithmetic of the by-elections."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "黃國昌拋2028總統大選藍白比民調　白挑戰綠現任區域立委",
+      "title_en": "Huang Kuo-chang proposes a KMT-TPP poll for 2028; TPP to challenge DPP district incumbents",
+      "url": "https://www.cna.com.tw/news/aipl/202612070149.aspx",
+      "date": "2026-12-07"
+    },
+    {
+      "n": 2,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "黃國昌拋總統人選比民調　藍：任何合作形式都可討論",
+      "title_en": "Huang proposes a poll for the presidential pick; KMT says any form of cooperation can be discussed",
+      "url": "https://www.cna.com.tw/news/aipl/202612070153.aspx",
+      "date": "2026-12-07"
+    },
+    {
+      "n": 3,
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "黃國昌拋2028藍白各推總統人選 由民調決定正副",
+      "title_en": "Huang proposes that KMT and TPP each name 2028 candidates and let a poll decide the ticket",
+      "url": "https://news.pts.org.tw/article/839013",
+      "date": "2026-12-07"
+    },
+    {
+      "n": 4,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "黃國昌拋2028藍白比民調 李彥秀：合則兩立、分則兩害",
+      "title_en": "Huang proposes a 2028 poll; Lee Yen-hsiu: together both stand, apart both lose",
+      "url": "https://udn.com/news/story/6656/9925316",
+      "date": "2026-12-07"
+    },
+    {
+      "n": 5,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "黃國昌拋2028藍白合方案 藍委：正面看待、盼公平機制避免重蹈覆轍",
+      "title_en": "Huang floats a 2028 cooperation plan; KMT legislators welcome it and seek a fair mechanism",
+      "url": "https://udn.com/news/story/6656/9925197",
+      "date": "2026-12-07"
+    },
+    {
+      "n": 6,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "黃國昌拋2028藍白比民調！林俊憲：像恐嚇、小黨囂張都是蔣萬安造成",
+      "title_en": "Huang proposes a 2028 poll; Lin Chun-hsien: it sounds like intimidation, and Chiang Wan-an emboldened the small party",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5665781",
+      "date": "2026-12-07"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "黃國昌",
+      "pinyin": "huáng guó chāng",
+      "zhuyin": "ㄏㄨㄤˊ ㄍㄨㄛˊ ㄔㄤ",
+      "en": "Huang Kuo-chang",
+      "note": "Chairman of the Taiwan People's Party."
+    },
+    {
+      "zh": "民眾黨",
+      "pinyin": "mín zhòng dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄓㄨㄥˋ ㄉㄤˇ",
+      "en": "Taiwan People's Party",
+      "note": "Taiwan People's Party (TPP), the smaller opposition party (white camp)."
+    },
+    {
+      "zh": "國民黨",
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "Kuomintang (KMT), the main opposition party (blue camp)."
+    },
+    {
+      "zh": "民調",
+      "pinyin": "míndiào",
+      "zhuyin": "ㄇㄧㄣˊ ㄉㄧㄠˋ",
+      "en": "opinion poll",
+      "note": "Short for 民意調查, a public opinion survey."
+    },
+    {
+      "zh": "民進黨",
+      "pinyin": "mín jìn dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ",
+      "en": "Democratic Progressive Party",
+      "note": "Democratic Progressive Party, Taiwan's governing party (green camp)."
+    },
+    {
+      "zh": "鄭麗文",
+      "pinyin": "zhèng lì wén",
+      "zhuyin": "ㄓㄥˋ ㄌㄧˋ ㄨㄣˊ",
+      "en": "Cheng Li-wun",
+      "note": "Chairwoman of the Kuomintang."
+    },
+    {
+      "zh": "藍白合",
+      "pinyin": "lán bái hé",
+      "zhuyin": "ㄌㄢˊ ㄅㄞˊ ㄏㄜˊ",
+      "en": "blue-white cooperation",
+      "note": "Alliance of the Kuomintang (blue) and the Taiwan People's Party (white)."
+    },
+    {
+      "zh": "許宇甄",
+      "pinyin": "Xǔ Yǔzhēn",
+      "zhuyin": "ㄒㄩˇ ㄩˇ ㄓㄣ",
+      "en": "Hsu Yu-chen",
+      "note": "Kuomintang legislator and secretary-general of the party's legislative caucus."
+    },
+    {
+      "zh": "蕭旭岑",
+      "pinyin": "xiāo xù cén",
+      "zhuyin": "ㄒㄧㄠ ㄒㄩˋ ㄘㄣˊ",
+      "en": "Hsiao Hsu-tsen",
+      "note": "A vice chairman of the Kuomintang."
+    },
+    {
+      "zh": "立委補選",
+      "pinyin": "lì wěi bǔ xuǎn",
+      "zhuyin": "ㄌㄧˋ ㄨㄟˇ ㄅㄨˇ ㄒㄩㄢˇ",
+      "en": "legislative by-election",
+      "note": "A by-election to fill a vacant seat in the Legislative Yuan."
+    },
+    {
+      "zh": "李彥秀",
+      "pinyin": "lǐ yàn xiù",
+      "zhuyin": "ㄌㄧˇ ㄧㄢˋ ㄒㄧㄡˋ",
+      "en": "Lee Yen-hsiu",
+      "note": "Kuomintang legislator."
+    },
+    {
+      "zh": "聯合政府",
+      "pinyin": "lián hé zhèng fǔ",
+      "zhuyin": "ㄌㄧㄢˊ ㄏㄜˊ ㄓㄥˋ ㄈㄨˇ",
+      "en": "coalition government",
+      "note": "A government formed by more than one party; the TPP has asked that any 2028 alliance take this form."
+    },
+    {
+      "zh": "林俊憲",
+      "pinyin": "Lín Jùnxiàn",
+      "zhuyin": "ㄌㄧㄣˊ ㄐㄩㄣˋ ㄒㄧㄢˋ",
+      "en": "Lin Chun-hsien",
+      "note": "Democratic Progressive Party legislator."
+    },
+    {
+      "zh": "侯友宜",
+      "pinyin": "hóu yǒu yí",
+      "zhuyin": "ㄏㄡˊ ㄧㄡˇ ㄧˊ",
+      "en": "Hou Yu-ih",
+      "note": "Outgoing mayor of New Taipei, Kuomintang."
+    },
+    {
+      "zh": "柯文哲",
+      "pinyin": "kē wén zhé",
+      "zhuyin": "ㄎㄜ ㄨㄣˊ ㄓㄜˊ",
+      "en": "Ko Wen-je",
+      "note": "Former Taipei mayor and founder of the Taiwan People's Party."
+    },
+    {
+      "zh": "賴清德",
+      "pinyin": "lài qīng dé",
+      "zhuyin": "ㄌㄞˋ ㄑㄧㄥ ㄉㄜˊ",
+      "en": "Lai Ching-te",
+      "note": "President of Taiwan and chairman of the Democratic Progressive Party."
+    }
+  ],
+  "chart": null
+}
