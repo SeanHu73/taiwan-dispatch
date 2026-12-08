@@ -1,0 +1,644 @@
+{
+  "date": "2026-12-08",
+  "week": "2026-12-07",
+  "summaries": {
+    "all": "The links cover the Kuomintang's post-election turmoil, the premier's clash with the legislature over unsigned bills, the Hualien and Yunlin recounts, the Shanghai forum delegation, inflation and the stock market, and a China coast guard incursion near Kinmen.",
+    "politics": "Recounts in Hualien and Yunlin passed key milestones amid reports of misplaced ballots; the Kuomintang argued over its leader and 2028, and the premier defended refusing to countersign 11 bills.",
+    "cross-strait": "The Shanghai delegation was approved without its Taiwan affairs chiefs, Chinese coast guard ships entered Kinmen waters again, and researchers detailed Chinese cognitive warfare during the elections.",
+    "world": "Thirteen countries criticized China's transnational repression, and nine allies backed Taiwan's place in Interpol.",
+    "economy": "November inflation stayed above 2 percent ahead of a Dec. 17 central bank meeting, the Taiex steadied, and regulators described hacks at two life insurers.",
+    "culture": "Writer Liu Tzu-chieh won a literary award's annual grand prize after 20 years of writing."
+  },
+  "links": [
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "黃健豪直言鄭麗文路線「很有問題」 國民黨必須面對現實",
+      "title_en": "Huang Chien-hao says Cheng Li-wun's line is 'very problematic'; the KMT must face reality",
+      "url": "https://www.chinatimes.com/realtimenews/20261208004259-260407",
+      "date": "2026-12-08",
+      "note": "Source for: Kuomintang lawmakers press their chairwoman over her China line and the party's 2028 plans"
+    },
+    {
+      "beat": "politics",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "轟鄭麗文路線「很有問題」！黃健豪開砲：明年若鄭習二會 立委不用選了",
+      "title_en": "Huang Chien-hao attacks Cheng Li-wun's line: if there is a second Cheng-Xi meeting next year, legislators need not run",
+      "url": "https://news.tvbs.com.tw/politics/4062400",
+      "date": "2026-12-08",
+      "note": "Source for: Kuomintang lawmakers press their chairwoman over her China line and the party's 2028 plans"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "盧秀燕動向受關注 藍委：整合後確定宣布承擔重任",
+      "title_en": "Attention on Lu Shiow-yen's plans; KMT legislator says she will announce she is taking on a major role after integration",
+      "url": "https://www.cna.com.tw/news/aipl/202612080250.aspx",
+      "date": "2026-12-08",
+      "note": "Source for: Kuomintang lawmakers press their chairwoman over her China line and the party's 2028 plans"
+    },
+    {
+      "beat": "politics",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "秦慧珠出招！要鄭麗文放棄參選2028 找這3人談總統提名",
+      "title_en": "Chin Hui-chu proposes Cheng Li-wun give up a 2028 run and bring others into nomination talks",
+      "url": "https://news.tvbs.com.tw/politics/4062517",
+      "date": "2026-12-08",
+      "note": "Source for: Kuomintang lawmakers press their chairwoman over her China line and the party's 2028 plans"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "藍營逼宮聲浪不斷！秦慧珠向鄭麗文提4大建言：放棄參選2028念頭",
+      "title_en": "Pressure in the blue camp continues; Chin Hui-chu gives Cheng Li-wun four suggestions, including dropping a 2028 run",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5666816",
+      "date": "2026-12-08",
+      "note": "Source for: Kuomintang lawmakers press their chairwoman over her China line and the party's 2028 plans"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "藍決戰2028 柯志恩點名盧秀燕、張善政4大咖農曆年後表態",
+      "title_en": "Ko Chih-en names Lu Shiow-yen, Chang San-cheng and two others, urges them to declare after Lunar New Year",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5666934",
+      "date": "2026-12-08",
+      "note": "Source for: Kuomintang lawmakers press their chairwoman over her China line and the party's 2028 plans"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "藍：檢討不代表否定藍白合 要讓未來機制更好",
+      "title_en": "KMT: reviewing blue-white cooperation does not mean rejecting it",
+      "url": "https://www.cna.com.tw/news/aipl/202612080105.aspx",
+      "date": "2026-12-08",
+      "note": "Source for: Kuomintang lawmakers press their chairwoman over her China line and the party's 2028 plans"
+    },
+    {
+      "beat": "politics",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "鄭麗文該辭黨主席？最新網路投票 「逾3.7萬人表態」破5成開轟",
+      "title_en": "Should Cheng Li-wun resign as party chair? An online vote of over 37,000",
+      "url": "https://news.tvbs.com.tw/politics/4062608",
+      "date": "2026-12-08",
+      "note": "Source for: Kuomintang lawmakers press their chairwoman over her China line and the party's 2028 plans"
+    },
+    {
+      "beat": "politics",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "怒開第一槍！他不忍了 要求鄭麗文「交出戰犯徐欣瑩」",
+      "title_en": "Huang Shih-hsiu demands Cheng Li-wun hold Hsu Hsin-ying responsible",
+      "url": "https://news.tvbs.com.tw/politics/4062251",
+      "date": "2026-12-08",
+      "note": "Source for: Kuomintang lawmakers press their chairwoman over her China line and the party's 2028 plans"
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "藍白合恐成養虎為患？羅淑蕾重提黃國昌昔日名言：他藉此消滅國民黨",
+      "title_en": "Lo Shu-lei warns blue-white cooperation could backfire on the KMT",
+      "url": "https://www.setn.com/news/1951692",
+      "date": "2026-12-08",
+      "note": "Source for: Kuomintang lawmakers press their chairwoman over her China line and the party's 2028 plans"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "卓榮泰：若副署違法違憲法案 國家財政空洞化",
+      "title_en": "Cho Jung-tai: countersigning unlawful, unconstitutional bills would hollow out state finances",
+      "url": "https://www.cna.com.tw/news/aipl/202612080067.aspx",
+      "date": "2026-12-08",
+      "note": "Source for: Premier defends refusing to countersign 11 bills and says nuclear power could return to energy plans"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "11度不副署遭翁曉玲告發瀆職 卓榮泰：違憲法案不能將錯就錯",
+      "title_en": "Accused by Weng Hsiao-ling of dereliction over 11 refusals, Cho says unconstitutional bills cannot be compounded",
+      "url": "https://news.pts.org.tw/article/839093",
+      "date": "2026-12-08",
+      "note": "Source for: Premier defends refusing to countersign 11 bills and says nuclear power could return to energy plans"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Premier Cho stands his ground amid official misconduct complaint",
+      "title_en": "Premier Cho stands his ground amid official misconduct complaint",
+      "url": "https://focustaiwan.tw/politics/202612080016",
+      "date": "2026-12-08",
+      "note": "Source for: Premier defends refusing to countersign 11 bills and says nuclear power could return to energy plans"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "遭翁曉玲告發瀆職！卓揆：若副署11案 財政負擔逾兆元「不能將錯就錯」",
+      "title_en": "Accused of dereliction, premier says signing 11 bills would cost over NT$1 trillion",
+      "url": "https://news.ltn.com.tw/news/Taipei/breakingnews/5666206",
+      "date": "2026-12-08",
+      "note": "Source for: Premier defends refusing to countersign 11 bills and says nuclear power could return to energy plans"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "翁曉玲告發卓榮泰涉瀆職 總統府：國人更想看到普發1萬元的簡訊通知",
+      "title_en": "Presidential Office: people would rather see a text that the NT$10,000 has arrived",
+      "url": "https://udn.com/news/story/6656/9928174",
+      "date": "2026-12-08",
+      "note": "Source for: Premier defends refusing to countersign 11 bills and says nuclear power could return to energy plans"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "卓榮泰：未來若核二、三安全檢查確定可運轉 再調整能源配比",
+      "title_en": "Cho: energy mix will be adjusted if safety checks confirm Kuosheng and Maanshan can operate",
+      "url": "https://www.cna.com.tw/news/aipl/202612080139.aspx",
+      "date": "2026-12-08",
+      "note": "Source for: Premier defends refusing to countersign 11 bills and says nuclear power could return to energy plans"
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "卓榮泰鬆口！若核二、核三安全檢查確定「可再運轉」",
+      "title_en": "Cho opens the door if safety checks confirm the nuclear plants can restart",
+      "url": "https://www.chinatimes.com/realtimenews/20261208003743-260407",
+      "date": "2026-12-08",
+      "note": "Source for: Premier defends refusing to countersign 11 bills and says nuclear power could return to energy plans"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "【重磅快評】閣揆兼大法官 誰能制衡卓榮泰「一個人武林」？",
+      "title_en": "Commentary: a premier who doubles as grand justice — who can check him?",
+      "url": "https://udn.com/news/story/6656/9928042",
+      "date": "2026-12-08",
+      "note": "Source for: Premier defends refusing to countersign 11 bills and says nuclear power could return to energy plans"
+    },
+    {
+      "beat": "politics",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "卓揆算帳「破兆負擔」 賴士葆轟刻意叫窮",
+      "title_en": "Premier tallies a trillion-dollar burden; Lai Shyh-bao says he is pleading poverty",
+      "url": "https://news.tvbs.com.tw/politics/4062472",
+      "date": "2026-12-08",
+      "note": "Source for: Premier defends refusing to countersign 11 bills and says nuclear power could return to energy plans"
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "普發2萬不副署遭告發 莊瑞雄：憲政爭議鬧上法院貽笑大方",
+      "title_en": "Chuang Jui-hsiung: taking a constitutional dispute to criminal court is a farce",
+      "url": "https://www.setn.com/news/1951476",
+      "date": "2026-12-08",
+      "note": "Source for: Premier defends refusing to countersign 11 bills and says nuclear power could return to energy plans"
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "翁曉玲怒告卓榮泰！律師打臉：搞錯法律、轉移不敢倒閣的心虛",
+      "title_en": "Lawyer says Weng misread the law and is deflecting from not daring to topple the cabinet",
+      "url": "https://www.setn.com/news/1951337",
+      "date": "2026-12-08",
+      "note": "Source for: Premier defends refusing to countersign 11 bills and says nuclear power could return to energy plans"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "雙城論壇 陸委會：同意上海副市長盧山率團訪台",
+      "title_en": "Twin City Forum: MAC agrees to let Shanghai Vice Mayor Lu Shan lead delegation to Taiwan",
+      "url": "https://www.cna.com.tw/news/acn/202612080281.aspx",
+      "date": "2026-12-08",
+      "note": "Source for: Taiwan clears a Shanghai vice mayor to lead a forum delegation but bars two Taiwan affairs officials"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "聯審會審查批准雙城論壇！陸委會：同意上海副市長盧山率團訪台",
+      "title_en": "Joint review approves Twin City Forum visit; MAC agrees to Lu Shan leading delegation",
+      "url": "https://www.setn.com/news/1951651",
+      "date": "2026-12-08",
+      "note": "Source for: Taiwan clears a Shanghai vice mayor to lead a forum delegation but bars two Taiwan affairs officials"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "雙城論壇聯審會過關！陸委會：同意上海副市長盧山率團訪台",
+      "title_en": "Twin City Forum passes joint review; MAC approves Lu Shan's delegation",
+      "url": "https://news.tvbs.com.tw/politics/4062590",
+      "date": "2026-12-08",
+      "note": "Source for: Taiwan clears a Shanghai vice mayor to lead a forum delegation but bars two Taiwan affairs officials"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "獨家》上海副市長可率團參加雙城論壇 台辦正副主任禁止來台",
+      "title_en": "Exclusive: Shanghai vice mayor may lead forum delegation; Taiwan affairs office head and deputy barred",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5666912",
+      "date": "2026-12-08",
+      "note": "Source for: Taiwan clears a Shanghai vice mayor to lead a forum delegation but bars two Taiwan affairs officials"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "雙城論壇將登場 邱垂正喊話中共：應立即停止軍機艦擾台",
+      "title_en": "As forum nears, Chiu Chui-cheng tells Beijing to stop military incursions",
+      "url": "https://www.setn.com/news/1951599",
+      "date": "2026-12-08",
+      "note": "Source for: Taiwan clears a Shanghai vice mayor to lead a forum delegation but bars two Taiwan affairs officials"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "聯審會今審雙城論壇上海團名單 蔣萬安：尊重中央審查",
+      "title_en": "Joint review examines Shanghai delegation list; Chiang Wan-an says he respects the central review",
+      "url": "https://news.pts.org.tw/article/839190",
+      "date": "2026-12-08",
+      "note": "Source for: Taiwan clears a Shanghai vice mayor to lead a forum delegation but bars two Taiwan affairs officials"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "北市擬送件申請上海雙城論壇 蔣萬安：一切符合憲法規定",
+      "title_en": "Taipei to file application for Shanghai forum; Chiang says all complies with the Constitution",
+      "url": "https://news.pts.org.tw/article/838015",
+      "date": "2026-11-30",
+      "note": "Source for: Taiwan clears a Shanghai vice mayor to lead a forum delegation but bars two Taiwan affairs officials"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "陳吉寧落馬　中國副總理張國清兼任上海市委書記",
+      "title_en": "Chen Jining falls; Vice Premier Zhang Guoqing also becomes Shanghai party secretary",
+      "url": "https://www.cna.com.tw/news/acn/202612070246.aspx",
+      "date": "2026-12-07",
+      "note": "Source for: Taiwan clears a Shanghai vice mayor to lead a forum delegation but bars two Taiwan affairs officials"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "雙城論壇如期登場？蔣萬安曝進度 殷瑋：民進黨曾說樂觀其成",
+      "title_en": "Will the Twin City Forum go ahead? Chiang gives an update; Yin Wei says the DPP once welcomed it",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5665194",
+      "date": "2026-12-07",
+      "note": "Source for: Taiwan clears a Shanghai vice mayor to lead a forum delegation but bars two Taiwan affairs officials"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "11月CPI年增2.53%機票漲勢5年最大 短線外食漲幅居高",
+      "title_en": "November CPI up 2.53%; airfares rise most in five years; dining-out increases to stay high",
+      "url": "https://www.cna.com.tw/news/afe/202612080251.aspx",
+      "date": "2026-12-08",
+      "note": "Source for: Consumer prices rise 2.53 percent, a seventh month above the 2 percent alert line, before a central bank meeting"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "CPI inflation stays above 2% alert threshold for 7th straight month",
+      "title_en": "CPI inflation stays above 2% alert threshold for 7th straight month",
+      "url": "https://focustaiwan.tw/business/202612080026",
+      "date": "2026-12-08",
+      "note": "Source for: Consumer prices rise 2.53 percent, a seventh month above the 2 percent alert line, before a central bank meeting"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Economic Daily News",
+      "lean": "blue",
+      "title": "11月 CPI 年增擴大至2.53% 連七個月站上通膨警戒線",
+      "title_en": "November CPI rises to 2.53%, seventh month above the inflation alert line",
+      "url": "https://money.udn.com/money/story/10869/9927772",
+      "date": "2026-12-08",
+      "note": "Source for: Consumer prices rise 2.53 percent, a seventh month above the 2 percent alert line, before a central bank meeting"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Economic Daily News",
+      "lean": "blue",
+      "title": "外食費漲幅擴大至3.16% 11月CPI年增率升至2.53% 連七月破通膨警戒線",
+      "title_en": "Dining-out costs rise 3.16%; November CPI up 2.53%",
+      "url": "https://money.udn.com/money/story/10869/9927612",
+      "date": "2026-12-08",
+      "note": "Source for: Consumer prices rise 2.53 percent, a seventh month above the 2 percent alert line, before a central bank meeting"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "11月CPI年增2.53％連7月破2％ 外食費連6月漲3％以上",
+      "title_en": "November CPI up 2.53%, seventh month above 2%; dining-out up over 3% for six months",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5666720",
+      "date": "2026-12-08",
+      "note": "Source for: Consumer prices rise 2.53 percent, a seventh month above the 2 percent alert line, before a central bank meeting"
+    },
+    {
+      "beat": "economy",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "11月CPI再破通膨線 央行是否升息成焦點",
+      "title_en": "November CPI again above the alert line; focus on whether central bank raises rates",
+      "url": "https://www.setn.com/news/1951566",
+      "date": "2026-12-08",
+      "note": "Source for: Consumer prices rise 2.53 percent, a seventh month above the 2 percent alert line, before a central bank meeting"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Storm Media",
+      "lean": "independent",
+      "title": "通膨壓力越來越大！CPI漲幅連7月超過「警戒線」，外食費漲勢恐再升溫",
+      "title_en": "Inflation pressure grows: CPI above the alert line for seven months",
+      "url": "https://www.storm.mg/article/11189012",
+      "date": "2026-12-08",
+      "note": "Source for: Consumer prices rise 2.53 percent, a seventh month above the 2 percent alert line, before a central bank meeting"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Commercial Times",
+      "lean": "blue",
+      "title": "央行連10季按兵不動 12月會升息半碼？專家點出3大底氣 楊金龍盯3項指標",
+      "title_en": "After 10 quarters on hold, will the central bank raise rates by half a quarter-point in December?",
+      "url": "https://www.ctee.com.tw/news/20261205700579-430301",
+      "date": "2026-12-05",
+      "note": "Source for: Consumer prices rise 2.53 percent, a seventh month above the 2 percent alert line, before a central bank meeting"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Economic Daily News",
+      "lean": "blue",
+      "title": "12月升不升息？楊金龍揭三大指標 通膨、國際升息與放款熱度成關鍵",
+      "title_en": "Rate rise in December? Yang Chin-long names three indicators",
+      "url": "https://money.udn.com/money/story/5613/9881381",
+      "date": "2026-11-16",
+      "note": "Source for: Consumer prices rise 2.53 percent, a seventh month above the 2 percent alert line, before a central bank meeting"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "花蓮縣長選舉重新計票　2天完成111票箱查驗多項異常",
+      "title_en": "Hualien magistrate recount: 111 boxes checked in two days, several irregularities",
+      "url": "https://www.cna.com.tw/news/aipl/202612080027.aspx",
+      "date": "2026-12-08",
+      "note": "The Hualien court lists misplaced ballots and unsealed bags; the independent candidate's camp asks prosecutors to investigate."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "驗票第3天累計175過半票所 張峻競總：2張得票被混入用餘票袋",
+      "title_en": "Day 3 of recount passes halfway at 175 stations; two votes for Chang Chun found in unused-ballot bag",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5666901",
+      "date": "2026-12-08",
+      "note": "Hualien recount passes halfway; the court expects to finish all 344 stations by Dec. 11."
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "花蓮驗票又爆選務疏失！空白票袋竟藏有效票 張峻追回2票",
+      "title_en": "Hualien recount: valid ballots found in blank-ballot bag; Chang Chun regains two votes",
+      "url": "https://udn.com/news/story/125082/9927940",
+      "date": "2026-12-08",
+      "note": "Chang Chun's lawyers say two blank ballots were missing from one station's bag."
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "花蓮縣長選舉驗票「再爆異常」！空白票短少2張、領票3項數字全不符",
+      "title_en": "Hualien recount finds more irregularities: two blank ballots missing, three counts disagree",
+      "url": "https://www.setn.com/news/1951660",
+      "date": "2026-12-08",
+      "note": "Another account of day three in Hualien, with the lawyers' description of mismatched counts."
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "雲林縣長選戰驗票第二天　法院曝「最新進度」",
+      "title_en": "Yunlin recount day two: court gives progress",
+      "url": "https://www.setn.com/news/1951702",
+      "date": "2026-12-08",
+      "note": "Yunlin court says 187 of 638 stations and 110,448 ballots have been recounted, about 29.31 percent."
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "雲林驗票張嘉郡陣營抓溢領  劉建國陣營：別用放話的",
+      "title_en": "Yunlin recount: Chang Chia-chun camp cites excess ballots; Liu Chien-kuo camp says stop leaking claims",
+      "url": "https://www.chinatimes.com/realtimenews/20261208004278-260407",
+      "date": "2026-12-08",
+      "note": "Both Yunlin camps describe day two of the recount, with 105 boxes checked."
+    },
+    {
+      "beat": "politics",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "雲林縣長驗票第2天！不只溢票「4大狀況」　沒蓋騎縫章、紙袋破損",
+      "title_en": "Yunlin recount day two: beyond excess ballots, missing seals and torn bags",
+      "url": "https://news.tvbs.com.tw/politics/4062579",
+      "date": "2026-12-08",
+      "note": "The Kuomintang candidate's lawyer lists procedural lapses found in Yunlin."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "接中選會當選證書　何欣純：做全台中市民的市長",
+      "title_en": "Receiving her certificate, Ho Hsin-chun pledges to be mayor for all Taichung residents",
+      "url": "https://www.cna.com.tw/news/aloc/202612080095.aspx",
+      "date": "2026-12-08",
+      "note": "Taichung's mayor-elect from the governing party receives her certificate of election."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "中選會：尊重雲林花蓮法院驗票　縣長當選證書擇日致送、不影響交接",
+      "title_en": "Election commission defers Yunlin and Hualien certificates during recounts; handover unaffected",
+      "url": "https://www.cna.com.tw/news/aipl/202612070219.aspx",
+      "date": "2026-12-07",
+      "note": "The commission explains why it held back the winners' certificates in the two recount counties."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "擁百萬粉絲贏不了北市長　沈伯洋：個人撐量難往外擴",
+      "title_en": "Puma Shen: a million followers could not win Taipei; personal reach does not expand the base",
+      "url": "https://www.cna.com.tw/news/aipl/202612080158.aspx",
+      "date": "2026-12-08",
+      "note": "The governing party's defeated Taipei candidate reflects on his loss."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "卓榮泰：選舉順利落幕是民主勝利　中共無法與台灣相比",
+      "title_en": "Cho: the smooth election is a victory for democracy that Beijing cannot match",
+      "url": "https://www.cna.com.tw/news/aipl/202612080265.aspx",
+      "date": "2026-12-08",
+      "note": "The premier says China used disinformation and cyberattacks to try to influence the vote."
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "普發現金1萬元過年前可領！卓榮泰預告：明年或許增加其他福利",
+      "title_en": "NT$10,000 handout before Lunar New Year; Cho hints at more benefits next year",
+      "url": "https://udn.com/news/story/7238/9926481",
+      "date": "2026-12-08",
+      "note": "Detail of the premier's legal argument and the handout timetable."
+    },
+    {
+      "beat": "politics",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "黃敏惠打槍鄭麗文！被欽點出戰嘉義市立委補選　稱「忙著交接」",
+      "title_en": "Huang Min-hui, picked by Cheng Li-wun for the Chiayi by-election, says she is busy with the handover",
+      "url": "https://news.tvbs.com.tw/politics/4062439",
+      "date": "2026-12-08",
+      "note": "Chiayi's outgoing mayor puts off a decision on the legislative by-election."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "4天兩犯！中國海警再闖金門水域破壞區域和平 海巡全程監控、強勢驅離",
+      "title_en": "China coast guard enters Kinmen waters for the second time in four days",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5666952",
+      "date": "2026-12-08",
+      "note": "Four Chinese coast guard ships entered Kinmen's restricted waters for about three hours."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "台灣地方選舉遭中國認知戰鎖定 國防院揭共軍「311基地」涉入程度",
+      "title_en": "Defense institute details PLA Base 311 role in cognitive warfare aimed at Taiwan's local elections",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5666962",
+      "date": "2026-12-08",
+      "note": "Interim findings from Taiwanese, Japanese and Philippine researchers presented in Tokyo."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "MAC head opposes foreign agent registration plan floated by Cabinet",
+      "title_en": "MAC head opposes foreign agent registration plan floated by Cabinet",
+      "url": "https://focustaiwan.tw/politics/202612080011",
+      "date": "2026-12-08",
+      "note": "Mr. Chiu says registering agents of a hostile power would legitimize them, while backing tougher Anti-Infiltration Act penalties."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "藍委提案刪陸委會預算　綠：相信民眾會有不同看法",
+      "title_en": "KMT legislator proposes cutting MAC travel budget; DPP says public will disagree",
+      "url": "https://www.cna.com.tw/news/aipl/202612080141.aspx",
+      "date": "2026-12-08",
+      "note": "Budget fight over the Mainland Affairs Council's China travel funds."
+    },
+    {
+      "beat": "world",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "美日英等13國發共同聲明　關切中國跨國鎮壓惡化",
+      "title_en": "US, Japan, UK and 10 others voice concern over China's worsening transnational repression",
+      "url": "https://www.cna.com.tw/news/aopl/202612080300.aspx",
+      "date": "2026-12-08",
+      "note": "A Dec. 5 joint statement at the United Nations; Taiwan is not a signatory."
+    },
+    {
+      "beat": "world",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Already excluded, Taiwan's inclusion in Interpol backed by 9 allies",
+      "title_en": "Already excluded, Taiwan's inclusion in Interpol backed by 9 allies",
+      "url": "https://focustaiwan.tw/politics/202612080005",
+      "date": "2026-12-08",
+      "note": "Nine diplomatic allies backed Taiwan's participation after it was kept out of Interpol's meeting in Hong Kong."
+    },
+    {
+      "beat": "economy",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "快訊／台股震盪千點翻紅！台指期夜盤一度下墜　死守39K",
+      "title_en": "Taiex swings 1,000 points and closes higher",
+      "url": "https://news.tvbs.com.tw/money/4062625",
+      "date": "2026-12-08",
+      "note": "The Taiex closed up 90.53 points at 38,976.81 a day after its fourth-largest point drop."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Taiex edges up in reduced turnover ahead of Jensen Huang's testimony",
+      "title_en": "Taiex edges up in reduced turnover ahead of Jensen Huang's testimony",
+      "url": "https://focustaiwan.tw/business/202612080017",
+      "date": "2026-12-08",
+      "note": "Dealers cite caution before the Nvidia chief's U.S. House hearing."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Stabilization fund vows to maintain stock market stability, says no pullback",
+      "title_en": "Stabilization fund vows to maintain stock market stability, says no pullback",
+      "url": "https://focustaiwan.tw/business/202612080013",
+      "date": "2026-12-08",
+      "note": "The fund rejects reports that it has scaled back buying since its Nov. 6 authorization."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "金管會：台灣人壽遭駭客植入後門程式　初估影響54萬筆個資",
+      "title_en": "Regulator: hackers planted a backdoor at Taiwan Life; 545,329 personal records exposed",
+      "url": "https://www.cna.com.tw/news/afe/202612080295.aspx",
+      "date": "2026-12-08",
+      "note": "Financial regulator describes hacks at Taiwan Life and Shin Kong Life."
+    },
+    {
+      "beat": "culture",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "【文化普拉斯】從「父後七日」到「再生」　劉梓潔寫作20年奪金典獎年度大獎",
+      "title_en": "From Seven Days in Heaven to Rebirth: Liu Tzu-chieh wins the literary award's annual grand prize after 20 years of writing",
+      "url": "https://www.cna.com.tw/news/acul/202612085004.aspx",
+      "date": "2026-12-08",
+      "note": "Profile of the writer after she won the award's grand prize."
+    }
+  ]
+}

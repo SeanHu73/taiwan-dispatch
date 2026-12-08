@@ -1,0 +1,305 @@
+{
+  "id": "kmt-lawmakers-press-cheng-line-2028",
+  "date": "2026-12-08",
+  "beat": "politics",
+  "headline": "Kuomintang lawmakers press their chairwoman over her China line and the party's 2028 plans",
+  "headline_zh": "黃健豪直言鄭麗文路線「很有問題」 國民黨必須面對現實",
+  "context": "The Kuomintang lost six of the cities and counties it governed in the Nov. 28 local elections, and its leader met Xi Jinping earlier this year.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Members of the 國民黨 (Kuomintang) stepped up criticism of their chairwoman, 鄭麗文 (Cheng Li-wun), on Tuesday, 10 days after the party's losses in the local elections (九合一), with one legislator saying her line (路線) on China had cost its candidates votes. [1][2]",
+        "黃健豪 (Huang Chien-hao), a Kuomintang legislator from Taichung, told an online talk show that the party's brand and line had to change. [1][2] Asked about the view of 蕭旭岑 (Hsiao Hsu-tsen), a vice chairman, that Ms. Cheng's line was not at fault, he said, \"I think it is very problematic,\" China Times reported (translated). [1] He said voters unhappy with the governing party had still voted for it because \"everyone fears the Chinese Communists more,\" and asked what Ms. Cheng had gained from meeting 習近平 (Xi Jinping), China's leader, besides a photograph that was then put on billboards, TVBS reported (translated). [2] If she met Mr. Xi again next year, he said, \"it would really be over\" for the party's legislative candidates (translated). [2]",
+        "Mr. Huang said he was not insisting that Ms. Cheng step down, but that the leadership had to say how it would negotiate with the 民眾黨 (Taiwan People's Party) and when it would name candidates, and that waiting until June or July next year would be too late, the Central News Agency reported. [3] He also said that 盧秀燕 (Lu Shiow-yen), the outgoing mayor of Taichung and a leading prospect for the 2028 presidential nomination, would \"definitely announce\" that she will take on a major role once the camp's integration was complete (translated). [3] Ms. Lu has said she will report on her next steps later. [3]",
+        "秦慧珠 (Chin Hui-chu), a Kuomintang Taipei city councillor who lost her seat, proposed that Ms. Cheng give up the idea of running in 2028 and act as the party's \"team leader and head coach,\" add vice chairs from its homegrown faction (本土派) and set up a committee of senior figures to handle nominations. [4][5] She argued that an immediate resignation would leave the party electing a new chair within three months while other parties were choosing legislative candidates. [4][5] 柯志恩 (Ko Chih-en), a legislator who lost the Kaohsiung mayoral race, named Ms. Lu, 侯友宜 (Hou Yu-ih), 韓國瑜 (Han Kuo-yu) and 張善政 (Chang San-cheng) and urged those willing to run to declare after the Lunar New Year, the Liberty Times reported. [6]",
+        "陳以信 (Chen Yi-hsin), the party's culture and communications director, said its review of the cooperation with the Taiwan People's Party (藍白合) was not a rejection of it, and that party officials who had offered to resign remained in post until the review was finished. [7]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The Kuomintang held Taipei, New Taipei, Keelung and Taoyuan on Nov. 28 but lost Taichung, Hsinchu County, Yilan, Changhua, Chiayi City and Yunlin, leaving it with 11 local leaders, TVBS reported. [8] Ms. Cheng bowed in apology at the party's Central Standing Committee (中常會) on Dec. 2 and has said the party must move straight on to the legislative by-elections (立委補選) and the 2028 presidential race. [9]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "徐巧芯 (Hsu Chiao-hsin), a Kuomintang legislator, has warned that the party could be left with only 20 legislative seats in 2028, TVBS reported. [9] Mr. Huang told China Times he shared that concern and argued for standing firmly for the Republic of China and returning to the line of former President 馬英九 (Ma Ying-jeou), to bring campaigns back to livelihood and the economy. [1] Mr. Chen said the party's next tasks were the council speaker elections and eight legislative by-elections. [7]",
+        "羅淑蕾 (Lo Shu-lei), a former Kuomintang legislator, told an SETN talk show that the Taiwan People's Party would demand winnable districts in exchange for cooperation and warned the Kuomintang not to be \"sold and still help count the money\" (translated). [10]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Ms. Lu has not announced her plans. [3] TVBS reported Ms. Chin's proposals as three points and the Liberty Times as four. [4][5]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "blue",
+      "outlets": "China Times, TVBS",
+      "text": "Gave the most room to the Kuomintang's internal critics, quoting Mr. Huang and Ms. Chin at length and listing the names floated for the 2028 nomination."
+    },
+    {
+      "camp": "green",
+      "outlets": "Liberty Times, SETN",
+      "text": "Framed the criticism as pressure on Ms. Cheng to stand aside, and SETN aired warnings that cooperation with the Taiwan People's Party could weaken the Kuomintang."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency",
+      "text": "Reported the critics and the party's official response side by side, including Mr. Chen's account of how the cooperation review would proceed."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "黃健豪直言鄭麗文路線「很有問題」 國民黨必須面對現實",
+      "title_en": "Huang Chien-hao says Cheng Li-wun's line is 'very problematic'; the KMT must face reality",
+      "url": "https://www.chinatimes.com/realtimenews/20261208004259-260407",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 2,
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "轟鄭麗文路線「很有問題」！黃健豪開砲：明年若鄭習二會 立委不用選了",
+      "title_en": "Huang Chien-hao attacks Cheng Li-wun's line: if there is a second Cheng-Xi meeting next year, legislators need not run",
+      "url": "https://news.tvbs.com.tw/politics/4062400",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 3,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "盧秀燕動向受關注 藍委：整合後確定宣布承擔重任",
+      "title_en": "Attention on Lu Shiow-yen's plans; KMT legislator says she will announce she is taking on a major role after integration",
+      "url": "https://www.cna.com.tw/news/aipl/202612080250.aspx",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 4,
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "秦慧珠出招！要鄭麗文放棄參選2028 找這3人談總統提名",
+      "title_en": "Chin Hui-chu proposes Cheng Li-wun give up a 2028 run and bring others into nomination talks",
+      "url": "https://news.tvbs.com.tw/politics/4062517",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 5,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "藍營逼宮聲浪不斷！秦慧珠向鄭麗文提4大建言：放棄參選2028念頭",
+      "title_en": "Pressure in the blue camp continues; Chin Hui-chu gives Cheng Li-wun four suggestions, including dropping a 2028 run",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5666816",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 6,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "藍決戰2028 柯志恩點名盧秀燕、張善政4大咖農曆年後表態",
+      "title_en": "Ko Chih-en names Lu Shiow-yen, Chang San-cheng and two others, urges them to declare after Lunar New Year",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5666934",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 7,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "藍：檢討不代表否定藍白合 要讓未來機制更好",
+      "title_en": "KMT: reviewing blue-white cooperation does not mean rejecting it",
+      "url": "https://www.cna.com.tw/news/aipl/202612080105.aspx",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 8,
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "鄭麗文該辭黨主席？最新網路投票 「逾3.7萬人表態」破5成開轟",
+      "title_en": "Should Cheng Li-wun resign as party chair? An online vote of over 37,000",
+      "url": "https://news.tvbs.com.tw/politics/4062608",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 9,
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "怒開第一槍！他不忍了 要求鄭麗文「交出戰犯徐欣瑩」",
+      "title_en": "Huang Shih-hsiu demands Cheng Li-wun hold Hsu Hsin-ying responsible",
+      "url": "https://news.tvbs.com.tw/politics/4062251",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 10,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "藍白合恐成養虎為患？羅淑蕾重提黃國昌昔日名言：他藉此消滅國民黨",
+      "title_en": "Lo Shu-lei warns blue-white cooperation could backfire on the KMT",
+      "url": "https://www.setn.com/news/1951692",
+      "date": "2026-12-08"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "國民黨",
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "Kuomintang (KMT), the main opposition party (blue camp)."
+    },
+    {
+      "zh": "鄭麗文",
+      "pinyin": "zhèng lì wén",
+      "zhuyin": "ㄓㄥˋ ㄌㄧˋ ㄨㄣˊ",
+      "en": "Cheng Li-wun",
+      "note": "Chairwoman of the Kuomintang."
+    },
+    {
+      "zh": "九合一",
+      "pinyin": "jiǔ hé yī",
+      "zhuyin": "ㄐㄧㄡˇ ㄏㄜˊ ㄧ",
+      "en": "nine-in-one",
+      "note": "The nine-in-one local elections, in which nine levels of local office are chosen on one day."
+    },
+    {
+      "zh": "路線",
+      "pinyin": "lù xiàn",
+      "zhuyin": "ㄌㄨˋ ㄒㄧㄢˋ",
+      "en": "line, direction",
+      "note": "Literally 'route'; a party's political line or strategy."
+    },
+    {
+      "zh": "黃健豪",
+      "pinyin": "Huáng Jiànháo",
+      "zhuyin": "ㄏㄨㄤˊ ㄐㄧㄢˋ ㄏㄠˊ",
+      "en": "Huang Chien-hao",
+      "note": "Kuomintang legislator from Taichung."
+    },
+    {
+      "zh": "蕭旭岑",
+      "pinyin": "xiāo xù cén",
+      "zhuyin": "ㄒㄧㄠ ㄒㄩˋ ㄘㄣˊ",
+      "en": "Hsiao Hsu-tsen",
+      "note": "A vice chairman of the Kuomintang."
+    },
+    {
+      "zh": "習近平",
+      "pinyin": "xí jìn píng",
+      "zhuyin": "ㄒㄧˊ ㄐㄧㄣˋ ㄆㄧㄥˊ",
+      "en": "Xi Jinping",
+      "note": "Leader of China and the Chinese Communist Party."
+    },
+    {
+      "zh": "民眾黨",
+      "pinyin": "mín zhòng dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄓㄨㄥˋ ㄉㄤˇ",
+      "en": "Taiwan People's Party",
+      "note": "Taiwan People's Party (TPP), the smaller opposition party (white camp)."
+    },
+    {
+      "zh": "盧秀燕",
+      "pinyin": "lú xiù yàn",
+      "zhuyin": "ㄌㄨˊ ㄒㄧㄡˋ ㄧㄢˋ",
+      "en": "Lu Shiow-yen",
+      "note": "Mayor of Taichung, Kuomintang."
+    },
+    {
+      "zh": "秦慧珠",
+      "pinyin": "qín huì zhū",
+      "zhuyin": "ㄑㄧㄣˊ ㄏㄨㄟˋ ㄓㄨ",
+      "en": "Chin Hui-chu",
+      "note": "Kuomintang Taipei city councillor who lost her seat in 2026."
+    },
+    {
+      "zh": "本土派",
+      "pinyin": "běn tǔ pài",
+      "zhuyin": "ㄅㄣˇ ㄊㄨˇ ㄆㄞˋ",
+      "en": "homegrown faction",
+      "note": "Politicians whose base and outlook are rooted in Taiwan itself; in the Kuomintang, often its local leaders."
+    },
+    {
+      "zh": "柯志恩",
+      "pinyin": "kē zhì ēn",
+      "zhuyin": "ㄎㄜ ㄓˋ ㄣ",
+      "en": "Ko Chih-en",
+      "note": "Kuomintang legislator who lost the 2026 Kaohsiung mayoral race."
+    },
+    {
+      "zh": "侯友宜",
+      "pinyin": "hóu yǒu yí",
+      "zhuyin": "ㄏㄡˊ ㄧㄡˇ ㄧˊ",
+      "en": "Hou Yu-ih",
+      "note": "Outgoing mayor of New Taipei, Kuomintang."
+    },
+    {
+      "zh": "韓國瑜",
+      "pinyin": "hán guó yú",
+      "zhuyin": "ㄏㄢˊ ㄍㄨㄛˊ ㄩˊ",
+      "en": "Han Kuo-yu",
+      "note": "Speaker of the Legislative Yuan, Kuomintang."
+    },
+    {
+      "zh": "張善政",
+      "pinyin": "zhāng shàn zhèng",
+      "zhuyin": "ㄓㄤ ㄕㄢˋ ㄓㄥˋ",
+      "en": "Chang San-cheng",
+      "note": "Kuomintang mayor of Taoyuan."
+    },
+    {
+      "zh": "陳以信",
+      "pinyin": "Chén Yǐxìn",
+      "zhuyin": "ㄔㄣˊ ㄧˇ ㄒㄧㄣˋ",
+      "en": "Chen Yi-hsin",
+      "note": "Director of the Kuomintang's Culture and Communications Committee."
+    },
+    {
+      "zh": "藍白合",
+      "pinyin": "lán bái hé",
+      "zhuyin": "ㄌㄢˊ ㄅㄞˊ ㄏㄜˊ",
+      "en": "blue-white cooperation",
+      "note": "Alliance of the Kuomintang (blue) and the Taiwan People's Party (white)."
+    },
+    {
+      "zh": "中常會",
+      "pinyin": "zhōng cháng huì",
+      "zhuyin": "ㄓㄨㄥ ㄔㄤˊ ㄏㄨㄟˋ",
+      "en": "Central Standing Committee",
+      "note": "The Kuomintang's main decision-making body, which meets weekly."
+    },
+    {
+      "zh": "立委補選",
+      "pinyin": "lì wěi bǔ xuǎn",
+      "zhuyin": "ㄌㄧˋ ㄨㄟˇ ㄅㄨˇ ㄒㄩㄢˇ",
+      "en": "legislative by-election",
+      "note": "A by-election to fill a vacant seat in the Legislative Yuan."
+    },
+    {
+      "zh": "徐巧芯",
+      "pinyin": "xú qiǎo xīn",
+      "zhuyin": "ㄒㄩˊ ㄑㄧㄠˇ ㄒㄧㄣ",
+      "en": "Hsu Chiao-hsin",
+      "note": "Kuomintang legislator from Taipei."
+    },
+    {
+      "zh": "馬英九",
+      "pinyin": "mǎ yīng jiǔ",
+      "zhuyin": "ㄇㄚˇ ㄧㄥ ㄐㄧㄡˇ",
+      "en": "Ma Ying-jeou",
+      "note": "Former president of Taiwan, Kuomintang, in office 2008-2016."
+    },
+    {
+      "zh": "羅淑蕾",
+      "pinyin": "luó shú lěi",
+      "zhuyin": "ㄌㄨㄛˊ ㄕㄨˊ ㄌㄟˇ",
+      "en": "Lo Shu-lei",
+      "note": "Former Kuomintang legislator and political commentator."
+    }
+  ],
+  "chart": null
+}

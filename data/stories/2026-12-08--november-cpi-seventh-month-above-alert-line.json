@@ -1,0 +1,280 @@
+{
+  "id": "november-cpi-seventh-month-above-alert-line",
+  "date": "2026-12-08",
+  "beat": "economy",
+  "headline": "Consumer prices rise 2.53 percent, a seventh month above the 2 percent alert line, before a central bank meeting",
+  "headline_zh": "11月CPI年增2.53%機票漲勢5年最大　短線外食漲幅居高",
+  "context": "Taiwan treats 2 percent inflation as an alert threshold; the central bank has held its policy rate at 2 percent for 10 straight quarters.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Taiwan's consumer price index (消費者物價指數) rose 2.53 percent in November from a year earlier, up from 2.35 percent in October and the seventh straight month above the 2 percent alert line (警戒線), the 主計總處 (Directorate-General of Budget, Accounting and Statistics) said on Tuesday. [1][2] Core prices, which exclude fruit, vegetables and energy, rose 2.31 percent. [1][2]",
+        "Transportation and communications costs rose 4.68 percent, the most of the seven categories, as fuel costs (油料費) climbed 14.32 percent and airfares rose 14.34 percent, the largest increase in five years, because of higher fuel surcharges and airport service fees. [1][3] Dining-out costs (外食費) rose 3.16 percent, up from 3.01 percent in October and a sixth month above 3 percent. [1][4] A basket of 17 household necessities tracked by the cabinet rose 2.3 percent, led by laundry detergent, up 8.43 percent. [5][7]",
+        "Prices of educational equipment, including computers, rose 9.84 percent, which the Economic Daily News reported was the largest increase since the series began in January 1982, as memory chip (記憶體) prices climbed on demand from artificial intelligence. [3][5] 蔡秀慧 (Tsai Hsiu-hui), a specialist at the agency, said such components were mainly imported to make exports and that there was no sign of imported inflation (輸入性通膨). [1][3]",
+        "Ms. Tsai said the October figure had been held down because last year's Mid-Autumn Festival fell in October; September and October together averaged 2.55 percent. [1][3] She expected December inflation to be about the same as November's, with dining-out costs rising further as restaurants raise prices at the start of the year, and said the full-year rate should be close to the agency's 2.07 percent forecast. [1][3] Prices rose 2.04 percent on average in the first 11 months. [2][3]",
+        "Upstream, the producer price index (生產者物價指數) rose 20.14 percent from a year earlier [2][6], and import prices rose 31.47 percent in Taiwan dollar terms. [1][2] Ms. Tsai said OPEC's average spot crude price had fallen to US$88.72 a barrel in November after topping US$100 in September and October, which should ease cost pressure if it continues. [3][7]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The central bank's board is scheduled to meet on Dec. 17, the Commercial Times reported. [8] Its governor, 楊金龍 (Yang Chin-long), told legislators in November that the board would weigh inflation this year and next, other countries' rate moves and domestic lending before deciding whether to raise rates (升息). [9]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Financial groups broadly expect a rate increase, the Commercial Times reported. [8] 吳孟道 (Wu Meng-tao), a division director at the Taiwan Institute of Economic Research, told the Central News Agency, as cited by the Commercial Times, that strong growth, money supply above the bank's reference range and record excess savings gave room for a half-quarter-point (半碼) rise, but warned that higher rates could strain traditional industries and small businesses and that falling oil prices reduced the pressure. [8] The same report said Fitch Ratings expected no rate increase this year or next. [8] SETN said the market was watching whether the bank would raise rates over inflation. [6]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Analysts differ on whether the central bank will raise rates on Dec. 17. [8] Outlets gave different figures for the rise in bath products, 5.05 percent in Storm Media and 5.5 percent in the Liberty Times. [5][7]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "blue",
+      "outlets": "Economic Daily News, Commercial Times",
+      "text": "Stressed that prices remain under pressure, including the record rise in computer prices, and focused on the case for a rate increase."
+    },
+    {
+      "camp": "green",
+      "outlets": "Liberty Times, SETN",
+      "text": "Reported the same figures with emphasis on dining-out and household goods, and on whether the central bank will act; coverage did not differ much from the blue camp's."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Focus Taiwan, Storm Media",
+      "text": "Gave the statistics agency's explanation at length, including its view that inflation is moderate and not imported."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "11月CPI年增2.53%機票漲勢5年最大 短線外食漲幅居高",
+      "title_en": "November CPI up 2.53%; airfares rise most in five years; dining-out increases to stay high",
+      "url": "https://www.cna.com.tw/news/afe/202612080251.aspx",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 2,
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "CPI inflation stays above 2% alert threshold for 7th straight month",
+      "title_en": "CPI inflation stays above 2% alert threshold for 7th straight month",
+      "url": "https://focustaiwan.tw/business/202612080026",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 3,
+      "outlet": "Economic Daily News",
+      "lean": "blue",
+      "title": "11月 CPI 年增擴大至2.53% 連七個月站上通膨警戒線",
+      "title_en": "November CPI rises to 2.53%, seventh month above the inflation alert line",
+      "url": "https://money.udn.com/money/story/10869/9927772",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 4,
+      "outlet": "Economic Daily News",
+      "lean": "blue",
+      "title": "外食費漲幅擴大至3.16% 11月CPI年增率升至2.53% 連七月破通膨警戒線",
+      "title_en": "Dining-out costs rise 3.16%; November CPI up 2.53%",
+      "url": "https://money.udn.com/money/story/10869/9927612",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 5,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "11月CPI年增2.53％連7月破2％ 外食費連6月漲3％以上",
+      "title_en": "November CPI up 2.53%, seventh month above 2%; dining-out up over 3% for six months",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5666720",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 6,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "11月CPI再破通膨線 央行是否升息成焦點",
+      "title_en": "November CPI again above the alert line; focus on whether central bank raises rates",
+      "url": "https://www.setn.com/news/1951566",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 7,
+      "outlet": "Storm Media",
+      "lean": "independent",
+      "title": "通膨壓力越來越大！CPI漲幅連7月超過「警戒線」，外食費漲勢恐再升溫",
+      "title_en": "Inflation pressure grows: CPI above the alert line for seven months",
+      "url": "https://www.storm.mg/article/11189012",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 8,
+      "outlet": "Commercial Times",
+      "lean": "blue",
+      "title": "央行連10季按兵不動 12月會升息半碼？專家點出3大底氣 楊金龍盯3項指標",
+      "title_en": "After 10 quarters on hold, will the central bank raise rates by half a quarter-point in December?",
+      "url": "https://www.ctee.com.tw/news/20261205700579-430301",
+      "date": "2026-12-05"
+    },
+    {
+      "n": 9,
+      "outlet": "Economic Daily News",
+      "lean": "blue",
+      "title": "12月升不升息？楊金龍揭三大指標 通膨、國際升息與放款熱度成關鍵",
+      "title_en": "Rate rise in December? Yang Chin-long names three indicators",
+      "url": "https://money.udn.com/money/story/5613/9881381",
+      "date": "2026-11-16"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "消費者物價指數",
+      "pinyin": "xiāo fèi zhě wù jià zhǐ shù",
+      "zhuyin": "ㄒㄧㄠ ㄈㄟˋ ㄓㄜˇ ㄨˋ ㄐㄧㄚˋ ㄓˇ ㄕㄨˋ",
+      "en": "consumer price index",
+      "note": "The main measure of inflation, usually shortened to CPI."
+    },
+    {
+      "zh": "警戒線",
+      "pinyin": "jǐng jiè xiàn",
+      "zhuyin": "ㄐㄧㄥˇ ㄐㄧㄝˋ ㄒㄧㄢˋ",
+      "en": "alert line",
+      "note": "A threshold that signals concern; for inflation in Taiwan, 2 percent."
+    },
+    {
+      "zh": "主計總處",
+      "pinyin": "zhǔ jì zǒng chù",
+      "zhuyin": "ㄓㄨˇ ㄐㄧˋ ㄗㄨㄥˇ ㄔㄨˋ",
+      "en": "Directorate-General of Budget, Accounting and Statistics",
+      "note": "Directorate-General of Budget, Accounting and Statistics (DGBAS), the cabinet statistics agency."
+    },
+    {
+      "zh": "油料費",
+      "pinyin": "yóu liào fèi",
+      "zhuyin": "ㄧㄡˊ ㄌㄧㄠˋ ㄈㄟˋ",
+      "en": "fuel costs",
+      "note": "The CPI item for gasoline and other vehicle fuel."
+    },
+    {
+      "zh": "外食費",
+      "pinyin": "wài shí fèi",
+      "zhuyin": "ㄨㄞˋ ㄕˊ ㄈㄟˋ",
+      "en": "dining-out costs",
+      "note": "The CPI item for meals bought outside the home, closely watched in Taiwan."
+    },
+    {
+      "zh": "記憶體",
+      "pinyin": "jì yì tǐ",
+      "zhuyin": "ㄐㄧˋ ㄧˋ ㄊㄧˇ",
+      "en": "memory chips",
+      "note": "Computer memory such as DRAM; prices have risen with AI demand."
+    },
+    {
+      "zh": "蔡秀慧",
+      "pinyin": "cài xiù huì",
+      "zhuyin": "ㄘㄞˋ ㄒㄧㄡˋ ㄏㄨㄟˋ",
+      "en": "Tsai Hsiu-hui",
+      "note": "Senior specialist at the statistics agency who briefs on prices."
+    },
+    {
+      "zh": "輸入性通膨",
+      "pinyin": "shū rù xìng tōng péng",
+      "zhuyin": "ㄕㄨ ㄖㄨˋ ㄒㄧㄥˋ ㄊㄨㄥ ㄆㄥˊ",
+      "en": "imported inflation",
+      "note": "Inflation driven by rising prices of imported goods."
+    },
+    {
+      "zh": "生產者物價指數",
+      "pinyin": "shēng chǎn zhě wù jià zhǐ shù",
+      "zhuyin": "ㄕㄥ ㄔㄢˇ ㄓㄜˇ ㄨˋ ㄐㄧㄚˋ ㄓˇ ㄕㄨˋ",
+      "en": "producer price index",
+      "note": "A measure of prices producers pay and receive, often a lead on consumer prices."
+    },
+    {
+      "zh": "楊金龍",
+      "pinyin": "Yáng Jīnlóng",
+      "zhuyin": "ㄧㄤˊ ㄐㄧㄣ ㄌㄨㄥˊ",
+      "en": "Yang Chin-long",
+      "note": "Governor of Taiwan's central bank."
+    },
+    {
+      "zh": "升息",
+      "pinyin": "shēng xí",
+      "zhuyin": "ㄕㄥ ㄒㄧˊ",
+      "en": "rate increase",
+      "note": "Raising interest rates."
+    },
+    {
+      "zh": "吳孟道",
+      "pinyin": "wú mèng dào",
+      "zhuyin": "ㄨˊ ㄇㄥˋ ㄉㄠˋ",
+      "en": "Wu Meng-tao",
+      "note": "Division director at the Taiwan Institute of Economic Research."
+    },
+    {
+      "zh": "半碼",
+      "pinyin": "bàn mǎ",
+      "zhuyin": "ㄅㄢˋ ㄇㄚˇ",
+      "en": "half a notch",
+      "note": "One 碼 is 0.25 percentage point, so half a 碼 is 0.125 point."
+    }
+  ],
+  "chart": {
+    "title": "Transportation and communications led November's price rise",
+    "subtitle": "Change in consumer prices from November 2025, by category, percent",
+    "type": "bar",
+    "rows": [
+      {
+        "label": "All items",
+        "value": 2.53,
+        "party": null
+      },
+      {
+        "label": "Transport and communications",
+        "value": 4.68,
+        "party": null
+      },
+      {
+        "label": "Education and entertainment",
+        "value": 3.22,
+        "party": null
+      },
+      {
+        "label": "Food",
+        "value": 2.48,
+        "party": null
+      },
+      {
+        "label": "Housing",
+        "value": 2.12,
+        "party": null
+      },
+      {
+        "label": "Miscellaneous",
+        "value": 1.64,
+        "party": null
+      },
+      {
+        "label": "Medicine and health care",
+        "value": 0.86,
+        "party": null
+      },
+      {
+        "label": "Clothing",
+        "value": 0.79,
+        "party": null
+      }
+    ],
+    "source": "Directorate-General of Budget, Accounting and Statistics, as reported by Economic Daily News",
+    "source_url": "https://money.udn.com/money/story/10869/9927772"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "audit": {
+    "checked": 168,
+    "corrected": 14,
+    "removed": 3
+  },
+  "blocked": [
+    "Liberty Times (ltn.com.tw) - HTTP 403 to direct requests; its articles were read through the WebFetch tool as summaries, so no Liberty Times wording is quoted",
+    "Taipei Times (taipeitimes.com) - HTTP 403 to direct requests",
+    "FTV (ftvnews.com.tw) - realtime and article pages returned HTTP 404",
+    "Reuters (HTTP 401), AP (HTTP 403), The Guardian (HTTP 403), The Diplomat (HTTP 403), Bloomberg (HTTP 403) and the BBC Taiwan topic page (HTTP 404) - not readable; no international wire report on the day's stories was read",
+    "Nikkei Asia - paywalled; only the opening lines of two Kuomintang analysis pieces were visible, and they were not used",
+    "Rti (rti.org.tw) - request timed out"
+  ],
+  "date": "2026-12-08",
+  "sentence": "Kuomintang lawmakers press their chairwoman over her China line, the premier defends refusing to sign 11 bills, Taiwan clears a Shanghai forum delegation, and inflation stays above 2 percent.",
+  "source_count": 75,
+  "stories": [
+    {
+      "beat": "politics",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ],
+      "context": "The Kuomintang lost six of the cities and counties it governed in the Nov. 28 local elections, and its leader met Xi Jinping earlier this year.",
+      "headline": "Kuomintang lawmakers press their chairwoman over her China line and the party's 2028 plans",
+      "headline_zh": "黃健豪直言鄭麗文路線「很有問題」 國民黨必須面對現實",
+      "id": "kmt-lawmakers-press-cheng-line-2028"
+    },
+    {
+      "beat": "politics",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ],
+      "context": "Taiwan's opposition parties hold a legislative majority; a law takes effect only when the premier countersigns the president's promulgation.",
+      "headline": "Premier defends refusing to countersign 11 bills and says nuclear power could return to energy plans",
+      "headline_zh": "卓榮泰：若副署違法違憲法案　國家財政空洞化",
+      "id": "cho-defends-countersign-refusals-nuclear-mix"
+    },
+    {
+      "beat": "cross-strait",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ],
+      "context": "Taipei and Shanghai hold an annual Twin City Forum, one of the few official cross-strait channels still running; Taipei hosts it this year.",
+      "headline": "Taiwan clears a Shanghai vice mayor to lead a forum delegation but bars two Taiwan affairs officials",
+      "headline_zh": "雙城論壇　陸委會：同意上海副市長盧山率團訪台",
+      "id": "twin-city-forum-shanghai-delegation-approved"
+    },
+    {
+      "beat": "economy",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ],
+      "context": "Taiwan treats 2 percent inflation as an alert threshold; the central bank has held its policy rate at 2 percent for 10 straight quarters.",
+      "headline": "Consumer prices rise 2.53 percent, a seventh month above the 2 percent alert line, before a central bank meeting",
+      "headline_zh": "11月CPI年增2.53%機票漲勢5年最大　短線外食漲幅居高",
+      "id": "november-cpi-seventh-month-above-alert-line"
+    }
+  ],
+  "week": "2026-12-07",
+  "written_hour": 22
+}

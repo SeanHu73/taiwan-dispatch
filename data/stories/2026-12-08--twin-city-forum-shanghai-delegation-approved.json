@@ -1,0 +1,266 @@
+{
+  "id": "twin-city-forum-shanghai-delegation-approved",
+  "date": "2026-12-08",
+  "beat": "cross-strait",
+  "headline": "Taiwan clears a Shanghai vice mayor to lead a forum delegation but bars two Taiwan affairs officials",
+  "headline_zh": "雙城論壇　陸委會：同意上海副市長盧山率團訪台",
+  "context": "Taipei and Shanghai hold an annual Twin City Forum, one of the few official cross-strait channels still running; Taipei hosts it this year.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "A government joint review committee (聯審會) on Tuesday approved a visit by 盧山 (Lu Shan), a vice mayor of Shanghai, to lead his city's delegation to the 雙城論壇 (Twin City Forum) in Taipei, the 陸委會 (Mainland Affairs Council) said. [1][2] The head and a deputy head of Shanghai's Taiwan affairs office (台辦), 金梅 (Jin Mei) and 李驍東 (Li Xiaodong), were not allowed to come, the Liberty Times and SETN reported. [2][4]",
+        "The council said the Taipei city government had invited the Shanghai officials for \"short-term professional exchange\" (短期專業交流), and that the committee, convened by the 內政部 (Ministry of the Interior)'s immigration agency, had agreed to let Mr. Lu lead the group. [1] It referred other questions to the city government. [2] The delegation numbers about 100, most of them officials, according to the Liberty Times and TVBS. [3][4]",
+        "邱垂正 (Chiu Chui-cheng), the council's minister, has said that Taiwan has in principle barred directors and deputy directors of China's Taiwan affairs offices since Beijing issued guidelines in 2024 on punishing supporters of Taiwan independence, and pointed to what he called China's transnational repression of Taiwanese. [1] Exceptions are possible when a Taiwanese business association recommends an official and the 海基會 (Straits Exchange Foundation) endorses it, he said, but no such recommendation had been made for Shanghai's office, so the usual ban applied. [1] SETN reported that he said the government would vet the visit to keep out risk and united front (統戰) work. [2]",
+        "Asked whether Chinese military flights near Taiwan had dropped during the review, Mr. Chiu said the incursions had gone on \"almost every day\" since 2022 and had little to do with the forum, and called on Beijing to stop them. [5] 蔣萬安 (Chiang Wan-an), the mayor of Taipei, said he respected the central government's review and that the city followed principles of parity, dignity, goodwill and reciprocity, the Public Television Service reported. [6] He did not say whether the forum would be held next week. [6]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "Shanghai usually sends a vice mayor when Taipei hosts the forum, including 華源 (Hua Yuan) in 2024, the Public Television Service reported on Nov. 30. [7] Taipei had planned this year's forum for a weekday in mid- to late December, over three days and two nights, focused on urban disaster prevention, with two memorandums of cooperation (合作備忘錄) to be signed, including one on the fashion industry. [7] On Monday Beijing named Vice Premier 張國清 (Zhang Guoqing) Shanghai's party secretary after his predecessor was placed under investigation, the Central News Agency reported. [8]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "TVBS described the decision as clearing the way for the forum, which 殷瑋 (Yin Wei), head of the Taipei city government's research, development and evaluation commission, called on Monday the only official exchange platform between the two sides, the Liberty Times reported. [3][9] Mr. Chiu said the government would weigh recent cross-strait conditions in deciding on entry. [5] Earlier, 沈伯洋 (Puma Shen), the governing party's defeated Taipei mayoral candidate, had urged the city to avoid exchanges on artificial intelligence, medicine and disaster prevention, while a Kuomintang city councillor said such exchanges were necessary for communication as long as national security was not involved, the Public Television Service reported. [7]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Neither the council nor the city has announced the forum's date. [2][6] The council did not say whether any other members of the delegation were refused, referring questions to the city government. [2]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times, SETN",
+      "text": "Led with the ban on the two Taiwan affairs officials and Mr. Chiu's call for Beijing to stop military incursions."
+    },
+    {
+      "camp": "blue",
+      "outlets": "TVBS",
+      "text": "Led with the approval clearing the forum and noted that the council left the remaining details to the Taipei city government."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Public Television Service",
+      "text": "Reported the decision with the council's legal rationale since 2024 and Mr. Chiang's statement that he respected the review."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "雙城論壇 陸委會：同意上海副市長盧山率團訪台",
+      "title_en": "Twin City Forum: MAC agrees to let Shanghai Vice Mayor Lu Shan lead delegation to Taiwan",
+      "url": "https://www.cna.com.tw/news/acn/202612080281.aspx",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 2,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "聯審會審查批准雙城論壇！陸委會：同意上海副市長盧山率團訪台",
+      "title_en": "Joint review approves Twin City Forum visit; MAC agrees to Lu Shan leading delegation",
+      "url": "https://www.setn.com/news/1951651",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 3,
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "雙城論壇聯審會過關！陸委會：同意上海副市長盧山率團訪台",
+      "title_en": "Twin City Forum passes joint review; MAC approves Lu Shan's delegation",
+      "url": "https://news.tvbs.com.tw/politics/4062590",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 4,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "獨家》上海副市長可率團參加雙城論壇 台辦正副主任禁止來台",
+      "title_en": "Exclusive: Shanghai vice mayor may lead forum delegation; Taiwan affairs office head and deputy barred",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5666912",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 5,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "雙城論壇將登場 邱垂正喊話中共：應立即停止軍機艦擾台",
+      "title_en": "As forum nears, Chiu Chui-cheng tells Beijing to stop military incursions",
+      "url": "https://www.setn.com/news/1951599",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 6,
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "聯審會今審雙城論壇上海團名單 蔣萬安：尊重中央審查",
+      "title_en": "Joint review examines Shanghai delegation list; Chiang Wan-an says he respects the central review",
+      "url": "https://news.pts.org.tw/article/839190",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 7,
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "北市擬送件申請上海雙城論壇 蔣萬安：一切符合憲法規定",
+      "title_en": "Taipei to file application for Shanghai forum; Chiang says all complies with the Constitution",
+      "url": "https://news.pts.org.tw/article/838015",
+      "date": "2026-11-30"
+    },
+    {
+      "n": 8,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "陳吉寧落馬　中國副總理張國清兼任上海市委書記",
+      "title_en": "Chen Jining falls; Vice Premier Zhang Guoqing also becomes Shanghai party secretary",
+      "url": "https://www.cna.com.tw/news/acn/202612070246.aspx",
+      "date": "2026-12-07"
+    },
+    {
+      "n": 9,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "雙城論壇如期登場？蔣萬安曝進度 殷瑋：民進黨曾說樂觀其成",
+      "title_en": "Will the Twin City Forum go ahead? Chiang gives an update; Yin Wei says the DPP once welcomed it",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5665194",
+      "date": "2026-12-07"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "聯審會",
+      "pinyin": "lián shěn huì",
+      "zhuyin": "ㄌㄧㄢˊ ㄕㄣˇ ㄏㄨㄟˋ",
+      "en": "joint review committee",
+      "note": "An interagency panel that vets visits to Taiwan by Chinese officials."
+    },
+    {
+      "zh": "盧山",
+      "pinyin": "lú shān",
+      "zhuyin": "ㄌㄨˊ ㄕㄢ",
+      "en": "Lu Shan",
+      "note": "Shanghai vice mayor who oversees Taiwan affairs."
+    },
+    {
+      "zh": "雙城論壇",
+      "pinyin": "shuāng chéng lùn tán",
+      "zhuyin": "ㄕㄨㄤ ㄔㄥˊ ㄌㄨㄣˋ ㄊㄢˊ",
+      "en": "Twin City Forum",
+      "note": "The annual Taipei-Shanghai city forum."
+    },
+    {
+      "zh": "陸委會",
+      "pinyin": "lù wěi huì",
+      "zhuyin": "ㄌㄨˋ ㄨㄟˇ ㄏㄨㄟˋ",
+      "en": "Mainland Affairs Council",
+      "note": "Mainland Affairs Council, the cabinet agency for China policy."
+    },
+    {
+      "zh": "台辦",
+      "pinyin": "tái bàn",
+      "zhuyin": "ㄊㄞˊ ㄅㄢˋ",
+      "en": "Taiwan affairs office",
+      "note": "Chinese government offices handling Taiwan, nationally and in each province or city."
+    },
+    {
+      "zh": "金梅",
+      "pinyin": "jīn méi",
+      "zhuyin": "ㄐㄧㄣ ㄇㄟˊ",
+      "en": "Jin Mei",
+      "note": "Director of Shanghai's Taiwan affairs office."
+    },
+    {
+      "zh": "李驍東",
+      "pinyin": "lǐ xiāo dōng",
+      "zhuyin": "ㄌㄧˇ ㄒㄧㄠ ㄉㄨㄥ",
+      "en": "Li Xiaodong",
+      "note": "A deputy director of Shanghai's Taiwan affairs office."
+    },
+    {
+      "zh": "短期專業交流",
+      "pinyin": "duǎn qí zhuān yè jiāo liú",
+      "zhuyin": "ㄉㄨㄢˇ ㄑㄧˊ ㄓㄨㄢ ㄧㄝˋ ㄐㄧㄠ ㄌㄧㄡˊ",
+      "en": "short-term professional exchange",
+      "note": "A visa category under which Chinese officials may visit Taiwan."
+    },
+    {
+      "zh": "內政部",
+      "pinyin": "nèizhèngbù",
+      "zhuyin": "ㄋㄟˋ ㄓㄥˋ ㄅㄨˋ",
+      "en": "Ministry of the Interior",
+      "note": "The ministry in charge of police, household registration and election law."
+    },
+    {
+      "zh": "邱垂正",
+      "pinyin": "Qiū Chuízhèng",
+      "zhuyin": "ㄑㄧㄡ ㄔㄨㄟˊ ㄓㄥˋ",
+      "en": "Chiu Chui-cheng",
+      "note": "Minister of the Mainland Affairs Council."
+    },
+    {
+      "zh": "海基會",
+      "pinyin": "hǎi jī huì",
+      "zhuyin": "ㄏㄞˇ ㄐㄧ ㄏㄨㄟˋ",
+      "en": "Straits Exchange Foundation",
+      "note": "Taiwan's semi-official body for dealings with China."
+    },
+    {
+      "zh": "統戰",
+      "pinyin": "tǒng zhàn",
+      "zhuyin": "ㄊㄨㄥˇ ㄓㄢˋ",
+      "en": "united front",
+      "note": "The Chinese Communist Party's work to win over groups outside it; Taiwan uses it for Beijing's influence efforts."
+    },
+    {
+      "zh": "蔣萬安",
+      "pinyin": "jiǎng wàn ān",
+      "zhuyin": "ㄐㄧㄤˇ ㄨㄢˋ ㄢ",
+      "en": "Chiang Wan-an",
+      "note": "Mayor of Taipei, Kuomintang."
+    },
+    {
+      "zh": "華源",
+      "pinyin": "huá yuán",
+      "zhuyin": "ㄏㄨㄚˊ ㄩㄢˊ",
+      "en": "Hua Yuan",
+      "note": "Shanghai vice mayor who led the city's 2024 forum delegation to Taipei."
+    },
+    {
+      "zh": "合作備忘錄",
+      "pinyin": "hé zuò bèi wàng lù",
+      "zhuyin": "ㄏㄜˊ ㄗㄨㄛˋ ㄅㄟˋ ㄨㄤˋ ㄌㄨˋ",
+      "en": "memorandum of cooperation",
+      "note": "A signed agreement on joint work, such as those Taipei and Shanghai sign at the forum."
+    },
+    {
+      "zh": "張國清",
+      "pinyin": "zhāng guó qīng",
+      "zhuyin": "ㄓㄤ ㄍㄨㄛˊ ㄑㄧㄥ",
+      "en": "Zhang Guoqing",
+      "note": "Chinese vice premier, Politburo member and, from Dec. 2026, Shanghai party secretary."
+    },
+    {
+      "zh": "殷瑋",
+      "pinyin": "yīn wěi",
+      "zhuyin": "ㄧㄣ ㄨㄟˇ",
+      "en": "Yin Wei",
+      "note": "Taipei city government official."
+    },
+    {
+      "zh": "沈伯洋",
+      "pinyin": "shěn bó yáng",
+      "zhuyin": "ㄕㄣˇ ㄅㄛˊ ㄧㄤˊ",
+      "en": "Puma Shen",
+      "note": "Democratic Progressive Party legislator and the party's 2026 candidate for mayor of Taipei."
+    }
+  ],
+  "chart": null
+}
