@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-09",
+  "week": "2026-12-07",
+  "written_hour": 22,
+  "sentence": "Exports grow for a record 37th month, the Kuomintang's chairwoman promises the strongest 2028 ticket, President Lai backs his premier on the handout, and Taipei pushes back on South Africa and Lithuania.",
+  "source_count": 74,
+  "blocked": [
+    "Liberty Times (ltn.com.tw) - HTTP 403 to direct requests; its articles were read through the WebFetch tool as summaries, and its 'News 360' KMT piece returned no article body",
+    "Taipei Times (taipeitimes.com) - HTTP 403 to direct article requests after the front page loaded; two articles were read through WebFetch",
+    "FTV (ftvnews.com.tw) - realtime page returned HTTP 404",
+    "Reuters (HTTP 401), AP (HTTP 403), The Guardian (HTTP 403), The Diplomat (HTTP 403) - not readable",
+    "Nikkei Asia - paywalled; only the opening lines of two articles were visible",
+    "CommonWealth (cw.com.tw) - HTTP 403"
+  ],
+  "audit": {
+    "checked": 162,
+    "corrected": 4,
+    "removed": 3
+  },
+  "stories": [
+    {
+      "id": "november-exports-37-month-streak",
+      "beat": "economy",
+      "headline": "Exports grow for a record 37th month and pass US$800 billion for the year so far",
+      "headline_zh": "11月出口連37紅寫史上最長紀錄　前11月破8千億美元創高",
+      "context": "Taiwan's exports, led by chips and AI servers, have grown from a year earlier every month since November 2023, the longest run on record.",
+      "camps": [
+        "blue",
+        "green",
+        "independent",
+        "international"
+      ]
+    },
+    {
+      "id": "kmt-tpp-2028-plans-by-election-rules",
+      "beat": "politics",
+      "headline": "Kuomintang chairwoman promises the strongest 2028 ticket as her lawmakers urge a quick choice",
+      "headline_zh": "鄭麗文喊無私整合最強人選　藍委盼黨主席扮造王者",
+      "context": "The Kuomintang lost six cities and counties it governed in the Nov. 28 local elections; eight legislative seats will now be filled in by-elections.",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ]
+    },
+    {
+      "id": "lai-backs-cho-countersign-refusal",
+      "beat": "politics",
+      "headline": "President Lai backs his premier's refusal to sign the NT$20,000 handout act as lawyers split on its legality",
+      "headline_zh": "賴清德：在野黨提普發2萬　恐將財政負擔轉嫁下一代",
+      "context": "The opposition holds a legislative majority; a law takes effect only when the premier countersigns the president's promulgation, and Premier Cho has now refused 11 times.",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ]
+    },
+    {
+      "id": "south-africa-lithuania-office-pressure",
+      "beat": "world",
+      "headline": "Taiwan protests South Africa's 'Taiwan, China' label and refuses to rename its office in Lithuania",
+      "headline_zh": "南非海關申報錯列中國台灣　林佳龍：跨部會盤點因應方案",
+      "context": "Taiwan has formal ties with only a few countries and relies on representative offices elsewhere; Beijing presses governments to downgrade or rename them.",
+      "camps": [
+        "blue",
+        "green",
+        "independent",
+        "prc"
+      ]
+    }
+  ]
+}

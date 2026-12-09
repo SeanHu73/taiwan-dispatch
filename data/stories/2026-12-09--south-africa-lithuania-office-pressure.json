@@ -1,0 +1,256 @@
+{
+  "id": "south-africa-lithuania-office-pressure",
+  "date": "2026-12-09",
+  "beat": "world",
+  "headline": "Taiwan protests South Africa's 'Taiwan, China' label and refuses to rename its office in Lithuania",
+  "headline_zh": "南非海關申報錯列中國台灣　林佳龍：跨部會盤點因應方案",
+  "context": "Taiwan has formal ties with only a few countries and relies on representative offices elsewhere; Beijing presses governments to downgrade or rename them.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Foreign Minister 林佳龍 (Lin Chia-lung) said on Wednesday that Taiwan would not accept any move to belittle (矮化) its sovereignty and that several ministries had met to list possible responses, after South Africa's online customs declaration system listed Taiwanese travelers' country as \"Taiwan, China\" (中國台灣). [1][2]",
+        "The South African Revenue Service's traveler declaration, in force since July 1, uses the label for both the travel document's country and nationality, as does the registration page of the country's electronic travel authorization system. [1][2] The 外交部 (Ministry of Foreign Affairs) has lodged a protest. [1][2]",
+        "Questioned by legislators, Mr. Lin said the ministry had met with the 經濟部 (Ministry of Economic Affairs) and the 農業部 (Ministry of Agriculture), and that some countermeasures were being held \"with the bow drawn but not released\" (引弓不發) (translated). [1] He said that Beijing, no longer able to win away Taiwan's diplomatic allies (邦交國), was now targeting countries without formal ties, and that Taiwan's offices in some other countries in Africa had faced similar pressure that had not been reported. [1] Economics Minister 龔明鑫 (Kung Ming-hsin), asked whether Taiwan would revive export controls on chips to South Africa, said his ministry did not want to \"weaponize chips\" (translated) and that chip trade with South Africa was too thin for sanctions to have much effect, United Daily News reported. [3]",
+        "毛寧 (Mao Ning), a spokeswoman for China's foreign ministry, said South Africa's label was \"completely correct\" and a concrete expression of the international community's adherence to the one-China principle (一中原則), citing a 2024 declaration in which 53 African countries and the African Union reaffirmed it (translated). [8][4]",
+        "Mr. Lin also said Taiwan would not change the name of its representative office (代表處) in Lithuania, and denied a Lithuanian media report that Vilnius had threatened to revoke the office staff's accreditation and order them to leave, the Public Television Service reported. [5] He told lawmakers that Lithuania's new government might want to improve relations with China, \"however, we believe that this should not come at the expense of Taiwan's interests,\" the Taipei Times reported. [6] 王雪虹 (Constance Wang), Taiwan's representative in Vilnius, had said in an interview that Lithuania gave Taiwan a document proposing a name change in exchange for several bilateral economic agreements. [6]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "South Africa has asked Taiwan since October 2024 to move its office out of the capital, Pretoria, and its foreign ministry website renamed it the Taipei Commercial Office and listed a Johannesburg address. [1] Taiwan's economics ministry earlier announced export controls on chips to South Africa but put them on hold after South Africa asked for talks. [3] Taiwan's office in Lithuania opened in 2021 as the first in Europe to carry the name \"Taiwan\"; China downgraded its relations with Lithuania in response. [5][6] Mr. Lin also said on Wednesday that Taiwan would no longer agree to China hosting APEC meetings, citing what he called Beijing's \"small moves\" this year, including objecting to Mr. Kung's attendance at meetings in China, the Liberty Times reported. [7]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "The Liberty Times noted that APEC decides by consensus, so Taiwan's objection would make it hard for China to host again. [7] 鄭欽模 (Cheng Chin-mo), an associate professor at 淡江大學 (Tamkang University), told the Public Television Service that Lithuania faced a dilemma: its traditional industries might gain from cooperation with China, while in high technology it needed Taiwan, the United States, Japan or South Korea. [5] 林楚茵 (Lin Chu-yin), a 民進黨 (Democratic Progressive Party) legislator, urged the ministry to turn Taiwan's economic strength into bargaining leverage. [1]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Lithuanian media reported that Ms. Wang was summoned and warned by Lithuania's foreign ministry after her interview, while Mr. Lin denied that Taiwan's staff had been asked to leave. [5] South Africa has not said whether it will change the label. [1]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "SETN, Taipei Times, Liberty Times",
+      "text": "Stressed the government's refusal to accept the labels or a name change and Mr. Lin's threat to block China from hosting APEC."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News",
+      "text": "Highlighted the economics minister's reluctance to use chip sanctions and reported Beijing's statement in full."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Public Television Service",
+      "text": "Set out the possible countermeasures and lawmakers' questions, and gave background and scholarly views on why Lithuania was reconsidering."
+    },
+    {
+      "camp": "prc",
+      "outlets": "PRC Ministry of Foreign Affairs",
+      "text": "Called the South African label correct and tied it to African support for the one-China principle."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "南非海關申報錯列中國台灣　林佳龍：跨部會盤點因應方案",
+      "title_en": "South Africa customs form wrongly lists 'Taiwan, China'; Lin Chia-lung says ministries are reviewing responses",
+      "url": "https://www.cna.com.tw/news/aipl/202612090341.aspx",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 2,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "南非將我列為「中國台灣」　林佳龍：不接受任何矮化",
+      "title_en": "South Africa lists Taiwan as 'Taiwan, China'; Lin Chia-lung: we accept no belittling",
+      "url": "https://setn.com/news/1951862",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 3,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "南非海關申報將台灣列為中國台灣 經濟部長：不願將晶片武器化",
+      "title_en": "South Africa customs lists Taiwan as 'Taiwan, China'; economics minister: we do not want to weaponize chips",
+      "url": "https://udn.com/news/story/7238/9930143",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 4,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "南非海關申報列「中國台灣」 陸外交部：53個非洲國家堅持一中原則",
+      "title_en": "South Africa customs lists 'Taiwan, China'; Chinese foreign ministry: 53 African countries uphold one-China principle",
+      "url": "https://udn.com/news/story/7331/9930021",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 5,
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "外媒稱立陶宛召見我代表 林佳龍否認遭要求離境",
+      "title_en": "Foreign media say Lithuania summoned Taiwan's representative; Lin Chia-lung denies she was told to leave",
+      "url": "https://news.pts.org.tw/article/839250",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 6,
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "Minister urges Lithuania not to sacrifice Taiwan amid name row",
+      "title_en": "Minister urges Lithuania not to sacrifice Taiwan amid name row",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/09/2003869168",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 7,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "證實「小動作」阻龔明鑫出席APEC 林佳龍：未來不再同意中國主辦",
+      "title_en": "Confirming 'small moves' blocked Kung Ming-hsin from APEC, Lin Chia-lung says Taiwan will no longer agree to China hosting",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5667930",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 8,
+      "outlet": "PRC Ministry of Foreign Affairs",
+      "lean": "prc",
+      "title": "2026年12月9日外交部发言人毛宁主持例行记者会",
+      "title_en": "Foreign ministry spokeswoman Mao Ning's regular news conference, Dec. 9, 2026",
+      "url": "https://www.mfa.gov.cn/web/fyrbt_673021/jzhsl_673025/202612/t20261209_12076019.shtml",
+      "date": "2026-12-09"
+    }
+  ],
+  "chart": null,
+  "terms": [
+    {
+      "zh": "林佳龍",
+      "pinyin": "Lín Jiā lóng",
+      "zhuyin": "ㄌㄧㄣˊ ㄐㄧㄚ ㄌㄨㄥˊ",
+      "en": "Lin Chia-lung",
+      "note": "Taiwan's foreign minister."
+    },
+    {
+      "zh": "矮化",
+      "pinyin": "ǎi huà",
+      "zhuyin": "ㄞˇ ㄏㄨㄚˋ",
+      "en": "to belittle, downgrade",
+      "note": "Used for treatment that implies Taiwan is part of China or lowers its status."
+    },
+    {
+      "zh": "中國台灣",
+      "pinyin": "Zhōng guó Tái wān",
+      "zhuyin": "ㄓㄨㄥ ㄍㄨㄛˊ ㄊㄞˊ ㄨㄢ",
+      "en": "Taiwan, China",
+      "note": "A label Taipei rejects because it presents Taiwan as part of China."
+    },
+    {
+      "zh": "外交部",
+      "pinyin": "wàijiāobù",
+      "zhuyin": "ㄨㄞˋ ㄐㄧㄠ ㄅㄨˋ",
+      "en": "Ministry of Foreign Affairs",
+      "note": "Taiwan's foreign ministry."
+    },
+    {
+      "zh": "經濟部",
+      "pinyin": "jīng jì bù",
+      "zhuyin": "ㄐㄧㄥ ㄐㄧˋ ㄅㄨˋ",
+      "en": "Ministry of Economic Affairs",
+      "note": "Ministry of Economic Affairs."
+    },
+    {
+      "zh": "農業部",
+      "pinyin": "nóng yè bù",
+      "zhuyin": "ㄋㄨㄥˊ ㄧㄝˋ ㄅㄨˋ",
+      "en": "Ministry of Agriculture",
+      "note": "Taiwan's farm ministry."
+    },
+    {
+      "zh": "引弓不發",
+      "pinyin": "yǐn gōng bù fā",
+      "zhuyin": "ㄧㄣˇ ㄍㄨㄥ ㄅㄨˋ ㄈㄚ",
+      "en": "bow drawn but not released",
+      "note": "An idiom for holding a response ready without using it."
+    },
+    {
+      "zh": "邦交國",
+      "pinyin": "bāng jiāo guó",
+      "zhuyin": "ㄅㄤ ㄐㄧㄠ ㄍㄨㄛˊ",
+      "en": "diplomatic ally",
+      "note": "A country with formal diplomatic relations with Taiwan."
+    },
+    {
+      "zh": "龔明鑫",
+      "pinyin": "gōng míng xīn",
+      "zhuyin": "ㄍㄨㄥ ㄇㄧㄥˊ ㄒㄧㄣ",
+      "en": "Kung Ming-hsin",
+      "note": "Minister of economic affairs."
+    },
+    {
+      "zh": "毛寧",
+      "pinyin": "máo níng",
+      "zhuyin": "ㄇㄠˊ ㄋㄧㄥˊ",
+      "en": "Mao Ning",
+      "note": "Spokeswoman for China's foreign ministry."
+    },
+    {
+      "zh": "一中原則",
+      "pinyin": "yī zhōng yuán zé",
+      "zhuyin": "ㄧ ㄓㄨㄥ ㄩㄢˊ ㄗㄜˊ",
+      "en": "one-China principle",
+      "note": "Beijing's position that Taiwan is part of the People's Republic of China."
+    },
+    {
+      "zh": "代表處",
+      "pinyin": "dài biǎo chù",
+      "zhuyin": "ㄉㄞˋ ㄅㄧㄠˇ ㄔㄨˋ",
+      "en": "representative office",
+      "note": "Taiwan's de facto embassy in a country without formal ties."
+    },
+    {
+      "zh": "王雪虹",
+      "pinyin": "Wáng Xuě hóng",
+      "zhuyin": "ㄨㄤˊ ㄒㄩㄝˇ ㄏㄨㄥˊ",
+      "en": "Constance Wang",
+      "note": "Taiwan's representative to Lithuania."
+    },
+    {
+      "zh": "鄭欽模",
+      "pinyin": "Zhèng Qīn mó",
+      "zhuyin": "ㄓㄥˋ ㄑㄧㄣ ㄇㄛˊ",
+      "en": "Cheng Chin-mo",
+      "note": "Associate professor of diplomacy and international relations at Tamkang University."
+    },
+    {
+      "zh": "淡江大學",
+      "pinyin": "Dànjiāng Dàxué",
+      "zhuyin": "ㄉㄢˋ ㄐㄧㄤ ㄉㄚˋ ㄒㄩㄝˊ",
+      "en": "Tamkang University",
+      "note": "Private university in New Taipei."
+    },
+    {
+      "zh": "林楚茵",
+      "pinyin": "Lín Chǔ yīn",
+      "zhuyin": "ㄌㄧㄣˊ ㄔㄨˇ ㄧㄣ",
+      "en": "Lin Chu-yin",
+      "note": "Democratic Progressive Party legislator."
+    },
+    {
+      "zh": "民進黨",
+      "pinyin": "mín jìn dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ",
+      "en": "Democratic Progressive Party",
+      "note": "Democratic Progressive Party, Taiwan's governing party (green camp)."
+    }
+  ]
+}

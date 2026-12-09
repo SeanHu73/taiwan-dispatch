@@ -1,0 +1,666 @@
+{
+  "date": "2026-12-09",
+  "week": "2026-12-07",
+  "summaries": {
+    "all": "The day's links cover record November exports, the opposition's 2028 manoeuvring and by-election rules, the fight over the premier's refusals to countersign, and new pressure on Taiwan's offices in South Africa and Lithuania. They also track the Twin City Forum dispute, reservist training, Morris Chang's remarks on power shortages and a major book prize.",
+    "economy": "November exports grew for a record 37th month; stocks fell and the Taiwan dollar weakened ahead of the U.S. Fed decision.",
+    "politics": "The Kuomintang and Taiwan People's Party set out 2028 positions as both camps wrote rules for eight legislative by-elections; President Lai backed the premier's refusal to countersign the handout act.",
+    "world": "Taiwan protested South Africa's 'Taiwan, China' label, rejected renaming its Lithuania office and said it would oppose China hosting APEC.",
+    "cross-strait": "Beijing and the Mainland Affairs Council traded charges over barred Shanghai officials before the Dec. 16 forum, and reservist call-ups will become annual 14-day stints from 2027.",
+    "energy": "TSMC founder Morris Chang cited power shortages as a reason for building fabs abroad, and New Taipei's mayor set conditions for nuclear restarts.",
+    "society": "Investigators questioned a Taipei councilor-elect over alleged vote buying, a former lawmaker's corruption appeal opened, and families raised gaps in care for disabled people.",
+    "culture": "A book on Indigenous experiences of the White Terror won the Taipei International Book Exhibition prize."
+  },
+  "links": [
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "11月出口連37紅寫史上最長紀錄　前11月破8千億美元創高",
+      "title_en": "November exports grow for a 37th month, the longest run on record; January-November exports pass US$800 billion",
+      "url": "https://www.cna.com.tw/news/afe/202612090258.aspx",
+      "date": "2026-12-09",
+      "note": "Source for: Exports grow for a record 37th month and pass US$800 billion for the year so far"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "11月對5大市場出口齊揚　前11月對美出超破2千億美元",
+      "title_en": "November exports rise to all five major markets; surplus with the US passes US$200 billion",
+      "url": "https://www.cna.com.tw/news/afe/202612090283.aspx",
+      "date": "2026-12-09",
+      "note": "Source for: Exports grow for a record 37th month and pass US$800 billion for the year so far"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "財部：全年進出口可望三級跳　明年出口挑戰連40紅",
+      "title_en": "Finance ministry: full-year trade set to jump; exports could grow for a 40th month next year",
+      "url": "https://www.cna.com.tw/news/afe/202612090292.aspx",
+      "date": "2026-12-09",
+      "note": "Source for: Exports grow for a record 37th month and pass US$800 billion for the year so far"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Taiwan exports extend record growth streak to 37 months, top US$800 billion",
+      "title_en": "Taiwan exports extend record growth streak to 37 months, top US$800 billion",
+      "url": "https://focustaiwan.tw/business/202612090019",
+      "date": "2026-12-09",
+      "note": "Source for: Exports grow for a record 37th month and pass US$800 billion for the year so far"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Economic Daily News",
+      "lean": "blue",
+      "title": "AI 點亮 11月出口追單月次高、連續37個月正成長",
+      "title_en": "AI lights up November exports: second-highest month, 37 months of growth",
+      "url": "https://money.udn.com/money/story/10869/9929952",
+      "date": "2026-12-09",
+      "note": "Source for: Exports grow for a record 37th month and pass US$800 billion for the year so far"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "美升高晶片管制 財部：對台廠出口影響不大",
+      "title_en": "US tightens chip controls; finance ministry says little effect on Taiwanese exporters",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5668038",
+      "date": "2026-12-09",
+      "note": "Source for: Exports grow for a record 37th month and pass US$800 billion for the year so far"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Nikkei Asia",
+      "lean": "international",
+      "title": "Nvidia server suppliers halt Southeast Asia shipments over US curbs",
+      "title_en": "Nvidia server suppliers halt Southeast Asia shipments over US curbs",
+      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/nvidia-server-suppliers-halt-southeast-asia-shipments-over-us-curbs",
+      "date": "2026-12-09",
+      "note": "Source for: Exports grow for a record 37th month and pass US$800 billion for the year so far"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "鄭麗文：持續努力藍白合作　無私整合最強人選戰2028",
+      "title_en": "Cheng Li-wun: keep working on KMT-TPP cooperation, selflessly unite the strongest candidates for 2028",
+      "url": "https://www.cna.com.tw/news/aipl/202612090210.aspx",
+      "date": "2026-12-09",
+      "note": "Source for: Kuomintang chairwoman promises the strongest 2028 ticket as her lawmakers urge a quick choice"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "鄭麗文喊無私整合最強人選　藍委盼黨主席扮造王者",
+      "title_en": "Cheng Li-wun calls for selflessly uniting the strongest candidates; KMT lawmakers want the chairwoman to be kingmaker",
+      "url": "https://www.cna.com.tw/news/aipl/202612090326.aspx",
+      "date": "2026-12-09",
+      "note": "Source for: Kuomintang chairwoman promises the strongest 2028 ticket as her lawmakers urge a quick choice"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "選後首提2028 鄭麗文：一定負責整合在野、提名最強正副總統人選",
+      "title_en": "Cheng Li-wun on 2028 for the first time since the election: I will unite the opposition and nominate the strongest ticket",
+      "url": "https://udn.com/news/story/125082/9929866",
+      "date": "2026-12-09",
+      "note": "Source for: Kuomintang chairwoman promises the strongest 2028 ticket as her lawmakers urge a quick choice"
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "國民黨誰選2028？ 牛煦庭點名「藍營這5人」別再等",
+      "title_en": "Who will run for the KMT in 2028? Niu Hsu-ting names five and tells them not to wait",
+      "url": "https://www.chinatimes.com/realtimenews/20261209004658-260407",
+      "date": "2026-12-09",
+      "note": "Source for: Kuomintang chairwoman promises the strongest 2028 ticket as her lawmakers urge a quick choice"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "盼黨主席無私當「造王者」 國民黨團：盡快決定總統候選人",
+      "title_en": "KMT caucus: chairwoman should be a selfless kingmaker and decide the presidential candidate quickly",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5668090",
+      "date": "2026-12-09",
+      "note": "Source for: Kuomintang chairwoman promises the strongest 2028 ticket as her lawmakers urge a quick choice"
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "不等國民黨了？黃國昌宣布：12/17正式報告民眾黨2028選舉規劃",
+      "title_en": "Not waiting for the KMT? Huang Kuo-chang says he will present the TPP's 2028 plans on Dec. 17",
+      "url": "https://www.setn.com/news/1952276",
+      "date": "2026-12-09",
+      "note": "Source for: Kuomintang chairwoman promises the strongest 2028 ticket as her lawmakers urge a quick choice"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Storm Media",
+      "lean": "independent",
+      "title": "2028藍白合卡關？「民調決正副」未獲國民黨回應　黃國昌預告「這天」揭大選布局",
+      "title_en": "KMT-TPP 2028 cooperation stuck? Poll proposal gets no KMT reply; Huang sets a date to reveal plans",
+      "url": "https://www.storm.mg/article/11189327",
+      "date": "2026-12-09",
+      "note": "Source for: Kuomintang chairwoman promises the strongest 2028 ticket as her lawmakers urge a quick choice"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "KMT, DPP outline nomination strategies for legislative by-elections",
+      "title_en": "KMT, DPP outline nomination strategies for legislative by-elections",
+      "url": "https://focustaiwan.tw/politics/202612090021",
+      "date": "2026-12-09",
+      "note": "Source for: Kuomintang chairwoman promises the strongest 2028 ticket as her lawmakers urge a quick choice"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "8縣市立委補選藍營採徵召提名 綠營成立協調小組徵詢人選",
+      "title_en": "KMT to draft candidates for by-elections in eight cities and counties; DPP sets up group to consult on candidates",
+      "url": "https://news.pts.org.tw/article/839359",
+      "date": "2026-12-09",
+      "note": "Source for: Kuomintang chairwoman promises the strongest 2028 ticket as her lawmakers urge a quick choice"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "綠營立委補選「勝選條款」曝光 當選者優先直攻2028",
+      "title_en": "DPP by-election 'winner's clause' revealed: winners get priority for 2028",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5667948",
+      "date": "2026-12-09",
+      "note": "Source for: Kuomintang chairwoman promises the strongest 2028 ticket as her lawmakers urge a quick choice"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Storm Media",
+      "lean": "independent",
+      "title": "慎防國會防線再退　民進黨立委補選協調小組成立　總召集人、跨派系名單曝光",
+      "title_en": "Wary of losing more ground in the legislature, DPP forms by-election coordinating group",
+      "url": "https://www.storm.mg/article/11189366",
+      "date": "2026-12-09",
+      "note": "Source for: Kuomintang chairwoman promises the strongest 2028 ticket as her lawmakers urge a quick choice"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "盧秀燕動向受關注　藍委：整合後確定宣布承擔重任",
+      "title_en": "Lu Shiow-yen's next move watched; KMT lawmaker says she will announce a major role after integration",
+      "url": "https://www.cna.com.tw/news/aipl/202612080250.aspx",
+      "date": "2026-12-08",
+      "note": "Source for: Kuomintang chairwoman promises the strongest 2028 ticket as her lawmakers urge a quick choice"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "賴清德：在野黨提普發2萬　恐將財政負擔轉嫁下一代",
+      "title_en": "Lai Ching-te: opposition's NT$20,000 handout risks shifting the fiscal burden to the next generation",
+      "url": "https://www.cna.com.tw/news/aipl/202612090212.aspx",
+      "date": "2026-12-09",
+      "note": "Source for: President Lai backs his premier's refusal to sign the NT$20,000 handout act as lawyers split on its legality"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "賴總統力挺卓揆不副署普發2萬 促立院速審總預算普發1萬AI紅利",
+      "title_en": "President Lai backs premier's refusal to countersign NT$20,000 handout, urges quick budget review for NT$10,000 AI dividend",
+      "url": "https://udn.com/news/story/6656/9929884",
+      "date": "2026-12-09",
+      "note": "Source for: President Lai backs his premier's refusal to sign the NT$20,000 handout act as lawyers split on its legality"
+    },
+    {
+      "beat": "politics",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "卓榮泰拒副署普發2萬！遭翁曉玲告發瀆職　淡定回：不能將錯就錯",
+      "title_en": "Cho refuses to countersign NT$20,000 handout, faces Weng Hsiao-ling's dereliction complaint, calmly says he cannot compound a mistake",
+      "url": "https://news.tvbs.com.tw/politics/4063183",
+      "date": "2026-12-09",
+      "note": "Source for: President Lai backs his premier's refusal to sign the NT$20,000 handout act as lawyers split on its legality"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "學者：法案具重大明顯瑕疵　已達不副署發動門檻",
+      "title_en": "Scholar: bills with major and obvious flaws meet the threshold for refusing to countersign",
+      "url": "https://www.cna.com.tw/news/aipl/202612090284.aspx",
+      "date": "2026-12-09",
+      "note": "Source for: President Lai backs his premier's refusal to sign the NT$20,000 handout act as lawyers split on its legality"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "卓揆不副署遭翁曉玲告發瀆職 學者：對抗濫權國會恰如其分",
+      "title_en": "Premier faces complaint over refusals to countersign; scholar says resisting an abusive legislature is fitting",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5668060",
+      "date": "2026-12-09",
+      "note": "Source for: President Lai backs his premier's refusal to sign the NT$20,000 handout act as lawyers split on its legality"
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "卓揆11度不副署  葉慶元翻出《憲法》法條斥：與賴唱雙簧",
+      "title_en": "Premier refuses to countersign for an 11th time; Yeh Ching-yuan cites the Constitution and accuses him of a double act with Lai",
+      "url": "https://www.chinatimes.com/realtimenews/20261209004781-260407",
+      "date": "2026-12-09",
+      "note": "Source for: President Lai backs his premier's refusal to sign the NT$20,000 handout act as lawyers split on its legality"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Storm Media",
+      "lean": "independent",
+      "title": "民眾黨推普發現金入法！民進黨反對、國民黨「放鴿子」　協商無共識送交院會",
+      "title_en": "TPP pushes to write cash handouts into law; DPP opposes, KMT no-show, bill sent to the floor without agreement",
+      "url": "https://www.storm.mg/article/11189416",
+      "date": "2026-12-09",
+      "note": "Source for: President Lai backs his premier's refusal to sign the NT$20,000 handout act as lawyers split on its legality"
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "卓榮泰遭翁曉玲告發瀆職　學者：法案具重大明顯瑕疵「已達不副署門檻」",
+      "title_en": "Cho faces Weng Hsiao-ling's dereliction complaint; scholar says bills' flaws meet the threshold for refusing to countersign",
+      "url": "https://www.setn.com/news/1952368",
+      "date": "2026-12-09",
+      "note": "Source for: President Lai backs his premier's refusal to sign the NT$20,000 handout act as lawyers split on its legality"
+    },
+    {
+      "beat": "world",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "南非海關申報錯列中國台灣　林佳龍：跨部會盤點因應方案",
+      "title_en": "South Africa customs form wrongly lists 'Taiwan, China'; Lin Chia-lung says ministries are reviewing responses",
+      "url": "https://www.cna.com.tw/news/aipl/202612090341.aspx",
+      "date": "2026-12-09",
+      "note": "Source for: Taiwan protests South Africa's 'Taiwan, China' label and refuses to rename its office in Lithuania"
+    },
+    {
+      "beat": "world",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "南非將我列為「中國台灣」　林佳龍：不接受任何矮化",
+      "title_en": "South Africa lists Taiwan as 'Taiwan, China'; Lin Chia-lung: we accept no belittling",
+      "url": "https://setn.com/news/1951862",
+      "date": "2026-12-09",
+      "note": "Source for: Taiwan protests South Africa's 'Taiwan, China' label and refuses to rename its office in Lithuania"
+    },
+    {
+      "beat": "world",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "南非海關申報將台灣列為中國台灣 經濟部長：不願將晶片武器化",
+      "title_en": "South Africa customs lists Taiwan as 'Taiwan, China'; economics minister: we do not want to weaponize chips",
+      "url": "https://udn.com/news/story/7238/9930143",
+      "date": "2026-12-09",
+      "note": "Source for: Taiwan protests South Africa's 'Taiwan, China' label and refuses to rename its office in Lithuania"
+    },
+    {
+      "beat": "world",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "南非海關申報列「中國台灣」 陸外交部：53個非洲國家堅持一中原則",
+      "title_en": "South Africa customs lists 'Taiwan, China'; Chinese foreign ministry: 53 African countries uphold one-China principle",
+      "url": "https://udn.com/news/story/7331/9930021",
+      "date": "2026-12-09",
+      "note": "Source for: Taiwan protests South Africa's 'Taiwan, China' label and refuses to rename its office in Lithuania"
+    },
+    {
+      "beat": "world",
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "外媒稱立陶宛召見我代表 林佳龍否認遭要求離境",
+      "title_en": "Foreign media say Lithuania summoned Taiwan's representative; Lin Chia-lung denies she was told to leave",
+      "url": "https://news.pts.org.tw/article/839250",
+      "date": "2026-12-09",
+      "note": "Source for: Taiwan protests South Africa's 'Taiwan, China' label and refuses to rename its office in Lithuania"
+    },
+    {
+      "beat": "world",
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "Minister urges Lithuania not to sacrifice Taiwan amid name row",
+      "title_en": "Minister urges Lithuania not to sacrifice Taiwan amid name row",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/09/2003869168",
+      "date": "2026-12-09",
+      "note": "Source for: Taiwan protests South Africa's 'Taiwan, China' label and refuses to rename its office in Lithuania"
+    },
+    {
+      "beat": "world",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "證實「小動作」阻龔明鑫出席APEC 林佳龍：未來不再同意中國主辦",
+      "title_en": "Confirming 'small moves' blocked Kung Ming-hsin from APEC, Lin Chia-lung says Taiwan will no longer agree to China hosting",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5667930",
+      "date": "2026-12-09",
+      "note": "Source for: Taiwan protests South Africa's 'Taiwan, China' label and refuses to rename its office in Lithuania"
+    },
+    {
+      "beat": "world",
+      "outlet": "PRC Ministry of Foreign Affairs",
+      "lean": "prc",
+      "title": "2026年12月9日外交部发言人毛宁主持例行记者会",
+      "title_en": "Foreign ministry spokeswoman Mao Ning's regular news conference, Dec. 9, 2026",
+      "url": "https://www.mfa.gov.cn/web/fyrbt_673021/jzhsl_673025/202612/t20261209_12076019.shtml",
+      "date": "2026-12-09",
+      "note": "Source for: Taiwan protests South Africa's 'Taiwan, China' label and refuses to rename its office in Lithuania"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "黃國昌：17日民眾黨主席政見會　說明2028選舉規畫",
+      "title_en": "Huang Kuo-chang: TPP 2028 plans to be explained at Dec. 17 chairmanship forum",
+      "url": "https://www.cna.com.tw/news/aipl/202612090282.aspx",
+      "date": "2026-12-09",
+      "note": "The TPP named an election committee for its party posts, with Ko Wen-je as chief supervisor."
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "鄭麗文南投談2028 喊話「藍白合」合作以勝選為最高原則",
+      "title_en": "In Nantou, Cheng Li-wun says winning is the top principle for KMT-TPP cooperation",
+      "url": "https://udn.com/news/story/125082/9930170",
+      "date": "2026-12-09",
+      "note": "Ms. Cheng praised the Kuomintang's results in Nantou, where its magistrate was re-elected with 62.5 percent of the vote."
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "許宇甄喊話鄭麗文當「造王者」 催藍盡快敲定2028總統人選",
+      "title_en": "Hsu Yu-chen tells Cheng Li-wun to be kingmaker and settle the 2028 nominee soon",
+      "url": "https://www.chinatimes.com/realtimenews/20261209004677-260407",
+      "date": "2026-12-09",
+      "note": "The Kuomintang caucus's statement on choosing a 2028 candidate early."
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "鄭麗文裁示「2028藍白合作全面努力」 黃國昌最快這時說明布局",
+      "title_en": "Cheng Li-wun orders full effort on KMT-TPP cooperation for 2028; Huang to explain plans",
+      "url": "https://www.setn.com/news/1952246",
+      "date": "2026-12-09",
+      "note": "Side-by-side account of the two opposition chairs' statements."
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "選後拒辭！媒體人轟鄭麗文「寡廉鮮恥」　點名藍營：別要求綠營官員下台",
+      "title_en": "Commentator attacks Cheng Li-wun for not resigning after the election",
+      "url": "https://www.setn.com/news/1952357",
+      "date": "2026-12-09",
+      "note": "A radio commentator says Ms. Cheng should have resigned after the losses."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Nikkei Asia",
+      "lean": "international",
+      "title": "Taiwan elections complicate KMT strategy for toppling President Lai",
+      "title_en": "Taiwan elections complicate KMT strategy for toppling President Lai",
+      "url": "https://asia.nikkei.com/politics/taiwan-elections-complicate-kmt-strategy-for-toppling-president-lai",
+      "date": "2026-12-09",
+      "note": "Analysis of how the Taichung loss affects Lu Shiow-yen and the Kuomintang's 2028 plans (only the opening is free to read)."
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "義賣10元關廟麵遭控賄選　北市議員當選人張延廷北檢複訊",
+      "title_en": "Taipei councilor-elect questioned over alleged vote buying with NT$10 noodles",
+      "url": "https://www.cna.com.tw/news/asoc/202612090299.aspx",
+      "date": "2026-12-09",
+      "note": "Investigators questioned a Kuomintang councilor-elect and three others over a charity noodle sale."
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "陳歐珀涉貪二審首開庭否認收賄　檢方請求重判",
+      "title_en": "Former lawmaker Chen Ou-po denies bribery at first appeal hearing",
+      "url": "https://www.cna.com.tw/news/asoc/202612090213.aspx",
+      "date": "2026-12-09",
+      "note": "Prosecutors sought a heavier sentence than the 16 years imposed at first instance."
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "立委促為教師輕生道歉　教部：逐案協助並改善環境",
+      "title_en": "Lawmakers demand apology over teacher suicides; education ministry pledges case-by-case help",
+      "url": "https://www.cna.com.tw/news/ahel/202612090303.aspx",
+      "date": "2026-12-09",
+      "note": "Opposition lawmakers held up the education budget over the minister's response to teacher suicides."
+    },
+    {
+      "beat": "society",
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "外籍看護失聯致照顧空窗 政府研議由機構聘僱調度派遣",
+      "title_en": "Gaps in care when foreign caregivers leave; government studies agency-based dispatch",
+      "url": "https://news.pts.org.tw/article/839341",
+      "date": "2026-12-09",
+      "note": "Families of disabled people protest care gaps; the government is studying institutional hiring of caregivers."
+    },
+    {
+      "beat": "society",
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "用餘票袋內查2張張峻圈選票 法官審視認定有效",
+      "title_en": "Two ballots found in an unused-ballot bag ruled valid",
+      "url": "https://news.pts.org.tw/article/839352",
+      "date": "2026-12-09",
+      "note": "Recount coverage from the disputed county magistrate races."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "雙城論壇上海台辦正副主任未能來台　蔣萬安：尊重陸委會",
+      "title_en": "Shanghai Taiwan affairs chiefs barred from forum; Chiang Wan-an says he respects the MAC",
+      "url": "https://www.cna.com.tw/news/aloc/202612090270.aspx",
+      "date": "2026-12-09",
+      "note": "Taipei will hold the Twin City Forum on Dec. 16; the mayor said the city could only accept the central government's decision."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "陸批上海台辦正副主任不能赴台　陸委會：沒有卡關問題",
+      "title_en": "Beijing criticizes ban on Shanghai officials; MAC says there is no blockage",
+      "url": "https://www.cna.com.tw/news/acn/202612090267.aspx",
+      "date": "2026-12-09",
+      "note": "The Mainland Affairs Council answers the Taiwan Affairs Office's charge of 'one-way blocking'."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Taiwan Affairs Office",
+      "lean": "prc",
+      "title": "国务院台办新闻发布会辑录（2026-12-09）",
+      "title_en": "Taiwan Affairs Office news conference transcript, Dec. 9, 2026",
+      "url": "https://www.gwytb.gov.cn/xwdt/xwfb/xwfbh/202612/t20261209_12828957.htm",
+      "date": "2026-12-09",
+      "note": "Spokeswoman Zhu Fenglian says the only obstacle to city exchanges is Taipei's 'one-way blocking'."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "Taipei-Shanghai forum set for Dec. 16",
+      "title_en": "Taipei-Shanghai forum set for Dec. 16",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/09/2003869167",
+      "date": "2026-12-09",
+      "note": "Two memorandums, on fashion and transport, are to be signed at the forum."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "中國傳以「貸款免還」誘台灣人辦身分證　陸委會：已移請查處",
+      "title_en": "Report says China lures Taiwanese to get Chinese IDs with forgivable loans; MAC refers case for investigation",
+      "url": "https://www.cna.com.tw/news/acn/202612090287.aspx",
+      "date": "2026-12-09",
+      "note": "The council referred a reported scheme run through gang-linked agents to investigators."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "明道、吳克群出席中國文聯大會　陸委會：持續關注",
+      "title_en": "Taiwanese entertainers attend China's arts federation congress; MAC monitoring",
+      "url": "https://www.cna.com.tw/news/acn/202612090291.aspx",
+      "date": "2026-12-09",
+      "note": "Two Taiwanese performers attended as delegates; the council said it was watching."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "國台辦批沈伯洋　陸委會：惡意操作謠言",
+      "title_en": "TAO attacks Puma Shen; MAC calls it malicious rumor-mongering",
+      "url": "https://www.cna.com.tw/news/acn/202612090145.aspx",
+      "date": "2026-12-09",
+      "note": "Beijing's spokeswoman attacked the DPP legislator; the council rejected it."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "張國清空降接掌上海　分析：以副總理身分鎮住當地官場",
+      "title_en": "Vice Premier Zhang Guoqing takes over Shanghai party post",
+      "url": "https://www.cna.com.tw/news/acn/202612090140.aspx",
+      "date": "2026-12-09",
+      "note": "Analysis of Beijing's appointment of a vice premier as Shanghai party secretary, days before the Twin City Forum."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Storm Media",
+      "lean": "independent",
+      "title": "確定了！2027年教召改「1年1召」每次14天　國防部曝原因",
+      "title_en": "Reservist call-ups to be once a year for 14 days from 2027",
+      "url": "https://www.storm.mg/article/11189374",
+      "date": "2026-12-09",
+      "note": "The defense ministry cited the threat from the enemy and the need to raise defense capability."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台股成交量5395億寫今年次低　外資連4賣提款357億",
+      "title_en": "Taiex volume at second-lowest of the year as foreign investors sell for a fourth day",
+      "url": "https://www.cna.com.tw/news/afe/202612090262.aspx",
+      "date": "2026-12-09",
+      "note": "The Taiex fell 343.52 points to 38,633.29 ahead of the Fed decision."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "Fed決策前夕市場觀望　新台幣連2貶收33.016元",
+      "title_en": "Taiwan dollar weakens to 33.016 ahead of Fed decision",
+      "url": "https://www.cna.com.tw/news/afe/202612090255.aspx",
+      "date": "2026-12-09",
+      "note": "Currency markets were quiet before the U.S. rate decision."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "半導體設備銷售估連5年創新高　2028年衝2790億美元",
+      "title_en": "Chip equipment sales forecast to set records for five years, reaching US$279 billion in 2028",
+      "url": "https://www.cna.com.tw/news/afe/202612090301.aspx",
+      "date": "2026-12-09",
+      "note": "SEMI's forecast for global semiconductor equipment sales."
+    },
+    {
+      "beat": "energy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "台積電是台灣矽盾？張忠謀稱不這麼認為 「赴海外設廠因台灣缺電」",
+      "title_en": "Morris Chang doubts TSMC is Taiwan's 'silicon shield', cites power shortages for overseas fabs",
+      "url": "https://udn.com/news/story/6811/9930539",
+      "date": "2026-12-09",
+      "note": "In a Harvard Business Review podcast, TSMC's founder said power shortages were one reason for building abroad and that Arizona unit costs are about twice Taiwan's."
+    },
+    {
+      "beat": "energy",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "張忠謀罕見吐真言！不認同「台積電是矽盾」　揭海外建廠關鍵：台灣缺電",
+      "title_en": "Morris Chang rejects the 'silicon shield' idea and points to power shortages",
+      "url": "https://www.setn.com/news/1952369",
+      "date": "2026-12-09",
+      "note": "The same interview, as reported by a green-leaning outlet."
+    },
+    {
+      "beat": "energy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "侯友宜談核電重啟2前提　核安、核廢料須先解決",
+      "title_en": "Hou Yu-ih sets two conditions for restarting nuclear power",
+      "url": "https://www.cna.com.tw/news/aipl/202612090260.aspx",
+      "date": "2026-12-09",
+      "note": "The New Taipei mayor said he would back restarts if safety and nuclear waste were resolved."
+    },
+    {
+      "beat": "energy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "禁廚餘養豬　台灣首座廚餘生質能廠量能將增至3倍",
+      "title_en": "Taiwan's first food-waste biogas plant to triple capacity as pig-feed ban nears",
+      "url": "https://www.cna.com.tw/news/ahel/202612090316.aspx",
+      "date": "2026-12-09",
+      "note": "A ban on feeding food waste to pigs from next year is pushing waste-to-power projects."
+    },
+    {
+      "beat": "energy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "桃園水圳魚群暴斃　地下化工程滲漏污染遭環保局告發",
+      "title_en": "Fish die in Taoyuan canal; railway project cited for leak",
+      "url": "https://www.cna.com.tw/news/aloc/202612090266.aspx",
+      "date": "2026-12-09",
+      "note": "The environmental bureau traced alkaline runoff to a railway undergrounding site."
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "高鐵砸249億再買12組N700ST　2030年車隊達58組",
+      "title_en": "High-speed rail to buy 12 more N700ST trains for NT$24.9 billion",
+      "url": "https://www.cna.com.tw/news/ahel/202612090238.aspx",
+      "date": "2026-12-09",
+      "note": "The fleet is to reach 58 trains by the end of 2030."
+    },
+    {
+      "beat": "culture",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "「隱隱微光」追索原住民白恐經歷　獲台北國際書展大獎",
+      "title_en": "Book tracing Indigenous experiences of the White Terror wins Taipei International Book Exhibition prize",
+      "url": "https://www.cna.com.tw/news/acul/202612090332.aspx",
+      "date": "2026-12-09",
+      "note": "Liglav A-wu's book adds a second major award in a week."
+    }
+  ]
+}

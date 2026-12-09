@@ -1,0 +1,217 @@
+{
+  "id": "november-exports-37-month-streak",
+  "date": "2026-12-09",
+  "beat": "economy",
+  "headline": "Exports grow for a record 37th month and pass US$800 billion for the year so far",
+  "headline_zh": "11月出口連37紅寫史上最長紀錄　前11月破8千億美元創高",
+  "context": "Taiwan's exports, led by chips and AI servers, have grown from a year earlier every month since November 2023, the longest run on record.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Taiwan's exports rose 44.8 percent in November from a year earlier to US$92.73 billion, the 財政部 (Ministry of Finance) said on Wednesday, extending to 37 months the longest run of year-on-year growth (正成長) on record. [1][4] Exports for the first 11 months reached US$851.02 billion, up 47.4 percent from a year earlier and the first time the January-to-November total has passed US$800 billion. [1][4]",
+        "November's total was the second-highest monthly figure on record, behind October's US$96.76 billion, while imports reached a monthly record of US$76.84 billion, up 59.9 percent. [1][4] 蔡美娜 (Beatrice Tsai), the director-general of the ministry's statistics department, attributed the growth to demand for artificial intelligence and high-performance computing, tight supply in the electronics chain that kept export prices high, steady global growth and year-end restocking in Europe and the United States. [1][4]",
+        "Exports of electronic components (電子零組件) rose 54.8 percent to US$33.49 billion, and exports of information, communications and audio-video products rose 47.4 percent to US$41.8 billion. [1][4] Ten of the 11 main product groups grew; only textiles fell. [1] Shipments to the United States rose 35.2 percent to US$33.01 billion, a 40th consecutive month of growth, while exports to the ASEAN (東協) countries grew fastest, by 69.8 percent. [2][4] The trade surplus (出超) for the first 11 months was US$204.47 billion, and the surplus with the United States alone was US$218.8 billion. [2][4]",
+        "The November figure fell short of the ministry's forecast a month earlier of US$94.2 billion to US$96.7 billion. [3] Asked whether the American midterm elections or tighter U.S. controls on AI chip exports were to blame, Ms. Tsai said the election would not show up so quickly and that the export controls (出口管制) should not affect large manufacturers that take compliance (法遵) seriously, though some smaller companies might need time to complete their paperwork. [3][6] The Liberty Times reported that she said some shipments to Southeast Asian countries might be paused but that the effect was limited. [6]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The structure of Taiwan's exports to the United States has shifted sharply. Ms. Tsai said information, communications and audio-video products made up 34 percent of those exports in 2021 and 81 percent in the first 11 months of this year, while the share of consumer goods fell from 21 percent to 6 percent. [2] She attributed the wider trade pattern to supply chains moving away from China, with high-end production returning to Taiwan and lower-end production moving to Southeast Asia, and to close cooperation among Taiwan, the United States and South Korea on AI. [2]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "The ministry expects full-year exports to exceed US$900 billion and estimates December exports at US$87.6 billion to US$91.2 billion, up 40 to 46 percent. [3] Ms. Tsai said that because the Lunar New Year falls in February both this year and next, the growth streak had a chance to reach 40 months. [3] The ministry's outlook, as reported by Economic Daily News, named geopolitical risk, wider U.S. controls on advanced computing chips and tariff policy as uncertainties, but said demand for inference and agentic AI and cloud companies' spending on AI infrastructure should keep supporting demand for chips and servers. [5]",
+        "Nikkei Asia reported that at least two of Nvidia's server partners had suspended shipments to clients in Southeast Asia under the latest U.S. export controls. [7]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The ministry did not put a figure on how much the U.S. chip controls affected November shipments, and Ms. Tsai described the effect only as small. [3][6]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "blue",
+      "outlets": "Economic Daily News",
+      "text": "Led with AI demand and higher component prices, and carried the ministry's upbeat outlook alongside its list of risks."
+    },
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Built its report around the U.S. chip controls and the ministry's assurance that Taiwanese exporters would feel little effect."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Focus Taiwan",
+      "text": "Reported the record streak, the market breakdown and the trade surplus in detail, including the shortfall against the ministry's forecast."
+    },
+    {
+      "camp": "international",
+      "outlets": "Nikkei Asia",
+      "text": "Focused on disruption to the AI server supply chain from the latest U.S. controls rather than on the trade totals."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "11月出口連37紅寫史上最長紀錄　前11月破8千億美元創高",
+      "title_en": "November exports grow for a 37th month, the longest run on record; January-November exports pass US$800 billion",
+      "url": "https://www.cna.com.tw/news/afe/202612090258.aspx",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 2,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "11月對5大市場出口齊揚　前11月對美出超破2千億美元",
+      "title_en": "November exports rise to all five major markets; surplus with the US passes US$200 billion",
+      "url": "https://www.cna.com.tw/news/afe/202612090283.aspx",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 3,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "財部：全年進出口可望三級跳　明年出口挑戰連40紅",
+      "title_en": "Finance ministry: full-year trade set to jump; exports could grow for a 40th month next year",
+      "url": "https://www.cna.com.tw/news/afe/202612090292.aspx",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 4,
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Taiwan exports extend record growth streak to 37 months, top US$800 billion",
+      "title_en": "Taiwan exports extend record growth streak to 37 months, top US$800 billion",
+      "url": "https://focustaiwan.tw/business/202612090019",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 5,
+      "outlet": "Economic Daily News",
+      "lean": "blue",
+      "title": "AI 點亮 11月出口追單月次高、連續37個月正成長",
+      "title_en": "AI lights up November exports: second-highest month, 37 months of growth",
+      "url": "https://money.udn.com/money/story/10869/9929952",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 6,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "美升高晶片管制 財部：對台廠出口影響不大",
+      "title_en": "US tightens chip controls; finance ministry says little effect on Taiwanese exporters",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5668038",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 7,
+      "outlet": "Nikkei Asia",
+      "lean": "international",
+      "title": "Nvidia server suppliers halt Southeast Asia shipments over US curbs",
+      "title_en": "Nvidia server suppliers halt Southeast Asia shipments over US curbs",
+      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/nvidia-server-suppliers-halt-southeast-asia-shipments-over-us-curbs",
+      "date": "2026-12-09"
+    }
+  ],
+  "chart": {
+    "title": "Exports to ASEAN grew fastest of Taiwan's five main markets in November",
+    "subtitle": "Year-on-year change in November 2026 exports, by market, in percent",
+    "type": "bar",
+    "rows": [
+      {
+        "label": "ASEAN",
+        "value": 69.8,
+        "party": null
+      },
+      {
+        "label": "Europe",
+        "value": 51.3,
+        "party": null
+      },
+      {
+        "label": "United States",
+        "value": 35.2,
+        "party": null
+      },
+      {
+        "label": "Japan",
+        "value": 34.2,
+        "party": null
+      },
+      {
+        "label": "China and Hong Kong",
+        "value": 22.8,
+        "party": null
+      }
+    ],
+    "source": "Ministry of Finance, as reported by the Central News Agency",
+    "source_url": "https://www.cna.com.tw/news/afe/202612090283.aspx"
+  },
+  "terms": [
+    {
+      "zh": "財政部",
+      "pinyin": "cái zhèng bù",
+      "zhuyin": "ㄘㄞˊ ㄓㄥˋ ㄅㄨˋ",
+      "en": "Ministry of Finance",
+      "note": "The cabinet ministry that publishes Taiwan's monthly customs trade figures."
+    },
+    {
+      "zh": "正成長",
+      "pinyin": "zhèng chéng zhǎng",
+      "zhuyin": "ㄓㄥˋ ㄔㄥˊ ㄓㄤˇ",
+      "en": "positive growth",
+      "note": "Growth over the same period a year earlier; a run of it is often counted as '連N紅'."
+    },
+    {
+      "zh": "蔡美娜",
+      "pinyin": "Cài Měi nà",
+      "zhuyin": "ㄘㄞˋ ㄇㄟˇ ㄋㄚˋ",
+      "en": "Beatrice Tsai",
+      "note": "Director-general of the Ministry of Finance's statistics department."
+    },
+    {
+      "zh": "電子零組件",
+      "pinyin": "diàn zǐ líng zǔ jiàn",
+      "zhuyin": "ㄉㄧㄢˋ ㄗˇ ㄌㄧㄥˊ ㄗㄨˇ ㄐㄧㄢˋ",
+      "en": "electronic components",
+      "note": "The trade category that includes chips; Taiwan's largest export group alongside servers."
+    },
+    {
+      "zh": "東協",
+      "pinyin": "dōng xié",
+      "zhuyin": "ㄉㄨㄥ ㄒㄧㄝˊ",
+      "en": "ASEAN",
+      "note": "The Association of Southeast Asian Nations; Taiwan's press uses this short form."
+    },
+    {
+      "zh": "出超",
+      "pinyin": "chū chāo",
+      "zhuyin": "ㄔㄨ ㄔㄠ",
+      "en": "trade surplus",
+      "note": "Exports exceeding imports; the opposite is 入超, a trade deficit."
+    },
+    {
+      "zh": "出口管制",
+      "pinyin": "chū kǒu guǎn zhì",
+      "zhuyin": "ㄔㄨ ㄎㄡˇ ㄍㄨㄢˇ ㄓˋ",
+      "en": "export controls",
+      "note": "Government limits on selling certain goods abroad, such as U.S. rules on AI chips."
+    },
+    {
+      "zh": "法遵",
+      "pinyin": "fǎzūn",
+      "zhuyin": "ㄈㄚˇ ㄗㄨㄣ",
+      "en": "compliance",
+      "note": "Short for 法令遵循, following laws and regulations."
+    }
+  ]
+}

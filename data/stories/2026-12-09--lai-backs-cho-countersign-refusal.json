@@ -1,0 +1,271 @@
+{
+  "id": "lai-backs-cho-countersign-refusal",
+  "date": "2026-12-09",
+  "beat": "politics",
+  "headline": "President Lai backs his premier's refusal to sign the NT$20,000 handout act as lawyers split on its legality",
+  "headline_zh": "賴清德：在野黨提普發2萬　恐將財政負擔轉嫁下一代",
+  "context": "The opposition holds a legislative majority; a law takes effect only when the premier countersigns the president's promulgation, and Premier Cho has now refused 11 times.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "President 賴清德 (Lai Ching-te) on Wednesday backed Premier 卓榮泰 (Cho Jung-tai)'s refusal to countersign (副署) an opposition special act (特別條例) for a NT$20,000 cash handout, saying it would have to be paid for with extra borrowing (舉債) and would shift the financial burden to the next generation. [1][2] Mr. Lai, who also chairs the 民進黨 (Democratic Progressive Party), spoke at a meeting of its Central Executive Committee (中執會); his remarks were relayed by the party's spokesman, 吳崢 (Wu Cheng). [1]",
+        "Mr. Lai said the act had been passed hastily, without the consultation with the 行政院 (Executive Yuan) that the law requires, and infringed on the cabinet's power to draw up the budget. [1][2] He said it violated the constitutional principle of generational justice (世代正義) and that welfare policy should follow three principles: no real increase in debt, no crowding out of other policies, and compliance with the law and the Constitution. [1][2] He urged the legislature to finish reviewing next year's general budget (總預算), which includes a NT$10,000 \"AI dividend\" payment for every resident and a growth allowance for children up to 18. [1][2]",
+        "Mr. Cho, speaking to reporters before a legislative session, responded to a dereliction of duty (瀆職) complaint filed against him by 翁曉玲 (Weng Hsiao-ling), a legislator of the 國民黨 (Kuomintang). \"If life brings a lawsuit, there is no choosing,\" he said, adding that when the legislature passed unconstitutional or illegal bills, the executive could not \"carry on with the mistake\" (translated). [3] He said signing all 11 bills he had refused would have cost NT$399.5 billion a year in recurring spending, and that the handout act, a bill on rebuilding old military dependents' villages and others carried potential costs of more than NT$600 billion, together exceeding NT$1 trillion. [3]",
+        "傅馨儀 (Fu Hsin-yi), a lawyer and postdoctoral researcher at Waseda University, told the Central News Agency that when a bill has \"major and obvious flaws\" touching the separation of powers, democracy or public finance, the threshold for refusing to countersign has been met (translated). [4][5][8] 羅承宗 (Lo Cheng-tsung), a law professor at National Kaohsiung University of Science and Technology, said a dispute between the executive and the legislature was a constitutional matter outside prosecutors' remit. [4][5] 葉慶元 (Yeh Ching-yuan), a lawyer, said on a television talk show that the Constitution lets a president withhold a law only by asking the premier to seek reconsideration (覆議), not through a refusal to countersign, and accused Mr. Cho and Mr. Lai of acting in concert, China Times reported. [6]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "Mr. Cho refused on Dec. 4 to countersign the handout act, the 11th time his cabinet had done so. [3] The Taipei District Prosecutors Office assigned Ms. Weng's complaint to a unit that handles corruption and organized crime, under the offense of withholding or deducting funds, the Central News Agency reported. [4] A Taiwan People's Party bill to direct part of any tax revenue above budget to uses including cash payments went to the full legislature without agreement on Tuesday, Storm Media reported. [7]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Mr. Lo said the legislature had two short-term remedies: petitioning the 憲法法庭 (Constitutional Court), whose work he said had been obstructed, or a no-confidence vote (不信任案) that would leave the dispute to voters. [4][5] Mr. Yeh said Mr. Cho's remark that a president who disagreed could simply replace the premier showed that Mr. Lai tacitly approved of the refusals, China Times reported. [6] Mr. Lai's appeal ties the government's own NT$10,000 payment to the budget review; Mr. Cho has said it can be paid before the Lunar New Year only if the legislature passes the budget by Jan. 5. [1][6]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Prosecutors have not said whether they will bring any charge, and the legislature has not said when it will finish the budget review. [4][6]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times, SETN",
+      "text": "Featured the scholars who said the refusal was justified against what one called an abusive legislature."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, TVBS, China Times",
+      "text": "Reported Mr. Lai's and Mr. Cho's arguments in full but also gave space to the lawyer who called the refusals unconstitutional and coordinated with the president."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Storm Media",
+      "text": "Carried Mr. Lai's statement and both scholars' arguments, and Storm Media tracked the Taiwan People's Party's parallel bill on cash payments."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "賴清德：在野黨提普發2萬　恐將財政負擔轉嫁下一代",
+      "title_en": "Lai Ching-te: opposition's NT$20,000 handout risks shifting the fiscal burden to the next generation",
+      "url": "https://www.cna.com.tw/news/aipl/202612090212.aspx",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 2,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "賴總統力挺卓揆不副署普發2萬 促立院速審總預算普發1萬AI紅利",
+      "title_en": "President Lai backs premier's refusal to countersign NT$20,000 handout, urges quick budget review for NT$10,000 AI dividend",
+      "url": "https://udn.com/news/story/6656/9929884",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 3,
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "卓榮泰拒副署普發2萬！遭翁曉玲告發瀆職　淡定回：不能將錯就錯",
+      "title_en": "Cho refuses to countersign NT$20,000 handout, faces Weng Hsiao-ling's dereliction complaint, calmly says he cannot compound a mistake",
+      "url": "https://news.tvbs.com.tw/politics/4063183",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 4,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "學者：法案具重大明顯瑕疵　已達不副署發動門檻",
+      "title_en": "Scholar: bills with major and obvious flaws meet the threshold for refusing to countersign",
+      "url": "https://www.cna.com.tw/news/aipl/202612090284.aspx",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 5,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "卓揆不副署遭翁曉玲告發瀆職 學者：對抗濫權國會恰如其分",
+      "title_en": "Premier faces complaint over refusals to countersign; scholar says resisting an abusive legislature is fitting",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5668060",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 6,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "卓揆11度不副署  葉慶元翻出《憲法》法條斥：與賴唱雙簧",
+      "title_en": "Premier refuses to countersign for an 11th time; Yeh Ching-yuan cites the Constitution and accuses him of a double act with Lai",
+      "url": "https://www.chinatimes.com/realtimenews/20261209004781-260407",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 7,
+      "outlet": "Storm Media",
+      "lean": "independent",
+      "title": "民眾黨推普發現金入法！民進黨反對、國民黨「放鴿子」　協商無共識送交院會",
+      "title_en": "TPP pushes to write cash handouts into law; DPP opposes, KMT no-show, bill sent to the floor without agreement",
+      "url": "https://www.storm.mg/article/11189416",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 8,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "卓榮泰遭翁曉玲告發瀆職　學者：法案具重大明顯瑕疵「已達不副署門檻」",
+      "title_en": "Cho faces Weng Hsiao-ling's dereliction complaint; scholar says bills' flaws meet the threshold for refusing to countersign",
+      "url": "https://www.setn.com/news/1952368",
+      "date": "2026-12-09"
+    }
+  ],
+  "chart": null,
+  "terms": [
+    {
+      "zh": "賴清德",
+      "pinyin": "lài qīng dé",
+      "zhuyin": "ㄌㄞˋ ㄑㄧㄥ ㄉㄜˊ",
+      "en": "Lai Ching-te",
+      "note": "President of Taiwan and chairman of the Democratic Progressive Party."
+    },
+    {
+      "zh": "卓榮泰",
+      "pinyin": "zhuó róng tài",
+      "zhuyin": "ㄓㄨㄛˊ ㄖㄨㄥˊ ㄊㄞˋ",
+      "en": "Cho Jung-tai",
+      "note": "Premier of Taiwan, Democratic Progressive Party."
+    },
+    {
+      "zh": "副署",
+      "pinyin": "fù shǔ",
+      "zhuyin": "ㄈㄨˋ ㄕㄨˇ",
+      "en": "countersign",
+      "note": "The premier's signature that a law needs before the president can promulgate it; withholding it blocks the law."
+    },
+    {
+      "zh": "特別條例",
+      "pinyin": "tè bié tiáo lì",
+      "zhuyin": "ㄊㄜˋ ㄅㄧㄝˊ ㄊㄧㄠˊ ㄌㄧˋ",
+      "en": "special act",
+      "note": "A one-off law, often used to authorize spending outside the regular budget."
+    },
+    {
+      "zh": "舉債",
+      "pinyin": "jǔ zhài",
+      "zhuyin": "ㄐㄩˇ ㄓㄞˋ",
+      "en": "borrowing",
+      "note": "Government borrowing to pay for spending, a recurring point in budget fights."
+    },
+    {
+      "zh": "民進黨",
+      "pinyin": "mín jìn dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ",
+      "en": "Democratic Progressive Party",
+      "note": "Democratic Progressive Party, Taiwan's governing party (green camp)."
+    },
+    {
+      "zh": "中執會",
+      "pinyin": "zhōng zhí huì",
+      "zhuyin": "ㄓㄨㄥ ㄓˊ ㄏㄨㄟˋ",
+      "en": "Central Executive Committee",
+      "note": "The DPP's main elected leadership body."
+    },
+    {
+      "zh": "吳崢",
+      "pinyin": "wú zhēng",
+      "zhuyin": "ㄨˊ ㄓㄥ",
+      "en": "Wu Cheng",
+      "note": "Spokesman of the Democratic Progressive Party."
+    },
+    {
+      "zh": "行政院",
+      "pinyin": "xíng zhèng yuàn",
+      "zhuyin": "ㄒㄧㄥˊ ㄓㄥˋ ㄩㄢˋ",
+      "en": "Executive Yuan",
+      "note": "Executive Yuan, Taiwan's cabinet, headed by the premier."
+    },
+    {
+      "zh": "世代正義",
+      "pinyin": "shì dài zhèng yì",
+      "zhuyin": "ㄕˋ ㄉㄞˋ ㄓㄥˋ ㄧˋ",
+      "en": "generational justice",
+      "note": "Fairness between generations, invoked against borrowing that later taxpayers must repay."
+    },
+    {
+      "zh": "總預算",
+      "pinyin": "zǒng yù suàn",
+      "zhuyin": "ㄗㄨㄥˇ ㄩˋ ㄙㄨㄢˋ",
+      "en": "general budget",
+      "note": "The central government's annual budget, which the legislature must approve."
+    },
+    {
+      "zh": "瀆職",
+      "pinyin": "dú zhí",
+      "zhuyin": "ㄉㄨˊ ㄓˊ",
+      "en": "dereliction of duty",
+      "note": "A criminal charge against officials accused of failing or abusing their duties."
+    },
+    {
+      "zh": "翁曉玲",
+      "pinyin": "wēng xiǎo líng",
+      "zhuyin": "ㄨㄥ ㄒㄧㄠˇ ㄌㄧㄥˊ",
+      "en": "Weng Hsiao-ling",
+      "note": "Kuomintang legislator and law professor."
+    },
+    {
+      "zh": "國民黨",
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "Kuomintang (KMT), the main opposition party (blue camp)."
+    },
+    {
+      "zh": "傅馨儀",
+      "pinyin": "Fù Xīn yí",
+      "zhuyin": "ㄈㄨˋ ㄒㄧㄣ ㄧˊ",
+      "en": "Fu Hsin-yi",
+      "note": "Lawyer and postdoctoral researcher at Waseda University."
+    },
+    {
+      "zh": "羅承宗",
+      "pinyin": "Luó Chéng zōng",
+      "zhuyin": "ㄌㄨㄛˊ ㄔㄥˊ ㄗㄨㄥ",
+      "en": "Lo Cheng-tsung",
+      "note": "Law professor at National Kaohsiung University of Science and Technology."
+    },
+    {
+      "zh": "葉慶元",
+      "pinyin": "Yè Qìng yuán",
+      "zhuyin": "ㄧㄝˋ ㄑㄧㄥˋ ㄩㄢˊ",
+      "en": "Yeh Ching-yuan",
+      "note": "Lawyer and political commentator."
+    },
+    {
+      "zh": "覆議",
+      "pinyin": "fù yì",
+      "zhuyin": "ㄈㄨˋ ㄧˋ",
+      "en": "reconsideration",
+      "note": "A cabinet request that the legislature vote again on a bill it objects to."
+    },
+    {
+      "zh": "憲法法庭",
+      "pinyin": "Xiànfǎ Fǎtíng",
+      "zhuyin": "ㄒㄧㄢˋ ㄈㄚˇ ㄈㄚˇ ㄊㄧㄥˊ",
+      "en": "Constitutional Court",
+      "note": "Taiwan's constitutional tribunal, made up of the grand justices."
+    },
+    {
+      "zh": "不信任案",
+      "pinyin": "bù xìn rèn àn",
+      "zhuyin": "ㄅㄨˋ ㄒㄧㄣˋ ㄖㄣˋ ㄢˋ",
+      "en": "no-confidence motion",
+      "note": "A legislative vote that, if passed, forces the premier to resign."
+    }
+  ]
+}
