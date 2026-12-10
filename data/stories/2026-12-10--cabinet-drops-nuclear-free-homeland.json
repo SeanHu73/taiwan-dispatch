@@ -1,0 +1,367 @@
+{
+  "id": "cabinet-drops-nuclear-free-homeland",
+  "date": "2026-12-10",
+  "beat": "energy",
+  "headline": "Cabinet moves to strike 'nuclear-free homeland' from law and write in three conditions for restarts",
+  "headline_zh": "核安3原則將入法　行政院：根據科學數據做專業判斷",
+  "context": "Voters on Nov. 28 approved a referendum to abolish the nuclear-free policy; Taiwan shut its last reactor in May 2025, and two plants are being assessed for restarts.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Taiwan's 行政院 (Executive Yuan) on Thursday approved draft amendments that would remove the goal of a \"nuclear-free homeland\" (非核家園) from two laws and replace it with a commitment to reach net-zero greenhouse gas emissions (淨零排放) over time, the Central News Agency reported. [1][2] The drafts would also write in three conditions for nuclear power: assured nuclear safety (核安), a solution for nuclear waste (核廢料) and public understanding, or social consensus (社會共識). [1][3]",
+        "The changes cover Article 23 of the 環境基本法 (Environment Basic Act) and Articles 2, 5 and 8 of the 氣候變遷因應法 (Climate Change Response Act), and now go to the 立法院 (Legislative Yuan). [2] Premier 卓榮泰 (Cho Jung-tai) said they reflected last month's referendum (公投), rising electricity demand from artificial intelligence and geopolitical conditions. [2]",
+        "The cabinet spokeswoman, 李慧芝 (Li Hui-chih), said safety standards would be judged by professionals on the basis of scientific data. [1] New Taipei Mayor 侯友宜 (Hou Yu-ih), whose city hosts the Kuosheng plant and the sealed fourth plant, attended the meeting and told Mr. Cho that safety must come first, Public Television Service reported. [7]",
+        "The 經濟部 (Ministry of Economic Affairs) said it supported the amendments. It said the 核安會 (Nuclear Safety Commission) had reviewed the restart plan for the 核三廠 (Third Nuclear Power Plant (Ma-anshan)) in September and that 台電 (Taiwan Power Company) was carrying out its own safety checks, while dry storage at the 核二廠 (Second Nuclear Power Plant (Kuosheng)) awaited a formal licence. [3] Deputy Economics Minister 賴建信 (Lai Chien-hsin) said nuclear power would be added to supply planning once the commission's review produced clear results. [9]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The referendum, proposed by the 國民黨 (Kuomintang) and backed by the 民眾黨 (Taiwan People's Party), asked whether voters supported using nuclear power to boost the economy by abolishing the nuclear-free homeland policy. [2] It passed on Nov. 28 with 7,434,677 votes in favour and 4,557,768 against, China Times reported. [5] The policy was written into the Environment Basic Act in 2002, and Taiwan shut its last operating reactor in May 2025. [2] On Dec. 1, Mr. Cho told lawmakers that whether to develop nuclear power fully still required social consensus. [10]",
+        "陳以信 (Chen Yi-hsin), who heads the Kuomintang's culture and communications committee, asked who would decide what counts as consensus after 7.43 million yes votes, and called for a plan with a nuclear share and a restart timetable. [4] 李彥秀 (Lee Yen-hsiu), a Kuomintang legislator, called the move \"a disguised word game\" that would hold up restarts indefinitely (translated). [7] The Taiwan People's Party caucus secretary-general said the conditions were engineering questions that needed no legislation. [7]",
+        "The 工總 (Chinese National Federation of Industries) said \"nuclear waste resolved\" had no definition, United Daily News reported. [6] From the other side, the Green Citizens' Action Alliance said it was disappointed and that safety standards should be raised, and a National Tsing Hua University law professor said Taiwan still has no law for choosing a high-level waste site. [8] 黃士修 (Huang Shih-hsiu), founder of the pro-nuclear group 核能流言終結者 (Nuclear Myth Busters), said the conditions repeated existing laws and could be used to delay restarts (重啟) indefinitely. [5][8]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Public Television Service reported that the cabinet's draft is expected to be reviewed in committee together with separate Kuomintang and Taiwan People's Party versions. [7] Opposition lawmakers said the new wording could delay restarts at Kuosheng and Maanshan, and the industry federation asked whether it would push back Maanshan's, while the economics ministry said nuclear power would enter power planning only after the safety commission rules. [6][7][9] United Daily News reported in April that sources expected the commission's review to face \"many variables,\" citing South Korea's Kori 2 reactor, which had not restarted nearly three years after it shut in 2023. [11]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The drafts do not say how \"public understanding and consensus\" would be measured, a question raised by the Kuomintang, the industry federation and pro-nuclear campaigners alike. [4][6][8] The economics ministry has not said when nuclear power will be included in the power mix, and the opposition-controlled legislature may pass its own wording instead. [7][9]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Led with the economics ministry's support for the change and its account of progress toward restarting the Maanshan and Kuosheng plants."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, China Times",
+      "text": "Gave prominence to Kuomintang charges of a 'word game', industry doubts about the undefined conditions and a pro-nuclear campaigner's warning of indefinite delay."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Focus Taiwan, PTS",
+      "text": "Set out the legal changes and the cabinet's explanation, and PTS reported objections from both the opposition and anti-nuclear groups."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "核安3原則將入法　行政院：根據科學數據做專業判斷",
+      "title_en": "Three nuclear safety principles to be written into law; cabinet says judgments will rest on scientific data",
+      "url": "https://www.cna.com.tw/news/aipl/202612100231.aspx",
+      "date": "2026-12-10"
+    },
+    {
+      "n": 2,
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Cabinet moves to remove nuclear-free homeland goal from laws",
+      "title_en": "Cabinet moves to remove nuclear-free homeland goal from laws",
+      "url": "https://focustaiwan.tw/politics/202612100015",
+      "date": "2026-12-10"
+    },
+    {
+      "n": 3,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "政院刪非核家園！經部:正面回應公投 支持核電三原則入法",
+      "title_en": "Cabinet deletes nuclear-free homeland; economics ministry says it answers the referendum and backs writing the three principles into law",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5669351",
+      "date": "2026-12-10"
+    },
+    {
+      "n": 4,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "國民黨批政院：廢除非核家園另設三道門檻 文字遊戲架空公投意旨",
+      "title_en": "Kuomintang says cabinet sets three new hurdles while abolishing nuclear-free homeland, a word game that hollows out the referendum",
+      "url": "https://udn.com/news/story/6656/9932320",
+      "date": "2026-12-10"
+    },
+    {
+      "n": 5,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "核安「社會共識」入法   黃士修質疑：無限期拖延能源轉型",
+      "title_en": "'Social consensus' on nuclear safety written into law; Huang Shih-hsiu says it delays the energy transition indefinitely",
+      "url": "https://www.chinatimes.com/realtimenews/20261210004370-260407",
+      "date": "2026-12-10"
+    },
+    {
+      "n": 6,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "廢除非核家園公投通過 核安三原則入法？工商團體：政府應明確定義",
+      "title_en": "Three nuclear safety principles into law after referendum? Business groups say the government must define them",
+      "url": "https://udn.com/news/story/7314/9932803",
+      "date": "2026-12-10"
+    },
+    {
+      "n": 7,
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "政院提修法納核安3原則 在野質疑拖延核二、核三重啟",
+      "title_en": "Cabinet proposes writing three nuclear principles into law; opposition says it will delay Kuosheng and Maanshan restarts",
+      "url": "https://news.pts.org.tw/article/839529",
+      "date": "2026-12-10"
+    },
+    {
+      "n": 8,
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "政院提修法納核安無虞等3原則 廢核團體質疑無檢驗標準",
+      "title_en": "Cabinet proposes writing in three principles including assured nuclear safety; anti-nuclear groups say there is no testable standard",
+      "url": "https://news.pts.org.tw/article/839528",
+      "date": "2026-12-10"
+    },
+    {
+      "n": 9,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "刪非核家園後 能源配比納核能？經濟部：待核安會審議結果",
+      "title_en": "Will nuclear enter the power mix after nuclear-free homeland is deleted? Economics ministry says it awaits the safety commission",
+      "url": "https://udn.com/news/story/7238/9932237",
+      "date": "2026-12-10"
+    },
+    {
+      "n": 10,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "743萬民意要廢非核家園 卓揆允提因應作為：是否全面發展核電需共識",
+      "title_en": "7.43 million voters want nuclear-free homeland abolished; premier promises a response but says full nuclear development needs consensus",
+      "url": "https://udn.com/news/story/6656/9912979",
+      "date": "2026-12-01"
+    },
+    {
+      "n": 11,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "計畫送出！重啟核三 闖關實質審查",
+      "title_en": "Plan submitted: Maanshan restart enters substantive review",
+      "url": "https://udn.com/news/story/7238/9450330",
+      "date": "2026-04-19"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "行政院",
+      "pinyin": "xíng zhèng yuàn",
+      "zhuyin": "ㄒㄧㄥˊ ㄓㄥˋ ㄩㄢˋ",
+      "en": "cabinet",
+      "note": "Executive Yuan, Taiwan's cabinet, headed by the premier."
+    },
+    {
+      "zh": "非核家園",
+      "pinyin": "fēi hé jiā yuán",
+      "zhuyin": "ㄈㄟ ㄏㄜˊ ㄐㄧㄚ ㄩㄢˊ",
+      "en": "nuclear-free homeland",
+      "note": "The policy goal of ending nuclear power in Taiwan."
+    },
+    {
+      "zh": "淨零排放",
+      "pinyin": "jìng líng pái fàng",
+      "zhuyin": "ㄐㄧㄥˋ ㄌㄧㄥˊ ㄆㄞˊ ㄈㄤˋ",
+      "en": "net-zero emissions",
+      "note": "The goal of cutting greenhouse gas emissions to net zero, which Taiwan has set for 2050."
+    },
+    {
+      "zh": "核安",
+      "pinyin": "hé ān",
+      "zhuyin": "ㄏㄜˊ ㄢ",
+      "en": "nuclear safety",
+      "note": "Short for the safety of nuclear power plants; the first of the government's three conditions for restarts."
+    },
+    {
+      "zh": "核廢料",
+      "pinyin": "hé fèi liào",
+      "zhuyin": "ㄏㄜˊ ㄈㄟˋ ㄌㄧㄠˋ",
+      "en": "nuclear waste",
+      "note": "Spent fuel and other radioactive waste, for which Taiwan has no final disposal site."
+    },
+    {
+      "zh": "社會共識",
+      "pinyin": "shè huì gòng shì",
+      "zhuyin": "ㄕㄜˋ ㄏㄨㄟˋ ㄍㄨㄥˋ ㄕˋ",
+      "en": "social consensus",
+      "note": "Broad public agreement; the government names it as a condition for nuclear restarts."
+    },
+    {
+      "zh": "環境基本法",
+      "pinyin": "huán jìng jī běn fǎ",
+      "zhuyin": "ㄏㄨㄢˊ ㄐㄧㄥˋ ㄐㄧ ㄅㄣˇ ㄈㄚˇ",
+      "en": "Environment Basic Act",
+      "note": "The law whose Article 23 contains the nuclear-free homeland goal."
+    },
+    {
+      "zh": "氣候變遷因應法",
+      "pinyin": "qì hòu biàn qiān yīn yìng fǎ",
+      "zhuyin": "ㄑㄧˋ ㄏㄡˋ ㄅㄧㄢˋ ㄑㄧㄢ ㄧㄣ ㄧㄥˋ ㄈㄚˇ",
+      "en": "Climate Change Response Act",
+      "note": "Taiwan's main climate law, which sets the net-zero target."
+    },
+    {
+      "zh": "立法院",
+      "pinyin": "lì fǎ yuàn",
+      "zhuyin": "ㄌㄧˋ ㄈㄚˇ ㄩㄢˋ",
+      "en": "Legislative Yuan",
+      "note": "Legislative Yuan, Taiwan's parliament."
+    },
+    {
+      "zh": "卓榮泰",
+      "pinyin": "zhuó róng tài",
+      "zhuyin": "ㄓㄨㄛˊ ㄖㄨㄥˊ ㄊㄞˋ",
+      "en": "Cho Jung-tai",
+      "note": "Premier of Taiwan, Democratic Progressive Party."
+    },
+    {
+      "zh": "公投",
+      "pinyin": "gōng tóu",
+      "zhuyin": "ㄍㄨㄥ ㄊㄡˊ",
+      "en": "referendum",
+      "note": "Short for 公民投票, a national or local vote on a question."
+    },
+    {
+      "zh": "李慧芝",
+      "pinyin": "lǐ huì zhī",
+      "zhuyin": "ㄌㄧˇ ㄏㄨㄟˋ ㄓ",
+      "en": "Li Hui-chih",
+      "note": "Spokeswoman for the Executive Yuan (cabinet)."
+    },
+    {
+      "zh": "侯友宜",
+      "pinyin": "hóu yǒu yí",
+      "zhuyin": "ㄏㄡˊ ㄧㄡˇ ㄧˊ",
+      "en": "Hou Yu-ih",
+      "note": "Outgoing mayor of New Taipei, Kuomintang."
+    },
+    {
+      "zh": "經濟部",
+      "pinyin": "jīng jì bù",
+      "zhuyin": "ㄐㄧㄥ ㄐㄧˋ ㄅㄨˋ",
+      "en": "Ministry of Economic Affairs",
+      "note": "Ministry of Economic Affairs."
+    },
+    {
+      "zh": "核安會",
+      "pinyin": "hé ān huì",
+      "zhuyin": "ㄏㄜˊ ㄢ ㄏㄨㄟˋ",
+      "en": "Nuclear Safety Commission",
+      "note": "The nuclear regulator that reviews restart plans and issues licenses."
+    },
+    {
+      "zh": "核三廠",
+      "pinyin": "hé sān chǎng",
+      "zhuyin": "ㄏㄜˊ ㄙㄢ ㄔㄤˇ",
+      "en": "Third Nuclear Power Plant (Ma-anshan)",
+      "note": "The plant in Pingtung County whose last reactor shut in May 2025."
+    },
+    {
+      "zh": "台電",
+      "pinyin": "tái diàn",
+      "zhuyin": "ㄊㄞˊ ㄉㄧㄢˋ",
+      "en": "Taiwan Power Company",
+      "note": "Taiwan Power Company (Taipower), the state-run electricity utility."
+    },
+    {
+      "zh": "核二廠",
+      "pinyin": "hé èr chǎng",
+      "zhuyin": "ㄏㄜˊ ㄦˋ ㄔㄤˇ",
+      "en": "Second Nuclear Power Plant (Kuosheng)",
+      "note": "The plant in New Taipei's Wanli District, shut since 2023."
+    },
+    {
+      "zh": "賴建信",
+      "pinyin": "lài jiàn xìn",
+      "zhuyin": "ㄌㄞˋ ㄐㄧㄢˋ ㄒㄧㄣˋ",
+      "en": "Lai Chien-hsin",
+      "note": "Vice minister of economic affairs."
+    },
+    {
+      "zh": "國民黨",
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "Kuomintang (KMT), the main opposition party (blue camp)."
+    },
+    {
+      "zh": "民眾黨",
+      "pinyin": "mín zhòng dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄓㄨㄥˋ ㄉㄤˇ",
+      "en": "Taiwan People's Party",
+      "note": "Taiwan People's Party (TPP), the smaller opposition party (white camp)."
+    },
+    {
+      "zh": "陳以信",
+      "pinyin": "Chén Yǐxìn",
+      "zhuyin": "ㄔㄣˊ ㄧˇ ㄒㄧㄣˋ",
+      "en": "Chen Yi-hsin",
+      "note": "Director of the Kuomintang's Culture and Communications Committee."
+    },
+    {
+      "zh": "李彥秀",
+      "pinyin": "lǐ yàn xiù",
+      "zhuyin": "ㄌㄧˇ ㄧㄢˋ ㄒㄧㄡˋ",
+      "en": "Lee Yen-hsiu",
+      "note": "Kuomintang legislator."
+    },
+    {
+      "zh": "工總",
+      "pinyin": "gōng zǒng",
+      "zhuyin": "ㄍㄨㄥ ㄗㄨㄥˇ",
+      "en": "Chinese National Federation of Industries",
+      "note": "Chinese National Federation of Industries, Taiwan's largest industry group."
+    },
+    {
+      "zh": "黃士修",
+      "pinyin": "huáng shì xiū",
+      "zhuyin": "ㄏㄨㄤˊ ㄕˋ ㄒㄧㄡ",
+      "en": "Huang Shih-hsiu",
+      "note": "Pro-nuclear campaigner, founder of Nuclear Myth Busters."
+    },
+    {
+      "zh": "核能流言終結者",
+      "pinyin": "hé néng liú yán zhōng jié zhě",
+      "zhuyin": "ㄏㄜˊ ㄋㄥˊ ㄌㄧㄡˊ ㄧㄢˊ ㄓㄨㄥ ㄐㄧㄝˊ ㄓㄜˇ",
+      "en": "Nuclear Myth Busters",
+      "note": "Nuclear Myth Busters, a pro-nuclear group."
+    },
+    {
+      "zh": "重啟",
+      "pinyin": "chóng qǐ",
+      "zhuyin": "ㄔㄨㄥˊ ㄑㄧˇ",
+      "en": "restart",
+      "note": "Used for bringing shut nuclear reactors back into operation."
+    }
+  ],
+  "chart": {
+    "title": "The referendum to abolish the nuclear-free homeland policy passed by almost 2.9 million votes",
+    "subtitle": "Votes cast in national referendum Case 22, Nov. 28, 2026",
+    "type": "bar",
+    "rows": [
+      {
+        "label": "In favour",
+        "value": 7434677,
+        "party": null
+      },
+      {
+        "label": "Against",
+        "value": 4557768,
+        "party": null
+      }
+    ],
+    "source": "China Times, reporting the referendum result",
+    "source_url": "https://www.chinatimes.com/realtimenews/20261210004370-260407"
+  }
+}

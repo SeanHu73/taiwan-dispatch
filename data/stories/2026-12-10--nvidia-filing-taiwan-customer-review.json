@@ -1,0 +1,264 @@
+{
+  "id": "nvidia-filing-taiwan-customer-review",
+  "date": "2026-12-10",
+  "beat": "economy",
+  "headline": "Nvidia flags a Taiwan customer's chip deliveries for export review, and Gigabyte says it has not been told it is the one",
+  "headline_zh": "輝達財報揭台灣客戶恐涉訴　經部：疑與違規轉運至中國有關",
+  "context": "Washington bars sales of Nvidia's most advanced AI chips to China; Taiwanese server makers assemble many of the systems that carry them.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "輝達 (Nvidia) has told U.S. regulators that it continues to review \"certain Taiwan deliveries of controlled products involving one customer\" for compliance with American export rules, and that fines and penalties are \"reasonably possible and could be material.\" [2] On Thursday the 經濟部 (Ministry of Economic Affairs) said it was contacting the company and that, on public information, the case might be linked to reports that a Taiwanese company's AI servers (伺服器) had reached China through a third location. [1][5][6][8]",
+        "The disclosure came in Nvidia's quarterly report (季報) for the period ending Oct. 25, filed with the Securities and Exchange Commission on Dec. 9, U.S. time. [3] Public Television Service reported that it was filed 49 minutes before an extended deadline and that Nvidia said it could not yet estimate the size of any fine. [9] Customers headquartered in Taiwan accounted for US$30.3 billion of Nvidia's revenue in the quarter, about 26 percent of the total. [9]",
+        "技嘉 (Gigabyte Technology), which media reports have linked to the review, said in a material information filing (重大訊息) on Thursday evening that Nvidia had not raised any export-control concern about their dealings and had not told Gigabyte it was the subject of the review. [3][7] Its chairman, 葉培城 (Yeh Pei-chen), said some reports rested on \"far-fetched interpretations\" and that Gigabyte's contracts forbid transshipment (轉運); if a customer breaks that term, \"we will certainly take legal action,\" he said. [2] United Daily News reported that Gigabyte plans to build tracing technology into its high-end servers, and possibly graphics cards, and that its shares have fallen more than 40 percent. [4]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "Gigabyte came under scrutiny in late November after Bloomberg traced a GB300 server rack containing 72 Nvidia Blackwell chips, installed at a Shanghai data center, to the company through its serial number. [2][11] Gigabyte has said the rack was a sample shipped late last year to a Malaysian customer under a Taiwanese export licence. [2][11]",
+        "The ministry said Taiwan and the United States had set up export-control (出口管制) cooperation and data sharing, that several transshipment cases were already under judicial investigation, and that it was studying wider controls on advanced chips to meet its commitments under the 對等貿易協定 (Agreement on Reciprocal Trade) with Washington. [1] It urged companies to carry out due diligence (盡職調查). [1]",
+        "Bloomberg, as carried by the Central News Agency, reported that U.S. rules announced in November, which tightened scrutiny of companies in Singapore, Malaysia, Thailand and Indonesia, had pushed black-market (黑市) chip prices in China up by about 30 percent; Nvidia B300 servers were offered in early December at US$2.7 million each, compared with a black-market record of US$2.1 million seen in May. [10] 黃仁勳 (Jensen Huang), Nvidia's chief executive, was due to appear at a closed hearing of the House Intelligence Committee at 3 a.m. on Dec. 11, Taiwan time, PTS reported, and the House version of the defense authorization bill would bar Blackwell exports to China for 18 months. [9]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "The economics ministry said it would widen Taiwan's export-control rules. [1] United Daily News reported that compliance is already raising costs: a Gigabyte manager said vetting a customer that rents as few as five servers costs on the order of NT$1 million, and that selling computing power to a new client now takes at least 18 to 20 weeks. [4] Nikkei Asia reported on Dec. 2 that checks under the latest U.S. controls had brought shipments in Nvidia's supply chain to a halt. [12] Nvidia has said that penalties could be material but that it cannot yet estimate them. [9]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Neither Nvidia nor Taiwan's government has named the customer under review; the link to Gigabyte rests on media reports, which the company disputes. [2][3] The ministry described the link to the transshipment case as a preliminary assessment. [1] United Daily News did not say over what period it measured the fall in Gigabyte's shares. [4]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Centred on the economics ministry's response, its cooperation with U.S. enforcement and its insistence that Nvidia explain the facts."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, China Times",
+      "text": "Gave more room to Gigabyte's defence and to the rising cost of compliance for server makers; China Times headlined that Taiwanese servers were suspected of reaching China."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Focus Taiwan, PTS",
+      "text": "Quoted the filing's wording and Gigabyte's denial, and PTS added the U.S. congressional moves on chip exports."
+    },
+    {
+      "camp": "international",
+      "outlets": "Bloomberg, Nikkei Asia",
+      "text": "Looked at the wider effect of U.S. controls: black-market prices in China and stalled shipments in the supply chain."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "輝達財報揭台灣客戶恐涉訴　經部：疑與違規轉運至中國有關",
+      "title_en": "Nvidia filing says a Taiwan customer may face proceedings; ministry suspects link to illegal transshipment to China",
+      "url": "https://www.cna.com.tw/news/afe/202612100306.aspx",
+      "date": "2026-12-10"
+    },
+    {
+      "n": 2,
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Gigabyte says it followed export rules as Nvidia reviews Taiwan chip flows",
+      "title_en": "Gigabyte says it followed export rules as Nvidia reviews Taiwan chip flows",
+      "url": "https://focustaiwan.tw/business/202612100010",
+      "date": "2026-12-10"
+    },
+    {
+      "n": 3,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "技嘉重訊澄清　未獲輝達通知列為出口管制審查對象",
+      "title_en": "Gigabyte files clarification: not notified by Nvidia that it is the subject of an export-control review",
+      "url": "https://www.cna.com.tw/news/afe/202612100293.aspx",
+      "date": "2026-12-10"
+    },
+    {
+      "n": 4,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "技嘉自清出招追晶片流向！擬導入國防技術 高階伺服器、顯卡都將納管",
+      "title_en": "Gigabyte moves to trace where its chips go, plans defence-grade technology for high-end servers and graphics cards",
+      "url": "https://udn.com/news/story/7240/9933015",
+      "date": "2026-12-10"
+    },
+    {
+      "n": 5,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "輝達揭在台灣對單一客戶出貨涉出口管制風險 經部採取這行動",
+      "title_en": "Nvidia discloses export-control risk in deliveries to one Taiwan customer; what the ministry is doing",
+      "url": "https://udn.com/news/story/7238/9932757",
+      "date": "2026-12-10"
+    },
+    {
+      "n": 6,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "輝達驚曝台廠AI伺服器疑違規輸中 經濟部緊急回應了",
+      "title_en": "Nvidia reveals Taiwanese AI servers suspected of illegal shipment to China; ministry responds",
+      "url": "https://www.chinatimes.com/realtimenews/20261210004457-260410",
+      "date": "2026-12-10"
+    },
+    {
+      "n": 7,
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "傳涉輝達出口管制審查　技嘉急發重訊澄清：未接獲通知",
+      "title_en": "Reported to be in Nvidia export-control review, Gigabyte files clarification: no notice received",
+      "url": "https://news.tvbs.com.tw/money/4063681",
+      "date": "2026-12-10"
+    },
+    {
+      "n": 8,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "輝達點名台灣出貨恐挨美重罰！經部急聯繫釐清 初判原因曝光",
+      "title_en": "Nvidia says Taiwan shipments may bring heavy U.S. fines; ministry contacts company, gives preliminary view",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5669319",
+      "date": "2026-12-10"
+    },
+    {
+      "n": 9,
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "輝達季報揭審查台灣晶片交貨 坦言若違規恐遭重罰",
+      "title_en": "Nvidia quarterly report discloses review of Taiwan chip deliveries, says violations could bring heavy fines",
+      "url": "https://news.pts.org.tw/article/839424",
+      "date": "2026-12-10"
+    },
+    {
+      "n": 10,
+      "outlet": "Bloomberg (as carried by Central News Agency)",
+      "lean": "international",
+      "title": "彭博：美晶片管制新規上路　輝達B300伺服器中國黑市飆漲3成",
+      "title_en": "Bloomberg: after new U.S. chip rules, Nvidia B300 server prices on China black market up 30%",
+      "url": "https://www.cna.com.tw/news/aopl/202612103004.aspx",
+      "date": "2026-12-10"
+    },
+    {
+      "n": 11,
+      "outlet": "Bloomberg (as carried by Taipei Times)",
+      "lean": "international",
+      "title": "Nvidia flags Taiwan chip shipments in compliance review",
+      "title_en": "Nvidia flags Taiwan chip shipments in compliance review",
+      "url": "https://taipeitimes.com/News/front/archives/2026/12/06/2003868960",
+      "date": "2026-12-06"
+    },
+    {
+      "n": 12,
+      "outlet": "Nikkei Asia",
+      "lean": "international",
+      "title": "Nvidia's AI supply chain stretched to limit by latest US export controls",
+      "title_en": "Nvidia's AI supply chain stretched to limit by latest US export controls",
+      "url": "https://asia.nikkei.com/business/technology/tech-asia/nvidia-s-ai-supply-chain-stretched-to-limit-by-latest-us-export-controls",
+      "date": "2026-12-02"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "輝達",
+      "pinyin": "huī dá",
+      "zhuyin": "ㄏㄨㄟ ㄉㄚˊ",
+      "en": "Nvidia",
+      "note": "The U.S. maker of AI chips, whose servers are largely assembled by Taiwanese firms."
+    },
+    {
+      "zh": "經濟部",
+      "pinyin": "jīng jì bù",
+      "zhuyin": "ㄐㄧㄥ ㄐㄧˋ ㄅㄨˋ",
+      "en": "Ministry of Economic Affairs",
+      "note": "Ministry of Economic Affairs."
+    },
+    {
+      "zh": "伺服器",
+      "pinyin": "sìfúqì",
+      "zhuyin": "ㄙˋ ㄈㄨˊ ㄑㄧˋ",
+      "en": "server",
+      "note": "Taiwan's usual word for a server computer, the core product of its AI export boom."
+    },
+    {
+      "zh": "季報",
+      "pinyin": "jì bào",
+      "zhuyin": "ㄐㄧˋ ㄅㄠˋ",
+      "en": "quarterly report",
+      "note": "A listed company's quarterly financial filing; for U.S. companies, the 10-Q."
+    },
+    {
+      "zh": "技嘉",
+      "pinyin": "Jìjiā",
+      "zhuyin": "ㄐㄧˋ ㄐㄧㄚ",
+      "en": "Gigabyte Technology",
+      "note": "Taiwanese maker of motherboards and AI servers."
+    },
+    {
+      "zh": "重大訊息",
+      "pinyin": "zhòng dà xùn xí",
+      "zhuyin": "ㄓㄨㄥˋ ㄉㄚˋ ㄒㄩㄣˋ ㄒㄧˊ",
+      "en": "material information filing",
+      "note": "A disclosure a listed company must post on the stock exchange's system about events that could move its share price."
+    },
+    {
+      "zh": "葉培城",
+      "pinyin": "yè péi chéng",
+      "zhuyin": "ㄧㄝˋ ㄆㄟˊ ㄔㄥˊ",
+      "en": "Yeh Pei-chen",
+      "note": "Chairman of Gigabyte Technology."
+    },
+    {
+      "zh": "轉運",
+      "pinyin": "zhuǎnyùn",
+      "zhuyin": "ㄓㄨㄢˇ ㄩㄣˋ",
+      "en": "transshipment",
+      "note": "Routing goods through a third country, a common way to evade export controls."
+    },
+    {
+      "zh": "出口管制",
+      "pinyin": "chū kǒu guǎn zhì",
+      "zhuyin": "ㄔㄨ ㄎㄡˇ ㄍㄨㄢˇ ㄓˋ",
+      "en": "export controls",
+      "note": "Government limits on selling certain goods abroad, such as U.S. rules on AI chips."
+    },
+    {
+      "zh": "對等貿易協定",
+      "pinyin": "duì děng mào yì xié dìng",
+      "zhuyin": "ㄉㄨㄟˋ ㄉㄥˇ ㄇㄠˋ ㄧˋ ㄒㄧㄝˊ ㄉㄧㄥˋ",
+      "en": "Agreement on Reciprocal Trade",
+      "note": "The Taiwan-U.S. trade agreement known as ART."
+    },
+    {
+      "zh": "盡職調查",
+      "pinyin": "jìn zhí diào chá",
+      "zhuyin": "ㄐㄧㄣˋ ㄓˊ ㄉㄧㄠˋ ㄔㄚˊ",
+      "en": "due diligence",
+      "note": "Checks a company is expected to make on its customers and where its goods end up."
+    },
+    {
+      "zh": "黑市",
+      "pinyin": "hēi shì",
+      "zhuyin": "ㄏㄟ ㄕˋ",
+      "en": "black market",
+      "note": "Illegal trade outside official channels."
+    },
+    {
+      "zh": "黃仁勳",
+      "pinyin": "Huáng Rénxūn",
+      "zhuyin": "ㄏㄨㄤˊ ㄖㄣˊ ㄒㄩㄣ",
+      "en": "Jensen Huang",
+      "note": "Taiwan-born chief executive of Nvidia."
+    }
+  ],
+  "chart": null
+}

@@ -1,0 +1,72 @@
+{
+  "audit": {
+    "checked": 146,
+    "corrected": 6,
+    "removed": 3
+  },
+  "blocked": [
+    "Liberty Times (ltn.com.tw) - HTTP 403 to direct requests; seven articles were read through the WebFetch tool as summaries",
+    "Taipei Times (taipeitimes.com) - HTTP 403 to direct requests and its list page returned 404; two articles were read through WebFetch",
+    "SETN (setn.com) - HTTP 403",
+    "FTV (ftvnews.com.tw) - realtime page returned HTTP 404",
+    "The News Lens (thenewslens.com) - HTTP 403",
+    "Reuters (HTTP 401), AP (HTTP 403), The Guardian (HTTP 403), The Diplomat (HTTP 403) - not readable",
+    "Nikkei Asia - paywalled; only the opening paragraph of articles was visible"
+  ],
+  "date": "2026-12-10",
+  "sentence": "The cabinet moves to delete 'nuclear-free homeland' from law, Nvidia flags a Taiwan customer's chip deliveries, two county recounts near their end, and 132 people lose Taiwan status over Chinese papers.",
+  "source_count": 84,
+  "stories": [
+    {
+      "beat": "energy",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ],
+      "context": "Voters on Nov. 28 approved a referendum to abolish the nuclear-free policy; Taiwan shut its last reactor in May 2025, and two plants are being assessed for restarts.",
+      "headline": "Cabinet moves to strike 'nuclear-free homeland' from law and write in three conditions for restarts",
+      "headline_zh": "核安3原則將入法　行政院：根據科學數據做專業判斷",
+      "id": "cabinet-drops-nuclear-free-homeland"
+    },
+    {
+      "beat": "economy",
+      "camps": [
+        "blue",
+        "green",
+        "independent",
+        "international"
+      ],
+      "context": "Washington bars sales of Nvidia's most advanced AI chips to China; Taiwanese server makers assemble many of the systems that carry them.",
+      "headline": "Nvidia flags a Taiwan customer's chip deliveries for export review, and Gigabyte says it has not been told it is the one",
+      "headline_zh": "輝達財報揭台灣客戶恐涉訴　經部：疑與違規轉運至中國有關",
+      "id": "nvidia-filing-taiwan-customer-review"
+    },
+    {
+      "beat": "politics",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ],
+      "context": "The Nov. 28 local elections left margins of 173 votes in Yunlin and 357 in Hualien, and the runners-up asked courts to recount every ballot.",
+      "headline": "Recounts in Hualien and Yunlin near their end as talk turns to court challenges",
+      "headline_zh": "雲林縣長選舉藍提選舉無效之訴？綠籲慎思",
+      "id": "hualien-yunlin-recounts-near-end"
+    },
+    {
+      "beat": "cross-strait",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ],
+      "context": "Taiwanese law bars citizens from holding Chinese identity papers or joining listed Chinese state bodies; the Mainland Affairs Council enforces these rules.",
+      "headline": "Taiwan says 132 people have lost their status over Chinese documents and warns two entertainers over a Beijing congress",
+      "headline_zh": "梁文傑：因領中國4種證件 自2025年已132人喪失台灣身分",
+      "id": "mac-132-lose-status-entertainers-warned"
+    }
+  ],
+  "week": "2026-12-07",
+  "written_hour": 22
+}

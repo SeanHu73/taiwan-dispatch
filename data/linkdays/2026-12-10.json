@@ -1,0 +1,786 @@
+{
+  "date": "2026-12-10",
+  "week": "2026-12-07",
+  "summaries": {
+    "all": "The day's links follow the cabinet's move to drop the nuclear-free goal from law, Nvidia's export review of a Taiwan customer, the Hualien and Yunlin recounts and the Mainland Affairs Council's briefing. Beyond those, they cover the U.S. rate rise and record TSMC and MediaTek revenue, reservist training changes, post-election appointments and a range of society and culture items.",
+    "energy": "Coverage of the amendments striking 'nuclear-free homeland' from law, with reaction from the opposition, industry, and pro- and anti-nuclear campaigners.",
+    "economy": "Nvidia's filing and Gigabyte's response, plus the Fed's rate increase, TSMC and MediaTek revenue, wages, stocks and a bank kickback penalty.",
+    "politics": "The Hualien and Yunlin recounts, by-election planning, Kaohsiung appointments, a party poll, livestream-tip rules and a party-assets ruling.",
+    "cross-strait": "The council's briefing on revoked status, entertainers in Beijing and the Twin City Forum, plus reservist call-ups and two China-linked court cases.",
+    "world": "A visit by a governor from Palau and Japan's reported review of its non-nuclear principles.",
+    "society": "A post-election assault in Kaohsiung, an airline phone case, a Nipah virus alert, migrant domestic workers' demands and an award for David Ho.",
+    "culture": "A temple exchange with Japan, a new conductor for the Evergreen Symphony and table tennis at the WTT Finals."
+  },
+  "links": [
+    {
+      "beat": "energy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "核安3原則將入法　行政院：根據科學數據做專業判斷",
+      "title_en": "Three nuclear safety principles to be written into law; cabinet says judgments will rest on scientific data",
+      "url": "https://www.cna.com.tw/news/aipl/202612100231.aspx",
+      "date": "2026-12-10",
+      "note": "Source for: Cabinet moves to strike 'nuclear-free homeland' from law and write in three conditions for restarts"
+    },
+    {
+      "beat": "energy",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Cabinet moves to remove nuclear-free homeland goal from laws",
+      "title_en": "Cabinet moves to remove nuclear-free homeland goal from laws",
+      "url": "https://focustaiwan.tw/politics/202612100015",
+      "date": "2026-12-10",
+      "note": "Source for: Cabinet moves to strike 'nuclear-free homeland' from law and write in three conditions for restarts"
+    },
+    {
+      "beat": "energy",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "政院刪非核家園！經部:正面回應公投 支持核電三原則入法",
+      "title_en": "Cabinet deletes nuclear-free homeland; economics ministry says it answers the referendum and backs writing the three principles into law",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5669351",
+      "date": "2026-12-10",
+      "note": "Source for: Cabinet moves to strike 'nuclear-free homeland' from law and write in three conditions for restarts"
+    },
+    {
+      "beat": "energy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "國民黨批政院：廢除非核家園另設三道門檻 文字遊戲架空公投意旨",
+      "title_en": "Kuomintang says cabinet sets three new hurdles while abolishing nuclear-free homeland, a word game that hollows out the referendum",
+      "url": "https://udn.com/news/story/6656/9932320",
+      "date": "2026-12-10",
+      "note": "Source for: Cabinet moves to strike 'nuclear-free homeland' from law and write in three conditions for restarts"
+    },
+    {
+      "beat": "energy",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "核安「社會共識」入法   黃士修質疑：無限期拖延能源轉型",
+      "title_en": "'Social consensus' on nuclear safety written into law; Huang Shih-hsiu says it delays the energy transition indefinitely",
+      "url": "https://www.chinatimes.com/realtimenews/20261210004370-260407",
+      "date": "2026-12-10",
+      "note": "Source for: Cabinet moves to strike 'nuclear-free homeland' from law and write in three conditions for restarts"
+    },
+    {
+      "beat": "energy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "廢除非核家園公投通過 核安三原則入法？工商團體：政府應明確定義",
+      "title_en": "Three nuclear safety principles into law after referendum? Business groups say the government must define them",
+      "url": "https://udn.com/news/story/7314/9932803",
+      "date": "2026-12-10",
+      "note": "Source for: Cabinet moves to strike 'nuclear-free homeland' from law and write in three conditions for restarts"
+    },
+    {
+      "beat": "energy",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "政院提修法納核安3原則 在野質疑拖延核二、核三重啟",
+      "title_en": "Cabinet proposes writing three nuclear principles into law; opposition says it will delay Kuosheng and Maanshan restarts",
+      "url": "https://news.pts.org.tw/article/839529",
+      "date": "2026-12-10",
+      "note": "Source for: Cabinet moves to strike 'nuclear-free homeland' from law and write in three conditions for restarts"
+    },
+    {
+      "beat": "energy",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "政院提修法納核安無虞等3原則 廢核團體質疑無檢驗標準",
+      "title_en": "Cabinet proposes writing in three principles including assured nuclear safety; anti-nuclear groups say there is no testable standard",
+      "url": "https://news.pts.org.tw/article/839528",
+      "date": "2026-12-10",
+      "note": "Source for: Cabinet moves to strike 'nuclear-free homeland' from law and write in three conditions for restarts"
+    },
+    {
+      "beat": "energy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "刪非核家園後 能源配比納核能？經濟部：待核安會審議結果",
+      "title_en": "Will nuclear enter the power mix after nuclear-free homeland is deleted? Economics ministry says it awaits the safety commission",
+      "url": "https://udn.com/news/story/7238/9932237",
+      "date": "2026-12-10",
+      "note": "Source for: Cabinet moves to strike 'nuclear-free homeland' from law and write in three conditions for restarts"
+    },
+    {
+      "beat": "energy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "743萬民意要廢非核家園 卓揆允提因應作為：是否全面發展核電需共識",
+      "title_en": "7.43 million voters want nuclear-free homeland abolished; premier promises a response but says full nuclear development needs consensus",
+      "url": "https://udn.com/news/story/6656/9912979",
+      "date": "2026-12-01",
+      "note": "Source for: Cabinet moves to strike 'nuclear-free homeland' from law and write in three conditions for restarts"
+    },
+    {
+      "beat": "energy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "計畫送出！重啟核三 闖關實質審查",
+      "title_en": "Plan submitted: Maanshan restart enters substantive review",
+      "url": "https://udn.com/news/story/7238/9450330",
+      "date": "2026-04-19",
+      "note": "Source for: Cabinet moves to strike 'nuclear-free homeland' from law and write in three conditions for restarts"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "輝達財報揭台灣客戶恐涉訴　經部：疑與違規轉運至中國有關",
+      "title_en": "Nvidia filing says a Taiwan customer may face proceedings; ministry suspects link to illegal transshipment to China",
+      "url": "https://www.cna.com.tw/news/afe/202612100306.aspx",
+      "date": "2026-12-10",
+      "note": "Source for: Nvidia flags a Taiwan customer's chip deliveries for export review, and Gigabyte says it has not been told it is the one"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Gigabyte says it followed export rules as Nvidia reviews Taiwan chip flows",
+      "title_en": "Gigabyte says it followed export rules as Nvidia reviews Taiwan chip flows",
+      "url": "https://focustaiwan.tw/business/202612100010",
+      "date": "2026-12-10",
+      "note": "Source for: Nvidia flags a Taiwan customer's chip deliveries for export review, and Gigabyte says it has not been told it is the one"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "技嘉重訊澄清　未獲輝達通知列為出口管制審查對象",
+      "title_en": "Gigabyte files clarification: not notified by Nvidia that it is the subject of an export-control review",
+      "url": "https://www.cna.com.tw/news/afe/202612100293.aspx",
+      "date": "2026-12-10",
+      "note": "Source for: Nvidia flags a Taiwan customer's chip deliveries for export review, and Gigabyte says it has not been told it is the one"
+    },
+    {
+      "beat": "economy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "技嘉自清出招追晶片流向！擬導入國防技術 高階伺服器、顯卡都將納管",
+      "title_en": "Gigabyte moves to trace where its chips go, plans defence-grade technology for high-end servers and graphics cards",
+      "url": "https://udn.com/news/story/7240/9933015",
+      "date": "2026-12-10",
+      "note": "Source for: Nvidia flags a Taiwan customer's chip deliveries for export review, and Gigabyte says it has not been told it is the one"
+    },
+    {
+      "beat": "economy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "輝達揭在台灣對單一客戶出貨涉出口管制風險 經部採取這行動",
+      "title_en": "Nvidia discloses export-control risk in deliveries to one Taiwan customer; what the ministry is doing",
+      "url": "https://udn.com/news/story/7238/9932757",
+      "date": "2026-12-10",
+      "note": "Source for: Nvidia flags a Taiwan customer's chip deliveries for export review, and Gigabyte says it has not been told it is the one"
+    },
+    {
+      "beat": "economy",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "輝達驚曝台廠AI伺服器疑違規輸中 經濟部緊急回應了",
+      "title_en": "Nvidia reveals Taiwanese AI servers suspected of illegal shipment to China; ministry responds",
+      "url": "https://www.chinatimes.com/realtimenews/20261210004457-260410",
+      "date": "2026-12-10",
+      "note": "Source for: Nvidia flags a Taiwan customer's chip deliveries for export review, and Gigabyte says it has not been told it is the one"
+    },
+    {
+      "beat": "economy",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "傳涉輝達出口管制審查　技嘉急發重訊澄清：未接獲通知",
+      "title_en": "Reported to be in Nvidia export-control review, Gigabyte files clarification: no notice received",
+      "url": "https://news.tvbs.com.tw/money/4063681",
+      "date": "2026-12-10",
+      "note": "Source for: Nvidia flags a Taiwan customer's chip deliveries for export review, and Gigabyte says it has not been told it is the one"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "輝達點名台灣出貨恐挨美重罰！經部急聯繫釐清 初判原因曝光",
+      "title_en": "Nvidia says Taiwan shipments may bring heavy U.S. fines; ministry contacts company, gives preliminary view",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5669319",
+      "date": "2026-12-10",
+      "note": "Source for: Nvidia flags a Taiwan customer's chip deliveries for export review, and Gigabyte says it has not been told it is the one"
+    },
+    {
+      "beat": "economy",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "輝達季報揭審查台灣晶片交貨 坦言若違規恐遭重罰",
+      "title_en": "Nvidia quarterly report discloses review of Taiwan chip deliveries, says violations could bring heavy fines",
+      "url": "https://news.pts.org.tw/article/839424",
+      "date": "2026-12-10",
+      "note": "Source for: Nvidia flags a Taiwan customer's chip deliveries for export review, and Gigabyte says it has not been told it is the one"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Bloomberg (as carried by Central News Agency)",
+      "lean": "international",
+      "title": "彭博：美晶片管制新規上路　輝達B300伺服器中國黑市飆漲3成",
+      "title_en": "Bloomberg: after new U.S. chip rules, Nvidia B300 server prices on China black market up 30%",
+      "url": "https://www.cna.com.tw/news/aopl/202612103004.aspx",
+      "date": "2026-12-10",
+      "note": "Source for: Nvidia flags a Taiwan customer's chip deliveries for export review, and Gigabyte says it has not been told it is the one"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Bloomberg (as carried by Taipei Times)",
+      "lean": "international",
+      "title": "Nvidia flags Taiwan chip shipments in compliance review",
+      "title_en": "Nvidia flags Taiwan chip shipments in compliance review",
+      "url": "https://taipeitimes.com/News/front/archives/2026/12/06/2003868960",
+      "date": "2026-12-06",
+      "note": "Source for: Nvidia flags a Taiwan customer's chip deliveries for export review, and Gigabyte says it has not been told it is the one"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Nikkei Asia",
+      "lean": "international",
+      "title": "Nvidia's AI supply chain stretched to limit by latest US export controls",
+      "title_en": "Nvidia's AI supply chain stretched to limit by latest US export controls",
+      "url": "https://asia.nikkei.com/business/technology/tech-asia/nvidia-s-ai-supply-chain-stretched-to-limit-by-latest-us-export-controls",
+      "date": "2026-12-02",
+      "note": "Source for: Nvidia flags a Taiwan customer's chip deliveries for export review, and Gigabyte says it has not been told it is the one"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "雲林縣長選舉藍提選舉無效之訴？綠籲慎思",
+      "title_en": "Will the KMT sue to void the Yunlin magistrate election? DPP urges caution",
+      "url": "https://www.cna.com.tw/news/aloc/202612100305.aspx",
+      "date": "2026-12-10",
+      "note": "Source for: Recounts in Hualien and Yunlin near their end as talk turns to court challenges"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "差距縮小？雲林驗票第4天傳用餘票短少96張 一投開票所差距少7票",
+      "title_en": "Gap narrowing? On day four of Yunlin recount, 96 unused ballots reported missing and one station gap shrinks by 7",
+      "url": "https://udn.com/news/story/125082/9932821",
+      "date": "2026-12-10",
+      "note": "Source for: Recounts in Hualien and Yunlin near their end as talk turns to court challenges"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "外傳張嘉郡要提選舉無效之訴 劉建國陣營喊話：仔細想清楚",
+      "title_en": "Chang Chia-chun said to plan suit to void election; Liu Chien-kuo camp: think it over carefully",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5669367",
+      "date": "2026-12-10",
+      "note": "Source for: Recounts in Hualien and Yunlin near their end as talk turns to court challenges"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "雲林驗票Day4》用餘票短少96張 無效票清出5張有效票",
+      "title_en": "Yunlin recount day 4: 96 unused ballots missing, 5 valid votes found among invalid ballots",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5669266",
+      "date": "2026-12-10",
+      "note": "Source for: Recounts in Hualien and Yunlin near their end as talk turns to court challenges"
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "雲林縣長驗票倒數 4天共計清點24.9萬票 進度突破7成",
+      "title_en": "Yunlin recount nears end: 249,000 ballots counted in four days, more than 70% done",
+      "url": "https://www.chinatimes.com/realtimenews/20261210004554-260407",
+      "date": "2026-12-10",
+      "note": "Source for: Recounts in Hualien and Yunlin near their end as talk turns to court challenges"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "花蓮縣長選舉驗票剩62箱　最快11日完成",
+      "title_en": "Hualien magistrate recount has 62 boxes left, could finish on the 11th",
+      "url": "https://www.cna.com.tw/news/asoc/202612100332.aspx",
+      "date": "2026-12-10",
+      "note": "Source for: Recounts in Hualien and Yunlin near their end as talk turns to court challenges"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "最快明天完成！花蓮縣長選舉驗票超過8成 剩62個票箱尚未清點",
+      "title_en": "Could finish tomorrow: Hualien recount more than 80% done with 62 boxes left",
+      "url": "https://udn.com/news/story/125082/9932924",
+      "date": "2026-12-10",
+      "note": "Source for: Recounts in Hualien and Yunlin near their end as talk turns to court challenges"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "花蓮驗票DAY5》再揪幽靈選票、選舉人印章蓋錯欄 明剩最後62票箱",
+      "title_en": "Hualien recount day 5: more phantom ballots and misplaced voter seals found; last 62 boxes tomorrow",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5669350",
+      "date": "2026-12-10",
+      "note": "Source for: Recounts in Hualien and Yunlin near their end as talk turns to court challenges"
+    },
+    {
+      "beat": "politics",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "357票差距決戰倒數！花蓮縣長驗票進度破8成　最快明揭曉結果",
+      "title_en": "Countdown on 357-vote gap: Hualien recount past 80%, result possibly tomorrow",
+      "url": "https://news.tvbs.com.tw/local/4063682",
+      "date": "2026-12-10",
+      "note": "Source for: Recounts in Hualien and Yunlin near their end as talk turns to court challenges"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "花蓮、雲林縣長選舉驗票　游盈隆：很快就有結果",
+      "title_en": "Hualien and Yunlin recounts: Michael You says results will come soon",
+      "url": "https://www.cna.com.tw/news/aipl/202612100101.aspx",
+      "date": "2026-12-10",
+      "note": "Source for: Recounts in Hualien and Yunlin near their end as talk turns to court challenges"
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "雲林縣長驗票延長賽 羅旺哲：這次非常有機會翻盤",
+      "title_en": "Yunlin recount goes to extra time; commentator says a reversal is very possible this time",
+      "url": "https://www.chinatimes.com/realtimenews/20261210004712-260407",
+      "date": "2026-12-10",
+      "note": "Source for: Recounts in Hualien and Yunlin near their end as talk turns to court challenges"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "梁文傑：因領中國4種證件 自2025年已132人喪失台灣身分",
+      "title_en": "Liang Wen-chieh: 132 people have lost Taiwan status since 2025 for holding four kinds of Chinese documents",
+      "url": "https://www.cna.com.tw/news/acn/202612100287.aspx",
+      "date": "2026-12-10",
+      "note": "Source for: Taiwan says 132 people have lost their status over Chinese documents and warns two entertainers over a Beijing congress"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "132 stripped of 'Taiwan status' over Chinese identity documents: MAC",
+      "title_en": "132 stripped of 'Taiwan status' over Chinese identity documents: MAC",
+      "url": "https://focustaiwan.tw/politics/202612100022",
+      "date": "2026-12-10",
+      "note": "Source for: Taiwan says 132 people have lost their status over Chinese documents and warns two entertainers over a Beijing congress"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "132人擁大陸證件遭註銷台灣身分 梁文傑：不要為小利做蠢事",
+      "title_en": "132 lose Taiwan status for holding mainland documents; Liang: do not do something foolish for small gain",
+      "url": "https://udn.com/news/story/7331/9932761",
+      "date": "2026-12-10",
+      "note": "Source for: Taiwan says 132 people have lost their status over Chinese documents and warns two entertainers over a Beijing congress"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Want Daily (China Times)",
+      "lean": "blue",
+      "title": "八炯曝不法集團誘辦陸證件  梁文傑：已撤銷132人台灣身分",
+      "title_en": "Pa Chiung exposes groups luring people into mainland papers; Liang: 132 have lost Taiwan status",
+      "url": "https://www.chinatimes.com/realtimenews/20261210004327-260409",
+      "date": "2026-12-10",
+      "note": "Source for: Taiwan says 132 people have lost their status over Chinese documents and warns two entertainers over a Beijing congress"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "網紅八炯控台灣、中國仲介聯手 誘國人赴中辦身分證",
+      "title_en": "Influencer Pa Chiung accuses Taiwanese and Chinese brokers of luring Taiwanese to get Chinese ID cards",
+      "url": "https://news.pts.org.tw/article/839524",
+      "date": "2026-12-10",
+      "note": "Source for: Taiwan says 132 people have lost their status over Chinese documents and warns two entertainers over a Beijing congress"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "明道、吳克群出席中國文聯大會　梁文傑：可能採取處置",
+      "title_en": "Ming Dao and Kenji Wu attend China arts federation congress; Liang: action may be taken",
+      "url": "https://www.cna.com.tw/news/acn/202612100307.aspx",
+      "date": "2026-12-10",
+      "note": "Source for: Taiwan says 132 people have lost their status over Chinese documents and warns two entertainers over a Beijing congress"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "明道、吳克群出席中國文聯大會將挨罰 陸委會：已違反兩岸條例",
+      "title_en": "Ming Dao and Kenji Wu face fines for attending China arts congress; council says they broke the Cross-Strait Act",
+      "url": "https://udn.com/news/story/7331/9932647",
+      "date": "2026-12-10",
+      "note": "Source for: Taiwan says 132 people have lost their status over Chinese documents and warns two entertainers over a Beijing congress"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "吳克群、明道出席北京文聯大會！無懼陸委會警告：罰再多都願意",
+      "title_en": "Kenji Wu and Ming Dao attend Beijing arts congress, undeterred by council warning: 'willing to pay any fine'",
+      "url": "https://www.chinatimes.com/realtimenews/20261210004852-260404",
+      "date": "2026-12-10",
+      "note": "Source for: Taiwan says 132 people have lost their status over Chinese documents and warns two entertainers over a Beijing congress"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "明道、吳克群擔任中國文聯「正式代表」 陸委會：違反兩岸條例",
+      "title_en": "Ming Dao and Kenji Wu serve as 'official delegates' of China arts federation; council: breach of Cross-Strait Act",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5669465",
+      "date": "2026-12-10",
+      "note": "Source for: Taiwan says 132 people have lost their status over Chinese documents and warns two entertainers over a Beijing congress"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "雙城論壇上海100人獲准來台 梁文傑：對川習會的注意程度遠高雙城論壇",
+      "title_en": "100 Shanghai delegates approved for Twin City Forum; Liang: more attention on Trump-Xi meeting than forum",
+      "url": "https://udn.com/news/story/7331/9932643",
+      "date": "2026-12-10",
+      "note": "Source for: Taiwan says 132 people have lost their status over Chinese documents and warns two entertainers over a Beijing congress"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "雙城論壇核准100人來台 梁文傑：沒卡關問題",
+      "title_en": "100 approved to come for Twin City Forum; Liang: no blocking",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5669365",
+      "date": "2026-12-10",
+      "note": "Source for: Taiwan says 132 people have lost their status over Chinese documents and warns two entertainers over a Beijing congress"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Around 100 Shanghai delegates cleared to attend Twin-City Forum: MAC",
+      "title_en": "Around 100 Shanghai delegates cleared to attend Twin-City Forum: MAC",
+      "url": "https://focustaiwan.tw/politics/202612100019",
+      "date": "2026-12-10",
+      "note": "Source for: Taiwan says 132 people have lost their status over Chinese documents and warns two entertainers over a Beijing congress"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Want Daily (China Times)",
+      "lean": "blue",
+      "title": "立委赴陸納管修法卡關 梁文傑無奈：保衛民主不得不做",
+      "title_en": "Bill to regulate legislators' China trips stalled; Liang: frustrating, but needed to defend democracy",
+      "url": "https://www.chinatimes.com/realtimenews/20261210004421-260409",
+      "date": "2026-12-10",
+      "note": "Source for: Taiwan says 132 people have lost their status over Chinese documents and warns two entertainers over a Beijing congress"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "Government mulling foreign agent registry",
+      "title_en": "Government mulling foreign agent registry",
+      "url": "https://taipeitimes.com/News/front/archives/2026/12/04/2003868849",
+      "date": "2026-12-04",
+      "note": "Source for: Taiwan says 132 people have lost their status over Chinese documents and warns two entertainers over a Beijing congress"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "G20期間美中領導人會晤　梁文傑：政府關注程度高於雙城論壇",
+      "title_en": "U.S.-China leaders to meet during G20; Liang: government watching it more closely than Twin City Forum",
+      "url": "https://www.cna.com.tw/news/acn/202612100291.aspx",
+      "date": "2026-12-10",
+      "note": "Source for: Taiwan says 132 people have lost their status over Chinese documents and warns two entertainers over a Beijing congress"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "蔡其昌：台中立委補選人選　議員、空降皆可能",
+      "title_en": "Tsai Chi-chang: DPP pick for Taichung by-election could be a councilor or an outsider",
+      "url": "https://www.cna.com.tw/news/aipl/202612100334.aspx",
+      "date": "2026-12-10",
+      "note": "The DPP caucus leader says the party will nominate whoever can win for the seat Taichung mayor-elect Ho Hsin-chun vacates."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "賴瑞隆公布新市府首波人事　3名副市長均熟悉市政",
+      "title_en": "Kaohsiung mayor-elect Lai Jui-lung names three deputy mayors",
+      "url": "https://www.cna.com.tw/news/aloc/202612100320.aspx",
+      "date": "2026-12-10",
+      "note": "Kaohsiung's incoming mayor announces his first appointments."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "政治人物直播收抖內　內政部：金流難勾稽朝禁止研議",
+      "title_en": "Interior ministry leans toward banning politicians from taking livestream tips",
+      "url": "https://www.cna.com.tw/news/aipl/202612100290.aspx",
+      "date": "2026-12-10",
+      "note": "Officials say tips are hard to trace and may carry foreign money, so a ban is under study."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "立法院初審外交部預算　保留12案待黨團協商",
+      "title_en": "Legislature completes first review of foreign ministry budget, leaving 12 items for party talks",
+      "url": "https://www.cna.com.tw/news/aipl/202612100331.aspx",
+      "date": "2026-12-10",
+      "note": "Committee review of the 2027 foreign ministry budget drew 234 motions."
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "選後政黨最新民調曝 出乎意料！滿意度大洗牌",
+      "title_en": "Post-election TVBS poll reshuffles party satisfaction ratings",
+      "url": "https://www.chinatimes.com/realtimenews/20261210004394-260407",
+      "date": "2026-12-10",
+      "note": "A TVBS poll put satisfaction with the DPP at 40 percent and the TPP at 31 percent after the local elections."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "國民黨訴請撤銷追徵8.6億處分敗訴確定　提再審遭駁回",
+      "title_en": "KMT loses final bid to overturn NT$860 million party-asset recovery order",
+      "url": "https://www.cna.com.tw/news/asoc/202612100296.aspx",
+      "date": "2026-12-10",
+      "note": "A court rejected the Kuomintang's request for a retrial over 458 plots of land ruled ill-gotten."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "明年起教召改1年1召 朝野立委關切對民眾生活影響",
+      "title_en": "Reservist call-ups move to once a year from 2027; lawmakers raise concerns",
+      "url": "https://news.pts.org.tw/article/839427",
+      "date": "2026-12-10",
+      "note": "Reservist training will be 14 days once a year from next year, and lawmakers of both camps asked about its effect on daily life."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Retired rear admiral gets final 5-month sentence in China-linked case",
+      "title_en": "Retired rear admiral gets final 5-month sentence in China-linked case",
+      "url": "https://focustaiwan.tw/society/202612100020",
+      "date": "2026-12-10",
+      "note": "The Supreme Court upheld the sentence of a retired admiral who tried to recruit officers for a China-linked group."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "涉境外資金資助里長候選人　統派黨主席交保中檢提抗告",
+      "title_en": "Pro-unification party chairman released on bail in foreign-funding case; prosecutors appeal",
+      "url": "https://www.cna.com.tw/news/asoc/202612100227.aspx",
+      "date": "2026-12-10",
+      "note": "Prosecutors say the party chairman used foreign money to recruit borough chief candidates."
+    },
+    {
+      "beat": "world",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "外交部：帛琉艾萊州長訪台　深化地方政府間合作關係",
+      "title_en": "Governor of Palau's Airai state visits Taiwan",
+      "url": "https://www.cna.com.tw/news/aipl/202612100335.aspx",
+      "date": "2026-12-10",
+      "note": "The foreign ministry hosted a visiting state governor from ally Palau."
+    },
+    {
+      "beat": "world",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "日媒：日本擬修非核三原則　允許緊急時引進核武",
+      "title_en": "Japanese media: Japan considers revising non-nuclear principles to allow nuclear weapons in emergencies",
+      "url": "https://www.cna.com.tw/news/aopl/202612100289.aspx",
+      "date": "2026-12-10",
+      "note": "A draft seen by Japanese media would allow nuclear weapons to be brought into Japan in an emergency."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "TSMC November revenue up 63.5%, highest ever for month",
+      "title_en": "TSMC November revenue up 63.5%, highest ever for month",
+      "url": "https://focustaiwan.tw/business/202612100011",
+      "date": "2026-12-10",
+      "note": "TSMC's November revenue was a record for the month, though down 4.3 percent from October."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Taiwan's real total wages rise 2.81% in first 10 months of year",
+      "title_en": "Taiwan's real total wages rise 2.81% in first 10 months of year",
+      "url": "https://focustaiwan.tw/business/202612100021",
+      "date": "2026-12-10",
+      "note": "The statistics agency says real wage growth was the highest for the period in 11 years."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Taiwan shares close up 0.64%",
+      "title_en": "Taiwan shares close up 0.64%",
+      "url": "https://focustaiwan.tw/business/202612100007",
+      "date": "2026-12-10",
+      "note": "The Taiex closed at 38,880.12 after giving back much of an early gain."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "美國聯準會如預期升息1碼　亞洲股市多收漲",
+      "title_en": "U.S. Fed raises rates a quarter point as expected; most Asian markets rise",
+      "url": "https://www.cna.com.tw/news/afe/202612100298.aspx",
+      "date": "2026-12-10",
+      "note": "Asian markets mostly rose after the Federal Reserve's rate increase."
+    },
+    {
+      "beat": "economy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "Fed決策／全票通過升息1碼 符合預期 暗示明年再升息兩次",
+      "title_en": "Fed votes unanimously for quarter-point rise and signals two more next year",
+      "url": "https://udn.com/news/story/6811/9930956",
+      "date": "2026-12-10",
+      "note": "The Fed raised its target range to 4 to 4.25 percent."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "聯發科11月營收715億元創歷史新高　AI ASIC大幅放量",
+      "title_en": "MediaTek November revenue hits record NT$71.5 billion on AI chip demand",
+      "url": "https://www.cna.com.tw/news/afe/202612100257.aspx",
+      "date": "2026-12-10",
+      "note": "MediaTek credited custom AI accelerator chips for data centers."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "行員轉介客戶收地政士回扣最長逾8年　15銀行挨罰3800萬",
+      "title_en": "15 banks fined NT$38 million over staff kickbacks from land agents",
+      "url": "https://www.cna.com.tw/news/afe/202612100333.aspx",
+      "date": "2026-12-10",
+      "note": "The Financial Supervisory Commission fined banks after 65 employees took referral fees."
+    },
+    {
+      "beat": "energy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "AI淨零／經部：支持核安3原則入法　續推能源多元化與低碳轉型",
+      "title_en": "Economics ministry backs writing the three nuclear principles into law",
+      "url": "https://www.cna.com.tw/news/afe/202612100345.aspx",
+      "date": "2026-12-10",
+      "note": "The ministry sets out its progress on Maanshan and Kuosheng and its renewable plans."
+    },
+    {
+      "beat": "energy",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "挺核電三原則入法  經濟部加快核廢乾貯與選址取經",
+      "title_en": "Backing the three principles, ministry speeds dry storage and studies waste siting",
+      "url": "https://www.chinatimes.com/realtimenews/20261210004489-260410",
+      "date": "2026-12-10",
+      "note": "The ministry says spent fuel will be moved once Kuosheng's dry storage is licensed."
+    },
+    {
+      "beat": "society",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "9 arrested after Kaohsiung village chief's relative attacks his successor",
+      "title_en": "9 arrested after Kaohsiung village chief's relative attacks his successor",
+      "url": "https://focustaiwan.tw/society/202612100018",
+      "date": "2026-12-10",
+      "note": "Police arrested nine people after a post-election assault in Kaohsiung's Qishan District."
+    },
+    {
+      "beat": "society",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Daily Air passengers receive deferred prosecution for mid-flight phone use",
+      "title_en": "Daily Air passengers receive deferred prosecution for mid-flight phone use",
+      "url": "https://focustaiwan.tw/society/202612100017",
+      "date": "2026-12-10",
+      "note": "Two passengers who took photos with phones on an August flight must each pay NT$20,000."
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "印度立百病毒6人確診5死　疾管署發布醫界通函示警",
+      "title_en": "Nipah virus kills five in India; Taiwan CDC alerts doctors",
+      "url": "https://www.cna.com.tw/news/ahel/202612100288.aspx",
+      "date": "2026-12-10",
+      "note": "The disease agency issued a third alert to doctors and kept India's travel notice at the lowest level."
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "家事移工爭取加薪休假　勞動部：持續蒐集各界意見",
+      "title_en": "Domestic migrant workers seek raises and days off; labor ministry says it is gathering views",
+      "url": "https://www.cna.com.tw/news/aipl/202612100210.aspx",
+      "date": "2026-12-10",
+      "note": "A union plans a Dec. 20 rally at Taipei Main Station for higher pay and guaranteed leave."
+    },
+    {
+      "beat": "society",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Taiwanese-American HIV pioneer David Ho receives UNAIDS Humanitarian Award",
+      "title_en": "Taiwanese-American HIV pioneer David Ho receives UNAIDS Humanitarian Award",
+      "url": "https://focustaiwan.tw/society/202612100016",
+      "date": "2026-12-10",
+      "note": "Academia Sinica announced the award to the scientist behind HIV combination therapy."
+    },
+    {
+      "beat": "culture",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "24 deity statues depart Taiwan for Japan in cross-border temple exchange",
+      "title_en": "24 deity statues depart Taiwan for Japan in cross-border temple exchange",
+      "url": "https://focustaiwan.tw/culture/202612100008",
+      "date": "2026-12-10",
+      "note": "Statues from 23 temples left for a five-day exchange, seen off by the interior minister."
+    },
+    {
+      "beat": "culture",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "長榮交響樂團迎25週年  梵志登任首席指揮邀慕提客席",
+      "title_en": "Evergreen Symphony names Jaap van Zweden principal conductor for its 25th year",
+      "url": "https://www.cna.com.tw/news/acul/202612100294.aspx",
+      "date": "2026-12-10",
+      "note": "The orchestra also announced a guest appearance by Riccardo Muti."
+    },
+    {
+      "beat": "culture",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "WTT年終總決賽　林昀儒、鄭怡靜混雙輕取對手晉4強",
+      "title_en": "Lin Yun-ju and Cheng I-ching reach WTT Finals mixed doubles semifinals",
+      "url": "https://www.cna.com.tw/news/aspt/202612100155.aspx",
+      "date": "2026-12-10",
+      "note": "The Taiwanese pair beat a Spanish team in Hong Kong."
+    }
+  ]
+}
