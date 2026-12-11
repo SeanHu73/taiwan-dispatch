@@ -1,0 +1,299 @@
+{
+  "id": "taiex-sixth-largest-drop-ai-financing",
+  "date": "2026-12-11",
+  "beat": "economy",
+  "headline": "Taiwan stocks fall 5.3 percent in the sixth-largest point drop on record, ending a week down 10 percent",
+  "headline_zh": "股匯雙殺台股重挫2千點　新台幣收33.096元逾半個月低點",
+  "context": "Taiwan's stock market is dominated by chipmakers and AI server suppliers, so doubts about spending on artificial intelligence abroad hit it hard.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Taiwan's main stock index, the 加權指數 (Taiex), fell 2,065.73 points, or 5.31 percent, on Friday to close at 36,814.39, its sixth-largest one-day point loss, as a sell-off in U.S. technology shares spread across Asia, the Central News Agency reported. [1][4] The 新台幣 (New Taiwan dollar) weakened by NT$0.088 to close at NT$33.096 per U.S. dollar, its weakest close in more than half a month. [1]",
+        "The index lost 4,149.07 points, or about 10.13 percent, over the week, and the market value of listed companies fell by about NT$13.56 trillion to NT$120.7 trillion, according to figures from the 證交所 (Taiwan Stock Exchange) reported by the agency. [2] An index of electronic-component makers fell 18.08 percent over the week. [2]",
+        "On Friday, 台積電 (Taiwan Semiconductor Manufacturing Co.) fell NT$100, or 4.74 percent, to NT$2,010; 聯發科 (MediaTek) fell 8.17 percent and 台達電 (Delta Electronics) 8.61 percent, while the over-the-counter index dropped 6.31 percent. [4] 外資 (foreign investors) were net sellers of NT$50.19 billion of shares, their sixth straight day of net selling, and the three major institutional investors (三大法人) sold a net NT$70.79 billion combined, the Public Television Service reported. [1][8] The Liberty Times reported that margin-loan (融資) balances fell by NT$12.2 billion as retail investors sold. [7]",
+        "Reports in Taiwan and abroad tied the fall to concerns over how artificial intelligence projects will be financed. Reuters reported that Nscale, a data center developer backed by Nvidia, said it was pausing work at a West Virginia site while it sought financing, and that the U.S. Federal Reserve had raised interest rates by a quarter point on Wednesday and projected two more increases in 2027. [9] The Central News Agency said U.S. consumer price figures for November had strengthened expectations of further Fed increases. [1] The Philadelphia Semiconductor Index fell 4.69 percent on Thursday. [1]",
+        "An analyst quoted by the United Daily News, 張陳浩 (Chang Chen-hao), listed five causes, including remarks by the chipmaker's founder, 張忠謀 (Morris Chang), in a Harvard Business Review podcast that Taiwan is short of power, and a fall in the chipmaker's November revenue from October. [5]",
+        "The 金管會 (Financial Supervisory Commission) said Taiwan's fall was in line with other major Asian markets, noting that South Korea's main index had fallen 5.36 percent and Japan's Nikkei 225 3.78 percent by 3 p.m. [3] It said it would keep monitoring markets. [3]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "Friday's fall followed a 2,077.18-point, or 5.07 percent, drop on Dec. 7, then the fourth-largest point loss on record. [11] On Nov. 20 the index fell 6.7 percent and ended a five-day slide of more than 16 percent, its steepest since 1990, Reuters reported. [10] The commission began market-stabilizing measures on Nov. 9 and has barred short selling below the previous close since Nov. 23. [3]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Analysts quoted across outlets expected more weakness in the short term. 簡伯儀 (Boryi Chien), a senior securities analyst, told the Central News Agency that a recovery would depend on a rebound in U.S. technology shares and heavier trading in Taiwan. [4] Chang Chen-hao told the Economic Daily News that the bottom was hard to judge and advised investors neither to buy in a rush nor to sell at the lows. [6] An unnamed analyst quoted by the Liberty Times said the index was likely to stay in a weak range as the United States enters a cycle of rate increases. [7]",
+        "On the chip supply chain, 戴志言 (Tai Chih-yen) of the 中經院 (Chung-Hua Institution for Economic Research) told the Public Television Service that Nvidia's export-control troubles should have limited effect on TSMC because its customers are diverse. [8] Foreign-exchange traders told the Central News Agency they expected the currency to trade between 33 and 33.2 to the dollar, with the central bank steadying the market. [1] \"Demand for compute may remain incredibly strong, but demand alone doesn't finance a data centre,\" Chris Weston of Pepperstone told Reuters. [9]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Reports differ on what drove the sale. Blue-leaning outlets gave weight to Morris Chang's comments on power supply, which one analyst called a main cause, while the Liberty Times and the Public Television Service stressed the financing of data centers and U.S. interest rates. [5][7][8] How long foreign investors keep selling is an open question."
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, Economic Daily News",
+      "text": "Highlighted an analyst's view that Morris Chang's remark about Taiwan's power shortage was a main cause, linking the sell-off to the island's energy policy."
+    },
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Focused on retail investors cutting margin loans, U.S. inflation and the halt at an Nscale data center, and did not mention power supply."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Public Television Service",
+      "text": "Reported the figures and the regulator's response, and gave space to an economist who said the Nvidia export issue should have limited effect on TSMC."
+    },
+    {
+      "camp": "international",
+      "outlets": "Reuters (as carried by Free Malaysia Today)",
+      "text": "Treated Taiwan as part of a regional sell-off driven by doubts over AI financing and the Fed's rate increase."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "股匯雙殺台股重挫2千點　新台幣收33.096元逾半個月低點",
+      "title_en": "Stocks and currency fall together as Taiex drops 2,000 points; Taiwan dollar closes at 33.096, lowest in over half a month",
+      "url": "https://www.cna.com.tw/news/afe/202612110213.aspx",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 2,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台股本週重挫1成　上市公司市值減逾13兆元",
+      "title_en": "Taiwan stocks fall 10% this week; listed companies lose over NT$13 trillion in value",
+      "url": "https://www.cna.com.tw/news/afe/202612110262.aspx",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 3,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "金管會：台股跌5.31%居亞洲主要股市之間　續關心國際情勢",
+      "title_en": "FSC: Taiwan's 5.31% fall in line with major Asian markets; it will keep watching global conditions",
+      "url": "https://www.cna.com.tw/news/afe/202612110237.aspx",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 4,
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Taiex plunges 2,066 points in 6th-largest daily point loss",
+      "title_en": "Taiex plunges 2,066 points in 6th-largest daily point loss",
+      "url": "https://focustaiwan.tw/business/202612110012",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 5,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "台股重挫原因找到了？分析師：台積電創辦人張忠謀喊台灣缺電很關鍵",
+      "title_en": "Cause of the plunge found? Analyst says TSMC founder Morris Chang's power-shortage remark was key",
+      "url": "https://udn.com/news/story/7251/9934068",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 6,
+      "outlet": "Economic Daily News",
+      "lean": "blue",
+      "title": "台積電 ADR 溢價要沒了 台股怎麼辦？",
+      "title_en": "TSMC ADR premium is nearly gone: what now for Taiwan stocks?",
+      "url": "https://money.udn.com/money/story/5607/9934732",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 7,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "散戶自砍手腳！今日上市櫃融資減少121.99億元",
+      "title_en": "Retail investors cut back: margin loans on listed and OTC shares fall NT$12.2 billion",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5670429",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 8,
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "AI融資疑慮、Fed升息隱憂 台股收盤跌2065點史上第6大",
+      "title_en": "AI financing doubts and Fed rate worries: Taiex closes down 2,065 points, sixth-largest drop",
+      "url": "https://news.pts.org.tw/article/839719",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 9,
+      "outlet": "Reuters (as carried by Free Malaysia Today)",
+      "lean": "international",
+      "title": "Stocks slide on AI financing worries",
+      "title_en": "Stocks slide on AI financing worries",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/11/stocks-slide-on-ai-financing-worries",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 10,
+      "outlet": "Reuters (as carried by The Standard)",
+      "lean": "international",
+      "title": "Chip selloff sends Taiwan toward worst week since 1990, Asia stocks fall",
+      "title_en": "Chip selloff sends Taiwan toward worst week since 1990, Asia stocks fall",
+      "url": "https://www.thestandard.com.hk/finance/article/349117/Chip-selloff-sends-Taiwan-toward-worst-week-since-1990-Asia-stocks-fall",
+      "date": "2026-11-20"
+    },
+    {
+      "n": 11,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台積電跌120元　台股重挫2077點寫史上收盤第4大跌點",
+      "title_en": "TSMC falls NT$120 as Taiex drops 2,077 points, fourth-largest closing point loss",
+      "url": "https://www.cna.com.tw/news/afe/202612070112.aspx",
+      "date": "2026-12-07"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "加權指數",
+      "pinyin": "jiā quán zhǐ shù",
+      "zhuyin": "ㄐㄧㄚ ㄑㄩㄢˊ ㄓˇ ㄕㄨˋ",
+      "en": "Taiex",
+      "note": "The Taiwan Stock Exchange's main weighted index."
+    },
+    {
+      "zh": "新台幣",
+      "pinyin": "xīn tái bì",
+      "zhuyin": "ㄒㄧㄣ ㄊㄞˊ ㄅㄧˋ",
+      "en": "New Taiwan dollar",
+      "note": "Taiwan's currency."
+    },
+    {
+      "zh": "證交所",
+      "pinyin": "zhèng jiāo suǒ",
+      "zhuyin": "ㄓㄥˋ ㄐㄧㄠ ㄙㄨㄛˇ",
+      "en": "Taiwan Stock Exchange",
+      "note": "Short for 臺灣證券交易所, which runs the main stock market."
+    },
+    {
+      "zh": "台積電",
+      "pinyin": "tái jī diàn",
+      "zhuyin": "ㄊㄞˊ ㄐㄧ ㄉㄧㄢˋ",
+      "en": "Taiwan Semiconductor Manufacturing Co.",
+      "note": "The world's largest contract chipmaker and the biggest stock on Taiwan's market."
+    },
+    {
+      "zh": "聯發科",
+      "pinyin": "lián fā kē",
+      "zhuyin": "ㄌㄧㄢˊ ㄈㄚ ㄎㄜ",
+      "en": "MediaTek",
+      "note": "Taiwanese chip designer."
+    },
+    {
+      "zh": "台達電",
+      "pinyin": "tái dá diàn",
+      "zhuyin": "ㄊㄞˊ ㄉㄚˊ ㄉㄧㄢˋ",
+      "en": "Delta Electronics",
+      "note": "Taiwanese maker of power supplies and cooling systems, including for AI servers."
+    },
+    {
+      "zh": "外資",
+      "pinyin": "wài zī",
+      "zhuyin": "ㄨㄞˋ ㄗ",
+      "en": "foreign investors",
+      "note": "Foreign institutional investors, whose buying and selling often moves Taiwan's market."
+    },
+    {
+      "zh": "三大法人",
+      "pinyin": "sān dà fǎ rén",
+      "zhuyin": "ㄙㄢ ㄉㄚˋ ㄈㄚˇ ㄖㄣˊ",
+      "en": "three major institutional investors",
+      "note": "Foreign investors, investment trusts and proprietary dealers, whose daily net trades are reported after each session."
+    },
+    {
+      "zh": "融資",
+      "pinyin": "róng zī",
+      "zhuyin": "ㄖㄨㄥˊ ㄗ",
+      "en": "margin loans",
+      "note": "In stock-market news, money borrowed from brokers to buy shares; falling balances signal retail selling."
+    },
+    {
+      "zh": "張陳浩",
+      "pinyin": "zhāng chén hào",
+      "zhuyin": "ㄓㄤ ㄔㄣˊ ㄏㄠˋ",
+      "en": "Chang Chen-hao",
+      "note": "Securities analyst quoted by the United Daily News group."
+    },
+    {
+      "zh": "張忠謀",
+      "pinyin": "zhāng zhōng móu",
+      "zhuyin": "ㄓㄤ ㄓㄨㄥ ㄇㄡˊ",
+      "en": "Morris Chang",
+      "note": "Founder of TSMC."
+    },
+    {
+      "zh": "金管會",
+      "pinyin": "jīn guǎn huì",
+      "zhuyin": "ㄐㄧㄣ ㄍㄨㄢˇ ㄏㄨㄟˋ",
+      "en": "Financial Supervisory Commission",
+      "note": "Taiwan's financial regulator."
+    },
+    {
+      "zh": "簡伯儀",
+      "pinyin": "jiǎn bó yí",
+      "zhuyin": "ㄐㄧㄢˇ ㄅㄛˊ ㄧˊ",
+      "en": "Boryi Chien",
+      "note": "Senior securities analyst quoted by the Central News Agency."
+    },
+    {
+      "zh": "戴志言",
+      "pinyin": "dài zhì yán",
+      "zhuyin": "ㄉㄞˋ ㄓˋ ㄧㄢˊ",
+      "en": "Tai Chih-yen",
+      "note": "Deputy director of a technology policy center at the Chung-Hua Institution for Economic Research."
+    },
+    {
+      "zh": "中經院",
+      "pinyin": "zhōng jīng yuàn",
+      "zhuyin": "ㄓㄨㄥ ㄐㄧㄥ ㄩㄢˋ",
+      "en": "Chung-Hua Institution for Economic Research",
+      "note": "A Taipei economic think tank."
+    }
+  ],
+  "chart": {
+    "title": "Friday's fall was among the steepest in Asia",
+    "subtitle": "Change in main stock indexes, Dec. 11, 2026, percent (Korea and Japan as of 3 p.m. Taipei time)",
+    "type": "bar",
+    "rows": [
+      {
+        "label": "Taiwan (Taiex)",
+        "value": -5.31,
+        "party": null
+      },
+      {
+        "label": "South Korea",
+        "value": -5.36,
+        "party": null
+      },
+      {
+        "label": "Japan (Nikkei 225)",
+        "value": -3.78,
+        "party": null
+      },
+      {
+        "label": "Singapore",
+        "value": -2.33,
+        "party": null
+      }
+    ],
+    "source": "Financial Supervisory Commission, via Central News Agency",
+    "source_url": "https://www.cna.com.tw/news/afe/202612110237.aspx"
+  }
+}

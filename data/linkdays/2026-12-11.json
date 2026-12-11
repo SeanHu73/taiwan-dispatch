@@ -1,0 +1,666 @@
+{
+  "date": "2026-12-11",
+  "week": "2026-12-07",
+  "summaries": {
+    "all": "The day's links cover a 5.3 percent fall in Taiwan stocks, the end of the Hualien recount and a near-finished one in Yunlin, China's refusal of Taiwanese liaison staff and the entertainers at Beijing congresses, and a Constitutional Court ruling on adoption. They also include post-election jockeying for council speakerships, the nuclear law changes and Nvidia's troubles in Washington.",
+    "economy": "The market rout, record company revenues and tax receipts, and commentary on the risks of Taiwan's reliance on AI exports.",
+    "politics": "Recounts in Hualien, Yunlin, Taichung and Chiayi, a poll putting the Kuomintang last in party satisfaction, and races for council speaker.",
+    "cross-strait": "China's refusals of Straits Exchange Foundation staff, the entertainers' roles in Beijing and the Twin City Forum delegation.",
+    "energy": "Reactions to the cabinet's move to drop the nuclear-free goal, the Dec. 16 electricity rate review and the launch of an emissions trading pilot.",
+    "world": "Nvidia's chief executive before Congress, Chinese efforts to rent U.S. computing power, Lithuania and U.S.-made cars.",
+    "society": "The adoption ruling, an espionage bail appeal, a Chinese journalist's entry ban and workplace childcare.",
+    "culture": "Table tennis at the WTT Finals, A-Mei's 30 years on stage and a graphic novel on the White Terror."
+  },
+  "links": [
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "股匯雙殺台股重挫2千點　新台幣收33.096元逾半個月低點",
+      "title_en": "Stocks and currency fall together as Taiex drops 2,000 points; Taiwan dollar closes at 33.096, lowest in over half a month",
+      "url": "https://www.cna.com.tw/news/afe/202612110213.aspx",
+      "date": "2026-12-11",
+      "note": "Source for: Taiwan stocks fall 5.3 percent in the sixth-largest point drop on record, ending a week down 10 percent"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台股本週重挫1成　上市公司市值減逾13兆元",
+      "title_en": "Taiwan stocks fall 10% this week; listed companies lose over NT$13 trillion in value",
+      "url": "https://www.cna.com.tw/news/afe/202612110262.aspx",
+      "date": "2026-12-11",
+      "note": "Source for: Taiwan stocks fall 5.3 percent in the sixth-largest point drop on record, ending a week down 10 percent"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "金管會：台股跌5.31%居亞洲主要股市之間　續關心國際情勢",
+      "title_en": "FSC: Taiwan's 5.31% fall in line with major Asian markets; it will keep watching global conditions",
+      "url": "https://www.cna.com.tw/news/afe/202612110237.aspx",
+      "date": "2026-12-11",
+      "note": "Source for: Taiwan stocks fall 5.3 percent in the sixth-largest point drop on record, ending a week down 10 percent"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Taiex plunges 2,066 points in 6th-largest daily point loss",
+      "title_en": "Taiex plunges 2,066 points in 6th-largest daily point loss",
+      "url": "https://focustaiwan.tw/business/202612110012",
+      "date": "2026-12-11",
+      "note": "Source for: Taiwan stocks fall 5.3 percent in the sixth-largest point drop on record, ending a week down 10 percent"
+    },
+    {
+      "beat": "economy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "台股重挫原因找到了？分析師：台積電創辦人張忠謀喊台灣缺電很關鍵",
+      "title_en": "Cause of the plunge found? Analyst says TSMC founder Morris Chang's power-shortage remark was key",
+      "url": "https://udn.com/news/story/7251/9934068",
+      "date": "2026-12-11",
+      "note": "Source for: Taiwan stocks fall 5.3 percent in the sixth-largest point drop on record, ending a week down 10 percent"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Economic Daily News",
+      "lean": "blue",
+      "title": "台積電 ADR 溢價要沒了 台股怎麼辦？",
+      "title_en": "TSMC ADR premium is nearly gone: what now for Taiwan stocks?",
+      "url": "https://money.udn.com/money/story/5607/9934732",
+      "date": "2026-12-11",
+      "note": "Source for: Taiwan stocks fall 5.3 percent in the sixth-largest point drop on record, ending a week down 10 percent"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "散戶自砍手腳！今日上市櫃融資減少121.99億元",
+      "title_en": "Retail investors cut back: margin loans on listed and OTC shares fall NT$12.2 billion",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5670429",
+      "date": "2026-12-11",
+      "note": "Source for: Taiwan stocks fall 5.3 percent in the sixth-largest point drop on record, ending a week down 10 percent"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "AI融資疑慮、Fed升息隱憂 台股收盤跌2065點史上第6大",
+      "title_en": "AI financing doubts and Fed rate worries: Taiex closes down 2,065 points, sixth-largest drop",
+      "url": "https://news.pts.org.tw/article/839719",
+      "date": "2026-12-11",
+      "note": "Source for: Taiwan stocks fall 5.3 percent in the sixth-largest point drop on record, ending a week down 10 percent"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Reuters (as carried by Free Malaysia Today)",
+      "lean": "international",
+      "title": "Stocks slide on AI financing worries",
+      "title_en": "Stocks slide on AI financing worries",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/11/stocks-slide-on-ai-financing-worries",
+      "date": "2026-12-11",
+      "note": "Source for: Taiwan stocks fall 5.3 percent in the sixth-largest point drop on record, ending a week down 10 percent"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Reuters (as carried by The Standard)",
+      "lean": "international",
+      "title": "Chip selloff sends Taiwan toward worst week since 1990, Asia stocks fall",
+      "title_en": "Chip selloff sends Taiwan toward worst week since 1990, Asia stocks fall",
+      "url": "https://www.thestandard.com.hk/finance/article/349117/Chip-selloff-sends-Taiwan-toward-worst-week-since-1990-Asia-stocks-fall",
+      "date": "2026-11-20",
+      "note": "Source for: Taiwan stocks fall 5.3 percent in the sixth-largest point drop on record, ending a week down 10 percent"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台積電跌120元　台股重挫2077點寫史上收盤第4大跌點",
+      "title_en": "TSMC falls NT$120 as Taiex drops 2,077 points, fourth-largest closing point loss",
+      "url": "https://www.cna.com.tw/news/afe/202612070112.aspx",
+      "date": "2026-12-07",
+      "note": "Source for: Taiwan stocks fall 5.3 percent in the sixth-largest point drop on record, ending a week down 10 percent"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "花蓮縣長選舉重新計票作業完成　張峻陣營將提選舉無效訴訟",
+      "title_en": "Hualien magistrate recount completed; Chang Chun camp to file suit to invalidate election",
+      "url": "https://www.cna.com.tw/news/aipl/202612110234.aspx",
+      "date": "2026-12-11",
+      "note": "Source for: Hualien recount ends without changing the winner, and the runner-up says he will sue to void the election"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "花蓮縣長驗票完成！律師稱「張峻追回近百票」 選務缺失多將提選舉無效",
+      "title_en": "Hualien recount done; lawyer says Chang Chun regained nearly 100 votes and will seek to void election over administrative flaws",
+      "url": "https://udn.com/news/story/125082/9934910",
+      "date": "2026-12-11",
+      "note": "Source for: Hualien recount ends without changing the winner, and the runner-up says he will sue to void the election"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "花蓮縣長選舉驗票完成！地院將開合議庭確認票數 最快下周一公布",
+      "title_en": "Hualien recount finished; court panel to confirm totals, release as early as Monday",
+      "url": "https://udn.com/news/story/125082/9935024",
+      "date": "2026-12-11",
+      "note": "Source for: Hualien recount ends without changing the winner, and the runner-up says he will sue to void the election"
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "花蓮344個投開票所驗票完成 游淑貞、張峻票數下週一揭曉",
+      "title_en": "Recount of Hualien's 344 polling stations finished; Yu and Chang totals due Monday",
+      "url": "https://www.chinatimes.com/realtimenews/20261211004076-260407",
+      "date": "2026-12-11",
+      "note": "Source for: Hualien recount ends without changing the winner, and the runner-up says he will sue to void the election"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "花蓮完成驗票！張峻競總「差距縮小到200多票」 律師團彙整8大選務疏失",
+      "title_en": "Hualien recount complete; Chang camp says gap narrowed to just over 200, lawyers list eight administrative flaws",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5670409",
+      "date": "2026-12-11",
+      "note": "Source for: Hualien recount ends without changing the winner, and the runner-up says he will sue to void the election"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "花蓮驗票結束！張峻揭「8大疑點」：盼檢調全面徹查",
+      "title_en": "Hualien recount over: Chang Chun lists eight doubts, asks prosecutors for full investigation",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5670325",
+      "date": "2026-12-11",
+      "note": "Source for: Hualien recount ends without changing the winner, and the runner-up says he will sue to void the election"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "花蓮驗票未能翻盤張峻將提選舉無效之訴 游淑貞陣營：尊重但也應服從民主機制",
+      "title_en": "Recount fails to overturn result, Chang to sue; Yu camp: we respect it but the democratic process must be obeyed",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5670306",
+      "date": "2026-12-11",
+      "note": "Source for: Hualien recount ends without changing the winner, and the runner-up says he will sue to void the election"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "花蓮縣長驗票結束待法院公布 張峻律師：將提選舉無效之訴",
+      "title_en": "Hualien recount ends pending court announcement; Chang's lawyer says suit to void election will follow",
+      "url": "https://news.pts.org.tw/article/839718",
+      "date": "2026-12-11",
+      "note": "Source for: Hualien recount ends without changing the winner, and the runner-up says he will sue to void the election"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "雲林縣長選舉遺失用餘票尋獲　預計12日完成驗票",
+      "title_en": "Missing unused ballots in Yunlin race found; recount due to finish on the 12th",
+      "url": "https://www.cna.com.tw/news/aloc/202612110229.aspx",
+      "date": "2026-12-11",
+      "note": "Source for: Hualien recount ends without changing the winner, and the runner-up says he will sue to void the election"
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "雲林失蹤用餘票找到了 驗票進度88％預計明日中午完成",
+      "title_en": "Yunlin's missing unused ballots found; recount 88% done, due to finish tomorrow at noon",
+      "url": "https://www.chinatimes.com/realtimenews/20261211003793-260407",
+      "date": "2026-12-11",
+      "note": "Source for: Hualien recount ends without changing the winner, and the runner-up says he will sue to void the election"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "海基會人員赴陸屢遭拒　羅文嘉籲對等交流",
+      "title_en": "SEF staff repeatedly refused entry to China; Luo Wen-jia calls for reciprocal exchanges",
+      "url": "https://www.cna.com.tw/news/acn/202612110201.aspx",
+      "date": "2026-12-11",
+      "note": "Source for: Taiwan's China-liaison body says Beijing keeps refusing its staff, as entertainers' Beijing roles prompt a push to revoke citizenship"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "海基會赴陸交流屢遭拒 羅文嘉：釋善意卻未獲對等回應",
+      "title_en": "SEF exchanges in China repeatedly refused; Luo: goodwill not reciprocated",
+      "url": "https://www.chinatimes.com/realtimenews/20261211003511-260409",
+      "date": "2026-12-11",
+      "note": "Source for: Taiwan's China-liaison body says Beijing keeps refusing its staff, as entertainers' Beijing roles prompt a push to revoke citizenship"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "明道、吳克群擔任中國文聯「正式代表」 羅文嘉：不應聽訓鼓掌叫好",
+      "title_en": "Ming Dao and Kenji Wu serve as official CFLAC delegates; Luo: they should not listen, applaud and cheer",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5670334",
+      "date": "2026-12-11",
+      "note": "Source for: Taiwan's China-liaison body says Beijing keeps refusing its staff, as entertainers' Beijing roles prompt a push to revoke citizenship"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "藝人赴中任代表惹議　邱議瑩提修法卓榮泰籲交流對等",
+      "title_en": "Entertainers' delegate roles in China stir controversy; Chiu proposes amendment, Cho urges equal exchanges",
+      "url": "https://www.cna.com.tw/news/aipl/202612110127.aspx",
+      "date": "2026-12-11",
+      "note": "Source for: Taiwan's China-liaison body says Beijing keeps refusing its staff, as entertainers' Beijing roles prompt a push to revoke citizenship"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Premier urges entertainers to put Taiwan's interests first in China",
+      "title_en": "Premier urges entertainers to put Taiwan's interests first in China",
+      "url": "https://focustaiwan.tw/politics/202612110009",
+      "date": "2026-12-11",
+      "note": "Source for: Taiwan's China-liaison body says Beijing keeps refusing its staff, as entertainers' Beijing roles prompt a push to revoke citizenship"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "明道、吳克群出席中國文聯大會 立委邱議瑩籲修法撤銷國籍",
+      "title_en": "Ming Dao and Kenji Wu attend CFLAC congress; lawmaker Chiu seeks law to revoke nationality",
+      "url": "https://news.pts.org.tw/article/839714",
+      "date": "2026-12-11",
+      "note": "Source for: Taiwan's China-liaison body says Beijing keeps refusing its staff, as entertainers' Beijing roles prompt a push to revoke citizenship"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "藝人赴中任代表惹議 邱議瑩提修法卓榮泰籲交流對等",
+      "title_en": "Entertainers' delegate roles in China stir controversy; Chiu proposes amendment, Cho urges equal exchanges",
+      "url": "https://udn.com/news/story/6656/9934419",
+      "date": "2026-12-11",
+      "note": "Source for: Taiwan's China-liaison body says Beijing keeps refusing its staff, as entertainers' Beijing roles prompt a push to revoke citizenship"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "雙城論壇上海台辦未獲准來台　蔣萬安：不希望美中不足",
+      "title_en": "Shanghai Taiwan affairs officials not allowed in for Twin City Forum; Chiang: I don't want it to fall short",
+      "url": "https://www.cna.com.tw/news/acn/202612110081.aspx",
+      "date": "2026-12-11",
+      "note": "Source for: Taiwan's China-liaison body says Beijing keeps refusing its staff, as entertainers' Beijing roles prompt a push to revoke citizenship"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Around 100 Shanghai delegates cleared to attend Twin-City Forum: MAC",
+      "title_en": "Around 100 Shanghai delegates cleared to attend Twin-City Forum: MAC",
+      "url": "https://focustaiwan.tw/politics/202612100019",
+      "date": "2026-12-10",
+      "note": "Source for: Taiwan's China-liaison body says Beijing keeps refusing its staff, as entertainers' Beijing roles prompt a push to revoke citizenship"
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "兒少法收養強制媒合服務機制　憲法法庭判部分違憲",
+      "title_en": "Mandatory adoption matching in children's welfare law partly unconstitutional, court rules",
+      "url": "https://www.cna.com.tw/news/asoc/202612110181.aspx",
+      "date": "2026-12-11",
+      "note": "Source for: Constitutional Court strikes down rule forcing parents who have found adoptive parents to go through an agency"
+    },
+    {
+      "beat": "society",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "出生起照顧至今…花蓮夫妻「差一親等」收養卡關 憲法法庭：強制媒合違憲",
+      "title_en": "Raised since birth, but Hualien couple's adoption blocked by one degree of kinship; court rules forced matching unconstitutional",
+      "url": "https://udn.com/news/story/7321/9934570",
+      "date": "2026-12-11",
+      "note": "Source for: Constitutional Court strikes down rule forcing parents who have found adoptive parents to go through an agency"
+    },
+    {
+      "beat": "society",
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "兒少權法收養強制媒合機制 憲法法庭認定部分違憲即起失效",
+      "title_en": "Constitutional Court finds forced adoption matching partly unconstitutional, void immediately",
+      "url": "https://news.pts.org.tw/article/839711",
+      "date": "2026-12-11",
+      "note": "Source for: Constitutional Court strikes down rule forcing parents who have found adoptive parents to go through an agency"
+    },
+    {
+      "beat": "society",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "強制收養媒合違憲！ 社家署：修法須防販嬰亂象重演",
+      "title_en": "Forced adoption matching unconstitutional; welfare agency says revised law must prevent a return of baby trafficking",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5670247",
+      "date": "2026-12-11",
+      "note": "Source for: Constitutional Court strikes down rule forcing parents who have found adoptive parents to go through an agency"
+    },
+    {
+      "beat": "society",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "兒少已覓得適合收養人仍須透過機構媒合 憲法法庭宣告違憲即起失效",
+      "title_en": "Requiring agency matching even when a suitable adopter is found is unconstitutional, court rules, void immediately",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5670076",
+      "date": "2026-12-11",
+      "note": "Source for: Constitutional Court strikes down rule forcing parents who have found adoptive parents to go through an agency"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "賴總統：台灣要靠實力得到和平　避免戰爭",
+      "title_en": "Lai: Taiwan must secure peace through strength and avoid war",
+      "url": "https://www.cna.com.tw/news/aipl/202612110180.aspx",
+      "date": "2026-12-11",
+      "note": "At Tainan temples, President Lai said Taiwan can be picked off if it is not united."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "總統宣布台灣智慧國家行動方案　延伸科技製造優勢",
+      "title_en": "President announces Taiwan Smart Nation Action Plan",
+      "url": "https://www.cna.com.tw/news/aipl/202612110107.aspx",
+      "date": "2026-12-11",
+      "note": "Lai launched a plan to extend Taiwan's manufacturing strength into AI and smart systems at a Shalun computing center groundbreaking."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台南立委補選傳徵召王義川　陳亭妃重申：尊重黨中央",
+      "title_en": "DPP said to draft a list legislator for a Tainan by-election; Tainan's mayor-elect says she respects the party",
+      "url": "https://www.cna.com.tw/news/aipl/202612110117.aspx",
+      "date": "2026-12-11",
+      "note": "Tainan's mayor-elect said she backs whoever the DPP nominates for her vacated legislative seat."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "國民黨滿意度墊底　藍：深自檢討改正問題",
+      "title_en": "KMT ranks last in party satisfaction poll; party says it will reflect",
+      "url": "https://www.cna.com.tw/news/aipl/202612110069.aspx",
+      "date": "2026-12-11",
+      "note": "TVBS poll: DPP satisfaction 40%, TPP 31%, KMT 29%; KMT caucus says it will correct its mistakes before the by-elections."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "戴錫欽：不爭取台北市議會議長連任",
+      "title_en": "Taipei council speaker will not seek re-election",
+      "url": "https://www.cna.com.tw/news/aloc/202612110248.aspx",
+      "date": "2026-12-11",
+      "note": "The KMT's Taipei council speaker steps aside after consulting newly elected KMT councillors."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "新北議長選舉綠營3人登記　副議長擬與白營、無黨合作",
+      "title_en": "Three DPP members register for New Taipei speaker race; deputy post may go to TPP or independents",
+      "url": "https://www.cna.com.tw/news/aloc/202612110245.aspx",
+      "date": "2026-12-11",
+      "note": "New Taipei council: DPP 31, KMT 30, independents 4, TPP 3 seats."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台中議員選舉驗票完成　豐原后里選區落選頭未翻盤",
+      "title_en": "Taichung council recount completed; runner-up does not overturn result",
+      "url": "https://www.cna.com.tw/news/aloc/202612110281.aspx",
+      "date": "2026-12-11",
+      "note": "Court says order of candidates in the Fengyuan-Houli district is unchanged."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "嘉義縣2村長選舉重新計票　水上村同票數擇期抽籤",
+      "title_en": "Recounts in two Chiayi County village chief races; Shuishang tie to be decided by lot",
+      "url": "https://www.cna.com.tw/news/aloc/202612110207.aspx",
+      "date": "2026-12-11",
+      "note": "One recount ended in a tie between two candidates."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "周軒：「藍色天空」事件是境外勢力最登峰造極的攻擊",
+      "title_en": "DPP campaign official calls 'Blue Sky' incident foreign forces' most sophisticated attack",
+      "url": "https://www.cna.com.tw/news/aipl/202612110113.aspx",
+      "date": "2026-12-11",
+      "note": "DPP forum on Chinese interference in the local elections."
+    },
+    {
+      "beat": "energy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "政院修法刪非核家園　鄭麗文籲建立長期國家能源戰略",
+      "title_en": "Cabinet amends law to drop 'nuclear-free homeland'; Cheng Li-wun urges long-term national energy strategy",
+      "url": "https://www.cna.com.tw/news/aipl/202612110232.aspx",
+      "date": "2026-12-11",
+      "note": "KMT chair calls the 7.43 million referendum votes a cross-party consensus."
+    },
+    {
+      "beat": "energy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "核安3原則擬入法　卓榮泰：核廢處理須尋求社會共識",
+      "title_en": "Nuclear safety principles to be written into law; Cho: nuclear waste handling needs social consensus",
+      "url": "https://www.cna.com.tw/news/aipl/202612110098.aspx",
+      "date": "2026-12-11",
+      "note": "Premier says dry storage is not final disposal under the law."
+    },
+    {
+      "beat": "energy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "公投後修法　民團反對刪非核家園籲政院先提完整評估",
+      "title_en": "Civic groups oppose deleting 'nuclear-free homeland', urge full assessment first",
+      "url": "https://www.cna.com.tw/news/aipl/202612110145.aspx",
+      "date": "2026-12-11",
+      "note": "Anti-nuclear platform asks the cabinet to withdraw its draft."
+    },
+    {
+      "beat": "energy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "助攻減碳ETS試行平台啟動　明年拍賣先行",
+      "title_en": "Emissions trading pilot platform launched; auctions first next year",
+      "url": "https://www.cna.com.tw/news/afe/202612110254.aspx",
+      "date": "2026-12-11",
+      "note": "Taiwan's ETS pilot begins with auctions in 2027 and trading between companies in 2028."
+    },
+    {
+      "beat": "energy",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "晚安快評》台灣缺電 該相信張忠謀還是經濟部（孫家瑞）",
+      "title_en": "Evening commentary: On Taiwan's power shortage, believe Morris Chang or the economics ministry?",
+      "url": "https://www.chinatimes.com/realtimenews/20261211002990-260407",
+      "date": "2026-12-11",
+      "note": "China Times commentary ties Morris Chang's remarks to nuclear policy."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "前11月總稅收創同期高　財部估全年中央稅收恐短徵500億",
+      "title_en": "Tax revenue for first 11 months hits record; central government may still fall NT$50 billion short",
+      "url": "https://www.cna.com.tw/news/afe/202612110210.aspx",
+      "date": "2026-12-11",
+      "note": "Finance ministry projects a central shortfall of NT$30-50 billion for the year."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "受惠AI需求　上市公司11月總營收6.35兆年增51%",
+      "title_en": "Listed companies' November revenue NT$6.35 trillion, up 51% on AI demand",
+      "url": "https://www.cna.com.tw/news/afe/202612110205.aspx",
+      "date": "2026-12-11",
+      "note": "Record revenues even as share prices fell."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台化南亞結盟富邦砸300億建AIDC　預計2027年底供水電",
+      "title_en": "Formosa Chemicals and Nan Ya team with Fubon on NT$30 billion AI data center",
+      "url": "https://www.cna.com.tw/news/afe/202612110178.aspx",
+      "date": "2026-12-11",
+      "note": "80MW AI computing center planned in Yilan by end-2027."
+    },
+    {
+      "beat": "economy",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "美國AI投資熱潮亮起紅燈 翁履中示警台灣1事",
+      "title_en": "Red light for the U.S. AI investment boom: scholar warns Taiwan",
+      "url": "https://www.chinatimes.com/realtimenews/20261211003919-260407",
+      "date": "2026-12-11",
+      "note": "China Times reports a U.S.-based scholar's warning that electronics made up 81.2% of November exports."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Economic Daily News",
+      "lean": "blue",
+      "title": "美股周四為何暴跌？華爾街大多頭：買家罷工 場邊伺機而動",
+      "title_en": "Why did U.S. stocks plunge on Thursday? Wall Street bull says buyers are on strike",
+      "url": "https://money.udn.com/money/story/123398/9935198",
+      "date": "2026-12-11",
+      "note": "Economic Daily News on Fundstrat's Tom Lee and the four worries behind the sell-off."
+    },
+    {
+      "beat": "world",
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "黃仁勳第3度赴美國會作證 坦承疏失、提輝達海外營運改革",
+      "title_en": "Jensen Huang testifies to Congress a third time, admits lapses and proposes overseas reforms",
+      "url": "https://news.pts.org.tw/article/839720",
+      "date": "2026-12-11",
+      "note": "Nvidia will lease complete systems to some overseas customers and verify end users."
+    },
+    {
+      "beat": "world",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "中國企業尋求在美國租用輝達晶片算力　繞開出口管制",
+      "title_en": "Chinese firms seek to rent Nvidia computing power in the U.S. to bypass export controls",
+      "url": "https://www.cna.com.tw/news/acn/202612110132.aspx",
+      "date": "2026-12-11",
+      "note": "CNA summarizes a Wall Street Journal report."
+    },
+    {
+      "beat": "world",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "外交部盼立陶宛共同珍惜合作成果　續推雙邊實質發展",
+      "title_en": "MOFA hopes Lithuania will cherish cooperation results",
+      "url": "https://www.cna.com.tw/news/aipl/202612110149.aspx",
+      "date": "2026-12-11",
+      "note": "Taiwan responds to a Lithuanian minister who said Taiwan failed to deliver on pledges."
+    },
+    {
+      "beat": "world",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "陳世凱：美製車一定會進台灣　須建置監管檢測能量",
+      "title_en": "Transport minister: U.S.-made cars will come to Taiwan; testing capacity needed",
+      "url": "https://www.cna.com.tw/news/aipl/202612110160.aspx",
+      "date": "2026-12-11",
+      "note": "Debate over preparing for the U.S.-Taiwan reciprocal trade agreement."
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "林宸佑涉共諜案50萬交保　橋檢提抗告",
+      "title_en": "Former TV reporter released on NT$500,000 bail in espionage case; prosecutors appeal",
+      "url": "https://www.cna.com.tw/news/asoc/202612110136.aspx",
+      "date": "2026-12-11",
+      "note": "Prosecutors say the former reporter should remain detained."
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "前央視記者王志安不服入出境許可證遭廢　敗訴確定",
+      "title_en": "Former CCTV reporter Wang Zhi'an loses final appeal over revoked entry permit",
+      "url": "https://www.cna.com.tw/news/asoc/202612110212.aspx",
+      "date": "2026-12-11",
+      "note": "Supreme Administrative Court upholds a five-year ban on tourist entry."
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "企業托育大幅成長 116年補助再升級、支出200%所得額扣除",
+      "title_en": "Workplace childcare subsidies grow; more incentives in 2027",
+      "url": "https://www.cna.com.tw/news/ahel/202612110202.aspx",
+      "date": "2026-12-11",
+      "note": "Labor ministry raises subsidies and allows 200% tax deduction."
+    },
+    {
+      "beat": "culture",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "WTT年終總決賽　林昀儒、鄭怡靜勝香港組合闖冠軍戰[影]",
+      "title_en": "Lin Yun-ju and Cheng I-ching reach WTT Finals mixed doubles final",
+      "url": "https://www.cna.com.tw/news/aspt/202612110275.aspx",
+      "date": "2026-12-11",
+      "note": "Taiwan's pair beat Hong Kong's top seeds in Hong Kong."
+    },
+    {
+      "beat": "culture",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "張惠妹出道30週年／國際級的張惠妹　CNN兩度專訪、赴日演音樂劇成久石讓欽點嘉賓",
+      "title_en": "A-Mei at 30: CNN interviews and a musical in Japan",
+      "url": "https://www.cna.com.tw/news/amov/202612115002.aspx",
+      "date": "2026-12-11",
+      "note": "Profile of the singer's international career."
+    },
+    {
+      "beat": "culture",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "人權館與漫畫家小島推「誰在深邃處吟唱」 寫政治受難者遺族心聲",
+      "title_en": "Human rights museum publishes graphic novel on families of White Terror victims",
+      "url": "https://www.cna.com.tw/news/acul/202612110259.aspx",
+      "date": "2026-12-11",
+      "note": "Based on the life of a victim's daughter."
+    },
+    {
+      "beat": "energy",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "電價審議會12/16登場 民生、工業電價可望雙雙凍漲",
+      "title_en": "Electricity rate committee meets Dec. 16; household and industrial rates both likely frozen",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5670315",
+      "date": "2026-12-11",
+      "note": "The economics ministry says it will press for no rise in household rates; Taipower lost NT$26.7 billion before tax through October."
+    }
+  ]
+}

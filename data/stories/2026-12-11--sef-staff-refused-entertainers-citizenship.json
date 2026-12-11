@@ -1,0 +1,296 @@
+{
+  "id": "sef-staff-refused-entertainers-citizenship",
+  "date": "2026-12-11",
+  "beat": "cross-strait",
+  "headline": "Taiwan's China-liaison body says Beijing keeps refusing its staff, as entertainers' Beijing roles prompt a push to revoke citizenship",
+  "headline_zh": "海基會人員赴陸屢遭拒　羅文嘉籲對等交流",
+  "context": "Taiwanese law bars citizens from serving in listed Chinese party and state bodies, and China limits visits by staff of Taiwan's liaison body.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "The secretary-general of the 海基會 (Straits Exchange Foundation), Taiwan's semi-official body for dealings with China, said on Friday that Chinese authorities had repeatedly refused to let its staff visit, and called for exchanges based on reciprocity (對等). [1][2]",
+        "The official, 羅文嘉 (Luo Wen-jia), said foundation staff had gone to China only three or four times in the past two or three years, mostly to accompany sports teams or attend seminars on fighting crime. [1] Requests to send its deputy secretary-general and its chief secretary were turned down without explanation, he said, and Chinese authorities had not allowed staff to attend events to which associations of Taiwanese businesspeople in China (台商) had invited them. [1][2] Mr. Luo said that over the past year Taiwan had used a \"green channel\" to let officials of China's local 台辦 (Taiwan affairs offices) visit on the recommendation of those associations. [1] \"If cross-strait exchange is a positive thing, there should be reciprocal exchanges,\" he said (translated). [1]",
+        "Mr. Luo also criticized the actor 明道 (Ming Dao) and the singer 吳克群 (Kenji Wu), who took part as official delegates in national congresses of the 中國文聯 (China Federation of Literary and Art Circles) and the 中國作家協會 (China Writers Association) that opened in Beijing on Dec. 8 with a speech by 習近平 (Xi Jinping). [2][4] Going to \"a regime that wants to eliminate Taiwan\" to listen, applaud and cheer was behavior that \"should not happen,\" he said (translated). [2][6]",
+        "In the 立法院 (Legislative Yuan), 邱議瑩 (Chiu Yi-ying), a lawmaker of the 民進黨 (Democratic Progressive Party), said 18 Taiwanese cultural figures and five writers had attended, and that the maximum fine of NT$500,000 under the 兩岸人民關係條例 (Cross-Strait Act) meant nothing to entertainers. [4][7] She said she would propose national security legislation setting out which acts should lead to the revocation of nationality (撤銷國籍). [4][5]",
+        "Premier 卓榮泰 (Cho Jung-tai) said the government supports exchanges based on equality and dignity but that participants should keep Taiwan's interests in mind. [4] \"If they attend an event organized by a united front organization ... that would certainly not be a situation we would like to see,\" he said, in a translation by Focus Taiwan. [5] Asked about revoking nationality, Mr. Luo said it was a matter for the legislature, the Liberty Times reported. [3]",
+        "The 雙城論壇 (Twin City Forum) between Taipei and Shanghai opens on Dec. 16, and for the first time neither the head nor the deputy head of Shanghai's Taiwan affairs office was allowed to attend, the Central News Agency reported. [8] The 陸委會 (Mainland Affairs Council) has approved about 100 delegates led by Vice Mayor 盧山 (Lu Shan) but has not said who was refused or why. [8][9] Taipei's mayor, 蔣萬安 (Chiang Wan-an) of the 國民黨 (Kuomintang), said the forum is \"the highest and only remaining official platform\" and that he did not want it to fall short (translated). [8]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The council lists the two Chinese organizations among bodies that Taiwanese may not serve in, and says it will investigate whether the entertainers broke the law. [5][6] Mr. Wu said earlier that he would accept any fine, the Central News Agency reported. [4]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Officials and the Taipei mayor drew different conclusions about where exchanges are heading. 梁文傑 (Liang Wen-chieh), the council's spokesman, said on Thursday that the forum cannot touch the core issues between the two sides or change Beijing's policy, including its military drills, and that expectations should not be high, according to the Central News Agency. [8] Mr. Chiang replied that if the forum's effect is limited, the government had no reason to impose layers of restrictions, and said the urgent problem was that the central government has no channel of dialogue with Beijing to reduce conflict and avoid misjudgment. [8] Mr. Luo said whether the entertainers broke the law should not be hard to determine, saying there was \"not much gray area\" (translated), China Times reported. [2]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Ms. Chiu has not published a draft, and the Kuomintang's response to the proposal did not appear in the coverage reviewed for this edition. Beijing has not explained the refusals Mr. Luo described. [1]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Led with Mr. Luo's criticism of the entertainers and his remark that revoking nationality is for the legislature."
+    },
+    {
+      "camp": "blue",
+      "outlets": "China Times, United Daily News",
+      "text": "China Times reported both the refusals of foundation staff and Mr. Luo's criticism of the entertainers; the United Daily News carried the Central News Agency's account of the legislative exchange."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Focus Taiwan, Public Television Service",
+      "text": "Reported the foundation's complaint, the legislative exchange and Mr. Chiang's remarks on the forum as separate items."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "海基會人員赴陸屢遭拒　羅文嘉籲對等交流",
+      "title_en": "SEF staff repeatedly refused entry to China; Luo Wen-jia calls for reciprocal exchanges",
+      "url": "https://www.cna.com.tw/news/acn/202612110201.aspx",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 2,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "海基會赴陸交流屢遭拒 羅文嘉：釋善意卻未獲對等回應",
+      "title_en": "SEF exchanges in China repeatedly refused; Luo: goodwill not reciprocated",
+      "url": "https://www.chinatimes.com/realtimenews/20261211003511-260409",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 3,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "明道、吳克群擔任中國文聯「正式代表」 羅文嘉：不應聽訓鼓掌叫好",
+      "title_en": "Ming Dao and Kenji Wu serve as official CFLAC delegates; Luo: they should not listen, applaud and cheer",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5670334",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 4,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "藝人赴中任代表惹議　邱議瑩提修法卓榮泰籲交流對等",
+      "title_en": "Entertainers' delegate roles in China stir controversy; Chiu proposes amendment, Cho urges equal exchanges",
+      "url": "https://www.cna.com.tw/news/aipl/202612110127.aspx",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 5,
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Premier urges entertainers to put Taiwan's interests first in China",
+      "title_en": "Premier urges entertainers to put Taiwan's interests first in China",
+      "url": "https://focustaiwan.tw/politics/202612110009",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 6,
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "明道、吳克群出席中國文聯大會 立委邱議瑩籲修法撤銷國籍",
+      "title_en": "Ming Dao and Kenji Wu attend CFLAC congress; lawmaker Chiu seeks law to revoke nationality",
+      "url": "https://news.pts.org.tw/article/839714",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 7,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "藝人赴中任代表惹議 邱議瑩提修法卓榮泰籲交流對等",
+      "title_en": "Entertainers' delegate roles in China stir controversy; Chiu proposes amendment, Cho urges equal exchanges",
+      "url": "https://udn.com/news/story/6656/9934419",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 8,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "雙城論壇上海台辦未獲准來台　蔣萬安：不希望美中不足",
+      "title_en": "Shanghai Taiwan affairs officials not allowed in for Twin City Forum; Chiang: I don't want it to fall short",
+      "url": "https://www.cna.com.tw/news/acn/202612110081.aspx",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 9,
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Around 100 Shanghai delegates cleared to attend Twin-City Forum: MAC",
+      "title_en": "Around 100 Shanghai delegates cleared to attend Twin-City Forum: MAC",
+      "url": "https://focustaiwan.tw/politics/202612100019",
+      "date": "2026-12-10"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "海基會",
+      "pinyin": "hǎi jī huì",
+      "zhuyin": "ㄏㄞˇ ㄐㄧ ㄏㄨㄟˋ",
+      "en": "Straits Exchange Foundation",
+      "note": "Taiwan's semi-official body for dealings with China."
+    },
+    {
+      "zh": "對等",
+      "pinyin": "duì děng",
+      "zhuyin": "ㄉㄨㄟˋ ㄉㄥˇ",
+      "en": "reciprocity; on equal terms",
+      "note": "A constant demand in Taiwan's statements on cross-strait exchanges."
+    },
+    {
+      "zh": "羅文嘉",
+      "pinyin": "luó wén jiā",
+      "zhuyin": "ㄌㄨㄛˊ ㄨㄣˊ ㄐㄧㄚ",
+      "en": "Luo Wen-jia",
+      "note": "Secretary-general of the Straits Exchange Foundation, Democratic Progressive Party."
+    },
+    {
+      "zh": "台商",
+      "pinyin": "tái shāng",
+      "zhuyin": "ㄊㄞˊ ㄕㄤ",
+      "en": "Taiwanese businesspeople (in China)",
+      "note": "Taiwanese business owners and investors, especially those operating in China."
+    },
+    {
+      "zh": "台辦",
+      "pinyin": "tái bàn",
+      "zhuyin": "ㄊㄞˊ ㄅㄢˋ",
+      "en": "Taiwan affairs office",
+      "note": "Chinese government offices handling Taiwan, nationally and in each province or city."
+    },
+    {
+      "zh": "明道",
+      "pinyin": "míng dào",
+      "zhuyin": "ㄇㄧㄥˊ ㄉㄠˋ",
+      "en": "Ming Dao",
+      "note": "Taiwanese actor who works mainly in China."
+    },
+    {
+      "zh": "吳克群",
+      "pinyin": "wú kè qún",
+      "zhuyin": "ㄨˊ ㄎㄜˋ ㄑㄩㄣˊ",
+      "en": "Kenji Wu",
+      "note": "Taiwanese singer who works mainly in China."
+    },
+    {
+      "zh": "中國文聯",
+      "pinyin": "zhōng guó wén lián",
+      "zhuyin": "ㄓㄨㄥ ㄍㄨㄛˊ ㄨㄣˊ ㄌㄧㄢˊ",
+      "en": "China Federation of Literary and Art Circles",
+      "note": "A Chinese state-backed federation of arts groups."
+    },
+    {
+      "zh": "中國作家協會",
+      "pinyin": "zhōng guó zuò jiā xié huì",
+      "zhuyin": "ㄓㄨㄥ ㄍㄨㄛˊ ㄗㄨㄛˋ ㄐㄧㄚ ㄒㄧㄝˊ ㄏㄨㄟˋ",
+      "en": "China Writers Association",
+      "note": "A Chinese state-backed writers' body."
+    },
+    {
+      "zh": "習近平",
+      "pinyin": "xí jìn píng",
+      "zhuyin": "ㄒㄧˊ ㄐㄧㄣˋ ㄆㄧㄥˊ",
+      "en": "Xi Jinping",
+      "note": "Leader of China and the Chinese Communist Party."
+    },
+    {
+      "zh": "立法院",
+      "pinyin": "lì fǎ yuàn",
+      "zhuyin": "ㄌㄧˋ ㄈㄚˇ ㄩㄢˋ",
+      "en": "Legislative Yuan",
+      "note": "Taiwan's parliament."
+    },
+    {
+      "zh": "邱議瑩",
+      "pinyin": "qiū yì yíng",
+      "zhuyin": "ㄑㄧㄡ ㄧˋ ㄧㄥˊ",
+      "en": "Chiu Yi-ying",
+      "note": "Legislator, Democratic Progressive Party."
+    },
+    {
+      "zh": "民進黨",
+      "pinyin": "mín jìn dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ",
+      "en": "Democratic Progressive Party",
+      "note": "Democratic Progressive Party, Taiwan's governing party (green camp)."
+    },
+    {
+      "zh": "兩岸人民關係條例",
+      "pinyin": "Liǎng'àn Rénmín Guānxì Tiáolì",
+      "zhuyin": "ㄌㄧㄤˇ ㄢˋ ㄖㄣˊ ㄇㄧㄣˊ ㄍㄨㄢ ㄒㄧˋ ㄊㄧㄠˊ ㄌㄧˋ",
+      "en": "Cross-Strait Act",
+      "note": "The law governing relations between people in Taiwan and China."
+    },
+    {
+      "zh": "撤銷國籍",
+      "pinyin": "chè xiāo guó jí",
+      "zhuyin": "ㄔㄜˋ ㄒㄧㄠ ㄍㄨㄛˊ ㄐㄧˊ",
+      "en": "revocation of nationality",
+      "note": "Stripping a person of citizenship, now proposed by some DPP lawmakers for acts endangering national security."
+    },
+    {
+      "zh": "卓榮泰",
+      "pinyin": "zhuó róng tài",
+      "zhuyin": "ㄓㄨㄛˊ ㄖㄨㄥˊ ㄊㄞˋ",
+      "en": "Cho Jung-tai",
+      "note": "Premier of Taiwan, Democratic Progressive Party."
+    },
+    {
+      "zh": "雙城論壇",
+      "pinyin": "shuāng chéng lùn tán",
+      "zhuyin": "ㄕㄨㄤ ㄔㄥˊ ㄌㄨㄣˋ ㄊㄢˊ",
+      "en": "Twin City Forum",
+      "note": "The annual Taipei-Shanghai city forum."
+    },
+    {
+      "zh": "陸委會",
+      "pinyin": "lù wěi huì",
+      "zhuyin": "ㄌㄨˋ ㄨㄟˇ ㄏㄨㄟˋ",
+      "en": "Mainland Affairs Council",
+      "note": "Mainland Affairs Council, the cabinet agency for China policy."
+    },
+    {
+      "zh": "盧山",
+      "pinyin": "lú shān",
+      "zhuyin": "ㄌㄨˊ ㄕㄢ",
+      "en": "Lu Shan",
+      "note": "Shanghai vice mayor who oversees Taiwan affairs."
+    },
+    {
+      "zh": "蔣萬安",
+      "pinyin": "jiǎng wàn ān",
+      "zhuyin": "ㄐㄧㄤˇ ㄨㄢˋ ㄢ",
+      "en": "Chiang Wan-an",
+      "note": "Mayor of Taipei, Kuomintang."
+    },
+    {
+      "zh": "國民黨",
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "Kuomintang (KMT), the main opposition party (blue camp)."
+    },
+    {
+      "zh": "梁文傑",
+      "pinyin": "Liáng Wénjié",
+      "zhuyin": "ㄌㄧㄤˊ ㄨㄣˊ ㄐㄧㄝˊ",
+      "en": "Liang Wen-chieh",
+      "note": "Deputy head and spokesman of the Mainland Affairs Council."
+    }
+  ],
+  "chart": null
+}

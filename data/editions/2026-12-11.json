@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-11",
+  "week": "2026-12-07",
+  "written_hour": 22,
+  "sentence": "Taiwan stocks suffer their sixth-largest point drop on AI financing fears, Hualien's recount ends with a pledge to sue, Beijing's snubs stir exchange debate, and a court voids forced adoption matching.",
+  "source_count": 69,
+  "blocked": [
+    "Liberty Times (ltn.com.tw) - HTTP 403 to direct requests; nine pages were read through the WebFetch tool, which returned summaries rather than full text",
+    "Taipei Times (taipeitimes.com) - HTTP 403 to direct requests",
+    "SETN (setn.com) - redirect (HTTP 301) to a page not read; not used",
+    "FTV (ftvnews.com.tw) - article page returned no readable text",
+    "Reuters, Bloomberg - not read directly; Reuters text read as carried by Free Malaysia Today and The Standard",
+    "Web search index had not yet indexed most Dec. 11 articles; outlets' own list pages were used instead"
+  ],
+  "audit": {
+    "checked": 158,
+    "corrected": 8,
+    "removed": 3
+  },
+  "stories": [
+    {
+      "id": "taiex-sixth-largest-drop-ai-financing",
+      "beat": "economy",
+      "headline": "Taiwan stocks fall 5.3 percent in the sixth-largest point drop on record, ending a week down 10 percent",
+      "headline_zh": "股匯雙殺台股重挫2千點　新台幣收33.096元逾半個月低點",
+      "context": "Taiwan's stock market is dominated by chipmakers and AI server suppliers, so doubts about spending on artificial intelligence abroad hit it hard.",
+      "camps": [
+        "blue",
+        "green",
+        "independent",
+        "international"
+      ]
+    },
+    {
+      "id": "hualien-recount-ends-invalidation-suit",
+      "beat": "politics",
+      "headline": "Hualien recount ends without changing the winner, and the runner-up says he will sue to void the election",
+      "headline_zh": "花蓮縣長選舉重新計票作業完成　張峻陣營將提選舉無效訴訟",
+      "context": "The Nov. 28 local elections left margins of 357 votes in Hualien and 173 in Yunlin, and the runners-up asked courts to recount every ballot.",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ]
+    },
+    {
+      "id": "sef-staff-refused-entertainers-citizenship",
+      "beat": "cross-strait",
+      "headline": "Taiwan's China-liaison body says Beijing keeps refusing its staff, as entertainers' Beijing roles prompt a push to revoke citizenship",
+      "headline_zh": "海基會人員赴陸屢遭拒　羅文嘉籲對等交流",
+      "context": "Taiwanese law bars citizens from serving in listed Chinese party and state bodies, and China limits visits by staff of Taiwan's liaison body.",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ]
+    },
+    {
+      "id": "court-voids-mandatory-adoption-matching",
+      "beat": "society",
+      "headline": "Constitutional Court strikes down rule forcing parents who have found adoptive parents to go through an agency",
+      "headline_zh": "兒少法收養強制媒合服務機制　憲法法庭判部分違憲",
+      "context": "Since 2011 Taiwanese law has required most adoptions outside close family to be arranged by licensed agencies, a rule meant to stop private adoptions and baby selling.",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ]
+    }
+  ]
+}

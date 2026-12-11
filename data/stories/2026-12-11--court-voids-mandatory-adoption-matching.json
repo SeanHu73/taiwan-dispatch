@@ -1,0 +1,183 @@
+{
+  "id": "court-voids-mandatory-adoption-matching",
+  "date": "2026-12-11",
+  "beat": "society",
+  "headline": "Constitutional Court strikes down rule forcing parents who have found adoptive parents to go through an agency",
+  "headline_zh": "兒少法收養強制媒合服務機制　憲法法庭判部分違憲",
+  "context": "Since 2011 Taiwanese law has required most adoptions outside close family to be arranged by licensed agencies, a rule meant to stop private adoptions and baby selling.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "The 憲法法庭 (Constitutional Court) ruled on Friday that a provision of Taiwan's children's welfare law is unconstitutional (違憲) where it forces parents who have already found suitable adoptive parents to have a licensed agency search for adopters instead, and voided that part of the provision from the day of the ruling. [1][3]",
+        "Under the law, parents giving up a child for adoption (收養) must ask a licensed matching (媒合) agency to find adoptive parents, unless the adopters are blood relatives within six degrees of kinship (親等) or in-laws within five degrees, where the generations match, or a spouse adopting the other spouse's child. [1] The rule was tightened in 2011, when \"may\" was changed to \"must,\" to stop private adoptions and baby selling, the United Daily News reported. [2]",
+        "The case began in Hualien, where a mother who could not care for her child, born in August 2022, handed the baby from its fifth day of life to a couple; the husband is a relative of the seventh degree. [1] A court investigator found the couple better able to care for the child than the mother and said they had formed a stable attachment, but agencies declined to assess the adoption because the families had arranged it themselves, so the court could not approve it, the Central News Agency reported. [1] A judge of the 花蓮地方法院 (Hualien District Court) suspended the case and asked the court to review the law. [1][2]",
+        "The court said protecting the best interests of the child (兒少最佳利益) was a legitimate aim, but that barring parents from finding adopters themselves was \"overly rigid and unnecessary\" (translated). [1] The law should focus on whether an adopter is \"suitable,\" not on who finds them, it said. [1][2] Parents who find adopters must still submit an agency assessment report (評估報告) when they apply to a court, and the authorities must help if no agency will take the case. [1][3]",
+        "Five justices decided the case. [1] Three of the court's eight sitting justices have continued to stay out of deliberations, and the ruling did not count them, the Liberty Times reported. [5] Two of the five wrote concurring opinions, one of which said the ruling in effect let lawmakers treat parents and children as objects to be placed by agencies, according to the United Daily News. [2]",
+        "The head of the Social and Family Affairs Administration of the 衛福部 (Ministry of Health and Welfare) said the agency would comply, but that the current rules followed a cross-border baby-trafficking case involving more than 60 infants and that past abuses must not recur. [4]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "During the review, the ministry told the court it had no exception for parents who had found an adopter already raising the child, and that it was revising the law to widen a simpler procedure now available only to foster families, the United Daily News reported. [2] The Judicial Yuan's juvenile and family department told the court that forced matching ignored long-standing care relationships. [2]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "The ministry said it would decide, after reading the full judgment, whether to fold the change into an overhaul of the children's welfare law announced in May, which would expand it from more than 110 articles to more than 160, or to propose a separate amendment, the Liberty Times reported. [4] Lawyers' groups told the Public Television Service that agencies' capacity to carry out assessments must be rebuilt quickly as social workers (社工) leave the field; 蔡尚謙 (Tsai Shang-chien), the head of a civic association, questioned whether ratios of social workers to cases should be rigidly fixed and said local governments may need to add money. [3]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "It is not yet clear how quickly agencies can take on assessments of families who found each other, or whether the ministry will tighten other safeguards. The Judicial Yuan's family department also argued that adoptions by close relatives should still receive professional agency services, a question the ruling did not settle. [2]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Reported the ruling and gave space to the welfare agency's warning about baby trafficking and its plans to revise the law."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News",
+      "text": "Told the story through the Hualien couple who had raised the child from birth, and detailed the concurring opinions and the ministry's submissions."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Public Television Service",
+      "text": "Set out the legal reasoning; the Public Television Service added concerns about a shortage of social workers to carry out assessments."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "兒少法收養強制媒合服務機制　憲法法庭判部分違憲",
+      "title_en": "Mandatory adoption matching in children's welfare law partly unconstitutional, court rules",
+      "url": "https://www.cna.com.tw/news/asoc/202612110181.aspx",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 2,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "出生起照顧至今…花蓮夫妻「差一親等」收養卡關 憲法法庭：強制媒合違憲",
+      "title_en": "Raised since birth, but Hualien couple's adoption blocked by one degree of kinship; court rules forced matching unconstitutional",
+      "url": "https://udn.com/news/story/7321/9934570",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 3,
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "兒少權法收養強制媒合機制 憲法法庭認定部分違憲即起失效",
+      "title_en": "Constitutional Court finds forced adoption matching partly unconstitutional, void immediately",
+      "url": "https://news.pts.org.tw/article/839711",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 4,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "強制收養媒合違憲！ 社家署：修法須防販嬰亂象重演",
+      "title_en": "Forced adoption matching unconstitutional; welfare agency says revised law must prevent a return of baby trafficking",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5670247",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 5,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "兒少已覓得適合收養人仍須透過機構媒合 憲法法庭宣告違憲即起失效",
+      "title_en": "Requiring agency matching even when a suitable adopter is found is unconstitutional, court rules, void immediately",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5670076",
+      "date": "2026-12-11"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "憲法法庭",
+      "pinyin": "Xiànfǎ Fǎtíng",
+      "zhuyin": "ㄒㄧㄢˋ ㄈㄚˇ ㄈㄚˇ ㄊㄧㄥˊ",
+      "en": "Constitutional Court",
+      "note": "Taiwan's constitutional tribunal, made up of the grand justices."
+    },
+    {
+      "zh": "違憲",
+      "pinyin": "wéi xiàn",
+      "zhuyin": "ㄨㄟˊ ㄒㄧㄢˋ",
+      "en": "unconstitutional",
+      "note": "The word used when the Constitutional Court strikes down a law."
+    },
+    {
+      "zh": "收養",
+      "pinyin": "shōu yǎng",
+      "zhuyin": "ㄕㄡ ㄧㄤˇ",
+      "en": "adoption",
+      "note": "To adopt a child; giving a child up for adoption is 出養."
+    },
+    {
+      "zh": "媒合",
+      "pinyin": "méi hé",
+      "zhuyin": "ㄇㄟˊ ㄏㄜˊ",
+      "en": "matching",
+      "note": "Arranging a match between two parties; in adoption, a licensed agency pairing children with adoptive parents."
+    },
+    {
+      "zh": "親等",
+      "pinyin": "qīn děng",
+      "zhuyin": "ㄑㄧㄣ ㄉㄥˇ",
+      "en": "degree of kinship",
+      "note": "The legal measure of how closely two relatives are related."
+    },
+    {
+      "zh": "花蓮地方法院",
+      "pinyin": "Huālián Dìfāng Fǎyuàn",
+      "zhuyin": "ㄏㄨㄚ ㄌㄧㄢˊ ㄉㄧˋ ㄈㄤ ㄈㄚˇ ㄩㄢˋ",
+      "en": "Hualien District Court",
+      "note": "The district court for Hualien County."
+    },
+    {
+      "zh": "兒少最佳利益",
+      "pinyin": "ér shào zuì jiā lì yì",
+      "zhuyin": "ㄦˊ ㄕㄠˋ ㄗㄨㄟˋ ㄐㄧㄚ ㄌㄧˋ ㄧˋ",
+      "en": "best interests of the child",
+      "note": "The principle that decisions about children must serve their welfare first."
+    },
+    {
+      "zh": "評估報告",
+      "pinyin": "píng gū bào gào",
+      "zhuyin": "ㄆㄧㄥˊ ㄍㄨ ㄅㄠˋ ㄍㄠˋ",
+      "en": "assessment report",
+      "note": "A professional evaluation submitted to a court or agency before a decision."
+    },
+    {
+      "zh": "衛福部",
+      "pinyin": "wèi fú bù",
+      "zhuyin": "ㄨㄟˋ ㄈㄨˊ ㄅㄨˋ",
+      "en": "Ministry of Health and Welfare",
+      "note": "Ministry of Health and Welfare."
+    },
+    {
+      "zh": "社工",
+      "pinyin": "shè gōng",
+      "zhuyin": "ㄕㄜˋ ㄍㄨㄥ",
+      "en": "social worker",
+      "note": "Short for 社會工作者."
+    },
+    {
+      "zh": "蔡尚謙",
+      "pinyin": "cài shàng qiān",
+      "zhuyin": "ㄘㄞˋ ㄕㄤˋ ㄑㄧㄢ",
+      "en": "Tsai Shang-chien",
+      "note": "Head of a civic association, quoted by the Public Television Service on the adoption ruling."
+    }
+  ],
+  "chart": null
+}
