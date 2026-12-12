@@ -1,5 +1,6 @@
 {
   "editions": [
+    "2026-12-12",
     "2026-12-11",
     "2026-12-10",
     "2026-12-09",
@@ -17,6 +18,7 @@
     "2026-11-27"
   ],
   "linkdays": [
+    "2026-12-12",
     "2026-12-11",
     "2026-12-10",
     "2026-12-09",
@@ -38,11 +40,35 @@
     "2026-11-23"
   ],
   "stories": {
+    "2026-12-12": [
+      "yunlin-recount-upholds-liu-hualien-suit",
+      "kmt-warns-stock-tax-shortfall-budget",
+      "lai-smart-nation-plan-2gw-compute",
+      "nurse-patient-ratios-binding-2027"
+    ],
+    "2026-12-11": [
+      "taiex-sixth-largest-drop-ai-financing",
+      "hualien-recount-ends-invalidation-suit",
+      "sef-staff-refused-entertainers-citizenship",
+      "court-voids-mandatory-adoption-matching"
+    ],
+    "2026-12-10": [
+      "cabinet-drops-nuclear-free-homeland",
+      "nvidia-filing-taiwan-customer-review",
+      "hualien-yunlin-recounts-near-end",
+      "mac-132-lose-status-entertainers-warned"
+    ],
     "2026-12-09": [
       "november-exports-37-month-streak",
       "kmt-tpp-2028-plans-by-election-rules",
       "lai-backs-cho-countersign-refusal",
       "south-africa-lithuania-office-pressure"
+    ],
+    "2026-12-08": [
+      "kmt-lawmakers-press-cheng-line-2028",
+      "cho-defends-countersign-refusals-nuclear-mix",
+      "twin-city-forum-shanghai-delegation-approved",
+      "november-cpi-seventh-month-above-alert-line"
     ],
     "2026-12-07": [
       "taiex-fourth-largest-drop-stabilization-fund",
@@ -114,24 +140,6 @@
       "us-section-301-overcapacity-tariff-15-percent",
       "new-taipei-psychiatric-nursing-homes-confinement",
       "taiwan-travelogue-waterstones-fiction-book-of-the-year"
-    ],
-    "2026-12-08": [
-      "kmt-lawmakers-press-cheng-line-2028",
-      "cho-defends-countersign-refusals-nuclear-mix",
-      "twin-city-forum-shanghai-delegation-approved",
-      "november-cpi-seventh-month-above-alert-line"
-    ],
-    "2026-12-10": [
-      "cabinet-drops-nuclear-free-homeland",
-      "nvidia-filing-taiwan-customer-review",
-      "hualien-yunlin-recounts-near-end",
-      "mac-132-lose-status-entertainers-warned"
-    ],
-    "2026-12-11": [
-      "taiex-sixth-largest-drop-ai-financing",
-      "hualien-recount-ends-invalidation-suit",
-      "sef-staff-refused-entertainers-citizenship",
-      "court-voids-mandatory-adoption-matching"
     ]
   },
   "context": [

@@ -1,0 +1,676 @@
+{
+  "date": "2026-12-12",
+  "week": "2026-12-07",
+  "summaries": {
+    "all": "Today's links follow the end of the Yunlin and Hualien recounts, the budget fight over stock-tax revenue and the NT$10,000 payment, Lai's AI computing plan and the new nurse staffing rules. They also cover the defence ministry's expanded reservist call-ups, the fallout from Nvidia's chip-leak scandal in Washington, and Taiwanese players' runner-up finishes at year-end table tennis and badminton finals.",
+    "politics": "The recounts, the budget dispute, and the parties' maneuvering over council speakers and legislative by-elections.",
+    "cross-strait": "Debate over yearly 14-day reservist call-ups, entertainers at a Chinese arts congress, and an espionage bail appeal.",
+    "world": "Ties with Japan and Lithuania, and the vice president on US tariff terms.",
+    "economy": "Lai's AI computing plan, the Nvidia chip-leak investigations in the US, TSMC's record market share and the science park's outlook.",
+    "energy": "Fuel price freezes, the opposition's demand for a longer freeze, and an industrial park's environmental review.",
+    "society": "New nurse staffing rules, a child abuse sentence, and a court ruling on a former Chinese state television reporter's entry permit.",
+    "culture": "Taiwanese players at the WTT and BWF year-end finals and artist Lee Mingwei's new work."
+  },
+  "links": [
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "雲林縣長選舉驗票完成　張嘉郡不提選舉無效訴訟",
+      "title_en": "Yunlin magistrate recount completed; Chang Chia-chun will not file suit to invalidate election",
+      "url": "https://www.cna.com.tw/news/aloc/202612120118.aspx",
+      "date": "2026-12-12",
+      "note": "Source for: Yunlin recount confirms the governing party's narrow win and the loser drops any challenge, while Hualien's runner-up prepares a suit"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "雲林縣長選舉驗票完成　藍營可能提選舉無效訴訟",
+      "title_en": "Yunlin magistrate recount completed; blue camp may file suit to invalidate election",
+      "url": "https://www.cna.com.tw/news/aloc/202612120106.aspx",
+      "date": "2026-12-12",
+      "note": "Source for: Yunlin recount confirms the governing party's narrow win and the loser drops any challenge, while Hualien's runner-up prepares a suit"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Recounts: Hualien candidate to sue, Yunlin candidate accepts result",
+      "title_en": "Recounts: Hualien candidate to sue, Yunlin candidate accepts result",
+      "url": "https://focustaiwan.tw/politics/202612120012",
+      "date": "2026-12-12",
+      "note": "Source for: Yunlin recount confirms the governing party's narrow win and the loser drops any challenge, while Hualien's runner-up prepares a suit"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "張峻陣營指爭議票逾2千張、選務有4嚴重問題　將提花蓮縣長選舉無效之訴",
+      "title_en": "Chang Chun camp says over 2,000 disputed votes and four serious problems, will sue to invalidate Hualien election",
+      "url": "https://www.cna.com.tw/news/aipl/202612120103.aspx",
+      "date": "2026-12-12",
+      "note": "Source for: Yunlin recount confirms the governing party's narrow win and the loser drops any challenge, while Hualien's runner-up prepares a suit"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "雲林驗票結束 張嘉郡律師：遺憾結果未翻轉、建議提選舉無效訴訟",
+      "title_en": "Yunlin recount ends; Chang Chia-chun's lawyer regrets result not reversed, recommends suit",
+      "url": "https://udn.com/news/story/125082/9936287",
+      "date": "2026-12-12",
+      "note": "Source for: Yunlin recount confirms the governing party's narrow win and the loser drops any challenge, while Hualien's runner-up prepares a suit"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "重驗追120票揪多項選務違失 張峻陣營：影響逾2千票下周提選舉無效",
+      "title_en": "Recount closes 120-vote gap and finds lapses; Chang Chun camp says over 2,000 votes affected, will sue next week",
+      "url": "https://udn.com/news/story/125082/9936251",
+      "date": "2026-12-12",
+      "note": "Source for: Yunlin recount confirms the governing party's narrow win and the loser drops any challenge, while Hualien's runner-up prepares a suit"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "驗票落幕正式勝出！劉建國喊話攜手拚雲林 縣政擘劃藍圖曝光",
+      "title_en": "Recount over and win confirmed, Liu Chien-kuo calls for working together for Yunlin and outlines plans",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5670995",
+      "date": "2026-12-12",
+      "note": "Source for: Yunlin recount confirms the governing party's narrow win and the loser drops any challenge, while Hualien's runner-up prepares a suit"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "花蓮縣長選舉進入PK大戰！驗票、選舉無效、當選無效差別一次看",
+      "title_en": "Hualien race heads to court: the difference between a recount, an election-invalidity suit and a winner-invalidity suit",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5671073",
+      "date": "2026-12-12",
+      "note": "Source for: Yunlin recount confirms the governing party's narrow win and the loser drops any challenge, while Hualien's runner-up prepares a suit"
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "張嘉郡喊尊重驗票結果 不提「選舉無效訴訟」 盧秀燕說話了",
+      "title_en": "Chang Chia-chun respects recount, will not sue; Lu Shiow-yen responds",
+      "url": "https://www.chinatimes.com/realtimenews/20261212003051-260407",
+      "date": "2026-12-12",
+      "note": "Source for: Yunlin recount confirms the governing party's narrow win and the loser drops any challenge, while Hualien's runner-up prepares a suit"
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "雲林驗票、花蓮張峻提選舉無效之訴 吳子嘉大膽預言結果",
+      "title_en": "Yunlin recount and Chang Chun's Hualien suit: Wu Tzu-chia makes a bold prediction",
+      "url": "https://www.chinatimes.com/realtimenews/20261212001309-260407",
+      "date": "2026-12-12",
+      "note": "Source for: Yunlin recount confirms the governing party's narrow win and the loser drops any challenge, while Hualien's runner-up prepares a suit"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "藍稱台股降溫應避免稅收短徵　綠批財政紀律雙標",
+      "title_en": "Blue camp says cooling stock market risks tax shortfall; green camp says double standard on fiscal discipline",
+      "url": "https://www.cna.com.tw/news/aipl/202612120107.aspx",
+      "date": "2026-12-12",
+      "note": "Source for: Opposition warns that thinner stock trading could leave a hole in next year's budget, as Lai presses for passage before Lunar New Year"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "怕錢不夠？許宇甄憂台股量縮證交稅短徵 喊話進行財政壓力測試",
+      "title_en": "Worried about money? Hsu Yu-chen fears securities tax shortfall from shrinking turnover, calls for fiscal stress test",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5670727",
+      "date": "2026-12-12",
+      "note": "Source for: Opposition warns that thinner stock trading could leave a hole in next year's budget, as Lai presses for passage before Lunar New Year"
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "台股量縮衝擊稅收 許宇甄：明年舉債恐破4300億元",
+      "title_en": "Thin stock trading hits tax revenue; Hsu Yu-chen says borrowing next year could top NT$430 billion",
+      "url": "https://www.chinatimes.com/realtimenews/20261212001692-260407",
+      "date": "2026-12-12",
+      "note": "Source for: Opposition warns that thinner stock trading could leave a hole in next year's budget, as Lai presses for passage before Lunar New Year"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "賴總統盼立院盡快審竣總預算案　春節前普發1萬元",
+      "title_en": "President Lai hopes legislature passes budget soon so NT$10,000 is paid before Lunar New Year",
+      "url": "https://www.cna.com.tw/news/aipl/202612120061.aspx",
+      "date": "2026-12-12",
+      "note": "Source for: Opposition warns that thinner stock trading could leave a hole in next year's budget, as Lai presses for passage before Lunar New Year"
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "過年前普發現金1萬卡不樂觀賴清德喊話朝野  不忘拜託「公道伯」",
+      "title_en": "NT$10,000 before Lunar New Year looks doubtful; Lai appeals to all parties and to Wang Jin-pyng",
+      "url": "https://www.chinatimes.com/realtimenews/20261212001406-260407",
+      "date": "2026-12-12",
+      "note": "Source for: Opposition warns that thinner stock trading could leave a hole in next year's budget, as Lai presses for passage before Lunar New Year"
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "年前普發1萬有望？洪孟楷喊話政院：立法院絕不耽擱",
+      "title_en": "NT$10,000 before the holiday? Hung Meng-kai tells cabinet the legislature will not delay",
+      "url": "https://www.chinatimes.com/realtimenews/20261212002263-260407",
+      "date": "2026-12-12",
+      "note": "Source for: Opposition warns that thinner stock trading could leave a hole in next year's budget, as Lai presses for passage before Lunar New Year"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "前11月全國稅收年增25.6％ 今年中央稅收估短徵500億",
+      "title_en": "Tax revenue up 25.6% in first 11 months; central government expected to fall NT$50 billion short",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5670164",
+      "date": "2026-12-11",
+      "note": "Source for: Opposition warns that thinner stock trading could leave a hole in next year's budget, as Lai presses for passage before Lunar New Year"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Commercial Times",
+      "lean": "blue",
+      "title": "11月證交稅收 連五月下滑",
+      "title_en": "November securities tax falls for fifth month",
+      "url": "https://www.chinatimes.com/newspapers/20261212000208-260202",
+      "date": "2026-12-12",
+      "note": "Source for: Opposition warns that thinner stock trading could leave a hole in next year's budget, as Lai presses for passage before Lunar New Year"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "台股本週累計重挫4149點 金管會：非單一市場異常波動",
+      "title_en": "Taiwan stocks lose 4,149 points this week; regulator says not an abnormal single-market move",
+      "url": "https://news.pts.org.tw/article/839756",
+      "date": "2026-12-12",
+      "note": "Source for: Opposition warns that thinner stock trading could leave a hole in next year's budget, as Lai presses for passage before Lunar New Year"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "President Lai announces Taiwan Smart Nation Action Plan",
+      "title_en": "President Lai announces Taiwan Smart Nation Action Plan",
+      "url": "https://focustaiwan.tw/business/202612110015",
+      "date": "2026-12-11",
+      "note": "Source for: Lai sets a goal of US$100 billion in AI computing investment, and the opposition asks where the power will come from"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "卓榮泰：10年千億美元　公私協力推2GW算力設施",
+      "title_en": "Cho Jung-tai: US$100 billion over 10 years, public-private push for 2GW computing facilities",
+      "url": "https://www.cna.com.tw/news/aipl/202612120069.aspx",
+      "date": "2026-12-12",
+      "note": "Source for: Lai sets a goal of US$100 billion in AI computing investment, and the opposition asks where the power will come from"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "賴清德：10年投資3.3兆 建置AI基礎",
+      "title_en": "Lai Ching-te: NT$3.3 trillion investment over 10 years to build AI foundations",
+      "url": "https://ec.ltn.com.tw/article/paper/1781904",
+      "date": "2026-12-12",
+      "note": "Source for: Lai sets a goal of US$100 billion in AI computing investment, and the opposition asks where the power will come from"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "Lai unveils action plan to boost Taiwan tech",
+      "title_en": "Lai unveils action plan to boost Taiwan tech",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/12/2003869334",
+      "date": "2026-12-12",
+      "note": "Source for: Lai sets a goal of US$100 billion in AI computing investment, and the opposition asks where the power will come from"
+    },
+    {
+      "beat": "economy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "影／賴總統主持智慧創新算力中心動土 宣布台灣智慧國家行動方案",
+      "title_en": "President Lai breaks ground on Intelligent Innovation computing center and announces Smart Nation Action Plan",
+      "url": "https://udn.com/news/story/7240/9934130",
+      "date": "2026-12-11",
+      "note": "Source for: Lai sets a goal of US$100 billion in AI computing investment, and the opposition asks where the power will come from"
+    },
+    {
+      "beat": "economy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "總統：十年投資3.3兆建先進算力 三大支柱發展主權AI模型",
+      "title_en": "President: NT$3.3 trillion over 10 years for advanced computing, three pillars to develop sovereign AI models",
+      "url": "https://udn.com/news/story/7240/9935374",
+      "date": "2026-12-12",
+      "note": "Source for: Lai sets a goal of US$100 billion in AI computing investment, and the opposition asks where the power will come from"
+    },
+    {
+      "beat": "economy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "建2GW算力只見燃氣不見SMR 陳以信酸賴總統：講稿沒改 供電仍停公投前",
+      "title_en": "2GW of computing but only gas and no SMRs: Chen Yi-hsin says Lai's script has not changed since the referendum",
+      "url": "https://udn.com/news/story/125092/9935687",
+      "date": "2026-12-12",
+      "note": "Source for: Lai sets a goal of US$100 billion in AI computing investment, and the opposition asks where the power will come from"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Commercial Times",
+      "lean": "blue",
+      "title": "國科會AI先進算力基礎設施 動土",
+      "title_en": "Science council breaks ground on advanced AI computing infrastructure",
+      "url": "https://www.chinatimes.com/newspapers/20261212000202-260202",
+      "date": "2026-12-12",
+      "note": "Source for: Lai sets a goal of US$100 billion in AI computing investment, and the opposition asks where the power will come from"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Public consensus needed on treatment of nuclear waste: Premier",
+      "title_en": "Public consensus needed on treatment of nuclear waste: Premier",
+      "url": "https://focustaiwan.tw/politics/202612110014",
+      "date": "2026-12-11",
+      "note": "Source for: Lai sets a goal of US$100 billion in AI computing investment, and the opposition asks where the power will come from"
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "三班護病比正式入法　醫學中心2027年5月率先上路",
+      "title_en": "Three-shift nurse-patient ratios formally written into rules; medical centers first from May 2027",
+      "url": "https://www.cna.com.tw/news/ahel/202612120076.aspx",
+      "date": "2026-12-12",
+      "note": "Source for: Shift-by-shift limits on nurses' patient loads become binding from 2027, as hospitals warn of bed closures"
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "三班護病比分階段上路　護理界嘆美中不足、醫界憂關床",
+      "title_en": "Ratios phased in: nurses call it imperfect, hospitals fear bed closures",
+      "url": "https://www.cna.com.tw/news/ahel/202612120159.aspx",
+      "date": "2026-12-12",
+      "note": "Source for: Shift-by-shift limits on nurses' patient loads become binding from 2027, as hospitals warn of bed closures"
+    },
+    {
+      "beat": "society",
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "三班護病比正式入法 醫學中心明年5月先實施",
+      "title_en": "Three-shift nurse-patient ratios written into rules, medical centers first next May",
+      "url": "https://news.pts.org.tw/article/839760",
+      "date": "2026-12-12",
+      "note": "Source for: Shift-by-shift limits on nurses' patient loads become binding from 2027, as hospitals warn of bed closures"
+    },
+    {
+      "beat": "society",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "賴總統承諾明年5月20日分階段實施三班護病比 護理師公會仍盼全面落實",
+      "title_en": "President Lai pledged phased ratios from May 20 next year; nurses' union still seeks full implementation",
+      "url": "https://health.ltn.com.tw/article/breakingnews/5670856",
+      "date": "2026-12-12",
+      "note": "Source for: Shift-by-shift limits on nurses' patient loads become binding from 2027, as hospitals warn of bed closures"
+    },
+    {
+      "beat": "society",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "急診苦等病床卻有床未開 護理師公會籲重新配置病床資源",
+      "title_en": "Emergency patients wait while beds stay closed; nurses' union urges reallocating beds",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5671132",
+      "date": "2026-12-12",
+      "note": "Source for: Shift-by-shift limits on nurses' patient loads become binding from 2027, as hospitals warn of bed closures"
+    },
+    {
+      "beat": "society",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "三班護病比入法恐爆關床潮？醫界點名「蛋殼區」醫院最危險",
+      "title_en": "Will the ratio law set off bed closures? Hospitals say those in 'eggshell' areas are most at risk",
+      "url": "https://www.chinatimes.com/realtimenews/20261212002665-260405",
+      "date": "2026-12-12",
+      "note": "Source for: Shift-by-shift limits on nurses' patient loads become binding from 2027, as hospitals warn of bed closures"
+    },
+    {
+      "beat": "society",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "美中不足！三班護病比獨漏「精神科」 護團憂沒護理師想去",
+      "title_en": "A flaw: psychiatric care left out of the ratios, nurses fear no one will want to work there",
+      "url": "https://www.chinatimes.com/realtimenews/20261212002052-260405",
+      "date": "2026-12-12",
+      "note": "Source for: Shift-by-shift limits on nurses' patient loads become binding from 2027, as hospitals warn of bed closures"
+    },
+    {
+      "beat": "society",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "三班護病比正式入法！醫院違規最高罰200萬元 最重可停業1年",
+      "title_en": "Three-shift ratios become law: fines up to NT$2 million and suspension of up to a year",
+      "url": "https://health.tvbs.com.tw/medical/362880",
+      "date": "2026-05-08",
+      "note": "Source for: Shift-by-shift limits on nurses' patient loads become binding from 2027, as hospitals warn of bed closures"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "誰會被選上教召？國防部：非隨機抽籤、按階級專長等條件",
+      "title_en": "Who gets called up for reservist training? Defence ministry: not a lottery, based on rank and specialty",
+      "url": "https://www.cna.com.tw/news/aipl/202612120085.aspx",
+      "date": "2026-12-12",
+      "note": "The defence ministry explains how reservists are chosen for the yearly 14-day call-ups that start next year."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "獨／擴大教召近10萬人 啟動全民防衛動員綱領提高訓練強度",
+      "title_en": "Exclusive: reservist call-ups expanded to nearly 100,000 under mobilization guidelines",
+      "url": "https://udn.com/news/story/10930/9936490",
+      "date": "2026-12-12",
+      "note": "Reports that next year's reservist call-ups will cover nearly 100,000 people with more intensive training."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "教召為何改一年一召、一次14天？前陸軍旅長曝國軍兵力困境",
+      "title_en": "Why yearly 14-day call-ups? A former army brigade commander points to troop shortages",
+      "url": "https://www.chinatimes.com/realtimenews/20261212001926-260407",
+      "date": "2026-12-12",
+      "note": "A retired major general says the longer call-ups stem from a shortage of active-duty troops and low birth rates."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "國防部：教召選員非隨機抽籤 依各部隊任務需求辦理",
+      "title_en": "Defence ministry: call-up selection is not random but follows units' needs",
+      "url": "https://news.pts.org.tw/article/839762",
+      "date": "2026-12-12",
+      "note": "The defence ministry responds to complaints that recently discharged reservists are being called again."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "明道、吳克群出席中國文聯大會 卓榮泰：會形成錯誤示範",
+      "title_en": "Ming Dao and Nicky Wu attend China's arts federation congress; premier says it sets a wrong example",
+      "url": "https://news.pts.org.tw/article/839661",
+      "date": "2026-12-11",
+      "note": "The premier criticizes Taiwanese entertainers who attended China's arts federation congress."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "林宸佑涉共諜案50萬交保　橋檢提抗告",
+      "title_en": "Prosecutors appeal NT$500,000 bail in espionage case against TV reporter",
+      "url": "https://www.cna.com.tw/news/asoc/202612110136.aspx",
+      "date": "2026-12-11",
+      "note": "Prosecutors appeal a court's decision to release on bail a television reporter accused of taking money from foreign forces."
+    },
+    {
+      "beat": "world",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "林佳龍接見伊藤康一　盼台日加速推動經濟貿易夥伴協定",
+      "title_en": "Foreign minister meets Japan's new representative, urges faster progress on an economic partnership agreement",
+      "url": "https://www.cna.com.tw/news/aipl/202612120117.aspx",
+      "date": "2026-12-12",
+      "note": "Foreign Minister Lin Chia-lung asks Japan's new top envoy in Taipei to speed up an economic partnership agreement."
+    },
+    {
+      "beat": "world",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Taiwan defends investment record as Lithuania questions bilateral ties",
+      "title_en": "Taiwan defends investment record as Lithuania questions bilateral ties",
+      "url": "https://focustaiwan.tw/politics/202612110016",
+      "date": "2026-12-11",
+      "note": "Taiwan cites its investments in Lithuania after the Lithuanian economy minister questioned its promises."
+    },
+    {
+      "beat": "world",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "蕭副總統：受惠關稅優惠　美國訂單從他國轉回台灣",
+      "title_en": "Vice President Hsiao: thanks to tariff terms, US orders are returning to Taiwan",
+      "url": "https://www.cna.com.tw/news/aipl/202612120134.aspx",
+      "date": "2026-12-12",
+      "note": "Vice President Hsiao Bi-khim says Taiwan's US tariff terms have drawn orders back from other countries."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Reuters (as carried by Central News Agency)",
+      "lean": "international",
+      "title": "路透：黃樂卸任後仍參與Megaspeed業務達數月",
+      "title_en": "Reuters: Huang Le stayed involved in Megaspeed's business for months after stepping down",
+      "url": "https://www.cna.com.tw/news/aopl/202612120177.aspx",
+      "date": "2026-12-12",
+      "note": "Reuters reports on the Chinese businesswoman at the center of the US probe into Nvidia chips reaching China."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "美商務部長盧特尼克備戰聽證　反指貝森特應為輝達晶片外流負責",
+      "title_en": "US commerce secretary prepares for hearing, blames treasury secretary for Nvidia chip leaks",
+      "url": "https://www.cna.com.tw/news/aopl/202612120098.aspx",
+      "date": "2026-12-12",
+      "note": "Citing The Wall Street Journal, reports Howard Lutnick will face a Senate hearing on Dec. 17 over Nvidia chips reaching China."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "分析：輝達改採晶片租賃模式　營收轉型同時面臨硬體折舊風險",
+      "title_en": "Analysis: Nvidia's move to leasing chips brings depreciation risk",
+      "url": "https://www.cna.com.tw/news/ait/202612120071.aspx",
+      "date": "2026-12-12",
+      "note": "Analysis of Nvidia's shift to leasing systems, a change watched closely by Taiwan's server suppliers."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "TSMC's market share rises to record 74% in Q3",
+      "title_en": "TSMC's market share rises to record 74% in Q3",
+      "url": "https://focustaiwan.tw/business/202612120011",
+      "date": "2026-12-12",
+      "note": "TSMC's share of the foundry market reached a record 74 percent in the third quarter."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Hsinchu Science Park expects higher revenue in 2027 despite AI doubts",
+      "title_en": "Hsinchu Science Park expects higher revenue in 2027 despite AI doubts",
+      "url": "https://focustaiwan.tw/business/202612120008",
+      "date": "2026-12-12",
+      "note": "The park administration expects revenue of NT$2.95 trillion next year despite doubts over AI spending."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "市調：NAND Flash明年供給增幅勝需求　預期價格修正",
+      "title_en": "Research firm: NAND flash supply to outgrow demand next year, prices expected to fall",
+      "url": "https://www.cna.com.tw/news/afe/202612120150.aspx",
+      "date": "2026-12-12",
+      "note": "TrendForce expects memory chip prices to soften in 2027."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Commercial Times",
+      "lean": "blue",
+      "title": "AI產業 進入財力競賽",
+      "title_en": "The AI industry enters a race for money",
+      "url": "https://www.chinatimes.com/newspapers/20261212000204-260202",
+      "date": "2026-12-12",
+      "note": "Argues the AI sell-off is shifting the industry from a race for computing power to a race for financing."
+    },
+    {
+      "beat": "energy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "中油：14日起汽柴油價格不調整　累計吸收約378.3億元",
+      "title_en": "CPC: fuel prices unchanged from Dec. 14; it has absorbed about NT$37.83 billion",
+      "url": "https://www.cna.com.tw/news/ahel/202612120127.aspx",
+      "date": "2026-12-12",
+      "note": "The state oil refiner keeps pump prices frozen for another week."
+    },
+    {
+      "beat": "energy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "卓榮泰稱僅過年前油電不漲 翁曉玲轟無視立院決議：該全年凍薪",
+      "title_en": "Premier says fuel and power prices frozen only until Lunar New Year; KMT's Weng says he ignores the legislature",
+      "url": "https://udn.com/news/story/125092/9936415",
+      "date": "2026-12-12",
+      "note": "A Kuomintang legislator says the legislature required fuel and power prices to be frozen until January 2028."
+    },
+    {
+      "beat": "energy",
+      "outlet": "Commercial Times",
+      "lean": "blue",
+      "title": "工商社論》論油電凍漲政策的美意與風險",
+      "title_en": "Editorial: the good intentions and risks of freezing fuel and power prices",
+      "url": "https://www.chinatimes.com/newspapers/20261212000182-260202",
+      "date": "2026-12-12",
+      "note": "Editorial accepting subsidies to the state oil and power companies but questioning the costs of prolonged price freezes."
+    },
+    {
+      "beat": "energy",
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "屏東海豐園區開發案環評初審 委員質疑空污降低方案可行性",
+      "title_en": "Pingtung industrial park undergoes first environmental review; members question its air pollution plan",
+      "url": "https://news.pts.org.tw/article/839700",
+      "date": "2026-12-11",
+      "note": "Environmental reviewers question a plan to cut air pollution from a proposed industrial park in Pingtung."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "鄭麗文：為2028年政黨輪替　國民黨要團結一致",
+      "title_en": "Cheng Li-wun: the Kuomintang must unite to win power in 2028",
+      "url": "https://www.cna.com.tw/news/aipl/202612120114.aspx",
+      "date": "2026-12-12",
+      "note": "The Kuomintang chairwoman tells party members in Keelung to stop infighting and review both wins and losses."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "談議長選舉藍白合　黃國昌：未見國民黨中央參與",
+      "title_en": "On speaker races, Huang Kuo-chang says the KMT leadership is not involved in cooperation",
+      "url": "https://www.cna.com.tw/news/aipl/202612120055.aspx",
+      "date": "2026-12-12",
+      "note": "The Taiwan People's Party chairman discusses cooperation with the Kuomintang in local council speaker elections."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "賴清德13日圓山宴請沈伯洋等19選將　感謝為黨承擔",
+      "title_en": "Lai to host 19 candidates including Puma Shen on Dec. 13 to thank them",
+      "url": "https://www.cna.com.tw/news/aipl/202612120030.aspx",
+      "date": "2026-12-12",
+      "note": "President Lai will host a dinner for Democratic Progressive Party candidates who lost on Nov. 28."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "回台南參選立委補選？ 王義川：黨若需要就做準備",
+      "title_en": "Run in the Tainan by-election? Wang Yi-chuan says he will prepare if the party needs him",
+      "url": "https://news.pts.org.tw/article/839717",
+      "date": "2026-12-11",
+      "note": "A Democratic Progressive Party legislator signals interest in a Tainan legislative by-election."
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台中某國小棒球教練侵犯數十學童　第3波起訴一審判30年",
+      "title_en": "Taichung school baseball coach who abused dozens of children gets 30 years in third case",
+      "url": "https://www.cna.com.tw/news/asoc/202612120056.aspx",
+      "date": "2026-12-12",
+      "note": "A first-instance court sentences a former school baseball coach in the third set of child sexual abuse charges."
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "前央視記者王志安不服入出境許可證遭廢　敗訴確定",
+      "title_en": "Former CCTV reporter Wang Zhi'an loses final appeal over revoked entry permit",
+      "url": "https://www.cna.com.tw/news/asoc/202612110212.aspx",
+      "date": "2026-12-11",
+      "note": "The Supreme Administrative Court upholds the revocation of a former Chinese state television reporter's entry permit."
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "松南營區地上權流標　國產署擬明年重新招標",
+      "title_en": "No bids for Songnan barracks land lease; agency plans new tender next year",
+      "url": "https://www.cna.com.tw/news/aipl/202612120028.aspx",
+      "date": "2026-12-12",
+      "note": "A tender for surface rights on a former Taipei military camp draws no bidders."
+    },
+    {
+      "beat": "culture",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "林昀儒鄭怡靜不敵中國組合　WTT年終賽亞軍作收",
+      "title_en": "Lin Yun-ju and Cheng I-ching finish runners-up at WTT Finals",
+      "url": "https://www.cna.com.tw/news/aspt/202612120176.aspx",
+      "date": "2026-12-12",
+      "note": "Taiwan's mixed doubles pair loses the WTT Finals title match in Hong Kong to a Chinese pair."
+    },
+    {
+      "beat": "culture",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "BWF年終賽周天成遭印尼新星逆轉　無緣冠軍戰門票",
+      "title_en": "Chou Tien-chen loses semifinal at BWF World Tour Finals",
+      "url": "https://www.cna.com.tw/news/aspt/202612120171.aspx",
+      "date": "2026-12-12",
+      "note": "Taiwan's top men's badminton player loses to an Indonesian in the semifinals in Hangzhou."
+    },
+    {
+      "beat": "culture",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "藝術家李明維新作「海、月」 阿布達比古根漢美術館展出",
+      "title_en": "Artist Lee Mingwei's new work shown at Guggenheim Abu Dhabi",
+      "url": "https://www.cna.com.tw/news/acul/202612120112.aspx",
+      "date": "2026-12-12",
+      "note": "The artist Lee Mingwei presents a new work at the Guggenheim Abu Dhabi."
+    }
+  ]
+}

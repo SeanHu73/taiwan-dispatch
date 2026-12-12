@@ -1,0 +1,305 @@
+{
+  "id": "yunlin-recount-upholds-liu-hualien-suit",
+  "date": "2026-12-12",
+  "beat": "politics",
+  "headline": "Yunlin recount confirms the governing party's narrow win and the loser drops any challenge, while Hualien's runner-up prepares a suit",
+  "headline_zh": "雲林縣長選舉驗票完成　張嘉郡不提選舉無效訴訟",
+  "context": "The Nov. 28 local elections were decided by 173 votes in Yunlin and 357 in Hualien, and the runners-up asked courts to recount every ballot.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "The court-run recount (驗票) in the race for 縣長 (county magistrate) of 雲林縣 (Yunlin County) ended on Saturday without changing the result, and the losing candidate, 張嘉郡 (Chang Chia-chun) of the 國民黨 (Kuomintang), said she accepted defeat and would not file a suit to invalidate the election (選舉無效之訴). [1][3]",
+        "Ms. Chang lost to 劉建國 (Liu Chien-kuo), a legislator from the governing 民進黨 (Democratic Progressive Party), by 173 votes on Nov. 28. [3] The 雲林地方法院 (Yunlin District Court) began recounting ballots from 638 polling stations on Dec. 7 and will report the results by Monday to the 中選會 (Central Election Commission), which will publish them. [2]",
+        "Before Ms. Chang announced her decision, her lawyer, 葉慶元 (Yeh Ching-yuan), told reporters that the recount had found more than 100 unused ballots (用餘票) missing, more than 60 ballots issued in excess and more than 350 disputed ballots, and that he would recommend a suit. [2][5] Ms. Chang then said she respected the court's count and would work with Mr. Liu for Yunlin. \"If you win, you take responsibility; if you lose, you offer your blessings,\" she said (translated). [1][3]",
+        "A representative of Mr. Liu's recount team said invalid ballots were about 2.5 percent of the total, below Yunlin's historical median of 2.7 percent. [2] Mr. Liu named three industrial parks among his early priorities. [7] The mayor of Taichung, 盧秀燕 (Lu Shiow-yen) of the Kuomintang, wrote that Ms. Chang's grace earned her admiration. [9]",
+        "In 花蓮縣 (Hualien County), lawyers for the independent candidate 張峻 (Chang Chun), the speaker of the county council, said he would file a suit to invalidate the election by Dec. 19, the legal deadline. [3][4] Mr. Chang lost to 游淑貞 (Yu Shu-chen) of the Kuomintang by 357 votes. [3] The 花蓮地方法院 (Hualien District Court) finished recounting nearly 170,000 ballots from 344 polling stations on Friday and expects to announce the result after a panel of judges confirms it on Monday. [4]",
+        "His lawyer, 魏辰州 (Wei Chen-chou), said the recount had narrowed the gap by more than 120 votes, a third of the original margin, and that violations at more than 20 polling stations (投開票所) affected more than 2,000 voters. [4][6] He cited opened ballot envelopes, altered voter registers (選舉人名冊) and ballots issued against thumbprints without required stamps. [4][6] Mr. Chang, who left the Kuomintang in 2022, ran with the backing of the Democratic Progressive Party. [3]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "Hualien and Yunlin were the only two of Taiwan's 22 cities and counties where the Nov. 28 margins were close enough for recounts. [3] A runner-up may request a recount when the margin is within 0.3 percent of valid votes, paying a deposit of NT$3 per ballot, the Liberty Times reported. [8] A suit to invalidate an election is aimed at the election authorities over serious violations that could have changed the outcome; a separate suit to void a winner's election (當選無效) is aimed at the winner over conduct such as vote buying. [8]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "The commentator 吳子嘉 (Wu Tzu-chia) said on his webcast before the Yunlin count ended that a suit to invalidate the Hualien election would be meaningless because it would take several years, the China Times reported. [10] Ms. Chang said she hoped the irregularities found would lead election authorities to review their procedures, and the Democratic Progressive Party's recount representative said any lapses should be reviewed by the Yunlin election commission once the courts had established the facts. [1][2]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The final Yunlin margin is not yet official. Ms. Chang's post put it at 157 votes and listed 194 disputed ballots, 96 unused ballots unaccounted for and 77 ballots issued in excess, CNA's English service reported; her lawyer put the gap at under 170, while Mr. Liu's team counted 173. [3][5] In Hualien, the court has not released its totals; the gap of a little over 200 votes is Mr. Chang's camp's estimate. [4][6]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Led with Mr. Liu's confirmed victory and his plans for the county, and ran an explainer on the legal routes still open in Hualien."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, China Times",
+      "text": "Gave prominent space to Ms. Chang's lawyers' list of irregularities and to Kuomintang figures praising her concession, and quoted commentators doubting the Hualien suit."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Focus Taiwan",
+      "text": "Set out both camps' figures side by side and noted that Mr. Chang Chun was backed by the governing party."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "雲林縣長選舉驗票完成　張嘉郡不提選舉無效訴訟",
+      "title_en": "Yunlin magistrate recount completed; Chang Chia-chun will not file suit to invalidate election",
+      "url": "https://www.cna.com.tw/news/aloc/202612120118.aspx",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 2,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "雲林縣長選舉驗票完成　藍營可能提選舉無效訴訟",
+      "title_en": "Yunlin magistrate recount completed; blue camp may file suit to invalidate election",
+      "url": "https://www.cna.com.tw/news/aloc/202612120106.aspx",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 3,
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Recounts: Hualien candidate to sue, Yunlin candidate accepts result",
+      "title_en": "Recounts: Hualien candidate to sue, Yunlin candidate accepts result",
+      "url": "https://focustaiwan.tw/politics/202612120012",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 4,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "張峻陣營指爭議票逾2千張、選務有4嚴重問題　將提花蓮縣長選舉無效之訴",
+      "title_en": "Chang Chun camp says over 2,000 disputed votes and four serious problems, will sue to invalidate Hualien election",
+      "url": "https://www.cna.com.tw/news/aipl/202612120103.aspx",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 5,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "雲林驗票結束 張嘉郡律師：遺憾結果未翻轉、建議提選舉無效訴訟",
+      "title_en": "Yunlin recount ends; Chang Chia-chun's lawyer regrets result not reversed, recommends suit",
+      "url": "https://udn.com/news/story/125082/9936287",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 6,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "重驗追120票揪多項選務違失 張峻陣營：影響逾2千票下周提選舉無效",
+      "title_en": "Recount closes 120-vote gap and finds lapses; Chang Chun camp says over 2,000 votes affected, will sue next week",
+      "url": "https://udn.com/news/story/125082/9936251",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 7,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "驗票落幕正式勝出！劉建國喊話攜手拚雲林 縣政擘劃藍圖曝光",
+      "title_en": "Recount over and win confirmed, Liu Chien-kuo calls for working together for Yunlin and outlines plans",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5670995",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 8,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "花蓮縣長選舉進入PK大戰！驗票、選舉無效、當選無效差別一次看",
+      "title_en": "Hualien race heads to court: the difference between a recount, an election-invalidity suit and a winner-invalidity suit",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5671073",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 9,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "張嘉郡喊尊重驗票結果 不提「選舉無效訴訟」 盧秀燕說話了",
+      "title_en": "Chang Chia-chun respects recount, will not sue; Lu Shiow-yen responds",
+      "url": "https://www.chinatimes.com/realtimenews/20261212003051-260407",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 10,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "雲林驗票、花蓮張峻提選舉無效之訴 吳子嘉大膽預言結果",
+      "title_en": "Yunlin recount and Chang Chun's Hualien suit: Wu Tzu-chia makes a bold prediction",
+      "url": "https://www.chinatimes.com/realtimenews/20261212001309-260407",
+      "date": "2026-12-12"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "驗票",
+      "pinyin": "yàn piào",
+      "zhuyin": "ㄧㄢˋ ㄆㄧㄠˋ",
+      "en": "recount",
+      "note": "Inspection and recount of ballots, which a close runner-up can request."
+    },
+    {
+      "zh": "縣長",
+      "pinyin": "xiàn zhǎng",
+      "zhuyin": "ㄒㄧㄢˋ ㄓㄤˇ",
+      "en": "county magistrate",
+      "note": "The elected head of a county government."
+    },
+    {
+      "zh": "雲林縣",
+      "pinyin": "yún lín xiàn",
+      "zhuyin": "ㄩㄣˊ ㄌㄧㄣˊ ㄒㄧㄢˋ",
+      "en": "Yunlin County",
+      "note": "Farming county in western Taiwan."
+    },
+    {
+      "zh": "張嘉郡",
+      "pinyin": "zhāng jiā jùn",
+      "zhuyin": "ㄓㄤ ㄐㄧㄚ ㄐㄩㄣˋ",
+      "en": "Chang Chia-chun",
+      "note": "Kuomintang legislator and candidate for Yunlin County magistrate in 2026."
+    },
+    {
+      "zh": "國民黨",
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "Kuomintang (KMT), the main opposition party (blue camp)."
+    },
+    {
+      "zh": "選舉無效之訴",
+      "pinyin": "xuǎnjǔ wúxiào zhī sù",
+      "zhuyin": "ㄒㄩㄢˇ ㄐㄩˇ ㄨˊ ㄒㄧㄠˋ ㄓ ㄙㄨˋ",
+      "en": "suit to invalidate an election",
+      "note": "A lawsuit asking a court to void an entire election because of how it was conducted."
+    },
+    {
+      "zh": "劉建國",
+      "pinyin": "liú jiàn guó",
+      "zhuyin": "ㄌㄧㄡˊ ㄐㄧㄢˋ ㄍㄨㄛˊ",
+      "en": "Liu Chien-kuo",
+      "note": "Democratic Progressive Party legislator, elected Yunlin County magistrate in 2026."
+    },
+    {
+      "zh": "民進黨",
+      "pinyin": "mín jìn dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ",
+      "en": "Democratic Progressive Party",
+      "note": "Democratic Progressive Party, Taiwan's governing party (green camp)."
+    },
+    {
+      "zh": "雲林地方法院",
+      "pinyin": "Yúnlín Dìfāng Fǎyuàn",
+      "zhuyin": "ㄩㄣˊ ㄌㄧㄣˊ ㄉㄧˋ ㄈㄤ ㄈㄚˇ ㄩㄢˋ",
+      "en": "Yunlin District Court",
+      "note": "The district court for Yunlin County."
+    },
+    {
+      "zh": "中選會",
+      "pinyin": "zhōng xuǎn huì",
+      "zhuyin": "ㄓㄨㄥ ㄒㄩㄢˇ ㄏㄨㄟˋ",
+      "en": "Central Election Commission",
+      "note": "Central Election Commission, which runs and certifies elections and referendums."
+    },
+    {
+      "zh": "葉慶元",
+      "pinyin": "Yè Qìng yuán",
+      "zhuyin": "ㄧㄝˋ ㄑㄧㄥˋ ㄩㄢˊ",
+      "en": "Yeh Ching-yuan",
+      "note": "Lawyer for Chang Chia-chun in the Yunlin recount."
+    },
+    {
+      "zh": "用餘票",
+      "pinyin": "yòngyúpiào",
+      "zhuyin": "ㄩㄥˋ ㄩˊ ㄆㄧㄠˋ",
+      "en": "unused ballots",
+      "note": "Blank ballots left over at a polling station, bagged and stored after the count."
+    },
+    {
+      "zh": "盧秀燕",
+      "pinyin": "lú xiù yàn",
+      "zhuyin": "ㄌㄨˊ ㄒㄧㄡˋ ㄧㄢˋ",
+      "en": "Lu Shiow-yen",
+      "note": "Mayor of Taichung, Kuomintang."
+    },
+    {
+      "zh": "花蓮縣",
+      "pinyin": "huā lián xiàn",
+      "zhuyin": "ㄏㄨㄚ ㄌㄧㄢˊ ㄒㄧㄢˋ",
+      "en": "Hualien County",
+      "note": "County on Taiwan's east coast."
+    },
+    {
+      "zh": "張峻",
+      "pinyin": "zhāng jùn",
+      "zhuyin": "ㄓㄤ ㄐㄩㄣˋ",
+      "en": "Chang Chun",
+      "note": "Speaker of the Hualien County Council, independent candidate for magistrate."
+    },
+    {
+      "zh": "游淑貞",
+      "pinyin": "yóu shú zhēn",
+      "zhuyin": "ㄧㄡˊ ㄕㄨˊ ㄓㄣ",
+      "en": "Yu Shu-chen",
+      "note": "Kuomintang candidate who won the Hualien County magistrate race in 2026."
+    },
+    {
+      "zh": "花蓮地方法院",
+      "pinyin": "Huālián Dìfāng Fǎyuàn",
+      "zhuyin": "ㄏㄨㄚ ㄌㄧㄢˊ ㄉㄧˋ ㄈㄤ ㄈㄚˇ ㄩㄢˋ",
+      "en": "Hualien District Court",
+      "note": "The district court for Hualien County."
+    },
+    {
+      "zh": "魏辰州",
+      "pinyin": "wèi chén zhōu",
+      "zhuyin": "ㄨㄟˋ ㄔㄣˊ ㄓㄡ",
+      "en": "Wei Chen-chou",
+      "note": "Lawyer for Chang Chun in the Hualien recount."
+    },
+    {
+      "zh": "投開票所",
+      "pinyin": "tóu kāi piào suǒ",
+      "zhuyin": "ㄊㄡˊ ㄎㄞ ㄆㄧㄠˋ ㄙㄨㄛˇ",
+      "en": "polling station",
+      "note": "A place where votes are cast and then counted."
+    },
+    {
+      "zh": "選舉人名冊",
+      "pinyin": "xuǎnjǔrén míngcè",
+      "zhuyin": "ㄒㄩㄢˇ ㄐㄩˇ ㄖㄣˊ ㄇㄧㄥˊ ㄘㄜˋ",
+      "en": "voter register",
+      "note": "The list of eligible voters that each voter signs or stamps to receive a ballot."
+    },
+    {
+      "zh": "當選無效",
+      "pinyin": "dāng xuǎn wú xiào",
+      "zhuyin": "ㄉㄤ ㄒㄩㄢˇ ㄨˊ ㄒㄧㄠˋ",
+      "en": "voiding a winner's election",
+      "note": "A court ruling, sought by suit, that cancels a winner's election over conduct such as vote buying."
+    },
+    {
+      "zh": "吳子嘉",
+      "pinyin": "wú zǐ jiā",
+      "zhuyin": "ㄨˊ ㄗˇ ㄐㄧㄚ",
+      "en": "Wu Tzu-chia",
+      "note": "Political commentator and chairman of the online outlet My-Formosa."
+    }
+  ],
+  "chart": null
+}

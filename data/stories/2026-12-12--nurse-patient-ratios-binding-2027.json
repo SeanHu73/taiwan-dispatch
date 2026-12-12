@@ -1,0 +1,252 @@
+{
+  "id": "nurse-patient-ratios-binding-2027",
+  "date": "2026-12-12",
+  "beat": "society",
+  "headline": "Shift-by-shift limits on nurses' patient loads become binding from 2027, as hospitals warn of bed closures",
+  "headline_zh": "三班護病比正式入法　醫學中心2027年5月率先上路",
+  "context": "Taiwanese hospitals have long struggled to recruit and keep nurses, and nursing groups have campaigned for legal caps on how many patients each nurse handles.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "The 衛福部 (Ministry of Health and Welfare) has written three-shift nurse-to-patient ratios (三班護病比) into its hospital standards, making limits on how many patients one nurse may care for on the day, evening and night shifts binding from 2027. [1][3]",
+        "The ministry amended two articles of the standards for medical institutions on Dec. 11 and announced the change on Saturday. [1][3] Medical centers (醫學中心) must comply from May 1, 2027; regional hospitals (區域醫院) from Jan. 1, 2028; and district hospitals (地區醫院), hospitals in Hualien, Taitung, outlying islands and Indigenous areas, and those in areas short of medical resources from May 1, 2028. [1][3]",
+        "At medical centers, one nurse may care for six patients on the day shift, nine in the evening and 11 overnight. The limits are seven, 11 and 13 at regional hospitals, and 10, 13 and 15 at district hospitals. [1][3]",
+        "The ministry said hospitals meeting the ratios had risen from 36 percent of medical centers, 26 percent of regional hospitals and 82 percent of district hospitals in March 2024 to 89.3, 82.1 and 92.5 percent in October, or 90.1 percent overall. [1] It said 127,454 nurses worked in hospitals at the end of November, 5,087 more than at the end of 2024. [1]",
+        "陳麗琴 (Chen Li-chin), who chairs the 護理全聯會 (Taiwan Union of Nurses Association), thanked President 賴清德 (Lai Ching-te) for bringing the start forward but said nurses had asked for full implementation by Dec. 31, 2027, and regretted that the demand was not adopted. [2][4] She also objected that acute beds in psychiatric hospitals would still be measured by an all-day average, citing a federation survey of 1,300 nurses in which 55 percent said they had thought of quitting. [2][7]",
+        "The chairman of the 台灣社區醫院協會 (Taiwan Community Hospital Association) said some district hospitals already could not recruit nurses and might close beds (關床) or stop admitting patients if they fell short, leaving residents of remote areas with fewer places to be hospitalized. [2][6] Ms. Chen replied that closures should be tested against data, asking whether hospitals were closing beds by choice or for lack of nurses, and urged the ministry to publish each hospital's monthly bed figures. [2][5]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The ratios have been promoted as a target since March 2024. [1] The 立法院 (Legislative Yuan) amended the Medical Care Act in May to put them into law, with fines of up to NT$2 million for medical centers, TVBS reported at the time. [8] Hospitals that fail to improve after three penalties face suspension of one month to a year, the China Times reported. [6] Mr. Lai pledged in May to start phasing in the ratios on May 20, 2027. [4] The cabinet has approved NT$27.5 billion over four years for nurse training, workplaces and pay, and the 健保 (National Health Insurance) system plans NT$10 billion over four years for nursing fees and staffing. [1][2]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Hospital groups say the rules will force a choice between hiring and closing beds. The chairman of the 台灣醫務管理學會 (Taiwan College of Healthcare Executives) said the biggest challenge was avoiding bed closures, and proposed shorter hospital stays and more outpatient surgery; he said nurses stay in the profession for 6.5 years on average, against 11 to 12 in Japan and 15 in the United States. [2][6] The community hospital association said most of the health insurance money in the first two years had gone to large hospitals and asked for more to reach district hospitals from next year. [2][6] The nurses' federation wants health insurance payments tied to actual staffing and long-unused beds reassigned, the Liberty Times reported. [5]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Reports differ on the first start date. The Central News Agency and Public Television Service reported that the ministry set May 1, 2027, for medical centers, while the Liberty Times reported phased implementation from May 20, 2027, the date Mr. Lai had pledged. [1][3][4] The nurses' federation asked the ministry to explain why the published timetable differs from the deadline the health minister agreed on May 5, Public Television Service reported. [3] A ministry official said psychiatric groups had not yet agreed on shift-by-shift standards for psychiatric wards. [7]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Led with Mr. Lai's pledge and the nurses' demands, including that the ministry publish bed data before blaming the ratios for closures."
+    },
+    {
+      "camp": "blue",
+      "outlets": "China Times, TVBS",
+      "text": "Stressed hospitals' warnings of bed closures in hard-to-staff areas and the gap left for psychiatric wards."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Public Television Service",
+      "text": "Reported the ministry's timetable and compliance figures alongside both nurses' and hospitals' objections."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "三班護病比正式入法　醫學中心2027年5月率先上路",
+      "title_en": "Three-shift nurse-patient ratios formally written into rules; medical centers first from May 2027",
+      "url": "https://www.cna.com.tw/news/ahel/202612120076.aspx",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 2,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "三班護病比分階段上路　護理界嘆美中不足、醫界憂關床",
+      "title_en": "Ratios phased in: nurses call it imperfect, hospitals fear bed closures",
+      "url": "https://www.cna.com.tw/news/ahel/202612120159.aspx",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 3,
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "三班護病比正式入法 醫學中心明年5月先實施",
+      "title_en": "Three-shift nurse-patient ratios written into rules, medical centers first next May",
+      "url": "https://news.pts.org.tw/article/839760",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 4,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "賴總統承諾明年5月20日分階段實施三班護病比 護理師公會仍盼全面落實",
+      "title_en": "President Lai pledged phased ratios from May 20 next year; nurses' union still seeks full implementation",
+      "url": "https://health.ltn.com.tw/article/breakingnews/5670856",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 5,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "急診苦等病床卻有床未開 護理師公會籲重新配置病床資源",
+      "title_en": "Emergency patients wait while beds stay closed; nurses' union urges reallocating beds",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5671132",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 6,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "三班護病比入法恐爆關床潮？醫界點名「蛋殼區」醫院最危險",
+      "title_en": "Will the ratio law set off bed closures? Hospitals say those in 'eggshell' areas are most at risk",
+      "url": "https://www.chinatimes.com/realtimenews/20261212002665-260405",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 7,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "美中不足！三班護病比獨漏「精神科」 護團憂沒護理師想去",
+      "title_en": "A flaw: psychiatric care left out of the ratios, nurses fear no one will want to work there",
+      "url": "https://www.chinatimes.com/realtimenews/20261212002052-260405",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 8,
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "三班護病比正式入法！醫院違規最高罰200萬元 最重可停業1年",
+      "title_en": "Three-shift ratios become law: fines up to NT$2 million and suspension of up to a year",
+      "url": "https://health.tvbs.com.tw/medical/362880",
+      "date": "2026-05-08"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "衛福部",
+      "pinyin": "wèi fú bù",
+      "zhuyin": "ㄨㄟˋ ㄈㄨˊ ㄅㄨˋ",
+      "en": "Ministry of Health and Welfare",
+      "note": "Ministry of Health and Welfare."
+    },
+    {
+      "zh": "三班護病比",
+      "pinyin": "sān bān hù bìng bǐ",
+      "zhuyin": "ㄙㄢ ㄅㄢ ㄏㄨˋ ㄅㄧㄥˋ ㄅㄧˇ",
+      "en": "three-shift nurse-to-patient ratio",
+      "note": "A cap on patients per nurse set separately for the day, evening and night shifts."
+    },
+    {
+      "zh": "醫學中心",
+      "pinyin": "yī xué zhōng xīn",
+      "zhuyin": "ㄧ ㄒㄩㄝˊ ㄓㄨㄥ ㄒㄧㄣ",
+      "en": "medical center",
+      "note": "The top tier of Taiwan's hospitals, usually large teaching hospitals."
+    },
+    {
+      "zh": "區域醫院",
+      "pinyin": "qū yù yī yuàn",
+      "zhuyin": "ㄑㄩ ㄩˋ ㄧ ㄩㄢˋ",
+      "en": "regional hospital",
+      "note": "The middle tier of Taiwan's hospitals."
+    },
+    {
+      "zh": "地區醫院",
+      "pinyin": "dì qū yī yuàn",
+      "zhuyin": "ㄉㄧˋ ㄑㄩ ㄧ ㄩㄢˋ",
+      "en": "district hospital",
+      "note": "The smallest tier of hospitals, often in towns and rural areas."
+    },
+    {
+      "zh": "陳麗琴",
+      "pinyin": "chén lì qín",
+      "zhuyin": "ㄔㄣˊ ㄌㄧˋ ㄑㄧㄣˊ",
+      "en": "Chen Li-chin",
+      "note": "Chair of the national federation of nurses' associations."
+    },
+    {
+      "zh": "護理全聯會",
+      "pinyin": "hù lǐ quán lián huì",
+      "zhuyin": "ㄏㄨˋ ㄌㄧˇ ㄑㄩㄢˊ ㄌㄧㄢˊ ㄏㄨㄟˋ",
+      "en": "Taiwan Union of Nurses Association",
+      "note": "Short name of the national federation of nurses' associations."
+    },
+    {
+      "zh": "台灣社區醫院協會",
+      "pinyin": "tái wān shè qū yī yuàn xié huì",
+      "zhuyin": "ㄊㄞˊ ㄨㄢ ㄕㄜˋ ㄑㄩ ㄧ ㄩㄢˋ ㄒㄧㄝˊ ㄏㄨㄟˋ",
+      "en": "Taiwan Community Hospital Association",
+      "note": "Group representing smaller community and district hospitals."
+    },
+    {
+      "zh": "關床",
+      "pinyin": "guān chuáng",
+      "zhuyin": "ㄍㄨㄢ ㄔㄨㄤˊ",
+      "en": "closing beds",
+      "note": "Taking hospital beds out of use, often for lack of staff."
+    },
+    {
+      "zh": "台灣醫務管理學會",
+      "pinyin": "tái wān yī wù guǎn lǐ xué huì",
+      "zhuyin": "ㄊㄞˊ ㄨㄢ ㄧ ㄨˋ ㄍㄨㄢˇ ㄌㄧˇ ㄒㄩㄝˊ ㄏㄨㄟˋ",
+      "en": "Taiwan College of Healthcare Executives",
+      "note": "Professional association of hospital managers."
+    },
+    {
+      "zh": "立法院",
+      "pinyin": "lì fǎ yuàn",
+      "zhuyin": "ㄌㄧˋ ㄈㄚˇ ㄩㄢˋ",
+      "en": "Legislative Yuan",
+      "note": "Legislative Yuan, Taiwan's parliament."
+    },
+    {
+      "zh": "賴清德",
+      "pinyin": "lài qīng dé",
+      "zhuyin": "ㄌㄞˋ ㄑㄧㄥ ㄉㄜˊ",
+      "en": "Lai Ching-te",
+      "note": "President of Taiwan and chairman of the Democratic Progressive Party."
+    },
+    {
+      "zh": "健保",
+      "pinyin": "jiàn bǎo",
+      "zhuyin": "ㄐㄧㄢˋ ㄅㄠˇ",
+      "en": "national health insurance",
+      "note": "Short for 全民健康保險, Taiwan's single-payer health insurance."
+    }
+  ],
+  "chart": {
+    "title": "Most hospitals already meet the ratios, up sharply since 2024",
+    "subtitle": "Share of hospitals meeting the three-shift nurse-to-patient ratios, percent, October 2026 (Ministry of Health and Welfare)",
+    "type": "bar",
+    "rows": [
+      {
+        "label": "Medical centers",
+        "value": 89.3,
+        "party": null
+      },
+      {
+        "label": "Regional hospitals",
+        "value": 82.1,
+        "party": null
+      },
+      {
+        "label": "District hospitals",
+        "value": 92.5,
+        "party": null
+      },
+      {
+        "label": "All hospitals",
+        "value": 90.1,
+        "party": null
+      }
+    ],
+    "source": "Ministry of Health and Welfare, as reported by the Central News Agency",
+    "source_url": "https://www.cna.com.tw/news/ahel/202612120076.aspx"
+  }
+}

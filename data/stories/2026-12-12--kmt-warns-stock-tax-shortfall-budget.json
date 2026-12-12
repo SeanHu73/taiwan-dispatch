@@ -1,0 +1,281 @@
+{
+  "id": "kmt-warns-stock-tax-shortfall-budget",
+  "date": "2026-12-12",
+  "beat": "politics",
+  "headline": "Opposition warns that thinner stock trading could leave a hole in next year's budget, as Lai presses for passage before Lunar New Year",
+  "headline_zh": "藍稱台股降溫應避免稅收短徵　綠批財政紀律雙標",
+  "context": "Taiwan's 2027 central government budget is still before the opposition-controlled legislature, and it includes a NT$10,000 cash payment to every citizen.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "The 國民黨 (Kuomintang) warned on Saturday that a slump in stock trading could leave next year's securities transaction tax (證交稅) far short of its target, and called for a fiscal stress test (財政壓力測試) of the 2027 general budget (總預算). [1][2] The governing 民進黨 (Democratic Progressive Party) replied that one week of trading could not predict a year's revenue and accused the opposition of double standards on fiscal discipline. [1]",
+        "許宇甄 (Hsu Yu-chen), secretary-general of the Kuomintang caucus in the 立法院 (Legislative Yuan), said the budget sets revenue and spending at NT$3.9266 trillion each and expects NT$641.5 billion, or 16.3 percent of revenue, from the securities tax, based on average daily turnover of NT$1.1 trillion. [1][3] She said average daily turnover had fallen from NT$954.5 billion to NT$621.6 billion over the past two weeks, a drop of 34.9 percent in a single week. [1][3]",
+        "By her calculation, average daily turnover of NT$1 trillion next year would leave the tax NT$58.3 billion short, and turnover of NT$700 billion would leave it NT$233.3 billion short. [2][3] The budget already plans NT$196.8 billion of borrowing (舉債) including special budgets, and covering the whole gap with debt would raise borrowing to between NT$255.1 billion and NT$430.1 billion, she said. [3] She added that spending was NT$939.6 billion, or 31.5 percent, higher than this year's original budget. [1][3]",
+        "莊瑞雄 (Chuang Jui-hsiung), a senior official of the Democratic Progressive Party caucus, said the tax depends on turnover rather than on the stock index and that his caucus supported stress tests. [1] But he said the opposition could not \"step on the fiscal brake while flooring the spending accelerator\" (translated), pointing to its push for a NT$20,000 universal cash payment (普發現金) and higher statutory benefits. [1]",
+        "President 賴清德 (Lai Ching-te) urged legislators of all parties on Saturday to pass the budget so that people could receive a NT$10,000 payment, which he called an AI dividend, before the Lunar New Year. [4][5] The China Times reported that the cabinet has set aside NT$235.7 billion for the payment and that Mr. Lai hoped for final passage by Jan. 5. [6] 洪孟楷 (Hung Meng-kai), a Kuomintang legislator, said the legislature would not delay if the cabinet moved quickly. [6]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The 財政部 (Ministry of Finance) reported on Friday that securities transaction tax receipts were NT$51.1 billion in November, up 54.9 percent from a year earlier but down 2.2 percent from October, the fifth monthly decline in a row. [7][8] The Commercial Times reported that this year's receipts were still NT$113.8 billion short of the full-year budget figure. [8] The benchmark index fell 4,149 points, or about 10 percent, in the week to Friday, the second-largest weekly point drop on record, amid concern over interest rates and the financing of AI infrastructure. [1][9] The 行政院 (Executive Yuan) refused on Dec. 4 to countersign (副署) a separate act for a NT$20,000 payment passed by the opposition. [6]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Ms. Hsu said that if the gap were borrowed, the cabinet's goal of effectively no new borrowing would be hard to keep, the Liberty Times reported. [2] Mr. Chuang said spending choices could be argued out in the budget review. [1] The China Times reported that even Democratic Progressive Party members were not optimistic that the NT$10,000 would be paid before the holiday. [5] The Ministry of Finance will hold a public hearing on Dec. 17 on enlarging the 國安基金 (National Financial Stabilization Fund) to NT$2 trillion, Public Television Service reported. [9]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Ms. Hsu's shortfalls assume that turnover stays at the lower levels for a whole year; the Democratic Progressive Party caucus disputes that basis. [1] A finance professor told Public Television Service that November's tax fell far less than market value, suggesting trading volume had held up. [9]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "blue",
+      "outlets": "China Times, Commercial Times",
+      "text": "Led with Ms. Hsu's warning that borrowing could top NT$430 billion and reported doubts, including inside the governing party, about paying the NT$10,000 before the holiday."
+    },
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Reported Ms. Hsu's scenarios in detail under a skeptical headline and, separately, the record tax take for the first 11 months."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Public Television Service",
+      "text": "Paired the two caucuses' arguments; Public Television Service also quoted the financial regulator saying the fall was in line with other Asian markets rather than an abnormal move."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "藍稱台股降溫應避免稅收短徵　綠批財政紀律雙標",
+      "title_en": "Blue camp says cooling stock market risks tax shortfall; green camp says double standard on fiscal discipline",
+      "url": "https://www.cna.com.tw/news/aipl/202612120107.aspx",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 2,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "怕錢不夠？許宇甄憂台股量縮證交稅短徵 喊話進行財政壓力測試",
+      "title_en": "Worried about money? Hsu Yu-chen fears securities tax shortfall from shrinking turnover, calls for fiscal stress test",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5670727",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 3,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "台股量縮衝擊稅收 許宇甄：明年舉債恐破4300億元",
+      "title_en": "Thin stock trading hits tax revenue; Hsu Yu-chen says borrowing next year could top NT$430 billion",
+      "url": "https://www.chinatimes.com/realtimenews/20261212001692-260407",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 4,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "賴總統盼立院盡快審竣總預算案　春節前普發1萬元",
+      "title_en": "President Lai hopes legislature passes budget soon so NT$10,000 is paid before Lunar New Year",
+      "url": "https://www.cna.com.tw/news/aipl/202612120061.aspx",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 5,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "過年前普發現金1萬卡不樂觀賴清德喊話朝野  不忘拜託「公道伯」",
+      "title_en": "NT$10,000 before Lunar New Year looks doubtful; Lai appeals to all parties and to Wang Jin-pyng",
+      "url": "https://www.chinatimes.com/realtimenews/20261212001406-260407",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 6,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "年前普發1萬有望？洪孟楷喊話政院：立法院絕不耽擱",
+      "title_en": "NT$10,000 before the holiday? Hung Meng-kai tells cabinet the legislature will not delay",
+      "url": "https://www.chinatimes.com/realtimenews/20261212002263-260407",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 7,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "前11月全國稅收年增25.6％ 今年中央稅收估短徵500億",
+      "title_en": "Tax revenue up 25.6% in first 11 months; central government expected to fall NT$50 billion short",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5670164",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 8,
+      "outlet": "Commercial Times",
+      "lean": "blue",
+      "title": "11月證交稅收 連五月下滑",
+      "title_en": "November securities tax falls for fifth month",
+      "url": "https://www.chinatimes.com/newspapers/20261212000208-260202",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 9,
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "台股本週累計重挫4149點 金管會：非單一市場異常波動",
+      "title_en": "Taiwan stocks lose 4,149 points this week; regulator says not an abnormal single-market move",
+      "url": "https://news.pts.org.tw/article/839756",
+      "date": "2026-12-12"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "國民黨",
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "Kuomintang (KMT), the main opposition party (blue camp)."
+    },
+    {
+      "zh": "證交稅",
+      "pinyin": "zhèng jiāo shuì",
+      "zhuyin": "ㄓㄥˋ ㄐㄧㄠ ㄕㄨㄟˋ",
+      "en": "securities transaction tax",
+      "note": "Short for 證券交易稅, a tax on every share sale; it rises and falls with trading volume."
+    },
+    {
+      "zh": "財政壓力測試",
+      "pinyin": "cái zhèng yā lì cè shì",
+      "zhuyin": "ㄘㄞˊ ㄓㄥˋ ㄧㄚ ㄌㄧˋ ㄘㄜˋ ㄕˋ",
+      "en": "fiscal stress test",
+      "note": "Checking how a budget holds up if revenue falls short."
+    },
+    {
+      "zh": "總預算",
+      "pinyin": "zǒng yù suàn",
+      "zhuyin": "ㄗㄨㄥˇ ㄩˋ ㄙㄨㄢˋ",
+      "en": "general budget",
+      "note": "The central government's annual budget, which the legislature must approve."
+    },
+    {
+      "zh": "民進黨",
+      "pinyin": "mín jìn dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ",
+      "en": "Democratic Progressive Party",
+      "note": "Democratic Progressive Party, Taiwan's governing party (green camp)."
+    },
+    {
+      "zh": "許宇甄",
+      "pinyin": "Xǔ Yǔzhēn",
+      "zhuyin": "ㄒㄩˇ ㄩˇ ㄓㄣ",
+      "en": "Hsu Yu-chen",
+      "note": "Kuomintang legislator and secretary-general of the party's legislative caucus."
+    },
+    {
+      "zh": "立法院",
+      "pinyin": "lì fǎ yuàn",
+      "zhuyin": "ㄌㄧˋ ㄈㄚˇ ㄩㄢˋ",
+      "en": "Legislative Yuan",
+      "note": "Legislative Yuan, Taiwan's parliament."
+    },
+    {
+      "zh": "舉債",
+      "pinyin": "jǔ zhài",
+      "zhuyin": "ㄐㄩˇ ㄓㄞˋ",
+      "en": "borrowing",
+      "note": "Government borrowing to cover spending."
+    },
+    {
+      "zh": "莊瑞雄",
+      "pinyin": "zhuāng ruì xióng",
+      "zhuyin": "ㄓㄨㄤ ㄖㄨㄟˋ ㄒㄩㄥˊ",
+      "en": "Chuang Jui-hsiung",
+      "note": "Democratic Progressive Party legislator and caucus leader."
+    },
+    {
+      "zh": "普發現金",
+      "pinyin": "pǔ fā xiàn jīn",
+      "zhuyin": "ㄆㄨˇ ㄈㄚ ㄒㄧㄢˋ ㄐㄧㄣ",
+      "en": "universal cash payment",
+      "note": "A cash handout paid to every citizen."
+    },
+    {
+      "zh": "賴清德",
+      "pinyin": "lài qīng dé",
+      "zhuyin": "ㄌㄞˋ ㄑㄧㄥ ㄉㄜˊ",
+      "en": "Lai Ching-te",
+      "note": "President of Taiwan and chairman of the Democratic Progressive Party."
+    },
+    {
+      "zh": "洪孟楷",
+      "pinyin": "hóng mèng kǎi",
+      "zhuyin": "ㄏㄨㄥˊ ㄇㄥˋ ㄎㄞˇ",
+      "en": "Hung Meng-kai",
+      "note": "Kuomintang legislator from New Taipei."
+    },
+    {
+      "zh": "財政部",
+      "pinyin": "cái zhèng bù",
+      "zhuyin": "ㄘㄞˊ ㄓㄥˋ ㄅㄨˋ",
+      "en": "Ministry of Finance",
+      "note": "The cabinet ministry in charge of taxes, budgets and public debt."
+    },
+    {
+      "zh": "行政院",
+      "pinyin": "xíng zhèng yuàn",
+      "zhuyin": "ㄒㄧㄥˊ ㄓㄥˋ ㄩㄢˋ",
+      "en": "cabinet",
+      "note": "Executive Yuan, Taiwan's cabinet, headed by the premier."
+    },
+    {
+      "zh": "副署",
+      "pinyin": "fù shǔ",
+      "zhuyin": "ㄈㄨˋ ㄕㄨˇ",
+      "en": "countersign",
+      "note": "The premier's signature that a law needs before the president can promulgate it."
+    },
+    {
+      "zh": "國安基金",
+      "pinyin": "guó ān jī jīn",
+      "zhuyin": "ㄍㄨㄛˊ ㄢ ㄐㄧ ㄐㄧㄣ",
+      "en": "National Financial Stabilization Fund",
+      "note": "A government fund set up in 2000 that can buy shares to steady the stock market."
+    }
+  ],
+  "chart": {
+    "title": "The opposition's scenarios put next year's securities tax shortfall at up to NT$233.3 billion",
+    "subtitle": "Shortfall against the 2027 budget's NT$641.5 billion target, by assumed average daily turnover, in NT$ billion (Kuomintang caucus calculation)",
+    "type": "bar",
+    "rows": [
+      {
+        "label": "NT$1 trillion a day",
+        "value": 58.3,
+        "party": null
+      },
+      {
+        "label": "NT$900 billion a day",
+        "value": 116.6,
+        "party": null
+      },
+      {
+        "label": "NT$800 billion a day",
+        "value": 175,
+        "party": null
+      },
+      {
+        "label": "NT$700 billion a day",
+        "value": 233.3,
+        "party": null
+      }
+    ],
+    "source": "Kuomintang legislative caucus (Hsu Yu-chen), as reported by the Liberty Times",
+    "source_url": "https://news.ltn.com.tw/news/politics/breakingnews/5670727"
+  }
+}

@@ -1,0 +1,279 @@
+{
+  "id": "lai-smart-nation-plan-2gw-compute",
+  "date": "2026-12-12",
+  "beat": "economy",
+  "headline": "Lai sets a goal of US$100 billion in AI computing investment, and the opposition asks where the power will come from",
+  "headline_zh": "卓榮泰：10年千億美元　公私協力推2GW算力設施",
+  "context": "Taiwan's chip industry gives it a central place in global technology, and the parties disagree over whether its power supply can support new data centers.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "President 賴清德 (Lai Ching-te) has announced a plan to draw US$100 billion in public and private investment over 10 years to build at least 2 gigawatts of advanced computing power (算力), the core of what he called the Taiwan Smart Nation (智慧國家) Action Plan. [1][3]",
+        "Mr. Lai announced the plan on Friday at the groundbreaking of a new computing center in 沙崙 (Shalun), Tainan, which is being built by the 國網中心 (National Center for High-performance Computing) and is due to open in 2029, the Liberty Times reported. [1][3] The newspaper put the investment at about NT$3.3 trillion. [3]",
+        "The plan has three pillars, Mr. Lai said. The first is sovereign AI (主權AI) infrastructure, including Taiwan's own AI models, data governance, energy supply and cybersecurity. The second builds on the chip industry to develop uncrewed vehicles, robotics, quantum technology, space, biomedicine and advanced manufacturing. The third helps small businesses adopt AI and brings it into health care, transport and public services. [1][4] He said the aim was to make Taiwan \"an important global hub for innovative applications\" (translated), and that Tainan, under its mayor-elect 陳亭妃 (Chen Ting-fei), could become a model smart city. [3][5]",
+        "On Saturday, Premier 卓榮泰 (Cho Jung-tai) said the computing capacity would serve large technology companies and also be allocated to traditional small businesses, and that the plan was going through administrative procedures before its formal release. [2] The head of the 國科會 (National Science and Technology Council), 吳誠文 (Wu Cheng-wen), said the plan expands the government's existing ten major AI infrastructure projects into a national strategy for sovereign AI, the Commercial Times reported. [8]",
+        "At the ceremony, the minister of economic affairs, 龔明鑫 (Kung Ming-hsin), said Taiwan would add 25 large gas-fired generating units (燃氣機組) with 26 gigawatts of capacity over the next decade, with four new units coming online by the end of this year. [6] \"Taiwan does not have a power shortage problem,\" he said (translated), adding that low-carbon power (低碳電力) still needed strengthening. [6]",
+        "The Kuomintang's communications chief, 陳以信 (Chen Yi-hsin), replied on Saturday that the power plan was the same one the government had published before voters backed scrapping the nuclear-free homeland (非核家園) goal in the Nov. 28 referendum (公投). [7][11] He said gas power is not carbon-free and asked why small modular nuclear reactors had no defined role. \"Only with electricity is there computing power,\" he said (translated). [7]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The announcement came in a week when Taiwan's stock market fell about 10 percent, partly on concern over how AI infrastructure is financed. [9][10] The cabinet is drafting amendments to replace the nuclear-free homeland goal in law after the referendum, and the Kuomintang chairwoman, 鄭麗文 (Cheng Li-wun), has called for a long-term national energy strategy, according to the United Daily News. [7]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "The government presents the plan as the next stage of its AI program: Mr. Wu said it would help Taiwan seize an early lead, and Mr. Cho said a smart nation would be followed by smart cities. [2][8] The Kuomintang reads it as a test of energy policy: Mr. Chen said that if new computing relies mainly on gas, the government could not meet its own net-zero pledge, and asked Mr. Lai to explain, before the next center breaks ground, where the power would come from and what role small reactors would play. [7]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The plan's full text has not been published; the premier said it was still going through administrative procedures. [2] None of the reports read for this edition said how the US$100 billion would be split between public and private money. The government and the Kuomintang disagree on whether current power plans can support the new capacity. [6][7]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times, Taipei Times",
+      "text": "Gave a straight account of the three pillars and the investment figure, with little on power supply."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, Commercial Times",
+      "text": "Reported the plan in detail but also carried the Kuomintang's criticism that the power plan had not changed since the referendum."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Focus Taiwan",
+      "text": "Reported the announcement and the premier's follow-up comments but not the Kuomintang's energy criticism."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "President Lai announces Taiwan Smart Nation Action Plan",
+      "title_en": "President Lai announces Taiwan Smart Nation Action Plan",
+      "url": "https://focustaiwan.tw/business/202612110015",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 2,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "卓榮泰：10年千億美元　公私協力推2GW算力設施",
+      "title_en": "Cho Jung-tai: US$100 billion over 10 years, public-private push for 2GW computing facilities",
+      "url": "https://www.cna.com.tw/news/aipl/202612120069.aspx",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 3,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "賴清德：10年投資3.3兆 建置AI基礎",
+      "title_en": "Lai Ching-te: NT$3.3 trillion investment over 10 years to build AI foundations",
+      "url": "https://ec.ltn.com.tw/article/paper/1781904",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 4,
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "Lai unveils action plan to boost Taiwan tech",
+      "title_en": "Lai unveils action plan to boost Taiwan tech",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/12/2003869334",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 5,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "影／賴總統主持智慧創新算力中心動土 宣布台灣智慧國家行動方案",
+      "title_en": "President Lai breaks ground on Intelligent Innovation computing center and announces Smart Nation Action Plan",
+      "url": "https://udn.com/news/story/7240/9934130",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 6,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "總統：十年投資3.3兆建先進算力 三大支柱發展主權AI模型",
+      "title_en": "President: NT$3.3 trillion over 10 years for advanced computing, three pillars to develop sovereign AI models",
+      "url": "https://udn.com/news/story/7240/9935374",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 7,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "建2GW算力只見燃氣不見SMR 陳以信酸賴總統：講稿沒改 供電仍停公投前",
+      "title_en": "2GW of computing but only gas and no SMRs: Chen Yi-hsin says Lai's script has not changed since the referendum",
+      "url": "https://udn.com/news/story/125092/9935687",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 8,
+      "outlet": "Commercial Times",
+      "lean": "blue",
+      "title": "國科會AI先進算力基礎設施 動土",
+      "title_en": "Science council breaks ground on advanced AI computing infrastructure",
+      "url": "https://www.chinatimes.com/newspapers/20261212000202-260202",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 9,
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "台股本週累計重挫4149點 金管會：非單一市場異常波動",
+      "title_en": "Taiwan stocks lose 4,149 points this week; regulator says not an abnormal single-market move",
+      "url": "https://news.pts.org.tw/article/839756",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 10,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "藍稱台股降溫應避免稅收短徵　綠批財政紀律雙標",
+      "title_en": "Blue camp says cooling stock market risks tax shortfall; green camp says double standard on fiscal discipline",
+      "url": "https://www.cna.com.tw/news/aipl/202612120107.aspx",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 11,
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Public consensus needed on treatment of nuclear waste: Premier",
+      "title_en": "Public consensus needed on treatment of nuclear waste: Premier",
+      "url": "https://focustaiwan.tw/politics/202612110014",
+      "date": "2026-12-11"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "賴清德",
+      "pinyin": "lài qīng dé",
+      "zhuyin": "ㄌㄞˋ ㄑㄧㄥ ㄉㄜˊ",
+      "en": "Lai Ching-te",
+      "note": "President of Taiwan and chairman of the Democratic Progressive Party."
+    },
+    {
+      "zh": "算力",
+      "pinyin": "suànlì",
+      "zhuyin": "ㄙㄨㄢˋ ㄌㄧˋ",
+      "en": "computing power",
+      "note": "Processing capacity, often rented from data centers to train AI models."
+    },
+    {
+      "zh": "智慧國家",
+      "pinyin": "zhì huì guó jiā",
+      "zhuyin": "ㄓˋ ㄏㄨㄟˋ ㄍㄨㄛˊ ㄐㄧㄚ",
+      "en": "smart nation",
+      "note": "The government's term for spreading AI and digital systems through industry and public services."
+    },
+    {
+      "zh": "沙崙",
+      "pinyin": "shā lún",
+      "zhuyin": "ㄕㄚ ㄌㄨㄣˊ",
+      "en": "Shalun",
+      "note": "Area of Tainan where the government is building a science city and AI computing centers."
+    },
+    {
+      "zh": "國網中心",
+      "pinyin": "guó wǎng zhōng xīn",
+      "zhuyin": "ㄍㄨㄛˊ ㄨㄤˇ ㄓㄨㄥ ㄒㄧㄣ",
+      "en": "National Center for High-performance Computing",
+      "note": "State research center that runs Taiwan's national supercomputers."
+    },
+    {
+      "zh": "主權AI",
+      "pinyin": "zhǔ quán AI",
+      "zhuyin": "ㄓㄨˇ ㄑㄩㄢˊ AI",
+      "en": "sovereign AI",
+      "note": "AI models and computing a country builds and controls itself."
+    },
+    {
+      "zh": "陳亭妃",
+      "pinyin": "chén tíng fēi",
+      "zhuyin": "ㄔㄣˊ ㄊㄧㄥˊ ㄈㄟ",
+      "en": "Chen Ting-fei",
+      "note": "Democratic Progressive Party politician elected mayor of Tainan in 2026."
+    },
+    {
+      "zh": "卓榮泰",
+      "pinyin": "zhuó róng tài",
+      "zhuyin": "ㄓㄨㄛˊ ㄖㄨㄥˊ ㄊㄞˋ",
+      "en": "Cho Jung-tai",
+      "note": "Premier of Taiwan, Democratic Progressive Party."
+    },
+    {
+      "zh": "國科會",
+      "pinyin": "guó kē huì",
+      "zhuyin": "ㄍㄨㄛˊ ㄎㄜ ㄏㄨㄟˋ",
+      "en": "National Science and Technology Council",
+      "note": "Taiwan's cabinet-level science agency."
+    },
+    {
+      "zh": "吳誠文",
+      "pinyin": "Wú Chéngwén",
+      "zhuyin": "ㄨˊ ㄔㄥˊ ㄨㄣˊ",
+      "en": "Wu Cheng-wen",
+      "note": "Minister of the National Science and Technology Council."
+    },
+    {
+      "zh": "龔明鑫",
+      "pinyin": "gōng míng xīn",
+      "zhuyin": "ㄍㄨㄥ ㄇㄧㄥˊ ㄒㄧㄣ",
+      "en": "Kung Ming-hsin",
+      "note": "Minister of economic affairs."
+    },
+    {
+      "zh": "燃氣機組",
+      "pinyin": "rán qì jī zǔ",
+      "zhuyin": "ㄖㄢˊ ㄑㄧˋ ㄐㄧ ㄗㄨˇ",
+      "en": "gas-fired generating units",
+      "note": "Power plant units that burn natural gas."
+    },
+    {
+      "zh": "低碳電力",
+      "pinyin": "dī tàn diàn lì",
+      "zhuyin": "ㄉㄧ ㄊㄢˋ ㄉㄧㄢˋ ㄌㄧˋ",
+      "en": "low-carbon power",
+      "note": "Electricity from sources with low carbon emissions, such as renewables or nuclear."
+    },
+    {
+      "zh": "陳以信",
+      "pinyin": "Chén Yǐxìn",
+      "zhuyin": "ㄔㄣˊ ㄧˇ ㄒㄧㄣˋ",
+      "en": "Chen Yi-hsin",
+      "note": "Director of the Kuomintang's Culture and Communications Committee."
+    },
+    {
+      "zh": "非核家園",
+      "pinyin": "fēi hé jiā yuán",
+      "zhuyin": "ㄈㄟ ㄏㄜˊ ㄐㄧㄚ ㄩㄢˊ",
+      "en": "nuclear-free homeland",
+      "note": "The policy goal of ending nuclear power in Taiwan."
+    },
+    {
+      "zh": "公投",
+      "pinyin": "gōng tóu",
+      "zhuyin": "ㄍㄨㄥ ㄊㄡˊ",
+      "en": "referendum",
+      "note": "Short for 公民投票, a national or local vote on a question."
+    },
+    {
+      "zh": "鄭麗文",
+      "pinyin": "zhèng lì wén",
+      "zhuyin": "ㄓㄥˋ ㄌㄧˋ ㄨㄣˊ",
+      "en": "Cheng Li-wun",
+      "note": "Chairwoman of the Kuomintang."
+    }
+  ],
+  "chart": null
+}

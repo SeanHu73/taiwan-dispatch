@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-12",
+  "week": "2026-12-07",
+  "written_hour": 22,
+  "sentence": "Yunlin's recount upholds the governing party's win, Hualien's runner-up readies a suit, the opposition warns of a stock-tax shortfall, Lai unveils a US$100 billion AI computing plan, and nurse ratios become binding.",
+  "source_count": 83,
+  "blocked": [
+    "Liberty Times and Taipei Times - HTTP 403 to direct requests; eight of their pages were read through the WebFetch tool, which returned summaries rather than full text",
+    "Nikkei Asia - two Taiwan articles paywalled; only the opening lines were readable",
+    "Reuters (HTTP 401), AP (HTTP 403), The Guardian (HTTP 403), The Diplomat (HTTP 403) - Taiwan pages blocked; Reuters text read only as carried by CNA",
+    "NHK World news page - returned no readable text (script-rendered)",
+    "SETN (HTTP 301 redirect not followed), FTV realtime page (HTTP 404), Storm Media (HTTP 301) - not used",
+    "CommonWealth (HTTP 403), The News Lens (HTTP 403) - not used",
+    "money.udn.com copy of a UDN story - page not found; the udn.com version was used",
+    "Web search index had not yet indexed most Dec. 12 articles; outlets' own list pages were used instead"
+  ],
+  "audit": {
+    "checked": 134,
+    "corrected": 8,
+    "removed": 5
+  },
+  "stories": [
+    {
+      "id": "yunlin-recount-upholds-liu-hualien-suit",
+      "beat": "politics",
+      "headline": "Yunlin recount confirms the governing party's narrow win and the loser drops any challenge, while Hualien's runner-up prepares a suit",
+      "headline_zh": "雲林縣長選舉驗票完成　張嘉郡不提選舉無效訴訟",
+      "context": "The Nov. 28 local elections were decided by 173 votes in Yunlin and 357 in Hualien, and the runners-up asked courts to recount every ballot.",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ]
+    },
+    {
+      "id": "kmt-warns-stock-tax-shortfall-budget",
+      "beat": "politics",
+      "headline": "Opposition warns that thinner stock trading could leave a hole in next year's budget, as Lai presses for passage before Lunar New Year",
+      "headline_zh": "藍稱台股降溫應避免稅收短徵　綠批財政紀律雙標",
+      "context": "Taiwan's 2027 central government budget is still before the opposition-controlled legislature, and it includes a NT$10,000 cash payment to every citizen.",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ]
+    },
+    {
+      "id": "lai-smart-nation-plan-2gw-compute",
+      "beat": "economy",
+      "headline": "Lai sets a goal of US$100 billion in AI computing investment, and the opposition asks where the power will come from",
+      "headline_zh": "卓榮泰：10年千億美元　公私協力推2GW算力設施",
+      "context": "Taiwan's chip industry gives it a central place in global technology, and the parties disagree over whether its power supply can support new data centers.",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ]
+    },
+    {
+      "id": "nurse-patient-ratios-binding-2027",
+      "beat": "society",
+      "headline": "Shift-by-shift limits on nurses' patient loads become binding from 2027, as hospitals warn of bed closures",
+      "headline_zh": "三班護病比正式入法　醫學中心2027年5月率先上路",
+      "context": "Taiwanese hospitals have long struggled to recruit and keep nurses, and nursing groups have campaigned for legal caps on how many patients each nurse handles.",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ]
+    }
+  ]
+}
