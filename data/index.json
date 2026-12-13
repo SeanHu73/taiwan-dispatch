@@ -1,5 +1,6 @@
 {
   "editions": [
+    "2026-12-13",
     "2026-12-12",
     "2026-12-11",
     "2026-12-10",
@@ -18,6 +19,7 @@
     "2026-11-27"
   ],
   "linkdays": [
+    "2026-12-13",
     "2026-12-12",
     "2026-12-11",
     "2026-12-10",
@@ -36,6 +38,7 @@
     "2026-11-27"
   ],
   "weekly": [
+    "2026-12-07",
     "2026-11-30",
     "2026-11-23"
   ],
@@ -140,6 +143,11 @@
       "us-section-301-overcapacity-tariff-15-percent",
       "new-taipei-psychiatric-nursing-homes-confinement",
       "taiwan-travelogue-waterstones-fiction-book-of-the-year"
+    ],
+    "2026-12-13": [
+      "gnss-base-stations-beidou-warning",
+      "parties-regroup-after-local-elections",
+      "xi-heads-to-miami-taiwan-arms-package"
     ]
   },
   "context": [

@@ -1,0 +1,203 @@
+{
+  "beat": "cross-strait",
+  "chart": null,
+  "context": "Taiwan's telecommunications regulator has banned the import, use and sale of equipment for China's BeiDou satellite navigation system since 2018.",
+  "date": "2026-12-13",
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times, SETN",
+      "text": "Both used stark headlines: SETN called the stations \"accomplices\" to missiles and the Liberty Times said rooftops could become navigation bases for the Chinese military. Both relayed the officials' account without a company response."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News",
+      "text": "UDN carried the officials' account nearly word for word and, the same day, ran a report questioning why a Chinese gear brand had a stall at a defence ministry air-gun competition."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Storm Media",
+      "text": "CNA broke the officials' account and Storm Media's report matched it; coverage was similar across the camps, all resting on the same unnamed officials."
+    }
+  ],
+  "headline": "Security officials say rooftop navigation stations recruited by a foreign firm could help aim Chinese missiles",
+  "headline_zh": "境外業者誘架導航基準站　安全單位：恐助中共精準打擊",
+  "id": "gnss-base-stations-beidou-warning",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Taiwanese security officials said on Sunday that a foreign positioning company had been offering people money to mount satellite navigation base stations (基準站) on their roofs, and that the equipment could be used to make Chinese missiles and drones more accurate, the Central News Agency reported. [1]",
+        "The warning followed a post on Threads by an account called \"taiwanadiz,\" which said the company, GEODNET, had placed advertisements in simplified Chinese on Facebook offering US$500 a year and free high-precision positioning to people who installed a Global Navigation Satellite System (全球導航衛星系統) base station at home. [1][2]",
+        "The security agencies (安全單位) said that GEODNET presents itself as registered in the United States and Singapore but that its core technology has deep links to China's military-industrial system. They said the head of its GNSS department, Yudan Yi, came from 千尋時空 (Qianxun Shikong), a company set up with investment from the 中國兵器工業集團 (China North Industries Group), which they described as a core supplier of the ground-based augmentation system for China's 北斗 (BeiDou) satellites. [1][3]",
+        "According to the officials, the stations use real-time kinematic positioning and receive BeiDou signals. Deployed widely in Taiwan, they said, the stations could calculate correction data for target areas and in wartime raise the accuracy of missiles and drones that rely on BeiDou. If BeiDou signals were jammed, the 解放軍 (People's Liberation Army) could use the stations as a local ground backup for navigation, the officials said. [1][4]",
+        "The officials also said that the devices' core components are made in China, that, based on international experience, the equipment was very likely to contain hidden \"back doors,\" and that because the stations send their data over local internet connections, Chinese hackers could use them as a springboard to reach other systems. [1][5]",
+        "The Central News Agency, citing a tally, reported that 47 of the company's stations were already in place in Taiwan, along the western coast and in the northeast, including in Taoyuan, Kaohsiung and Yilan. [1]",
+        "Such base stations count as controlled radio-frequency telecommunications equipment, the officials said. Installing one that has not passed inspection by the 國家通訊傳播委員會 (National Communications Commission) violates Article 66, Paragraph 1 of the 電信管理法 (Telecommunications Management Act) and carries a fine of NT$10,000 to NT$200,000, which can be imposed again for each violation if the owner does not correct it by a deadline. [1][2]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "Concern over BeiDou is not new in Taiwan. The National Communications Commission has banned the import, use and sale of BeiDou equipment since 2018, the Taipei Times reported in a 2023 editorial, which argued that BeiDou devices used on Taiwanese vessels could give China tracking data that would strengthen the People's Liberation Army's positioning in a conflict in the Taiwan Strait. [6]",
+        "The headline of the Central News Agency report framed the risk as one of helping the 中國共產黨 (Chinese Communist Party) carry out precision strikes (精準打擊). [1]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "The next step the officials described was enforcement against installers: they said people caught with the equipment face fines, and they urged the public to report any such devices to prosecutors and investigators. [1][4] In its 2023 editorial on BeiDou, the Taipei Times argued that law enforcement should be able to track BeiDou signals inside Taiwan and that the coast guard and military should be able to track and jam them. [6] None of the reports reviewed said whether the commission or prosecutors had opened a case."
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The descriptions of the equipment's military uses, the possible back doors and the count of 47 stations come from unnamed security officials; none of the reports reviewed included independent technical evidence or a response from GEODNET. [1][2][3]"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "date": "2026-12-13",
+      "lean": "independent",
+      "n": 1,
+      "outlet": "Central News Agency",
+      "title": "境外業者誘架導航基準站　安全單位：恐助中共精準打擊",
+      "title_en": "Foreign firm lures people to set up navigation base stations; security agencies: could help Chinese Communists strike precisely",
+      "url": "https://www.cna.com.tw/news/aipl/202612130151.aspx"
+    },
+    {
+      "date": "2026-12-13",
+      "lean": "green",
+      "n": 2,
+      "outlet": "Liberty Times",
+      "title": "屋頂恐成共軍導航基地！境外業者年祭500美元誘架屋頂基準站 全台已47處",
+      "title_en": "Rooftops could become PLA navigation bases: foreign firm offers US$500 a year for rooftop base stations, 47 already in Taiwan",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5671742"
+    },
+    {
+      "date": "2026-12-13",
+      "lean": "blue",
+      "n": 3,
+      "outlet": "United Daily News",
+      "title": "境外業者誘台人架導航基準站 安全單位：恐助中共精準打擊",
+      "title_en": "Foreign firm lures Taiwanese to set up navigation base stations; security agencies: could help Chinese Communists strike precisely",
+      "url": "https://udn.com/news/story/10930/9937701"
+    },
+    {
+      "date": "2026-12-13",
+      "lean": "green",
+      "n": 4,
+      "outlet": "SETN",
+      "title": "導彈幫兇！傳中共誘民眾在台架非法「北斗定位系統」　國安單位示警",
+      "title_en": "Missile accomplice: Chinese Communists said to lure people into setting up illegal BeiDou positioning system in Taiwan; security agencies warn",
+      "url": "https://www.setn.com/news/1955209"
+    },
+    {
+      "date": "2026-12-13",
+      "lean": "independent",
+      "n": 5,
+      "outlet": "Storm Media",
+      "title": "網揭中共在台招募民眾架設「北斗定位系統」　安全單位曝國安風險：查獲將重罰",
+      "title_en": "Netizen reveals Chinese Communist recruitment of people in Taiwan to install BeiDou positioning system; security agencies cite national-security risk, heavy fines",
+      "url": "https://www.storm.mg/article/11190494"
+    },
+    {
+      "date": "2023-11-18",
+      "lean": "green",
+      "n": 6,
+      "outlet": "Taipei Times",
+      "title": "EDITORIAL: BeiDou a threat to national security",
+      "title_en": "EDITORIAL: BeiDou a threat to national security",
+      "url": "https://www.taipeitimes.com/News/editorials/archives/2023/11/18/2003809324"
+    },
+    {
+      "date": "2026-12-13",
+      "lean": "blue",
+      "n": 7,
+      "outlet": "United Daily News",
+      "title": "國防部空氣槍射擊競賽 中國大陸裝備廠商在列",
+      "title_en": "Mainland Chinese gear maker among vendors at defence ministry air-gun competition",
+      "url": "https://udn.com/news/story/10930/9937404"
+    }
+  ],
+  "terms": [
+    {
+      "en": "China North Industries Group",
+      "note": "Chinese state-owned arms manufacturer.",
+      "pinyin": "zhōng guó bīng qì gōng yè jí tuán",
+      "zh": "中國兵器工業集團",
+      "zhuyin": "ㄓㄨㄥ ㄍㄨㄛˊ ㄅㄧㄥ ㄑㄧˋ ㄍㄨㄥ ㄧㄝˋ ㄐㄧˊ ㄊㄨㄢˊ"
+    },
+    {
+      "en": "Chinese Communist Party",
+      "note": "The ruling party of the People's Republic of China; often shortened to 中共.",
+      "pinyin": "zhōng guó gòng chǎn dǎng",
+      "zh": "中國共產黨",
+      "zhuyin": "ㄓㄨㄥ ㄍㄨㄛˊ ㄍㄨㄥˋ ㄔㄢˇ ㄉㄤˇ"
+    },
+    {
+      "en": "base station",
+      "note": "A fixed receiver that supplies reference data for precise satellite positioning.",
+      "pinyin": "jī zhǔn zhàn",
+      "zh": "基準站",
+      "zhuyin": "ㄐㄧ ㄓㄨㄣˇ ㄓㄢˋ"
+    },
+    {
+      "en": "Global Navigation Satellite System (GNSS)",
+      "note": "The general term for satellite navigation systems such as GPS and BeiDou.",
+      "pinyin": "quán qiú dǎo háng wèi xīng xì tǒng",
+      "zh": "全球導航衛星系統",
+      "zhuyin": "ㄑㄩㄢˊ ㄑㄧㄡˊ ㄉㄠˇ ㄏㄤˊ ㄨㄟˋ ㄒㄧㄥ ㄒㄧˋ ㄊㄨㄥˇ"
+    },
+    {
+      "en": "security agencies",
+      "note": "How Taiwan's press refers to the intelligence and security services when officials speak without being named.",
+      "pinyin": "ān quán dān wèi",
+      "zh": "安全單位",
+      "zhuyin": "ㄢ ㄑㄩㄢˊ ㄉㄢ ㄨㄟˋ"
+    },
+    {
+      "en": "Qianxun Shikong",
+      "note": "Chinese positioning company that Taiwanese security officials describe as a core supplier of BeiDou's ground augmentation network.",
+      "pinyin": "qiān xún shí kōng",
+      "zh": "千尋時空",
+      "zhuyin": "ㄑㄧㄢ ㄒㄩㄣˊ ㄕˊ ㄎㄨㄥ"
+    },
+    {
+      "en": "BeiDou",
+      "note": "China's satellite navigation system, its counterpart to GPS; its equipment is banned in Taiwan.",
+      "pinyin": "běi dǒu",
+      "zh": "北斗",
+      "zhuyin": "ㄅㄟˇ ㄉㄡˇ"
+    },
+    {
+      "en": "People's Liberation Army",
+      "note": "China's armed forces.",
+      "pinyin": "jiě fàng jūn",
+      "zh": "解放軍",
+      "zhuyin": "ㄐㄧㄝˇ ㄈㄤˋ ㄐㄩㄣ"
+    },
+    {
+      "en": "National Communications Commission",
+      "note": "Taiwan's telecommunications and broadcasting regulator (NCC).",
+      "pinyin": "guó jiā tōng xùn chuán bō wěi yuán huì",
+      "zh": "國家通訊傳播委員會",
+      "zhuyin": "ㄍㄨㄛˊ ㄐㄧㄚ ㄊㄨㄥ ㄒㄩㄣˋ ㄔㄨㄢˊ ㄅㄛ ㄨㄟˇ ㄩㄢˊ ㄏㄨㄟˋ"
+    },
+    {
+      "en": "Telecommunications Management Act",
+      "note": "Taiwan's main telecommunications law, which governs radio equipment approval.",
+      "pinyin": "diàn xìn guǎn lǐ fǎ",
+      "zh": "電信管理法",
+      "zhuyin": "ㄉㄧㄢˋ ㄒㄧㄣˋ ㄍㄨㄢˇ ㄌㄧˇ ㄈㄚˇ"
+    },
+    {
+      "en": "precision strike",
+      "note": "An attack aimed at a specific target with guided weapons.",
+      "pinyin": "jīng zhǔn dǎ jí",
+      "zh": "精準打擊",
+      "zhuyin": "ㄐㄧㄥ ㄓㄨㄣˇ ㄉㄚˇ ㄐㄧˊ"
+    }
+  ]
+}

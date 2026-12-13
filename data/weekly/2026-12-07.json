@@ -1,0 +1,131 @@
+{
+  "changed": [
+    "The recounts that dominated the week after the election are over: Yunlin's result stands and its runner-up conceded, while Hualien's dispute moves from the counting room to the courts.",
+    "Taiwan's stock market lost about a tenth of its value in a week on doubts over AI spending and Nvidia's export review, putting the securities-tax assumptions in next year's budget in question.",
+    "The cabinet moved from talking about nuclear power's return to drafting the legal change, after last month's referendum.",
+    "Opposition attention shifted from post-election reviews to the 2028 ticket and the by-elections, with open friction inside the Kuomintang.",
+    "Shanghai's delegation to the Taipei forum was approved in a reduced form, and new security warnings about Chinese documents and equipment followed."
+  ],
+  "next": [
+    "Dec. 14: Hualien District Court is expected to confirm the recounted totals in the county magistrate race.",
+    "Dec. 15: President Trump hosts Xi Jinping at a dinner after the G20 summit in Miami, with a delayed US$14 billion Taiwan arms package in the background.",
+    "Dec. 16: The Taipei-Shanghai Twin City Forum opens, and Yunlin's court recounts the Douliu mayoral race, decided by 27 votes.",
+    "Dec. 17: The central bank's quarterly board meeting, where scholars see a small rate rise as likely; People's Party chairman Huang Kuo-chang presents his 2028 plans to members.",
+    "Dec. 19: Deadline for Chang Chun's suit to void the Hualien election, and the People's Party's chairmanship election."
+  ],
+  "range": "Week of Dec. 7 to 13",
+  "takeaways": [
+    {
+      "beat": "economy",
+      "sources": [
+        {
+          "outlet": "Central News Agency",
+          "url": "https://www.cna.com.tw/news/afe/202612070138.aspx"
+        },
+        {
+          "outlet": "Central News Agency",
+          "url": "https://www.cna.com.tw/news/afe/202612110262.aspx"
+        },
+        {
+          "outlet": "Central News Agency",
+          "url": "https://www.cna.com.tw/news/aipl/202612120107.aspx"
+        },
+        {
+          "outlet": "Central News Agency",
+          "url": "https://www.cna.com.tw/news/afe/202612080251.aspx"
+        }
+      ],
+      "text": "The Taiex fell 2,077.18 points, or 5.07 percent, on Monday, its fourth-largest one-day point drop, after Nvidia said it was re-examining AI servers exported from Taiwan and doubts about AI spending spread. On Friday it fell another 2,065.73 points, or 5.31 percent, to 36,814.39, the sixth-largest drop on record, and the week's loss reached 4,149.07 points, about 10.13 percent, according to Taiwan Stock Exchange figures reported by the Central News Agency. Listed companies lost about NT$13.56 trillion in market value. The Kuomintang warned on Saturday that thinner trading could leave next year's securities-tax revenue short of target, while consumer prices rose 2.53 percent in November, a seventh month above the 2 percent alert line, before the central bank's Dec. 17 meeting.",
+      "title": "Two of the steepest one-day falls on record leave Taiwan stocks down 10 percent for the week"
+    },
+    {
+      "beat": "politics",
+      "sources": [
+        {
+          "outlet": "Central News Agency",
+          "url": "https://www.cna.com.tw/news/aloc/202612120118.aspx"
+        },
+        {
+          "outlet": "United Daily News",
+          "url": "https://udn.com/news/story/125082/9935024"
+        },
+        {
+          "outlet": "Central News Agency",
+          "url": "https://www.cna.com.tw/news/aipl/202612130100.aspx"
+        }
+      ],
+      "text": "Court-run recounts in the two closest county races of the Nov. 28 elections ended without changing the winners. In Yunlin, the recount finished on Saturday and confirmed the Democratic Progressive Party's Liu Chien-kuo, who won by 173 votes; the Kuomintang's Chang Chia-chun accepted defeat and said she would not sue. In Hualien, the recount of nearly 170,000 ballots ended on Friday, with the court expected to confirm the totals on Dec. 14. The runner-up, the independent Chang Chun, said on Sunday that the recount had exposed four serious failures in election administration, including torn ballot bags and contradictory voter rolls, and that he would file a suit to void the election before the Dec. 19 deadline.",
+      "title": "Recounts leave both disputed county results standing, but Hualien heads to court"
+    },
+    {
+      "beat": "politics",
+      "sources": [
+        {
+          "outlet": "Central News Agency",
+          "url": "https://www.cna.com.tw/news/aipl/202612070149.aspx"
+        },
+        {
+          "outlet": "Central News Agency",
+          "url": "https://www.cna.com.tw/news/aipl/202612090210.aspx"
+        },
+        {
+          "outlet": "United Daily News",
+          "url": "https://udn.com/news/story/125082/9937748"
+        },
+        {
+          "outlet": "United Daily News",
+          "url": "https://udn.com/news/story/125082/9937539"
+        },
+        {
+          "outlet": "Public Television Service",
+          "url": "https://news.pts.org.tw/article/839359"
+        }
+      ],
+      "text": "The People's Party chairman, Huang Kuo-chang, proposed on Monday that his party and the Kuomintang settle a joint 2028 presidential ticket by opinion poll. The Kuomintang chairwoman, Cheng Li-wun, promised the strongest ticket and continued cooperation as her lawmakers pressed her to move quickly, and on Saturday she urged members to stop infighting. On Sunday, the Taoyuan councilor Ling Tao accused party leaders of silencing critics, and the People's Party's Chiang Ho-shu offered to run in a Taichung by-election, proposing a poll with the Kuomintang to pick one candidate. Eight legislative seats are to be filled; three gains would give the Kuomintang a majority on its own. President Lai told his party's defeated candidates to keep building local support.",
+      "title": "The opposition turns to 2028 and the by-elections, and its divisions show"
+    },
+    {
+      "beat": "energy",
+      "sources": [
+        {
+          "outlet": "Central News Agency",
+          "url": "https://www.cna.com.tw/news/aipl/202612100231.aspx"
+        },
+        {
+          "outlet": "Focus Taiwan (CNA)",
+          "url": "https://focustaiwan.tw/politics/202612100015"
+        },
+        {
+          "outlet": "Central News Agency",
+          "url": "https://www.cna.com.tw/news/aipl/202612090212.aspx"
+        }
+      ],
+      "text": "The Executive Yuan on Thursday approved draft amendments that would remove the goal of a \"nuclear-free homeland\" from the Environment Basic Act and the Climate Change Response Act, replacing it with a commitment to net-zero emissions, and would write in three conditions for nuclear power: assured safety, a solution for nuclear waste and social consensus. Premier Cho Jung-tai said the change reflected last month's referendum, rising electricity demand from artificial intelligence and geopolitical conditions. The drafts now go to the Legislative Yuan. The move came in a week when Mr. Cho defended refusing to countersign 11 opposition bills, including a NT$20,000 cash handout, a stance President Lai backed on Wednesday.",
+      "title": "The cabinet moves to delete 'nuclear-free homeland' from law"
+    },
+    {
+      "beat": "cross-strait",
+      "sources": [
+        {
+          "outlet": "Central News Agency",
+          "url": "https://www.cna.com.tw/news/acn/202612080281.aspx"
+        },
+        {
+          "outlet": "Central News Agency",
+          "url": "https://www.cna.com.tw/news/acn/202612130107.aspx"
+        },
+        {
+          "outlet": "Focus Taiwan",
+          "url": "https://focustaiwan.tw/politics/202612100022"
+        },
+        {
+          "outlet": "Central News Agency",
+          "url": "https://www.cna.com.tw/news/aipl/202612130151.aspx"
+        }
+      ],
+      "text": "A government review committee on Tuesday approved a visit by Shanghai's vice mayor, Lu Shan, to lead a delegation of about 100 to the Dec. 16 Twin City Forum in Taipei, but the head and a deputy head of Shanghai's Taiwan affairs office were not allowed to come. An advance team of nearly 10 arrived on Sunday. Earlier in the week the Mainland Affairs Council said 132 people had lost their Taiwan status over Chinese identity documents, and on Sunday security officials warned that a foreign firm had recruited residents to host 47 rooftop navigation base stations that, they said, could help guide Chinese missiles and drones.",
+      "title": "Shanghai's forum delegation is cleared without its Taiwan affairs chiefs, and security warnings mount"
+    }
+  ],
+  "week": "2026-12-07"
+}

@@ -1,0 +1,254 @@
+{
+  "beat": "world",
+  "chart": null,
+  "context": "A US$14 billion U.S. arms package for Taiwan has not been formally sent to Congress, and Beijing calls Taiwan the most important of its core interests.",
+  "date": "2026-12-13",
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "The Liberty Times, drawing on Reuters and AP, led with Washington's refusal to negotiate chip controls and with senators' pressure to release Taiwan's aid and arms."
+    },
+    {
+      "camp": "blue",
+      "outlets": "China Times, TVBS",
+      "text": "China Times carried Beijing's warning on Taiwan from Ambassador Xie and a commentary on Mr. Xi's dilemma; TVBS gave space to Washington figures urging Mr. Trump to take a harder line on Taiwan."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Storm Media",
+      "text": "CNA reported the departure and an AFP preview focused on trade; Storm Media carried a BBC explainer and a long piece on Brookings scholars' findings in Beijing."
+    },
+    {
+      "camp": "international",
+      "outlets": "AFP, Nikkei Asia, BBC",
+      "text": "International outlets framed the meeting around the trade truce, Nvidia and export controls, with Taiwan a secondary item."
+    }
+  ],
+  "headline": "Xi leaves for Miami and a fourth meeting with Trump, as U.S. senators press for a delayed Taiwan arms package",
+  "headline_zh": "習近平啟程赴美  將出席2026川習四會",
+  "id": "xi-heads-to-miami-taiwan-arms-package",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "China's leader, 習近平 (Xi Jinping), left Beijing on Sunday morning for the summit of the Group of 20 (二十國集團) in Miami, where he is expected to meet President Trump for the fourth time this year, the Central News Agency reported, citing Xinhua. Travelling with him were 蔡奇 (Cai Qi), a member of the Politburo Standing Committee, Foreign Minister 王毅 (Wang Yi) and Vice Premier 何立峰 (He Lifeng). [1] The 中國外交部 (Chinese Foreign Ministry) said Mr. Xi would attend from Dec. 13 to 16 at Mr. Trump's invitation. [2]",
+        "The summit runs on Dec. 14 and 15 at Trump National Doral, and Mr. Trump is to host Mr. Xi at a small bilateral dinner on Dec. 15 in return for a lunch Mr. Xi gave him in Shenzhen last month, the Liberty Times reported, citing Reuters and The Associated Press. Anna Kelly, a White House deputy press secretary, said no major announcements were expected. [3]",
+        "Taiwan hangs over the meeting. Senators John Curtis, a Republican, and Michael Bennet, a Democrat, wrote last week to Defense Secretary Pete Hegseth and Secretary of State Marco Rubio asking them to release US$300 million in foreign military financing and US$1 billion under the Taiwan Security Cooperation Initiative, both already approved by Congress, and to formally notify Congress of the US$14 billion arms sale (軍售) to Taiwan. They asked for a written reply by Dec. 21. [3]",
+        "Beijing set out its position before Mr. Xi landed. 謝鋒 (Xie Feng), China's ambassador to the United States, wrote in the People's Daily that the Taiwan question is \"the core of China's core interests (核心利益)\" and that Washington \"must be extremely prudent\" and handle it strictly according to the three joint communiqués (三個聯合公報), China Times reported (translated). [4]",
+        "Trade is expected to dominate. The two sides are seeking to extend a trade truce (貿易休戰) that expires on Jan. 10, and Mr. Trump has said he expects it to be extended, Agence France-Presse reported in a dispatch carried by the Central News Agency. Ryan Hass of the Brookings Institution was quoted as saying that \"this fourth meeting is the final exam of the year\" (translated). [5] Nikkei Asia wrote that the talks were likely to be overshadowed by the scandal at Nvidia and by chip export controls (出口管制). [6] A senior U.S. official told reporters on Dec. 12 that export controls are a domestic American matter and not something to be negotiated with China, according to the Liberty Times. [3]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The 川習會 (Trump-Xi meeting) in Miami follows Mr. Trump's visit to Beijing in May, Mr. Xi's state visit to Washington in September and their meeting at the Asia-Pacific Economic Cooperation summit in Shenzhen in November, according to a BBC Chinese explainer carried by Storm Media. [8] In Washington, Mr. Rubio has described the aim of the meetings as \"strategic stability,\" while Nicholas Burns, a former U.S. ambassador to China, urged Mr. Trump to tell Mr. Xi that the United States would proceed with the US$14 billion package, TVBS reported. [7]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Mr. Burns warned that further delay of the arms sale would lead Beijing to misjudge American resolve on Taiwan, TVBS reported. [7] A China Times commentary argued that Mr. Xi faces a dilemma: he wants Mr. Trump to give ground, but with Democrats about to control Congress, a weakened Mr. Trump may be unable to deliver, and Congress could narrow the White House's room on chip controls. [9]",
+        "Storm Media reported that Brookings scholars who recently visited Beijing heard Chinese interlocutors describe the 國民黨 (Kuomintang)'s losses in the Nov. 28 local elections as \"not bad, but not a good result,\" because Beijing had hoped for a more accommodating government in Taiwan in 2028; one said Taiwan would be among the first issues Mr. Xi takes up once his fourth term begins in 2028 (translated). [10]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "It is not known whether Taiwan or the arms package will be discussed at the dinner; the White House has said no major announcements are expected. [3] None of the reports reviewed on Sunday carried a new statement from Taiwan's government on the meeting."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "date": "2026-12-13",
+      "lean": "independent",
+      "n": 1,
+      "outlet": "Central News Agency",
+      "title": "習近平啟程赴美  將出席2026川習四會",
+      "title_en": "Xi Jinping departs for the U.S., will attend the fourth Trump-Xi meeting of 2026",
+      "url": "https://www.cna.com.tw/news/acn/202612130041.aspx"
+    },
+    {
+      "date": "2026-12-11",
+      "lean": "prc",
+      "n": 2,
+      "outlet": "Ministry of Foreign Affairs of the People's Republic of China",
+      "title": "Xi Jinping to attend the G20 Summit in the U.S.",
+      "title_en": "Xi Jinping to attend the G20 Summit in the U.S.",
+      "url": "https://www.fmprc.gov.cn/mfa_eng/xw/wsrc/202612/t20261211_12077755.html"
+    },
+    {
+      "date": "2026-12-13",
+      "lean": "green",
+      "n": 3,
+      "outlet": "Liberty Times",
+      "title": "川習會前華府劃紅線！ 晶片管制不與中國談 美議員催對台軍援軍售",
+      "title_en": "Washington draws a red line before Trump-Xi meeting: chip controls not up for talks with China; U.S. lawmakers press for Taiwan aid and arms sales",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5671514"
+    },
+    {
+      "date": "2026-12-13",
+      "lean": "blue",
+      "n": 4,
+      "outlet": "China Times",
+      "title": "92％美企在華賺錢！謝鋒：中美互利共贏 台灣問題慎之又慎",
+      "title_en": "92% of U.S. firms profit in China; Xie Feng: China-U.S. ties are win-win, Taiwan issue demands utmost prudence",
+      "url": "https://www.chinatimes.com/realtimenews/20261213000858-260409"
+    },
+    {
+      "date": "2026-12-13",
+      "lean": "international",
+      "n": 5,
+      "outlet": "AFP (as carried by Central News Agency)",
+      "title": "川習擬G20峰會場邊會晤　美中力求延長貿易休戰、穩定2027局勢",
+      "title_en": "Trump and Xi to meet on G20 sidelines as U.S. and China seek to extend trade truce and stabilise 2027",
+      "url": "https://www.cna.com.tw/news/aopl/202612130057.aspx"
+    },
+    {
+      "date": "2026-12-13",
+      "lean": "international",
+      "n": 6,
+      "outlet": "Nikkei Asia",
+      "title": "Asia's policy rate decisions, G20 in Miami, Sara Duterte's verdict",
+      "title_en": "Asia's policy rate decisions, G20 in Miami, Sara Duterte's verdict",
+      "url": "https://asia.nikkei.com/spotlight/your-week-in-asia/asia-s-policy-rate-decisions-g20-in-miami-sara-duterte-s-verdict"
+    },
+    {
+      "date": "2026-12-10",
+      "lean": "blue",
+      "n": 7,
+      "outlet": "TVBS",
+      "title": "邁阿密G20「川習會」下週登場 盧比歐定調「戰略穩定」、華府專家促硬起來談台海",
+      "title_en": "Miami G20 Trump-Xi meeting next week: Rubio frames it as 'strategic stability', Washington experts urge toughness on the Taiwan Strait",
+      "url": "https://news.tvbs.com.tw/world/4063376"
+    },
+    {
+      "date": "2026-12-13",
+      "lean": "international",
+      "n": 8,
+      "outlet": "BBC (as carried by Storm Media)",
+      "title": "習近平今年四度會川普，邁阿密G20談什麼？從白宮預告無重大宣布、貿易「19對1」到AI罕見同步，一次看懂四大看點",
+      "title_en": "Xi meets Trump for the fourth time this year: four things to watch at the Miami G20",
+      "url": "https://www.storm.mg/article/11190408"
+    },
+    {
+      "date": "2026-12-13",
+      "lean": "blue",
+      "n": 9,
+      "outlet": "China Times",
+      "title": "快評》「川習四會」登場在即  習近平面臨兩難棋局",
+      "title_en": "Quick take: with the fourth Trump-Xi meeting at hand, Xi faces a dilemma",
+      "url": "https://www.chinatimes.com/realtimenews/20261213002752-260409"
+    },
+    {
+      "date": "2026-12-13",
+      "lean": "independent",
+      "n": 10,
+      "outlet": "Storm Media",
+      "title": "只要含0.1%中國稀土，就得北京點頭！華府智庫解析中共反制底牌：川習今年見四次，明年恐依舊翻臉",
+      "title_en": "Any product with 0.1% Chinese rare earths needs Beijing's nod: Washington think tank on China's countermeasures; Trump and Xi met four times this year but could fall out next year",
+      "url": "https://www.storm.mg/article/11190435"
+    }
+  ],
+  "terms": [
+    {
+      "en": "Xi Jinping",
+      "note": "Leader of China and the Chinese Communist Party.",
+      "pinyin": "xí jìn píng",
+      "zh": "習近平",
+      "zhuyin": "ㄒㄧˊ ㄐㄧㄣˋ ㄆㄧㄥˊ"
+    },
+    {
+      "en": "arms sale",
+      "note": "Sales of U.S. weapons to Taiwan, which Washington approves package by package.",
+      "pinyin": "jūn shòu",
+      "zh": "軍售",
+      "zhuyin": "ㄐㄩㄣ ㄕㄡˋ"
+    },
+    {
+      "en": "Kuomintang",
+      "note": "Kuomintang (KMT), the main opposition party (blue camp).",
+      "pinyin": "guó mín dǎng",
+      "zh": "國民黨",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ"
+    },
+    {
+      "en": "Group of 20 (G20)",
+      "note": "The forum of the world's largest economies, whose 2026 summit is in Miami.",
+      "pinyin": "èr shí guó jí tuán",
+      "zh": "二十國集團",
+      "zhuyin": "ㄦˋ ㄕˊ ㄍㄨㄛˊ ㄐㄧˊ ㄊㄨㄢˊ"
+    },
+    {
+      "en": "Cai Qi",
+      "note": "Member of the Chinese Communist Party's Politburo Standing Committee.",
+      "pinyin": "cài qí",
+      "zh": "蔡奇",
+      "zhuyin": "ㄘㄞˋ ㄑㄧˊ"
+    },
+    {
+      "en": "Wang Yi",
+      "note": "Foreign minister of China.",
+      "pinyin": "wáng yì",
+      "zh": "王毅",
+      "zhuyin": "ㄨㄤˊ ㄧˋ"
+    },
+    {
+      "en": "He Lifeng",
+      "note": "Vice premier of China.",
+      "pinyin": "hé lì fēng",
+      "zh": "何立峰",
+      "zhuyin": "ㄏㄜˊ ㄌㄧˋ ㄈㄥ"
+    },
+    {
+      "en": "Chinese Foreign Ministry",
+      "note": "China's Ministry of Foreign Affairs, as Taiwan's press names it.",
+      "pinyin": "zhōng guó wài jiāo bù",
+      "zh": "中國外交部",
+      "zhuyin": "ㄓㄨㄥ ㄍㄨㄛˊ ㄨㄞˋ ㄐㄧㄠ ㄅㄨˋ"
+    },
+    {
+      "en": "Xie Feng",
+      "note": "China's ambassador to the United States.",
+      "pinyin": "xiè fēng",
+      "zh": "謝鋒",
+      "zhuyin": "ㄒㄧㄝˋ ㄈㄥ"
+    },
+    {
+      "en": "core interests",
+      "note": "Beijing's term for issues it says it will not compromise on, above all Taiwan.",
+      "pinyin": "hé xīn lì yì",
+      "zh": "核心利益",
+      "zhuyin": "ㄏㄜˊ ㄒㄧㄣ ㄌㄧˋ ㄧˋ"
+    },
+    {
+      "en": "three joint communiqués",
+      "note": "The U.S.-China statements that Beijing cites as the basis of relations, including on Taiwan.",
+      "pinyin": "sān gè lián hé gōng bào",
+      "zh": "三個聯合公報",
+      "zhuyin": "ㄙㄢ ㄍㄜˋ ㄌㄧㄢˊ ㄏㄜˊ ㄍㄨㄥ ㄅㄠˋ"
+    },
+    {
+      "en": "trade truce",
+      "note": "The U.S.-China pause on escalating tariffs and export curbs, due to expire on Jan. 10, 2027.",
+      "pinyin": "mào yì xiū zhàn",
+      "zh": "貿易休戰",
+      "zhuyin": "ㄇㄠˋ ㄧˋ ㄒㄧㄡ ㄓㄢˋ"
+    },
+    {
+      "en": "export controls",
+      "note": "Government limits on selling certain goods abroad, such as U.S. rules on AI chips.",
+      "pinyin": "chū kǒu guǎn zhì",
+      "zh": "出口管制",
+      "zhuyin": "ㄔㄨ ㄎㄡˇ ㄍㄨㄢˇ ㄓˋ"
+    },
+    {
+      "en": "Trump-Xi meeting",
+      "note": "Press shorthand for a meeting between Donald Trump (川普) and Xi Jinping.",
+      "pinyin": "chuān xí huì",
+      "zh": "川習會",
+      "zhuyin": "ㄔㄨㄢ ㄒㄧˊ ㄏㄨㄟˋ"
+    }
+  ]
+}

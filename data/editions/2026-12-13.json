@@ -1,0 +1,60 @@
+{
+  "audit": {
+    "checked": 131,
+    "corrected": 8,
+    "removed": 5
+  },
+  "blocked": [
+    "Liberty Times and Taipei Times - HTTP 403 to direct requests; three of their pages were read through the WebFetch tool, which returned summaries rather than full text",
+    "Reuters (HTTP 401), AP (HTTP 403), The Guardian (HTTP 403), The Diplomat (HTTP 403) - not readable directly; Reuters and AP material read only as compiled by the Liberty Times, AFP as carried by CNA, BBC as carried by Storm Media",
+    "Investing.com copy of a Reuters report on the Trump-Xi dinner - HTTP 403",
+    "Radio Taiwan International English page - connection failed",
+    "FTV news pages (HTTP 404), CommonWealth (HTTP 403), The News Lens (HTTP 403) - not used",
+    "NHK World news page - no readable text (script-rendered)"
+  ],
+  "date": "2026-12-13",
+  "sentence": "Security officials warn that rooftop navigation stations could help aim Chinese missiles, Lai rallies defeated candidates as a Kuomintang feud flares, and Xi leaves for a Miami meeting with Trump.",
+  "source_count": 71,
+  "stories": [
+    {
+      "beat": "cross-strait",
+      "camps": [
+        "independent",
+        "green",
+        "blue"
+      ],
+      "context": "Taiwan's telecommunications regulator has banned the import, use and sale of equipment for China's BeiDou satellite navigation system since 2018.",
+      "headline": "Security officials say rooftop navigation stations recruited by a foreign firm could help aim Chinese missiles",
+      "headline_zh": "境外業者誘架導航基準站　安全單位：恐助中共精準打擊",
+      "id": "gnss-base-stations-beidou-warning"
+    },
+    {
+      "beat": "politics",
+      "camps": [
+        "independent",
+        "blue",
+        "green"
+      ],
+      "context": "Eight legislators elected to local office on Nov. 28 must be replaced in by-elections; winning three of those seats would give the Kuomintang a legislative majority on its own.",
+      "headline": "Lai rallies his party's defeated candidates as a Kuomintang feud flares and the People's Party eyes a Taichung by-election",
+      "headline_zh": "賴清德宴請九合一落選戰將　勉持續深耕地方",
+      "id": "parties-regroup-after-local-elections"
+    },
+    {
+      "beat": "world",
+      "camps": [
+        "independent",
+        "prc",
+        "green",
+        "blue",
+        "international"
+      ],
+      "context": "A US$14 billion U.S. arms package for Taiwan has not been formally sent to Congress, and Beijing calls Taiwan the most important of its core interests.",
+      "headline": "Xi leaves for Miami and a fourth meeting with Trump, as U.S. senators press for a delayed Taiwan arms package",
+      "headline_zh": "習近平啟程赴美  將出席2026川習四會",
+      "id": "xi-heads-to-miami-taiwan-arms-package"
+    }
+  ],
+  "week": "2026-12-07",
+  "written_hour": 22
+}
