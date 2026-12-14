@@ -1,0 +1,309 @@
+{
+  "beat": "politics",
+  "chart": {
+    "rows": [
+      {
+        "label": "Yu Shu-chen (KMT)",
+        "party": "kmt",
+        "value": 62786
+      },
+      {
+        "label": "Chang Chun (independent)",
+        "party": "ind",
+        "value": 62548
+      },
+      {
+        "label": "Wei Chia-hsien (independent)",
+        "party": "ind",
+        "value": 41006
+      }
+    ],
+    "source": "Hualien District Court, as reported by the Central News Agency",
+    "source_url": "https://www.cna.com.tw/news/aipl/202612140212.aspx",
+    "subtitle": "Valid votes for the three leading candidates after the recount, Hualien County magistrate election, Nov. 28, 2026",
+    "title": "Ms. Yu kept a 238-vote lead after the court recount",
+    "type": "bar"
+  },
+  "context": "Hualien, on Taiwan's east coast, has long favoured the Kuomintang; this year the Democratic Progressive Party backed an independent candidate against it.",
+  "date": "2026-12-14",
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "SETN, Liberty Times",
+      "text": "Headlines stressed that Ms. Yu's vote count fell and her margin narrowed, and gave prominence to Mr. Chang's plan to sue over what he calls serious irregularities."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News",
+      "text": "Stressed that Mr. Chang had failed to overturn the result, carried Ms. Yu's call for unity, and ran an analysis of the weakening of the Fu family's hold on Hualien."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Focus Taiwan, Public Television Service",
+      "text": "Reported the court's figures and Mr. Chang's planned suit, and noted that the suit does not delay the Dec. 25 inauguration."
+    }
+  ],
+  "headline": "Hualien recount confirms the Kuomintang's Yu Shu-chen as magistrate, with her lead cut from 357 votes to 238",
+  "headline_zh": "花蓮地院公布重新計票結果　游淑貞勝張峻238票",
+  "id": "hualien-recount-confirms-yu",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "The 花蓮地方法院 (Hualien District Court) on Monday confirmed that 游淑貞 (Yu Shu-chen) of the 國民黨 (Kuomintang) won the Nov. 28 election for Hualien County magistrate (縣長), after a court recount (重新計票) narrowed her lead over the independent (無黨籍) candidate 張峻 (Chang Chun) from 357 votes to 238. [1][2]",
+        "The court said Ms. Yu received 62,786 votes and Mr. Chang 62,548. The recount covered all 344 polling stations (投開票所) and nearly 170,000 ballots; it began on Dec. 4 and ended on Dec. 11, the Central News Agency reported. A second independent, 魏嘉賢 (Wei Chia-hsien), received 41,006 votes, a fourth candidate received 621, and 2,993 ballots were ruled invalid. [1][2][3]",
+        "Both leading candidates lost votes in the recount. SETN reported that Ms. Yu's total fell by 227 from the 63,013 first announced, and Mr. Chang's by 108 from 62,656. [4] Mr. Chang had said on Dec. 13 that his lawyers counted a gain of more than 120 votes; the court's figures show the margin shrank by 119. [7]",
+        "Ms. Yu called the result \"a justice that came late\" and said it showed \"the people's will can withstand judicial scrutiny\" (translated). She said she would be sworn in on Dec. 25 and that, with the election over, Hualien needed unity and stability. [6][5]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "Mr. Chang, the speaker (議長) of the county council, said on Dec. 13 that the recount had exposed four failures in election administration: ballot bags that should have been sealed were torn or opened before the court took them, voter rolls had alterations and figures that did not match, people who collected ballots by fingerprint had no official's stamp to confirm their identity, and poll workers were swapped without identification badges. He said he would file a suit to invalidate the election (選舉無效之訴) and asked prosecutors to investigate. [7] His lawyer, 魏辰州 (Wei Chen-chou), said his team's preliminary estimate was that at least 20 polling stations had legal defects affecting more than 2,000 voters, enough in his view to change the outcome, the United Daily News reported. [8]",
+        "The suit does not stop Ms. Yu from taking office on Dec. 25, the Central News Agency and Public Television Service reported. [1][10] Ms. Yu's campaign said it would face any lawsuit calmly and would not speculate on the outcome. [3]",
+        "Elsewhere, the 雲林地方法院 (Yunlin District Court) is to recount the Douliu mayoral race on Dec. 16, where the Kuomintang's 黃尤美 (Huang Yu-mei) leads the 民進黨 (Democratic Progressive Party) candidate 尹令瑛 (Yin Ling-ying) by 27 votes, the United Daily News reported. [11]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "An analysis in the United Daily News, which leans toward the Kuomintang, described the race as a contest for and against the local political family of 傅崐萁 (Fu Kun-chi), whose wife, 徐榛蔚 (Hsu Chen-wei), had twice defeated Democratic Progressive Party candidates by tens of thousands of votes. It quoted the Democratic Progressive Party's county chairman as saying an anti-Fu alliance of blue and green voters had closed the gap and that the family's influence had weakened, and unnamed Kuomintang figures as saying pan-blue voters had begun to split. [9]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The deadline for Mr. Chang's suit is reported differently: the Central News Agency and Focus Taiwan give Dec. 19, while the United Daily News on Dec. 13 reported that his camp counted 15 days from the Dec. 4 certification and would file by Dec. 18. [1][2][8] No court has ruled on his claims of administrative failures."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "date": "2026-12-14",
+      "lean": "independent",
+      "n": 1,
+      "outlet": "Central News Agency",
+      "title": "花蓮地院公布重新計票結果　游淑貞勝張峻238票",
+      "title_en": "Hualien District Court announces recount result: Yu Shu-chen beats Chang Chun by 238 votes",
+      "url": "https://www.cna.com.tw/news/aipl/202612140212.aspx"
+    },
+    {
+      "date": "2026-12-14",
+      "lean": "independent",
+      "n": 2,
+      "outlet": "Focus Taiwan",
+      "title": "KMT's Yu declared winner of Hualien magistrate race after recount",
+      "title_en": "KMT's Yu declared winner of Hualien magistrate race after recount",
+      "url": "https://focustaiwan.tw/politics/202612140021"
+    },
+    {
+      "date": "2026-12-14",
+      "lean": "blue",
+      "n": 3,
+      "outlet": "United Daily News",
+      "title": "花蓮地院公布縣長選舉驗票結果 游淑貞獲6萬2786票勝張峻238票",
+      "title_en": "Hualien court announces magistrate recount result: Yu Shu-chen wins 62,786 votes, beating Chang Chun by 238",
+      "url": "https://udn.com/news/story/125082/9939539"
+    },
+    {
+      "date": "2026-12-14",
+      "lean": "green",
+      "n": 4,
+      "outlet": "SETN",
+      "title": "快訊／花蓮縣長驗票結果出爐！游淑貞「少227票」仍勝出　張峻惜敗238票",
+      "title_en": "Hualien recount result: Yu Shu-chen 'loses 227 votes' but still wins; Chang Chun loses by 238",
+      "url": "https://www.setn.com/news/1955625"
+    },
+    {
+      "date": "2026-12-14",
+      "lean": "green",
+      "n": 5,
+      "outlet": "Liberty Times",
+      "title": "與張峻差距縮小至238票 游淑貞：依法宣誓就職花蓮縣長",
+      "title_en": "Gap with Chang Chun narrows to 238 votes; Yu Shu-chen: I will be sworn in as Hualien magistrate",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5672660"
+    },
+    {
+      "date": "2026-12-14",
+      "lean": "independent",
+      "n": 6,
+      "outlet": "Central News Agency",
+      "title": "花蓮縣長驗票差238票　游淑貞：遲來的正義",
+      "title_en": "Hualien recount margin 238 votes; Yu Shu-chen: justice that came late",
+      "url": "https://www.cna.com.tw/news/aloc/202612140258.aspx"
+    },
+    {
+      "date": "2026-12-13",
+      "lean": "independent",
+      "n": 7,
+      "outlet": "Central News Agency",
+      "title": "張峻指花蓮縣長選務4大違失　12/19前提選舉無效之訴",
+      "title_en": "Chang Chun cites four failures in Hualien election administration, will sue to void the result by Dec. 19",
+      "url": "https://www.cna.com.tw/news/aipl/202612130100.aspx"
+    },
+    {
+      "date": "2026-12-13",
+      "lean": "blue",
+      "n": 8,
+      "outlet": "United Daily News",
+      "title": "花蓮驗票 張峻：至少20投開票所有違法瑕疵 足以動搖結果",
+      "title_en": "Hualien recount: Chang Chun says at least 20 polling stations had legal defects, enough to change the result",
+      "url": "https://udn.com/news/story/125082/9936627"
+    },
+    {
+      "date": "2026-12-14",
+      "lean": "blue",
+      "n": 9,
+      "outlet": "United Daily News",
+      "title": "勢均力敵…挺傅反傅拉鋸 花蓮版圖鬆動",
+      "title_en": "Evenly matched: pro-Fu and anti-Fu tug of war loosens Hualien's political map",
+      "url": "https://udn.com/news/story/125082/9937816"
+    },
+    {
+      "date": "2026-12-14",
+      "lean": "independent",
+      "n": 10,
+      "outlet": "Public Television Service",
+      "title": "花蓮縣長選舉重新計票結果出爐 無黨籍候選人張峻未能翻盤",
+      "title_en": "Hualien magistrate recount result out; independent Chang Chun fails to overturn it",
+      "url": "https://news.pts.org.tw/article/840017"
+    },
+    {
+      "date": "2026-12-13",
+      "lean": "blue",
+      "n": 11,
+      "outlet": "United Daily News",
+      "title": "雲林縣第二場驗票大戲16日將登場 斗六市長藍綠勝負只相差27票",
+      "title_en": "Yunlin's second recount begins on the 16th; Douliu mayoral race separated by only 27 votes",
+      "url": "https://udn.com/news/story/125082/9937444"
+    }
+  ],
+  "terms": [
+    {
+      "en": "Hualien District Court",
+      "note": "The court that ran the Hualien magistrate recount.",
+      "pinyin": "Huālián Dìfāng Fǎyuàn",
+      "zh": "花蓮地方法院",
+      "zhuyin": "ㄏㄨㄚ ㄌㄧㄢˊ ㄉㄧˋ ㄈㄤ ㄈㄚˇ ㄩㄢˋ"
+    },
+    {
+      "en": "Yu Shu-chen",
+      "note": "Kuomintang magistrate-elect of Hualien County.",
+      "pinyin": "yóu shú zhēn",
+      "zh": "游淑貞",
+      "zhuyin": "ㄧㄡˊ ㄕㄨˊ ㄓㄣ"
+    },
+    {
+      "en": "Kuomintang",
+      "note": "The main opposition party, also called the KMT.",
+      "pinyin": "guó mín dǎng",
+      "zh": "國民黨",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ"
+    },
+    {
+      "en": "county magistrate",
+      "note": "The elected head of a county government.",
+      "pinyin": "xiàn zhǎng",
+      "zh": "縣長",
+      "zhuyin": "ㄒㄧㄢˋ ㄓㄤˇ"
+    },
+    {
+      "en": "recount",
+      "note": "A court-supervised recount of ballots, which a close runner-up can request.",
+      "pinyin": "chóng xīn jì piào",
+      "zh": "重新計票",
+      "zhuyin": "ㄔㄨㄥˊ ㄒㄧㄣ ㄐㄧˋ ㄆㄧㄠˋ"
+    },
+    {
+      "en": "independent",
+      "note": "A candidate or politician with no party membership.",
+      "pinyin": "wú dǎng jí",
+      "zh": "無黨籍",
+      "zhuyin": "ㄨˊ ㄉㄤˇ ㄐㄧˊ"
+    },
+    {
+      "en": "Chang Chun",
+      "note": "Speaker of the Hualien County Council and independent runner-up in the magistrate race.",
+      "pinyin": "zhāng jùn",
+      "zh": "張峻",
+      "zhuyin": "ㄓㄤ ㄐㄩㄣˋ"
+    },
+    {
+      "en": "polling station",
+      "note": "A place where votes are cast and then counted on site.",
+      "pinyin": "tóu kāi piào suǒ",
+      "zh": "投開票所",
+      "zhuyin": "ㄊㄡˊ ㄎㄞ ㄆㄧㄠˋ ㄙㄨㄛˇ"
+    },
+    {
+      "en": "Wei Chia-hsien",
+      "note": "Independent candidate who came third in the Hualien magistrate race.",
+      "pinyin": "wèi jiā xián",
+      "zh": "魏嘉賢",
+      "zhuyin": "ㄨㄟˋ ㄐㄧㄚ ㄒㄧㄢˊ"
+    },
+    {
+      "en": "council speaker",
+      "note": "The presiding officer of a city or county council.",
+      "pinyin": "yì zhǎng",
+      "zh": "議長",
+      "zhuyin": "ㄧˋ ㄓㄤˇ"
+    },
+    {
+      "en": "suit to invalidate an election",
+      "note": "A lawsuit asking a court to void an election because of how it was run.",
+      "pinyin": "xuǎnjǔ wúxiào zhī sù",
+      "zh": "選舉無效之訴",
+      "zhuyin": "ㄒㄩㄢˇ ㄐㄩˇ ㄨˊ ㄒㄧㄠˋ ㄓ ㄙㄨˋ"
+    },
+    {
+      "en": "Wei Chen-chou",
+      "note": "Lawyer for Chang Chun in the Hualien recount.",
+      "pinyin": "wèi chén zhōu",
+      "zh": "魏辰州",
+      "zhuyin": "ㄨㄟˋ ㄔㄣˊ ㄓㄡ"
+    },
+    {
+      "en": "Yunlin District Court",
+      "note": "The district court handling recounts in Yunlin County.",
+      "pinyin": "Yúnlín Dìfāng Fǎyuàn",
+      "zh": "雲林地方法院",
+      "zhuyin": "ㄩㄣˊ ㄌㄧㄣˊ ㄉㄧˋ ㄈㄤ ㄈㄚˇ ㄩㄢˋ"
+    },
+    {
+      "en": "Huang Yu-mei",
+      "note": "Kuomintang winner of the Douliu mayoral race.",
+      "pinyin": "Huáng Yóuměi",
+      "zh": "黃尤美",
+      "zhuyin": "ㄏㄨㄤˊ ㄧㄡˊ ㄇㄟˇ"
+    },
+    {
+      "en": "Democratic Progressive Party",
+      "note": "The governing party, also called the DPP.",
+      "pinyin": "mín jìn dǎng",
+      "zh": "民進黨",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ"
+    },
+    {
+      "en": "Yin Ling-ying",
+      "note": "Democratic Progressive Party candidate for mayor of Douliu.",
+      "pinyin": "Yǐn Lìngyīng",
+      "zh": "尹令瑛",
+      "zhuyin": "ㄧㄣˇ ㄌㄧㄥˋ ㄧㄥ"
+    },
+    {
+      "en": "Fu Kun-chi",
+      "note": "Kuomintang legislator from Hualien and leader of the party's legislative caucus.",
+      "pinyin": "fù kūn qí",
+      "zh": "傅崐萁",
+      "zhuyin": "ㄈㄨˋ ㄎㄨㄣ ㄑㄧˊ"
+    },
+    {
+      "en": "Hsu Chen-wei",
+      "note": "Outgoing magistrate of Hualien County, Kuomintang.",
+      "pinyin": "xú zhēn wèi",
+      "zh": "徐榛蔚",
+      "zhuyin": "ㄒㄩˊ ㄓㄣ ㄨㄟˋ"
+    }
+  ]
+}

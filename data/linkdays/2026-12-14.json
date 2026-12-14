@@ -1,0 +1,646 @@
+{
+  "date": "2026-12-14",
+  "week": "2026-12-14",
+  "summaries": {
+    "all": "Today's links cover the Hualien recount, the Kuomintang's post-election feud and prosecutors' national security caseload, along with analysis before the Trump-Xi meeting in Miami, the first legislative review of the 2027 defense budget, a stock market rebound and moves on caregivers, diabetes drugs and geothermal power.",
+    "politics": "The Hualien recount, the Kuomintang's nomination dispute and council speaker contests in New Taipei.",
+    "cross-strait": "National security prosecutions, the defense budget review, rooftop navigation stations and preparations for the Taipei-Shanghai forum.",
+    "world": "Analysts on what the Trump-Xi meeting may mean for arms sales and a transit by President Lai, and U.S. chip controls.",
+    "economy": "A stock rebound amid AI worries, a likely central bank rate rise, TSMC's interest in Longtan and chip packaging expansion.",
+    "energy": "Geothermal power's slow progress and a cable maker's view that Taiwan lacks green power rather than power.",
+    "society": "Foreign caregivers, the Micron union dispute, diabetes drug coverage, a domestic route cut and a hacked science council system.",
+    "culture": "Jolin Tsai's sold-out Taipei Dome concerts."
+  },
+  "links": [
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "花蓮地院公布重新計票結果　游淑貞勝張峻238票",
+      "title_en": "Hualien District Court announces recount result: Yu Shu-chen beats Chang Chun by 238 votes",
+      "url": "https://www.cna.com.tw/news/aipl/202612140212.aspx",
+      "date": "2026-12-14",
+      "note": "Source for: Hualien recount confirms the Kuomintang's Yu Shu-chen as magistrate, with her lead cut from 357 votes to 238"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "KMT's Yu declared winner of Hualien magistrate race after recount",
+      "title_en": "KMT's Yu declared winner of Hualien magistrate race after recount",
+      "url": "https://focustaiwan.tw/politics/202612140021",
+      "date": "2026-12-14",
+      "note": "Source for: Hualien recount confirms the Kuomintang's Yu Shu-chen as magistrate, with her lead cut from 357 votes to 238"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "花蓮地院公布縣長選舉驗票結果 游淑貞獲6萬2786票勝張峻238票",
+      "title_en": "Hualien court announces magistrate recount result: Yu Shu-chen wins 62,786 votes, beating Chang Chun by 238",
+      "url": "https://udn.com/news/story/125082/9939539",
+      "date": "2026-12-14",
+      "note": "Source for: Hualien recount confirms the Kuomintang's Yu Shu-chen as magistrate, with her lead cut from 357 votes to 238"
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "快訊／花蓮縣長驗票結果出爐！游淑貞「少227票」仍勝出　張峻惜敗238票",
+      "title_en": "Hualien recount result: Yu Shu-chen 'loses 227 votes' but still wins; Chang Chun loses by 238",
+      "url": "https://www.setn.com/news/1955625",
+      "date": "2026-12-14",
+      "note": "Source for: Hualien recount confirms the Kuomintang's Yu Shu-chen as magistrate, with her lead cut from 357 votes to 238"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "與張峻差距縮小至238票 游淑貞：依法宣誓就職花蓮縣長",
+      "title_en": "Gap with Chang Chun narrows to 238 votes; Yu Shu-chen: I will be sworn in as Hualien magistrate",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5672660",
+      "date": "2026-12-14",
+      "note": "Source for: Hualien recount confirms the Kuomintang's Yu Shu-chen as magistrate, with her lead cut from 357 votes to 238"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "花蓮縣長驗票差238票　游淑貞：遲來的正義",
+      "title_en": "Hualien recount margin 238 votes; Yu Shu-chen: justice that came late",
+      "url": "https://www.cna.com.tw/news/aloc/202612140258.aspx",
+      "date": "2026-12-14",
+      "note": "Source for: Hualien recount confirms the Kuomintang's Yu Shu-chen as magistrate, with her lead cut from 357 votes to 238"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "張峻指花蓮縣長選務4大違失　12/19前提選舉無效之訴",
+      "title_en": "Chang Chun cites four failures in Hualien election administration, will sue to void the result by Dec. 19",
+      "url": "https://www.cna.com.tw/news/aipl/202612130100.aspx",
+      "date": "2026-12-13",
+      "note": "Source for: Hualien recount confirms the Kuomintang's Yu Shu-chen as magistrate, with her lead cut from 357 votes to 238"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "花蓮驗票 張峻：至少20投開票所有違法瑕疵 足以動搖結果",
+      "title_en": "Hualien recount: Chang Chun says at least 20 polling stations had legal defects, enough to change the result",
+      "url": "https://udn.com/news/story/125082/9936627",
+      "date": "2026-12-13",
+      "note": "Source for: Hualien recount confirms the Kuomintang's Yu Shu-chen as magistrate, with her lead cut from 357 votes to 238"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "勢均力敵…挺傅反傅拉鋸 花蓮版圖鬆動",
+      "title_en": "Evenly matched: pro-Fu and anti-Fu tug of war loosens Hualien's political map",
+      "url": "https://udn.com/news/story/125082/9937816",
+      "date": "2026-12-14",
+      "note": "Source for: Hualien recount confirms the Kuomintang's Yu Shu-chen as magistrate, with her lead cut from 357 votes to 238"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "花蓮縣長選舉重新計票結果出爐 無黨籍候選人張峻未能翻盤",
+      "title_en": "Hualien magistrate recount result out; independent Chang Chun fails to overturn it",
+      "url": "https://news.pts.org.tw/article/840017",
+      "date": "2026-12-14",
+      "note": "Source for: Hualien recount confirms the Kuomintang's Yu Shu-chen as magistrate, with her lead cut from 357 votes to 238"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "雲林縣第二場驗票大戲16日將登場 斗六市長藍綠勝負只相差27票",
+      "title_en": "Yunlin's second recount begins on the 16th; Douliu mayoral race separated by only 27 votes",
+      "url": "https://udn.com/news/story/125082/9937444",
+      "date": "2026-12-13",
+      "note": "Source for: Hualien recount confirms the Kuomintang's Yu Shu-chen as magistrate, with her lead cut from 357 votes to 238"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "藍委盼鄭麗文無私無我扮造王者　春節前確定總統人選",
+      "title_en": "KMT legislator hopes Cheng Li-wun will act selflessly as kingmaker, with a presidential nominee before Lunar New Year",
+      "url": "https://www.cna.com.tw/news/aipl/202612140236.aspx",
+      "date": "2026-12-14",
+      "note": "Source for: Kuomintang legislators press for a 2028 nominee by Lunar New Year as a renomination rumor and grassroots anger test Cheng Li-wun"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "拚2028布局 國民黨團籲黨中央農曆年前完成正副總統候選人提名",
+      "title_en": "Eyeing 2028, KMT caucus urges party to nominate presidential and vice presidential candidates before Lunar New Year",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5672608",
+      "date": "2026-12-14",
+      "note": "Source for: Kuomintang legislators press for a 2028 nominee by Lunar New Year as a renomination rumor and grassroots anger test Cheng Li-wun"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "傳凌濤黃健豪2028恐不被提名　國民黨：多檢討少指責",
+      "title_en": "Ling Tao and Huang Chien-hao reportedly may not be nominated in 2028; KMT: more self-review, less blame",
+      "url": "https://www.cna.com.tw/news/aipl/202612140170.aspx",
+      "date": "2026-12-14",
+      "note": "Source for: Kuomintang legislators press for a 2028 nominee by Lunar New Year as a renomination rumor and grassroots anger test Cheng Li-wun"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "高層嗆不提名凌濤、黃健豪？國民黨：絕無此事 勿輕信謠言",
+      "title_en": "Leaders threatened not to nominate Ling Tao and Huang Chien-hao? KMT: absolutely not, do not believe rumors",
+      "url": "https://udn.com/news/story/125082/9939607",
+      "date": "2026-12-14",
+      "note": "Source for: Kuomintang legislators press for a 2028 nominee by Lunar New Year as a renomination rumor and grassroots anger test Cheng Li-wun"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "影／被點2028不被提名立委 凌濤：對黨高層指責感錯愕心寒",
+      "title_en": "Named as not to be nominated for legislature in 2028, Ling Tao says leaders' accusations leave him shocked and chilled",
+      "url": "https://udn.com/news/story/125082/9939297",
+      "date": "2026-12-14",
+      "note": "Source for: Kuomintang legislators press for a 2028 nominee by Lunar New Year as a renomination rumor and grassroots anger test Cheng Li-wun"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "凌濤、黃健豪遭黨中央點名禁選2028？ 國民黨澄清：絕無此事",
+      "title_en": "Ling Tao and Huang Chien-hao barred from 2028 by party headquarters? KMT: absolutely not",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5672606",
+      "date": "2026-12-14",
+      "note": "Source for: Kuomintang legislators press for a 2028 nominee by Lunar New Year as a renomination rumor and grassroots anger test Cheng Li-wun"
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "2028不提名凌濤、黃健豪？國民黨澄清絕無此事：非鄭麗文領導風格",
+      "title_en": "No 2028 nomination for Ling Tao and Huang Chien-hao? KMT says not true and not Cheng Li-wun's leadership style",
+      "url": "https://www.setn.com/news/1955729",
+      "date": "2026-12-14",
+      "note": "Source for: Kuomintang legislators press for a 2028 nominee by Lunar New Year as a renomination rumor and grassroots anger test Cheng Li-wun"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "鄭麗文參加高雄感恩會 基層里長放炮「主席換掉、全國都當選了」",
+      "title_en": "At Kaohsiung thank-you event, borough chief fires at Cheng Li-wun: 'Replace the chair and we win everywhere'",
+      "url": "https://udn.com/news/story/125082/9939658",
+      "date": "2026-12-14",
+      "note": "Source for: Kuomintang legislators press for a 2028 nominee by Lunar New Year as a renomination rumor and grassroots anger test Cheng Li-wun"
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "九合一失利被基層嗆！高雄里長茶會開罵鄭麗文：主席換掉、全國都當選",
+      "title_en": "Heckled by grassroots after local election losses: Kaohsiung borough chief berates Cheng Li-wun at tea party",
+      "url": "https://www.setn.com/news/1955674",
+      "date": "2026-12-14",
+      "note": "Source for: Kuomintang legislators press for a 2028 nominee by Lunar New Year as a renomination rumor and grassroots anger test Cheng Li-wun"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "鄭麗文：選後大家一定要沉澱、冷靜 不能錯估或低估對手",
+      "title_en": "Cheng Li-wun: after the election everyone must calm down; we cannot misjudge or underestimate opponents",
+      "url": "https://udn.com/news/story/125082/9939836",
+      "date": "2026-12-14",
+      "note": "Source for: Kuomintang legislators press for a 2028 nominee by Lunar New Year as a renomination rumor and grassroots anger test Cheng Li-wun"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "2028年大選藍白兩岸路線問題 黃國昌：國民黨先凝聚共識再來談",
+      "title_en": "Blue-white cross-strait line for 2028: Huang Kuo-chang says KMT should reach consensus first",
+      "url": "https://udn.com/news/story/125082/9939250",
+      "date": "2026-12-14",
+      "note": "Source for: Kuomintang legislators press for a 2028 nominee by Lunar New Year as a renomination rumor and grassroots anger test Cheng Li-wun"
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "民眾黨開始對國民黨討價還價！王定宇點2028大選前哨戰：再一週全部看懂",
+      "title_en": "TPP starts bargaining with KMT; Wang Ting-yu calls it a prelude to 2028",
+      "url": "https://www.setn.com/news/1955701",
+      "date": "2026-12-14",
+      "note": "Source for: Kuomintang legislators press for a 2028 nominee by Lunar New Year as a renomination rumor and grassroots anger test Cheng Li-wun"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "境外勢力威脅加劇　最高檢：國安案件新收139件超越去年",
+      "title_en": "Foreign threat intensifies: Supreme Prosecutors Office says new national security cases reach 139, exceeding last year",
+      "url": "https://www.cna.com.tw/news/asoc/202612140259.aspx",
+      "date": "2026-12-14",
+      "note": "Source for: Prosecutors' new national security cases pass last year's total as a court reverses bail in a spying case"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "境外勢力威脅加劇 最高檢：國安案件新收139件超越去年",
+      "title_en": "Foreign threat intensifies: Supreme Prosecutors Office says new national security cases reach 139, exceeding last year",
+      "url": "https://udn.com/news/story/7321/9939841",
+      "date": "2026-12-14",
+      "note": "Source for: Prosecutors' new national security cases pass last year's total as a court reverses bail in a spying case"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "國安案件增 最高檢促軍檢警調聯手溯源瓦解滲透網",
+      "title_en": "National security cases rise; Supreme Prosecutors Office urges military, prosecutors, police and investigators to trace and dismantle infiltration networks",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5672722",
+      "date": "2026-12-14",
+      "note": "Source for: Prosecutors' new national security cases pass last year's total as a court reverses bail in a spying case"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "林宸佑涉共諜案50萬交保　高雄高分院撤銷發回",
+      "title_en": "NT$500,000 bail in spying case overturned and sent back by Kaohsiung branch of High Court",
+      "url": "https://www.cna.com.tw/news/asoc/202612140230.aspx",
+      "date": "2026-12-14",
+      "note": "Source for: Prosecutors' new national security cases pass last year's total as a court reverses bail in a spying case"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "中天前主播林宸佑涉共諜案交保無科技監控 二審撤銷發回重裁",
+      "title_en": "Former CTi anchor in spying case released on bail without electronic monitoring; appeals court sends ruling back",
+      "url": "https://udn.com/news/story/7321/9939599",
+      "date": "2026-12-14",
+      "note": "Source for: Prosecutors' new national security cases pass last year's total as a court reverses bail in a spying case"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "前中天主播「馬德」交保檢抗告 明上午重審由原法官更裁",
+      "title_en": "Prosecutors appeal former CTi anchor's bail; same judges to rule again at hearing tomorrow morning",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5672661",
+      "date": "2026-12-14",
+      "note": "Source for: Prosecutors' new national security cases pass last year's total as a court reverses bail in a spying case"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "國安人士：選後資訊戰未歇　境外勢力操弄做票與罷免",
+      "title_en": "Security officials: information war continues after election as foreign forces push vote-rigging and recall narratives",
+      "url": "https://www.cna.com.tw/news/aipl/202612140042.aspx",
+      "date": "2026-12-14",
+      "note": "Source for: Prosecutors' new national security cases pass last year's total as a court reverses bail in a spying case"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台美國家韌性峰會　蔡英文籲海巡海軍合作強化海纜保護",
+      "title_en": "At Taiwan-U.S. resilience summit, Tsai Ing-wen urges coast guard and navy cooperation to protect undersea cables",
+      "url": "https://www.cna.com.tw/news/aloc/202612140100.aspx",
+      "date": "2026-12-14",
+      "note": "Source for: Prosecutors' new national security cases pass last year's total as a court reverses bail in a spying case"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "「馬德」林宸佑日前交保 檢方抗告成功將發回重審",
+      "title_en": "Prosecutors win appeal against former anchor's bail; case sent back for new ruling",
+      "url": "https://news.pts.org.tw/article/840019",
+      "date": "2026-12-14",
+      "note": "Source for: Prosecutors' new national security cases pass last year's total as a court reverses bail in a spying case"
+    },
+    {
+      "beat": "world",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "川習四會難掩美中深層矛盾　2027年關係恐更動盪",
+      "title_en": "Fourth Trump-Xi meeting cannot hide deep U.S.-China contradictions; ties may be more turbulent in 2027",
+      "url": "https://www.cna.com.tw/news/aopl/202612140216.aspx",
+      "date": "2026-12-14",
+      "note": "Compiles Nikkei Asia and analysts on the limits of the Trump-Xi truce over trade, rare earths and chips ahead of the G20 in Miami."
+    },
+    {
+      "beat": "world",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "川習四會 分析指美國對台軍售可望分批進行",
+      "title_en": "Fourth Trump-Xi meeting: analysts expect U.S. arms sales to Taiwan to proceed in batches",
+      "url": "https://udn.com/news/story/6809/9939318",
+      "date": "2026-12-14",
+      "note": "Scholars tell CNA the US$14 billion package may be approved in tranches, possibly before the new Congress sits on Jan. 3."
+    },
+    {
+      "beat": "world",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "學者預期川習四會後 賴清德總統可望過境美國本土出訪",
+      "title_en": "Scholar expects President Lai may be allowed a U.S. mainland transit after Trump-Xi meeting",
+      "url": "https://udn.com/news/story/6656/9939490",
+      "date": "2026-12-14",
+      "note": "CSIS's Victor Cha, via Voice of America, says arms sales and a Lai transit through the mainland U.S. could follow in 2027."
+    },
+    {
+      "beat": "world",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "川習會前加強晶片管制 葛里爾：不為穩定關係犧牲國安",
+      "title_en": "Tightening chip controls before Trump-Xi meeting, Greer says U.S. will not sacrifice national security for stable ties",
+      "url": "https://udn.com/news/story/6813/9939152",
+      "date": "2026-12-14",
+      "note": "U.S. trade representative plays down Chinese threats of retaliation over AI chip export rules."
+    },
+    {
+      "beat": "world",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "吳志中：台海和平成國際共識　台灣持續強化自我防衛",
+      "title_en": "Deputy foreign minister Wu Chih-chung: peace in the Taiwan Strait is an international consensus",
+      "url": "https://www.cna.com.tw/news/aipl/202612140183.aspx",
+      "date": "2026-12-14",
+      "note": "Foreign ministry hosts the Taiwan-U.S. national resilience summit with Vanderbilt University."
+    },
+    {
+      "beat": "world",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Ex-president urges Taiwan, Japan, US to jointly protect undersea cables",
+      "title_en": "Ex-president urges Taiwan, Japan, US to jointly protect undersea cables",
+      "url": "https://focustaiwan.tw/politics/202612140006",
+      "date": "2026-12-14",
+      "note": "Tsai Ing-wen calls for coast guard and navy cooperation to protect undersea cables."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "國防部116年度預算完成初審 凍結215.8億、減列1.8億",
+      "title_en": "Defense ministry's 2027 budget clears first review with NT$21.58 billion frozen and NT$184 million cut",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5672641",
+      "date": "2026-12-14",
+      "note": "Legislative committee holds 40 items, including drone purchases and M1A2T tank funds, for party negotiations."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "陳永康助戰馬文君「一擊KO」 國防部同意流動浴廁經費減5000萬",
+      "title_en": "Defense ministry agrees to cut NT$50 million for portable showers and toilets for reservist training",
+      "url": "https://udn.com/news/story/10930/9939158",
+      "date": "2026-12-14",
+      "note": "Kuomintang legislators question rental costs for expanded reservist call-ups."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "馬文君「1原因」大砍無人機預算！顧立雄曝目的　王義川裁示全數保留",
+      "title_en": "Ma Wen-chun seeks deep cuts to drone budget; defense minister explains; items held for negotiation",
+      "url": "https://www.setn.com/news/1955699",
+      "date": "2026-12-14",
+      "note": "Dispute over the Defense Innovation Organization's drone and loitering munition purchases."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "境外業者招募民眾設導航基準站 顧立雄：勿裝設避免觸法",
+      "title_en": "Foreign firm recruits residents to host navigation base stations; defense minister urges people not to install them",
+      "url": "https://news.pts.org.tw/article/840018",
+      "date": "2026-12-14",
+      "note": "Follow-up to the rooftop GNSS base station warning, with legislators asking for an inquiry."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "雙城論壇16日將登場 上海先遣團今參訪北流、北藝",
+      "title_en": "Twin City Forum opens on the 16th; Shanghai advance team visits venues",
+      "url": "https://news.pts.org.tw/article/840020",
+      "date": "2026-12-14",
+      "note": "About 60 Shanghai staff arrive; Taipei says this is the first time both the Shanghai Taiwan office's director and deputy were refused entry."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "雙城論壇上海市台辦正副主任未准入境　林奕華：交流減少誤解",
+      "title_en": "Shanghai Taiwan office chiefs denied entry for Twin City Forum; deputy mayor says exchanges reduce misunderstanding",
+      "url": "https://www.cna.com.tw/news/aloc/202612140123.aspx",
+      "date": "2026-12-14",
+      "note": "Taipei Deputy Mayor Lin Yi-hua says the forum is the only official platform between the two cities."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "6 more F-16V Block 70 jets expected in Taiwan by year-end",
+      "title_en": "6 more F-16V Block 70 jets expected in Taiwan by year-end",
+      "url": "https://focustaiwan.tw/politics/202612130005",
+      "date": "2026-12-13",
+      "note": "A military source says a third batch, including the first two-seater, will arrive by the end of December."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "AI景氣現不確定性 亞股下半年呈劇烈波動",
+      "title_en": "Uncertainty over the AI boom brings sharp swings to Asian stocks",
+      "url": "https://news.pts.org.tw/article/840014",
+      "date": "2026-12-14",
+      "note": "Taiex rebounds 214 points; an economist says the NT$500 billion stabilization fund is small against foreign selling."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Taiwan shares end higher but retreat from intraday highs amid AI concerns",
+      "title_en": "Taiwan shares end higher but retreat from intraday highs amid AI concerns",
+      "url": "https://focustaiwan.tw/business/202612140015",
+      "date": "2026-12-14",
+      "note": "Taiex closes at 37,028.17, up 0.58 percent, as investors weigh tighter U.S. chip controls."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Economist sees high likelihood of 12.5-basis-point rate hike",
+      "title_en": "Economist sees high likelihood of 12.5-basis-point rate hike",
+      "url": "https://focustaiwan.tw/business/202612140013",
+      "date": "2026-12-14",
+      "note": "Preview of the central bank's Dec. 17 meeting."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "TSMC expresses interest in phase 3 of Longtan Science Park: NSTC head",
+      "title_en": "TSMC expresses interest in phase 3 of Longtan Science Park: NSTC head",
+      "url": "https://focustaiwan.tw/business/202612140019",
+      "date": "2026-12-14",
+      "note": "Plans depend on an environmental impact assessment."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "日月光取高雄路科土地使用權資產　擴先進封裝產能",
+      "title_en": "ASE acquires land-use rights in Kaohsiung science park to expand advanced packaging",
+      "url": "https://www.cna.com.tw/news/afe/202612140235.aspx",
+      "date": "2026-12-14",
+      "note": "NT$312 million deal adds to ASE's Kaohsiung packaging expansion."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "友達華亞廠賣給矽品元太  合計處分利益達121.53億元",
+      "title_en": "AUO sells Hwaya plant land to SPIL and E Ink for combined gain of NT$12.15 billion",
+      "url": "https://www.cna.com.tw/news/afe/202612140210.aspx",
+      "date": "2026-12-14",
+      "note": "Panel maker sells parts of its Hwaya site to chip packager SPIL and E Ink."
+    },
+    {
+      "beat": "energy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "地熱發電成效不彰　經部成立專案辦公室擬提高融資保證成數",
+      "title_en": "Geothermal power lags; economy ministry sets up project office and plans higher loan guarantees",
+      "url": "https://www.cna.com.tw/news/afe/202612140253.aspx",
+      "date": "2026-12-14",
+      "note": "Legislators say risk incentives are misallocated, deterring private investment in geothermal power."
+    },
+    {
+      "beat": "energy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "AI淨零／大亞：台灣不缺電　持續布局綠電儲能市場",
+      "title_en": "Ta Ya: Taiwan is not short of power, only of green power",
+      "url": "https://www.cna.com.tw/news/afe/202612140273.aspx",
+      "date": "2026-12-14",
+      "note": "Cable maker's chairman responds to Morris Chang's remark that TSMC went abroad because of power shortages."
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "家庭雇主外籍看護空窗期擬取消　勞動部1個月內提方案",
+      "title_en": "Labor ministry may end gap period for families hiring foreign caregivers; plan within a month",
+      "url": "https://www.cna.com.tw/news/ahel/202612140204.aspx",
+      "date": "2026-12-14",
+      "note": "Labor Minister Hung Sun-han responds before caregivers' and employers' protests on Dec. 20."
+    },
+    {
+      "beat": "society",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Labor minister pledges migrant care worker reforms ahead of protests",
+      "title_en": "Labor minister pledges migrant care worker reforms ahead of protests",
+      "url": "https://focustaiwan.tw/society/202612140018",
+      "date": "2026-12-14",
+      "note": "English report on the same caregiver policy pledge."
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "美光桃園工會結束絕食行動　12/18勞資調解會議",
+      "title_en": "Micron Taoyuan union ends hunger strike before Dec. 18 mediation",
+      "url": "https://www.cna.com.tw/news/afe/202612140081.aspx",
+      "date": "2026-12-14",
+      "note": "Union leaders end a 168-hour hunger strike outside Taoyuan city hall."
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "健保放寬糖尿病GLP-1藥物給付　116年上路逾千人受惠",
+      "title_en": "National health insurance widens coverage of GLP-1 diabetes drugs from 2027",
+      "url": "https://www.cna.com.tw/news/ahel/202612140120.aspx",
+      "date": "2026-12-14",
+      "note": "HbA1c threshold lowered from 8.5 to 8.0 percent from Jan. 1."
+    },
+    {
+      "beat": "society",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Mandarin Airlines to end Kaohsiung-Hualien service in February",
+      "title_en": "Mandarin Airlines to end Kaohsiung-Hualien service in February",
+      "url": "https://focustaiwan.tw/business/202612140016",
+      "date": "2026-12-14",
+      "note": "Last flight on Feb. 10, 2027."
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "國科會專題研究計畫系統遭攻擊　吳誠文：資料未遭竊",
+      "title_en": "NSTC research project system hit by hackers; minister says no data stolen",
+      "url": "https://www.cna.com.tw/news/afe/202612140154.aspx",
+      "date": "2026-12-14",
+      "note": "Cyberattack on the science council's grant management system."
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "曾為棒球名校　教育部：嘉義仁義高中116學年度停招",
+      "title_en": "Education ministry closes Chiayi's Renyi High School, once a baseball power",
+      "url": "https://www.cna.com.tw/news/acn/202612140084.aspx",
+      "date": "2026-12-14",
+      "note": "Private school to stop all enrollment from the 2027 academic year."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "新北議會藍綠爭正副議長　民眾黨團：不預設立場",
+      "title_en": "KMT and DPP vie for New Taipei council speakership; TPP caucus keeps options open",
+      "url": "https://www.cna.com.tw/news/aipl/202612140263.aspx",
+      "date": "2026-12-14",
+      "note": "New Taipei council has 31 DPP, 30 KMT, 4 independent and 3 TPP members; votes on Dec. 25."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台中市產業韌性論壇  盧秀燕：以備戰而避戰強化城市韌性",
+      "title_en": "Taichung resilience forum: Lu Shiow-yen says preparing for war avoids war",
+      "url": "https://www.cna.com.tw/news/aipl/202612140134.aspx",
+      "date": "2026-12-14",
+      "note": "Taichung mayor hosts an industry resilience forum with foreign partners."
+    },
+    {
+      "beat": "culture",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "蔡依林6場演唱會24萬張門票售罄  18日釋票",
+      "title_en": "Jolin Tsai's six concerts sell 240,000 tickets; more released on the 18th",
+      "url": "https://www.cna.com.tw/news/amov/202612140248.aspx",
+      "date": "2026-12-14",
+      "note": "Taipei Dome shows in January sell out within an hour despite ticketing glitches."
+    }
+  ]
+}

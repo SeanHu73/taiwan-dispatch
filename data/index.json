@@ -1,5 +1,6 @@
 {
   "editions": [
+    "2026-12-14",
     "2026-12-13",
     "2026-12-12",
     "2026-12-11",
@@ -19,6 +20,7 @@
     "2026-11-27"
   ],
   "linkdays": [
+    "2026-12-14",
     "2026-12-13",
     "2026-12-12",
     "2026-12-11",
@@ -148,6 +150,11 @@
       "gnss-base-stations-beidou-warning",
       "parties-regroup-after-local-elections",
       "xi-heads-to-miami-taiwan-arms-package"
+    ],
+    "2026-12-14": [
+      "hualien-recount-confirms-yu",
+      "kmt-nomination-timing-feud",
+      "national-security-cases-pass-last-year"
     ]
   },
   "context": [

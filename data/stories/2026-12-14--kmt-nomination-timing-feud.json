@@ -1,0 +1,317 @@
+{
+  "beat": "politics",
+  "chart": null,
+  "context": "The Kuomintang lost ground in the Nov. 28 local elections, and its chair, Cheng Li-wun, faces criticism from inside the party ahead of the 2028 presidential vote.",
+  "date": "2026-12-14",
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "SETN, Liberty Times",
+      "text": "Framed the episode as a 'teapot storm' and a revolt against Ms. Cheng, gave space to the borough chief's call for her removal, and placed Ms. Lu's possible candidacy in the nomination debate."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News",
+      "text": "Reported the feud and the heckling in detail but also ran Ms. Cheng's own account of lessons from the defeat and Mr. Huang's demands of the Kuomintang."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency",
+      "text": "Reported Ms. Hsu's call and the renomination dispute side by side, quoting both the aggrieved politicians and the party's denial."
+    }
+  ],
+  "headline": "Kuomintang legislators press for a 2028 nominee by Lunar New Year as a renomination rumor and grassroots anger test Cheng Li-wun",
+  "headline_zh": "藍委盼鄭麗文無私無我扮造王者　春節前確定總統人選",
+  "id": "kmt-nomination-timing-feud",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Legislators of the 國民黨 (Kuomintang) on Monday urged their party to settle its 2028 presidential ticket before the Lunar New Year, as a dispute over whether two of its politicians had been told they would not be nominated (提名) again laid bare divisions after the party's losses in the Nov. 28 local elections. [1][2][3]",
+        "許宇甄 (Hsu Yu-chen), secretary-general of the party's legislative caucus, said an early choice would help unite the party for the coming legislative by-elections (立委補選), the 2028 legislative races and coordination with the 民眾黨 (Taiwan People's Party), the Central News Agency reported. She said she hoped the party chair, 鄭麗文 (Cheng Li-wun), would act \"selflessly\" as a kingmaker (造王者), with winning as the overriding principle (translated). [1] The Liberty Times reported that 賴士葆 (Lai Shyh-bao), another Kuomintang legislator, also asked for the nomination rules and timetable to be announced soon, and that 盧秀燕 (Lu Shiow-yen), the mayor of Taichung, was weighing a run. [2]",
+        "The dispute began when 凌濤 (Ling Tao), a Kuomintang councilor (議員) in Taoyuan, said that at the party's first 中山會報 (Zhongshan meeting) after the election, someone had named him and 黃健豪 (Huang Chien-hao), a legislator from Taichung, as people who would not necessarily be nominated for the legislature in 2028. [3][4] SETN reported that the meeting took place on Nov. 30. [7] Mr. Ling said on Monday that he felt \"shocked and chilled\" and that candidates who had come back victorious had been met with \"ten thousand arrows to the heart\" (translated). [5]",
+        "Mr. Huang said he had heard the rumor but it was unconfirmed, and that the party leadership should be thinking about how to stop President 賴清德 (Lai Ching-te) from winning a second term and how to win back by-election seats, not about denying nominations to sitting legislators. If true, he said, it would seriously divide the party. [3][6]",
+        "In a statement on Monday evening, the Kuomintang said the reports were false, that it had a strict nomination system and that it was impossible for Ms. Cheng to name any individual aspiring candidate, which it said was neither party practice nor her leadership style. It urged members not to believe rumors. [4][7]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "Ms. Cheng spent Monday in Kaohsiung, where the party's candidate, 柯志恩 (Ko Chih-en), lost the mayoral race by more than 100,000 votes, SETN reported. [9] At a review meeting before a thank-you gathering, some party cadres said the leadership's cross-strait (兩岸) message had to change, and some blamed judicial interference for the result, the United Daily News reported. As the gathering ended, a local borough chief (里長) shouted: \"Replace the chair, and we will win everywhere\" (translated). [8][9]",
+        "Ms. Cheng said the party had not paid enough attention to online campaigning and would give officials a manual for reaching young voters. She said the party had studied the \"ocean current\" (洋流), the wave of support for the Democratic Progressive Party legislator 沈伯洋 (Puma Shen) that SETN said had shaken the party, and noted that the Kuomintang's vote had grown even though it lost. [8][9][10]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Ms. Hsu argued that an early nominee would carry other candidates, comparing it to \"a mother hen leading her chicks\" (translated). [1] 黃國昌 (Huang Kuo-chang), the People's Party chairman, said on Monday that the Kuomintang should first agree on its own cross-strait policy, noting that Ms. Cheng and Ms. Lu differ, before the two parties discuss 2028; he has proposed that each party field its strongest candidate and that a poll decide who heads the ticket, the United Daily News reported. [11]",
+        "On SETN, 王定宇 (Wang Ting-yu), a Democratic Progressive Party legislator, said the People's Party was using its three seats on the Taichung city council to bargain with the Kuomintang, and that concessions now would invite more bargaining over the 2028 presidential and legislative nominations. [12]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Who, if anyone, made the remarks Mr. Ling described is not established: the party denies that Ms. Cheng named anyone, and Mr. Ling said, according to SETN, that party leaders were confusing the Zhongshan meeting with the Central Standing Committee to muddy the issue. [7] No timetable for the 2028 nomination has been announced."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "date": "2026-12-14",
+      "lean": "independent",
+      "n": 1,
+      "outlet": "Central News Agency",
+      "title": "藍委盼鄭麗文無私無我扮造王者　春節前確定總統人選",
+      "title_en": "KMT legislator hopes Cheng Li-wun will act selflessly as kingmaker, with a presidential nominee before Lunar New Year",
+      "url": "https://www.cna.com.tw/news/aipl/202612140236.aspx"
+    },
+    {
+      "date": "2026-12-14",
+      "lean": "green",
+      "n": 2,
+      "outlet": "Liberty Times",
+      "title": "拚2028布局 國民黨團籲黨中央農曆年前完成正副總統候選人提名",
+      "title_en": "Eyeing 2028, KMT caucus urges party to nominate presidential and vice presidential candidates before Lunar New Year",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5672608"
+    },
+    {
+      "date": "2026-12-14",
+      "lean": "independent",
+      "n": 3,
+      "outlet": "Central News Agency",
+      "title": "傳凌濤黃健豪2028恐不被提名　國民黨：多檢討少指責",
+      "title_en": "Ling Tao and Huang Chien-hao reportedly may not be nominated in 2028; KMT: more self-review, less blame",
+      "url": "https://www.cna.com.tw/news/aipl/202612140170.aspx"
+    },
+    {
+      "date": "2026-12-14",
+      "lean": "blue",
+      "n": 4,
+      "outlet": "United Daily News",
+      "title": "高層嗆不提名凌濤、黃健豪？國民黨：絕無此事 勿輕信謠言",
+      "title_en": "Leaders threatened not to nominate Ling Tao and Huang Chien-hao? KMT: absolutely not, do not believe rumors",
+      "url": "https://udn.com/news/story/125082/9939607"
+    },
+    {
+      "date": "2026-12-14",
+      "lean": "blue",
+      "n": 5,
+      "outlet": "United Daily News",
+      "title": "影／被點2028不被提名立委 凌濤：對黨高層指責感錯愕心寒",
+      "title_en": "Named as not to be nominated for legislature in 2028, Ling Tao says leaders' accusations leave him shocked and chilled",
+      "url": "https://udn.com/news/story/125082/9939297"
+    },
+    {
+      "date": "2026-12-14",
+      "lean": "green",
+      "n": 6,
+      "outlet": "Liberty Times",
+      "title": "凌濤、黃健豪遭黨中央點名禁選2028？ 國民黨澄清：絕無此事",
+      "title_en": "Ling Tao and Huang Chien-hao barred from 2028 by party headquarters? KMT: absolutely not",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5672606"
+    },
+    {
+      "date": "2026-12-14",
+      "lean": "green",
+      "n": 7,
+      "outlet": "SETN",
+      "title": "2028不提名凌濤、黃健豪？國民黨澄清絕無此事：非鄭麗文領導風格",
+      "title_en": "No 2028 nomination for Ling Tao and Huang Chien-hao? KMT says not true and not Cheng Li-wun's leadership style",
+      "url": "https://www.setn.com/news/1955729"
+    },
+    {
+      "date": "2026-12-14",
+      "lean": "blue",
+      "n": 8,
+      "outlet": "United Daily News",
+      "title": "鄭麗文參加高雄感恩會 基層里長放炮「主席換掉、全國都當選了」",
+      "title_en": "At Kaohsiung thank-you event, borough chief fires at Cheng Li-wun: 'Replace the chair and we win everywhere'",
+      "url": "https://udn.com/news/story/125082/9939658"
+    },
+    {
+      "date": "2026-12-14",
+      "lean": "green",
+      "n": 9,
+      "outlet": "SETN",
+      "title": "九合一失利被基層嗆！高雄里長茶會開罵鄭麗文：主席換掉、全國都當選",
+      "title_en": "Heckled by grassroots after local election losses: Kaohsiung borough chief berates Cheng Li-wun at tea party",
+      "url": "https://www.setn.com/news/1955674"
+    },
+    {
+      "date": "2026-12-14",
+      "lean": "blue",
+      "n": 10,
+      "outlet": "United Daily News",
+      "title": "鄭麗文：選後大家一定要沉澱、冷靜 不能錯估或低估對手",
+      "title_en": "Cheng Li-wun: after the election everyone must calm down; we cannot misjudge or underestimate opponents",
+      "url": "https://udn.com/news/story/125082/9939836"
+    },
+    {
+      "date": "2026-12-14",
+      "lean": "blue",
+      "n": 11,
+      "outlet": "United Daily News",
+      "title": "2028年大選藍白兩岸路線問題 黃國昌：國民黨先凝聚共識再來談",
+      "title_en": "Blue-white cross-strait line for 2028: Huang Kuo-chang says KMT should reach consensus first",
+      "url": "https://udn.com/news/story/125082/9939250"
+    },
+    {
+      "date": "2026-12-14",
+      "lean": "green",
+      "n": 12,
+      "outlet": "SETN",
+      "title": "民眾黨開始對國民黨討價還價！王定宇點2028大選前哨戰：再一週全部看懂",
+      "title_en": "TPP starts bargaining with KMT; Wang Ting-yu calls it a prelude to 2028",
+      "url": "https://www.setn.com/news/1955701"
+    }
+  ],
+  "terms": [
+    {
+      "en": "Kuomintang",
+      "note": "The main opposition party, also called the KMT.",
+      "pinyin": "guó mín dǎng",
+      "zh": "國民黨",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ"
+    },
+    {
+      "en": "nominate",
+      "note": "A party's formal choice of its candidate for an election.",
+      "pinyin": "tí míng",
+      "zh": "提名",
+      "zhuyin": "ㄊㄧˊ ㄇㄧㄥˊ"
+    },
+    {
+      "en": "Hsu Yu-chen",
+      "note": "Kuomintang legislator and secretary-general of the party's legislative caucus.",
+      "pinyin": "Xǔ Yǔzhēn",
+      "zh": "許宇甄",
+      "zhuyin": "ㄒㄩˇ ㄩˇ ㄓㄣ"
+    },
+    {
+      "en": "legislative by-election",
+      "note": "A vote to fill a vacant district seat in the Legislative Yuan.",
+      "pinyin": "lì wěi bǔ xuǎn",
+      "zh": "立委補選",
+      "zhuyin": "ㄌㄧˋ ㄨㄟˇ ㄅㄨˇ ㄒㄩㄢˇ"
+    },
+    {
+      "en": "Taiwan People's Party",
+      "note": "The smaller opposition party, also called the TPP.",
+      "pinyin": "mín zhòng dǎng",
+      "zh": "民眾黨",
+      "zhuyin": "ㄇㄧㄣˊ ㄓㄨㄥˋ ㄉㄤˇ"
+    },
+    {
+      "en": "Cheng Li-wun",
+      "note": "Chairwoman of the Kuomintang.",
+      "pinyin": "zhèng lì wén",
+      "zh": "鄭麗文",
+      "zhuyin": "ㄓㄥˋ ㄌㄧˋ ㄨㄣˊ"
+    },
+    {
+      "en": "kingmaker",
+      "note": "A party leader who picks the nominee rather than running.",
+      "pinyin": "zào wáng zhě",
+      "zh": "造王者",
+      "zhuyin": "ㄗㄠˋ ㄨㄤˊ ㄓㄜˇ"
+    },
+    {
+      "en": "Lai Shyh-bao",
+      "note": "Kuomintang legislator.",
+      "pinyin": "Lài Shìbǎo",
+      "zh": "賴士葆",
+      "zhuyin": "ㄌㄞˋ ㄕˋ ㄅㄠˇ"
+    },
+    {
+      "en": "Lu Shiow-yen",
+      "note": "Mayor of Taichung, Kuomintang.",
+      "pinyin": "lú xiù yàn",
+      "zh": "盧秀燕",
+      "zhuyin": "ㄌㄨˊ ㄒㄧㄡˋ ㄧㄢˋ"
+    },
+    {
+      "en": "Ling Tao",
+      "note": "Taoyuan city councilor, Kuomintang.",
+      "pinyin": "líng tāo",
+      "zh": "凌濤",
+      "zhuyin": "ㄌㄧㄥˊ ㄊㄠ"
+    },
+    {
+      "en": "councilor",
+      "note": "An elected member of a city or county council.",
+      "pinyin": "yì yuán",
+      "zh": "議員",
+      "zhuyin": "ㄧˋ ㄩㄢˊ"
+    },
+    {
+      "en": "Zhongshan meeting",
+      "note": "An internal Kuomintang leadership meeting, named after Sun Yat-sen (Zhongshan); it is separate from the Central Standing Committee.",
+      "pinyin": "zhōng shān huì bào",
+      "zh": "中山會報",
+      "zhuyin": "ㄓㄨㄥ ㄕㄢ ㄏㄨㄟˋ ㄅㄠˋ"
+    },
+    {
+      "en": "Huang Chien-hao",
+      "note": "Kuomintang legislator from Taichung.",
+      "pinyin": "Huáng Jiànháo",
+      "zh": "黃健豪",
+      "zhuyin": "ㄏㄨㄤˊ ㄐㄧㄢˋ ㄏㄠˊ"
+    },
+    {
+      "en": "Lai Ching-te",
+      "note": "President of Taiwan, Democratic Progressive Party.",
+      "pinyin": "lài qīng dé",
+      "zh": "賴清德",
+      "zhuyin": "ㄌㄞˋ ㄑㄧㄥ ㄉㄜˊ"
+    },
+    {
+      "en": "Ko Chih-en",
+      "note": "Kuomintang legislator who lost the 2026 Kaohsiung mayoral race.",
+      "pinyin": "kē zhì ēn",
+      "zh": "柯志恩",
+      "zhuyin": "ㄎㄜ ㄓˋ ㄣ"
+    },
+    {
+      "en": "cross-strait",
+      "note": "Literally 'both shores'; refers to relations between Taiwan and China.",
+      "pinyin": "liǎng àn",
+      "zh": "兩岸",
+      "zhuyin": "ㄌㄧㄤˇ ㄢˋ"
+    },
+    {
+      "en": "borough chief",
+      "note": "The elected head of a 里, the smallest unit of local government.",
+      "pinyin": "lǐ zhǎng",
+      "zh": "里長",
+      "zhuyin": "ㄌㄧˇ ㄓㄤˇ"
+    },
+    {
+      "en": "O-Shen wave",
+      "note": "Literally 'ocean current'; the youth-led wave of support around Puma Shen in the 2026 Taipei race.",
+      "pinyin": "yáng liú",
+      "zh": "洋流",
+      "zhuyin": "ㄧㄤˊ ㄌㄧㄡˊ"
+    },
+    {
+      "en": "Puma Shen",
+      "note": "Democratic Progressive Party legislator and its 2026 Taipei mayoral candidate.",
+      "pinyin": "shěn bó yáng",
+      "zh": "沈伯洋",
+      "zhuyin": "ㄕㄣˇ ㄅㄛˊ ㄧㄤˊ"
+    },
+    {
+      "en": "Huang Kuo-chang",
+      "note": "Chairman of the Taiwan People's Party.",
+      "pinyin": "huáng guó chāng",
+      "zh": "黃國昌",
+      "zhuyin": "ㄏㄨㄤˊ ㄍㄨㄛˊ ㄔㄤ"
+    },
+    {
+      "en": "Wang Ting-yu",
+      "note": "Democratic Progressive Party legislator.",
+      "pinyin": "Wáng Dìngyǔ",
+      "zh": "王定宇",
+      "zhuyin": "ㄨㄤˊ ㄉㄧㄥˋ ㄩˇ"
+    }
+  ]
+}

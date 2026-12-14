@@ -1,0 +1,292 @@
+{
+  "beat": "cross-strait",
+  "chart": {
+    "rows": [
+      {
+        "label": "2025, full year",
+        "party": null,
+        "value": 107
+      },
+      {
+        "label": "2026, Jan. to Nov.",
+        "party": null,
+        "value": 139
+      }
+    ],
+    "source": "Supreme Prosecutors Office, as reported by the Central News Agency",
+    "source_url": "https://www.cna.com.tw/news/asoc/202612140259.aspx",
+    "subtitle": "New national security cases received by prosecutors (cases); 2026 covers January to November only",
+    "title": "New national security cases in 2026 already exceed the 2025 total",
+    "type": "bar"
+  },
+  "context": "Taiwan prosecutes Chinese espionage and influence operations under the National Security Act and the Anti-Infiltration Act, and prosecutors say such cases are increasing.",
+  "date": "2026-12-14",
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Led with the call for military, prosecutors, police and investigators to work together to dismantle infiltration networks, and stressed that the spying suspect's bail had come without electronic monitoring."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News",
+      "text": "Carried the prosecutors' figures in full and, in the bail story, detailed the prosecution's case and the criticism that the bail order imposed no monitoring."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Public Television Service",
+      "text": "Reported the caseload figures and the bail reversal, and separately carried unnamed security officials' account of election-related information operations."
+    }
+  ],
+  "headline": "Prosecutors' new national security cases pass last year's total as a court reverses bail in a spying case",
+  "headline_zh": "境外勢力威脅加劇　最高檢：國安案件新收139件超越去年",
+  "id": "national-security-cases-pass-last-year",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Prosecutors in Taiwan opened 139 national security (國安) cases involving 286 people from January through November this year, more than the 107 cases for all of 2025, the 最高檢察署 (Supreme Prosecutors Office) said on Monday, warning that the threat from hostile foreign forces was growing. [1][2][3]",
+        "徐錫祥 (Hsu Hsi-hsiang), the acting prosecutor-general (檢察總長), said infiltration (滲透) methods were becoming more varied and were reaching ordinary citizens, and that cases of transnational repression (跨國鎮壓), in which \"foreign forces use local collaborators to intimidate, harass and even violently harm our people,\" were increasing (translated), the Central News Agency reported. The cases fall under laws including the 國家安全法 (National Security Act) and the 反滲透法 (Anti-Infiltration Act). [1]",
+        "Mr. Hsu spoke at a coordination meeting with prosecutors, the 法務部調查局 (Investigation Bureau) and the 國防部政治作戰局 (Ministry of National Defense's Political Warfare Bureau). The agencies agreed that prosecutors may ask military units, through a liaison, for records on service members under investigation, and may ask the defense ministry for help with searches and arrests when a case requires it. [1][2][3]",
+        "On the same day, the 台灣高等法院高雄分院 (Kaohsiung branch of the Taiwan High Court) overturned bail for a former reporter and anchor at 中天電視台 (CTi Television) who is charged in a Chinese espionage case (共諜案), and sent the decision back to the 橋頭地方法院 (Ciaotou District Court). [4][5] Prosecutors accuse him of producing YouTube videos attacking particular parties and politicians on instructions from Chinese nationals, for which he was paid 4,325 units of the cryptocurrency Tether, worth a little over NT$130,000, and of letting his bank account be used to pass payments to service members, from which they say he earned about NT$169,493. They have indicted him under the Anti-Infiltration Act and on corruption and money-laundering charges and asked for a combined sentence of 12 years. [4]",
+        "He had been detained since Jan. 17 and was released on Dec. 4 on bail (交保) of NT$500,000, the Central News Agency reported. [4] The United Daily News reported that the bail order carried no electronic monitoring or reporting requirement, which drew public questions. [5] The Liberty Times reported that the district court will hold a closed hearing on Dec. 15, with the same judges ruling again. [6]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "National security officials told the Central News Agency that foreign information operations continued after the Nov. 28 local elections, from claims of vote-rigging (做票) spread by overseas accounts before the vote to a fake petition to recall 蔣萬安 (Chiang Wan-an), the mayor of Taipei, that they said was reported within 21 hours by an outlet linked to China's 國台辦 (Taiwan Affairs Office). [7] The officials said China and Russia had used a shared playbook, citing a common campaign against the financier George Soros and a three-stage timetable that the European Union's diplomatic service had described in Russian interference in European elections. [7] 蔡英文 (Tsai Ing-wen), the former president, said on Monday that the election had seen the largest information manipulation campaign in recent years, but that the vote was fair and orderly. [8]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Mr. Hsu told the agencies to keep national security cases a top priority and to trace individual cases upward to break up the foreign networks behind them, and the Supreme Prosecutors Office said it would keep holding coordination meetings, according to the Central News Agency. The office said the new arrangement for calling on military units and the defense ministry was meant to balance the efficiency of investigations with the rights of the people involved. [1] The Liberty Times reported that the Ciaotou court's new ruling on the former anchor's detention is expected after the Dec. 15 hearing. [6]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The district court has not yet ruled again on the former anchor's detention, and the charges against him have not been tried. Public Television Service reported that the court had granted bail because it judged the risk of collusion and destruction of evidence to have fallen. [9] The officials' account of the election operations was given anonymously."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "date": "2026-12-14",
+      "lean": "independent",
+      "n": 1,
+      "outlet": "Central News Agency",
+      "title": "境外勢力威脅加劇　最高檢：國安案件新收139件超越去年",
+      "title_en": "Foreign threat intensifies: Supreme Prosecutors Office says new national security cases reach 139, exceeding last year",
+      "url": "https://www.cna.com.tw/news/asoc/202612140259.aspx"
+    },
+    {
+      "date": "2026-12-14",
+      "lean": "blue",
+      "n": 2,
+      "outlet": "United Daily News",
+      "title": "境外勢力威脅加劇 最高檢：國安案件新收139件超越去年",
+      "title_en": "Foreign threat intensifies: Supreme Prosecutors Office says new national security cases reach 139, exceeding last year",
+      "url": "https://udn.com/news/story/7321/9939841"
+    },
+    {
+      "date": "2026-12-14",
+      "lean": "green",
+      "n": 3,
+      "outlet": "Liberty Times",
+      "title": "國安案件增 最高檢促軍檢警調聯手溯源瓦解滲透網",
+      "title_en": "National security cases rise; Supreme Prosecutors Office urges military, prosecutors, police and investigators to trace and dismantle infiltration networks",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5672722"
+    },
+    {
+      "date": "2026-12-14",
+      "lean": "independent",
+      "n": 4,
+      "outlet": "Central News Agency",
+      "title": "林宸佑涉共諜案50萬交保　高雄高分院撤銷發回",
+      "title_en": "NT$500,000 bail in spying case overturned and sent back by Kaohsiung branch of High Court",
+      "url": "https://www.cna.com.tw/news/asoc/202612140230.aspx"
+    },
+    {
+      "date": "2026-12-14",
+      "lean": "blue",
+      "n": 5,
+      "outlet": "United Daily News",
+      "title": "中天前主播林宸佑涉共諜案交保無科技監控 二審撤銷發回重裁",
+      "title_en": "Former CTi anchor in spying case released on bail without electronic monitoring; appeals court sends ruling back",
+      "url": "https://udn.com/news/story/7321/9939599"
+    },
+    {
+      "date": "2026-12-14",
+      "lean": "green",
+      "n": 6,
+      "outlet": "Liberty Times",
+      "title": "前中天主播「馬德」交保檢抗告 明上午重審由原法官更裁",
+      "title_en": "Prosecutors appeal former CTi anchor's bail; same judges to rule again at hearing tomorrow morning",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5672661"
+    },
+    {
+      "date": "2026-12-14",
+      "lean": "independent",
+      "n": 7,
+      "outlet": "Central News Agency",
+      "title": "國安人士：選後資訊戰未歇　境外勢力操弄做票與罷免",
+      "title_en": "Security officials: information war continues after election as foreign forces push vote-rigging and recall narratives",
+      "url": "https://www.cna.com.tw/news/aipl/202612140042.aspx"
+    },
+    {
+      "date": "2026-12-14",
+      "lean": "independent",
+      "n": 8,
+      "outlet": "Central News Agency",
+      "title": "台美國家韌性峰會　蔡英文籲海巡海軍合作強化海纜保護",
+      "title_en": "At Taiwan-U.S. resilience summit, Tsai Ing-wen urges coast guard and navy cooperation to protect undersea cables",
+      "url": "https://www.cna.com.tw/news/aloc/202612140100.aspx"
+    },
+    {
+      "date": "2026-12-14",
+      "lean": "independent",
+      "n": 9,
+      "outlet": "Public Television Service",
+      "title": "「馬德」林宸佑日前交保 檢方抗告成功將發回重審",
+      "title_en": "Prosecutors win appeal against former anchor's bail; case sent back for new ruling",
+      "url": "https://news.pts.org.tw/article/840019"
+    }
+  ],
+  "terms": [
+    {
+      "en": "national security",
+      "note": "Short for 國家安全; a constant theme in debates over contacts with China.",
+      "pinyin": "guó'ān",
+      "zh": "國安",
+      "zhuyin": "ㄍㄨㄛˊ ㄢ"
+    },
+    {
+      "en": "Supreme Prosecutors Office",
+      "note": "Taiwan's top prosecution office, often shortened to 最高檢.",
+      "pinyin": "zuì gāo jiǎn chá shǔ",
+      "zh": "最高檢察署",
+      "zhuyin": "ㄗㄨㄟˋ ㄍㄠ ㄐㄧㄢˇ ㄔㄚˊ ㄕㄨˇ"
+    },
+    {
+      "en": "Hsu Hsi-hsiang",
+      "note": "Acting prosecutor-general of Taiwan.",
+      "pinyin": "xú xí xiáng",
+      "zh": "徐錫祥",
+      "zhuyin": "ㄒㄩˊ ㄒㄧˊ ㄒㄧㄤˊ"
+    },
+    {
+      "en": "prosecutor-general",
+      "note": "The head of the Supreme Prosecutors Office.",
+      "pinyin": "jiǎn chá zǒng zhǎng",
+      "zh": "檢察總長",
+      "zhuyin": "ㄐㄧㄢˇ ㄔㄚˊ ㄗㄨㄥˇ ㄓㄤˇ"
+    },
+    {
+      "en": "infiltration",
+      "note": "Used for covert Chinese efforts to influence or recruit people in Taiwan.",
+      "pinyin": "shèn tòu",
+      "zh": "滲透",
+      "zhuyin": "ㄕㄣˋ ㄊㄡˋ"
+    },
+    {
+      "en": "transnational repression",
+      "note": "A state's intimidation or attacks on critics living outside its borders.",
+      "pinyin": "kuà guó zhèn yā",
+      "zh": "跨國鎮壓",
+      "zhuyin": "ㄎㄨㄚˋ ㄍㄨㄛˊ ㄓㄣˋ ㄧㄚ"
+    },
+    {
+      "en": "National Security Act",
+      "note": "A main law used to prosecute espionage for China.",
+      "pinyin": "guó jiā ān quán fǎ",
+      "zh": "國家安全法",
+      "zhuyin": "ㄍㄨㄛˊ ㄐㄧㄚ ㄢ ㄑㄩㄢˊ ㄈㄚˇ"
+    },
+    {
+      "en": "Anti-Infiltration Act",
+      "note": "A law against political activity directed or funded by hostile foreign forces.",
+      "pinyin": "Fǎn Shèntòu Fǎ",
+      "zh": "反滲透法",
+      "zhuyin": "ㄈㄢˇ ㄕㄣˋ ㄊㄡˋ ㄈㄚˇ"
+    },
+    {
+      "en": "Investigation Bureau",
+      "note": "The Justice Ministry's investigative agency, which handles espionage and corruption cases.",
+      "pinyin": "fǎ wù bù diào chá jú",
+      "zh": "法務部調查局",
+      "zhuyin": "ㄈㄚˇ ㄨˋ ㄅㄨˋ ㄉㄧㄠˋ ㄔㄚˊ ㄐㄩˊ"
+    },
+    {
+      "en": "Ministry of National Defense's Political Warfare Bureau",
+      "note": "A bureau of the Ministry of National Defense that took part in the prosecutors' coordination meeting.",
+      "pinyin": "guó fáng bù zhèng zhì zuò zhàn jú",
+      "zh": "國防部政治作戰局",
+      "zhuyin": "ㄍㄨㄛˊ ㄈㄤˊ ㄅㄨˋ ㄓㄥˋ ㄓˋ ㄗㄨㄛˋ ㄓㄢˋ ㄐㄩˊ"
+    },
+    {
+      "en": "Kaohsiung branch of the Taiwan High Court",
+      "note": "The Kaohsiung branch of Taiwan's High Court, an appeals court; often shortened to 高雄高分院.",
+      "pinyin": "tái wān gāo děng fǎ yuàn gāo xióng fēn yuàn",
+      "zh": "台灣高等法院高雄分院",
+      "zhuyin": "ㄊㄞˊ ㄨㄢ ㄍㄠ ㄉㄥˇ ㄈㄚˇ ㄩㄢˋ ㄍㄠ ㄒㄩㄥˊ ㄈㄣ ㄩㄢˋ"
+    },
+    {
+      "en": "Ciaotou District Court",
+      "note": "A district court in Kaohsiung, often shortened to 橋院 or 橋頭地院.",
+      "pinyin": "qiáo tóu dì fāng fǎ yuàn",
+      "zh": "橋頭地方法院",
+      "zhuyin": "ㄑㄧㄠˊ ㄊㄡˊ ㄉㄧˋ ㄈㄤ ㄈㄚˇ ㄩㄢˋ"
+    },
+    {
+      "en": "CTi Television",
+      "note": "A Taiwanese television broadcaster.",
+      "pinyin": "zhōng tiān diàn shì tái",
+      "zh": "中天電視台",
+      "zhuyin": "ㄓㄨㄥ ㄊㄧㄢ ㄉㄧㄢˋ ㄕˋ ㄊㄞˊ"
+    },
+    {
+      "en": "Chinese espionage case",
+      "note": "Literally 'Communist spy case'; the press term for espionage on behalf of China.",
+      "pinyin": "gòng dié àn",
+      "zh": "共諜案",
+      "zhuyin": "ㄍㄨㄥˋ ㄉㄧㄝˊ ㄢˋ"
+    },
+    {
+      "en": "release on bail",
+      "note": "Release of a suspect or defendant after posting a bond.",
+      "pinyin": "jiāo bǎo",
+      "zh": "交保",
+      "zhuyin": "ㄐㄧㄠ ㄅㄠˇ"
+    },
+    {
+      "en": "vote-rigging",
+      "note": "Literally 'making votes'; an accusation that an election count was falsified.",
+      "pinyin": "zuò piào",
+      "zh": "做票",
+      "zhuyin": "ㄗㄨㄛˋ ㄆㄧㄠˋ"
+    },
+    {
+      "en": "Chiang Wan-an",
+      "note": "Mayor of Taipei, Kuomintang.",
+      "pinyin": "jiǎng wàn ān",
+      "zh": "蔣萬安",
+      "zhuyin": "ㄐㄧㄤˇ ㄨㄢˋ ㄢ"
+    },
+    {
+      "en": "Taiwan Affairs Office",
+      "note": "China's agency for Taiwan policy.",
+      "pinyin": "guó tái bàn",
+      "zh": "國台辦",
+      "zhuyin": "ㄍㄨㄛˊ ㄊㄞˊ ㄅㄢˋ"
+    },
+    {
+      "en": "Tsai Ing-wen",
+      "note": "Former president of Taiwan, Democratic Progressive Party.",
+      "pinyin": "cài yīng wén",
+      "zh": "蔡英文",
+      "zhuyin": "ㄘㄞˋ ㄧㄥ ㄨㄣˊ"
+    }
+  ]
+}

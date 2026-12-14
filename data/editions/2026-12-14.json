@@ -1,0 +1,58 @@
+{
+  "audit": {
+    "checked": 138,
+    "corrected": 13,
+    "removed": 5
+  },
+  "blocked": [
+    "Liberty Times (news.ltn.com.tw) - HTTP 403 to direct requests; seven of its pages were read through the WebFetch tool, which returned summaries rather than full text",
+    "Taipei Times - HTTP 403",
+    "FTV news realtime page - HTTP 404, not used",
+    "Nikkei Asia - two Taiwan articles opened but paywalled after the first paragraph; not cited",
+    "Reuters (HTTP 401), AP (HTTP 403), The Guardian (HTTP 403), The Diplomat (HTTP 403) - Taiwan pages not readable; the BBC Taiwan topic page and The Reporter home page loaded but had nothing on the day's stories",
+    "Storm Media - redirect (HTTP 301) loop to the article list; not used"
+  ],
+  "date": "2026-12-14",
+  "sentence": "A recount confirms the Kuomintang's narrow Hualien win, Kuomintang legislators press for an early 2028 nominee amid a feud, and prosecutors' new national security cases pass last year's total.",
+  "source_count": 79,
+  "stories": [
+    {
+      "beat": "politics",
+      "camps": [
+        "independent",
+        "blue",
+        "green"
+      ],
+      "context": "Hualien, on Taiwan's east coast, has long favoured the Kuomintang; this year the Democratic Progressive Party backed an independent candidate against it.",
+      "headline": "Hualien recount confirms the Kuomintang's Yu Shu-chen as magistrate, with her lead cut from 357 votes to 238",
+      "headline_zh": "花蓮地院公布重新計票結果　游淑貞勝張峻238票",
+      "id": "hualien-recount-confirms-yu"
+    },
+    {
+      "beat": "politics",
+      "camps": [
+        "independent",
+        "green",
+        "blue"
+      ],
+      "context": "The Kuomintang lost ground in the Nov. 28 local elections, and its chair, Cheng Li-wun, faces criticism from inside the party ahead of the 2028 presidential vote.",
+      "headline": "Kuomintang legislators press for a 2028 nominee by Lunar New Year as a renomination rumor and grassroots anger test Cheng Li-wun",
+      "headline_zh": "藍委盼鄭麗文無私無我扮造王者　春節前確定總統人選",
+      "id": "kmt-nomination-timing-feud"
+    },
+    {
+      "beat": "cross-strait",
+      "camps": [
+        "independent",
+        "blue",
+        "green"
+      ],
+      "context": "Taiwan prosecutes Chinese espionage and influence operations under the National Security Act and the Anti-Infiltration Act, and prosecutors say such cases are increasing.",
+      "headline": "Prosecutors' new national security cases pass last year's total as a court reverses bail in a spying case",
+      "headline_zh": "境外勢力威脅加劇　最高檢：國安案件新收139件超越去年",
+      "id": "national-security-cases-pass-last-year"
+    }
+  ],
+  "week": "2026-12-14",
+  "written_hour": 22
+}
