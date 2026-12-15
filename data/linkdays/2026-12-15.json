@@ -1,0 +1,696 @@
+{
+  "date": "2026-12-15",
+  "week": "2026-12-14",
+  "summaries": {
+    "all": "The links cover the Taipei-Shanghai forum, the Kuomintang's cash squeeze and feud with its ally, the budget fight and the rate outlook, plus a second bail ruling in a spy case, a councilor's fraud probe, submarine and drone procurement, and labor and health news.",
+    "cross-strait": "The Shanghai delegation's arrival, a former journalist's second bail ruling in a spy case, a Korean probe into torpedo tubes, a drone tender and a deal on Xiamen airport airspace.",
+    "politics": "The Kuomintang chair's loan plan and feud with the Taiwan People's Party, the budget countdown, a Taipei councilor's fraud probe and post-election disputes in Tainan, Pingtung and Hualien.",
+    "economy": "A raised growth forecast, expectations of a rate rise on Dec. 17, the Taiex's fall and November losses at financial groups and insurers.",
+    "world": "A deputy foreign minister's interview in Austria and the G20 summit before a Trump-Xi meeting.",
+    "energy": "The economy ministry's gas-for-coal policy and an offshore wind allocation.",
+    "society": "New workplace AI rules, delivery workers' complaints, lung cancer drug coverage and a housing dispute.",
+    "culture": "A rapper's plagiarism trial and a touring chamber ensemble."
+  },
+  "links": [
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "雙城論壇12/16登場　上海副市長盧山率團抵台",
+      "title_en": "Twin City Forum opens Dec. 16; Shanghai Vice Mayor Lu Shan leads delegation to Taiwan",
+      "url": "https://www.cna.com.tw/news/acn/202612150170.aspx",
+      "date": "2026-12-15",
+      "note": "Source for: Shanghai's vice mayor arrives for the Twin City Forum and tells a Taipei banquet the two sides are 'one family'"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "雙城論壇16日登場　陸委會：入出境許可是主權行為不需對外說明",
+      "title_en": "Forum opens on the 16th; MAC says entry permits are a sovereign act needing no explanation",
+      "url": "https://www.cna.com.tw/news/acn/202612150082.aspx",
+      "date": "2026-12-15",
+      "note": "Source for: Shanghai's vice mayor arrives for the Twin City Forum and tells a Taipei banquet the two sides are 'one family'"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "雙城論壇晚宴》上海副市長盧山喊「兩岸一家親」 盼越走越近",
+      "title_en": "Forum banquet: Shanghai vice mayor Lu Shan says the two sides are 'one family', hopes they grow closer",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5673798",
+      "date": "2026-12-15",
+      "note": "Source for: Shanghai's vice mayor arrives for the Twin City Forum and tells a Taipei banquet the two sides are 'one family'"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "雙城論壇晚宴  蔣萬安台語喊「向前行」盼繼續對話",
+      "title_en": "Forum banquet: Chiang Wan-an says in Taiwanese he will 'move forward', hopes dialogue continues",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5673777",
+      "date": "2026-12-15",
+      "note": "Source for: Shanghai's vice mayor arrives for the Twin City Forum and tells a Taipei banquet the two sides are 'one family'"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "盧山讚小貓熊照顧好 蔣萬安笑回：上海到台北不會水土不服",
+      "title_en": "Lu Shan praises care of red pandas; Chiang jokes Shanghai arrivals won't suffer culture shock in Taipei",
+      "url": "https://udn.com/news/story/125094/9942198",
+      "date": "2026-12-15",
+      "note": "Source for: Shanghai's vice mayor arrives for the Twin City Forum and tells a Taipei banquet the two sides are 'one family'"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "雙城論壇明日登場 上海副市長盧山下午抵達台灣",
+      "title_en": "Twin City Forum opens tomorrow; Shanghai vice mayor Lu Shan arrives in Taiwan",
+      "url": "https://news.pts.org.tw/article/840191",
+      "date": "2026-12-15",
+      "note": "Source for: Shanghai's vice mayor arrives for the Twin City Forum and tells a Taipei banquet the two sides are 'one family'"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "雙城論壇明登場！上海台辦正副主任被拒入境遭質疑　陸委會：不需要說明",
+      "title_en": "Forum opens tomorrow; MAC questioned over refusing Shanghai Taiwan office chiefs, says no explanation needed",
+      "url": "https://www.setn.com/news/1956130",
+      "date": "2026-12-15",
+      "note": "Source for: Shanghai's vice mayor arrives for the Twin City Forum and tells a Taipei banquet the two sides are 'one family'"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "雙城論壇明登場！王世堅喊話「三不原則」：中共拿刀架在台灣脖子上",
+      "title_en": "Forum opens tomorrow; Wang Shih-chien states 'three noes', says Beijing holds a knife to Taiwan's throat",
+      "url": "https://www.setn.com/news/1956151",
+      "date": "2026-12-15",
+      "note": "Source for: Shanghai's vice mayor arrives for the Twin City Forum and tells a Taipei banquet the two sides are 'one family'"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Shanghai vice mayor arrives in Taipei for Twin-City Forum",
+      "title_en": "Shanghai vice mayor arrives in Taipei for Twin-City Forum",
+      "url": "https://focustaiwan.tw/politics/202612150018",
+      "date": "2026-12-15",
+      "note": "Source for: Shanghai's vice mayor arrives for the Twin City Forum and tells a Taipei banquet the two sides are 'one family'"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "BBC (as carried by Yahoo News Taiwan)",
+      "lean": "international",
+      "title": "「雙城論壇」：蔣萬安連任後首次在台北舉行 有哪些看點？",
+      "title_en": "Twin City Forum: what to watch as it is held in Taipei for the first time since Chiang's re-election",
+      "url": "https://tw.news.yahoo.com/%E9%9B%99%E5%9F%8E%E8%AB%96%E5%A3%87-%E8%94%A3%E8%90%AC%E5%AE%89%E9%80%A3%E4%BB%BB%E5%BE%8C%E9%A6%96%E6%AC%A1%E5%9C%A8%E5%8F%B0%E5%8C%97%E8%88%89%E8%A1%8C-%E6%9C%89%E5%93%AA%E4%BA%9B%E7%9C%8B%E9%BB%9E-091314449.html",
+      "date": "2026-12-14",
+      "note": "Source for: Shanghai's vice mayor arrives for the Twin City Forum and tells a Taipei banquet the two sides are 'one family'"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "雙城論壇上海台辦未獲准來台　蔣萬安：不希望美中不足",
+      "title_en": "Shanghai Taiwan office officials not allowed in for forum; Chiang says he wants no blemish",
+      "url": "https://www.cna.com.tw/news/acn/202612110081.aspx",
+      "date": "2026-12-11",
+      "note": "Source for: Shanghai's vice mayor arrives for the Twin City Forum and tells a Taipei banquet the two sides are 'one family'"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "上海副市長盧山赴動物園看小貓熊 台白手長臂猿最快1月中旬赴陸",
+      "title_en": "Lu Shan visits red pandas at the zoo; Taipei's white-handed gibbons could go to China from mid-January",
+      "url": "https://www.chinatimes.com/realtimenews/20261215004010-260407",
+      "date": "2026-12-15",
+      "note": "Source for: Shanghai's vice mayor arrives for the Twin City Forum and tells a Taipei banquet the two sides are 'one family'"
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "獨家》國民黨12月薪水恐發不出  鄭麗文擬抵押自宅貸款2500萬",
+      "title_en": "Exclusive: KMT may be unable to pay December salaries; Cheng Li-wun plans NT$25 million loan on her home",
+      "url": "https://www.chinatimes.com/realtimenews/20261215001812-260407",
+      "date": "2026-12-15",
+      "note": "Source for: Kuomintang chair moves to mortgage her home to pay party staff as an ally's jibe adds to post-election strain"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "鄭麗文擬抵押房產貸款2500萬發薪水 黨內人士：黃復興升格增開銷",
+      "title_en": "Cheng Li-wun plans NT$25 million mortgage to pay salaries; insider says upgraded Huang Fu-hsing branch adds costs",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5673639",
+      "date": "2026-12-15",
+      "note": "Source for: Kuomintang chair moves to mortgage her home to pay party staff as an ally's jibe adds to post-election strain"
+    },
+    {
+      "beat": "politics",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "國民黨缺糧12月薪水發不出！鄭麗文擬抵押房產　貸款2500萬救黨",
+      "title_en": "KMT short of cash for December pay; Cheng Li-wun plans to mortgage property for NT$25 million",
+      "url": "https://news.tvbs.com.tw/politics/4065510",
+      "date": "2026-12-15",
+      "note": "Source for: Kuomintang chair moves to mortgage her home to pay party staff as an ally's jibe adds to post-election strain"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "鄭麗文抵押房子借錢？柯志恩：國民黨所有人都覺得很丟臉",
+      "title_en": "Cheng Li-wun mortgaging her house? Ko Chih-en: everyone in the KMT feels embarrassed",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5673851",
+      "date": "2026-12-15",
+      "note": "Source for: Kuomintang chair moves to mortgage her home to pay party staff as an ally's jibe adds to post-election strain"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "黃國昌指鄭麗文找網軍洗訊息 白委：2028下架賴政府是在野共同目標",
+      "title_en": "Huang Kuo-chang says Cheng hired a cyber army; TPP legislators say ousting Lai in 2028 is the common goal",
+      "url": "https://udn.com/news/story/125082/9941013",
+      "date": "2026-12-15",
+      "note": "Source for: Kuomintang chair moves to mortgage her home to pay party staff as an ally's jibe adds to post-election strain"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "呼應黃國昌開砲鄭麗文？蔣萬安談黨務檢討：要和友黨保持溝通",
+      "title_en": "Echoing Huang's attack on Cheng? Chiang Wan-an says party must keep talking to its ally",
+      "url": "https://udn.com/news/story/125082/9940539",
+      "date": "2026-12-15",
+      "note": "Source for: Kuomintang chair moves to mortgage her home to pay party staff as an ally's jibe adds to post-election strain"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "鄭麗文遭砲轟檢討 許淑華說重話：地方靠自己、要她一人承擔不公平",
+      "title_en": "As Cheng faces criticism, Hsu Shu-hua says localities won on their own and blaming her alone is unfair",
+      "url": "https://udn.com/news/story/125082/9941447",
+      "date": "2026-12-15",
+      "note": "Source for: Kuomintang chair moves to mortgage her home to pay party staff as an ally's jibe adds to post-election strain"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "藍白選後各吐委屈 鄭照新：不必視為內鬥、鄭麗文未否定藍白合",
+      "title_en": "KMT and TPP air grievances; Cheng Chao-hsin says it is not infighting and Cheng has not rejected cooperation",
+      "url": "https://udn.com/news/story/125082/9941814",
+      "date": "2026-12-15",
+      "note": "Source for: Kuomintang chair moves to mortgage her home to pay party staff as an ally's jibe adds to post-election strain"
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "盧秀燕拜會各方「先安內」  他曝會與韓國瑜討論2028可能人選",
+      "title_en": "Lu Shiow-yen visits party figures to 'settle the house first'; aide says she will discuss 2028 candidates with Han Kuo-yu",
+      "url": "https://www.chinatimes.com/realtimenews/20261215004671-260407",
+      "date": "2026-12-15",
+      "note": "Source for: Kuomintang chair moves to mortgage her home to pay party staff as an ally's jibe adds to post-election strain"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "聯合報黑白集／黨內檢討與網內互打",
+      "title_en": "UDN editorial: Party review versus infighting",
+      "url": "https://udn.com/news/story/7338/9940179",
+      "date": "2026-12-15",
+      "note": "Source for: Kuomintang chair moves to mortgage her home to pay party staff as an ally's jibe adds to post-election strain"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "綠：總預算三讀期限倒數21天　籲藍白民生優先別再拖",
+      "title_en": "DPP: 21 days left to pass the general budget; urges KMT and TPP to put livelihoods first",
+      "url": "https://www.cna.com.tw/news/aipl/202612150156.aspx",
+      "date": "2026-12-15",
+      "note": "Source for: Governing party starts a 21-day countdown on the budget and NT$10,000 handout as the opposition sets its own agenda"
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "總預算三讀目標剩21天！民進黨籲藍白：別讓一萬元紅包卡在立法院過年",
+      "title_en": "21 days left to pass the budget; DPP urges opposition not to let the NT$10,000 'red envelope' get stuck",
+      "url": "https://www.setn.com/news/1956114",
+      "date": "2026-12-15",
+      "note": "Source for: Governing party starts a 21-day countdown on the budget and NT$10,000 handout as the opposition sets its own agenda"
+    },
+    {
+      "beat": "politics",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "普發1萬「大紅包」農曆年前領得到？民進黨揭關鍵：只剩21天",
+      "title_en": "Will the NT$10,000 payment arrive before Lunar New Year? DPP says only 21 days remain",
+      "url": "https://news.tvbs.com.tw/politics/4065739",
+      "date": "2026-12-15",
+      "note": "Source for: Governing party starts a 21-day countdown on the budget and NT$10,000 handout as the opposition sets its own agenda"
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "普發1萬年前領不到怪在野黨？葉元之嗆：綠為何不排案審查",
+      "title_en": "Blame the opposition if the NT$10,000 is late? Yeh Yuan-chih asks why the DPP has not scheduled reviews",
+      "url": "https://www.chinatimes.com/realtimenews/20261215003741-260407",
+      "date": "2026-12-15",
+      "note": "Source for: Governing party starts a 21-day countdown on the budget and NT$10,000 handout as the opposition sets its own agenda"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "九合一選務爭議　藍白擬邀卓榮泰、游盈隆專案報告",
+      "title_en": "Election administration disputes: KMT and TPP plan to summon Cho Jung-tai and Michael You to report",
+      "url": "https://www.cna.com.tw/news/aipl/202612150247.aspx",
+      "date": "2026-12-15",
+      "note": "Source for: Governing party starts a 21-day countdown on the budget and NT$10,000 handout as the opposition sets its own agenda"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "行政院長11次不副署擋惡法 學者：已形成憲政慣例 程序否決權算不上獨裁",
+      "title_en": "Premier has refused to countersign 11 times; scholars say it is now a constitutional convention, not dictatorship",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5673802",
+      "date": "2026-12-15",
+      "note": "Source for: Governing party starts a 21-day countdown on the budget and NT$10,000 handout as the opposition sets its own agenda"
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "卓揆將邀當選縣市首長談財劃法 陳素月：期待面對面溝通",
+      "title_en": "Premier to invite newly elected local leaders to discuss revenue law; Chen Su-yueh welcomes talks",
+      "url": "https://www.chinatimes.com/realtimenews/20261215004481-260407",
+      "date": "2026-12-15",
+      "note": "Source for: Governing party starts a 21-day countdown on the budget and NT$10,000 handout as the opposition sets its own agenda"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "國泰臺大上修台灣今年GDP至13.1％ 估央行本週升息半碼",
+      "title_en": "Cathay-NTU raises Taiwan's 2026 GDP forecast to 13.1%, expects half-notch rate rise this week",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5673776",
+      "date": "2026-12-15",
+      "note": "Source for: Forecasters raise Taiwan's growth estimate to 13.1 percent and expect a central bank rate rise as stocks fall"
+    },
+    {
+      "beat": "economy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "通膨連7月逾2％、貨幣供給增幅超標 國泰台大團隊估央行本周升息半碼",
+      "title_en": "Inflation above 2% for 7 months and money supply over target: Cathay-NTU team expects half-notch rise this week",
+      "url": "https://udn.com/news/story/7252/9942152",
+      "date": "2026-12-15",
+      "note": "Source for: Forecasters raise Taiwan's growth estimate to 13.1 percent and expect a central bank rate rise as stocks fall"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Cathay Financial raises Taiwan's 2026 GDP growth forecast to 13.1%",
+      "title_en": "Cathay Financial raises Taiwan's 2026 GDP growth forecast to 13.1%",
+      "url": "https://focustaiwan.tw/business/202612150022",
+      "date": "2026-12-15",
+      "note": "Source for: Forecasters raise Taiwan's growth estimate to 13.1 percent and expect a central bank rate rise as stocks fall"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Commercial Times",
+      "lean": "blue",
+      "title": "本報調查》央行Q4利率 3理由金融業7成押升息 新台幣走勢看法略見分歧",
+      "title_en": "Survey: 70% of financial firms bet on a fourth-quarter rate rise for three reasons; views on the Taiwan dollar differ",
+      "url": "https://www.ctee.com.tw/news/20261214700038-439901",
+      "date": "2026-12-14",
+      "note": "Source for: Forecasters raise Taiwan's growth estimate to 13.1 percent and expect a central bank rate rise as stocks fall"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Commercial Times",
+      "lean": "blue",
+      "title": "央行連10季按兵不動 12月會升息半碼？專家點出3大底氣 楊金龍盯3項指標",
+      "title_en": "Central bank on hold for 10 quarters: a half-notch rise in December? Experts cite three reasons; Yang watches three indicators",
+      "url": "https://www.ctee.com.tw/news/20261205700579-430301",
+      "date": "2026-12-05",
+      "note": "Source for: Forecasters raise Taiwan's growth estimate to 13.1 percent and expect a central bank rate rise as stocks fall"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台股跌926點投信賣超擴大　法人：因應ETF贖回變現",
+      "title_en": "Taiex falls 926 points as investment trusts sell more; analysts cite ETF redemptions",
+      "url": "https://www.cna.com.tw/news/afe/202612150289.aspx",
+      "date": "2026-12-15",
+      "note": "Source for: Forecasters raise Taiwan's growth estimate to 13.1 percent and expect a central bank rate rise as stocks fall"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "台股重挫拖累11月獲利 整體金控單月獲利月減37％",
+      "title_en": "Stock slump drags November profits; financial holding companies' monthly profit down 37%",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5673771",
+      "date": "2026-12-15",
+      "note": "Source for: Forecasters raise Taiwan's growth estimate to 13.1 percent and expect a central bank rate rise as stocks fall"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "AI疑慮衝擊台股下跌逾9%　6大壽險11月合計虧52億元",
+      "title_en": "AI doubts sink Taiex more than 9%; six big life insurers lose NT$5.2 billion in November",
+      "url": "https://www.cna.com.tw/news/afe/202612150290.aspx",
+      "date": "2026-12-15",
+      "note": "Source for: Forecasters raise Taiwan's growth estimate to 13.1 percent and expect a central bank rate rise as stocks fall"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "U.S. dollar closes higher on Taipei forex market",
+      "title_en": "U.S. dollar closes higher on Taipei forex market",
+      "url": "https://focustaiwan.tw/business/202612150017",
+      "date": "2026-12-15",
+      "note": "Source for: Forecasters raise Taiwan's growth estimate to 13.1 percent and expect a central bank rate rise as stocks fall"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "共諜案「馬德」70萬交保 郭昱晴：與危害國安程度不成比例",
+      "title_en": "Spy-case defendant 'Ma De' granted NT$700,000 bail; DPP legislator says it is out of proportion to the threat",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5673638",
+      "date": "2026-12-15",
+      "note": "A court again granted bail to a former CTi journalist accused of spying for China; a DPP legislator objected."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "林宸佑涉共諜案二度獲交保　橋檢認形成國安破口提抗告",
+      "title_en": "Lin Chen-yu granted bail a second time in spy case; prosecutors appeal, citing a national security gap",
+      "url": "https://www.cna.com.tw/news/asoc/202612150225.aspx",
+      "date": "2026-12-15",
+      "note": "The Ciaotou District Court set bail at NT$700,000 with an electronic ankle monitor; prosecutors will appeal again."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "林宸佑涉共諜案更裁70萬交保 檢方再提抗告",
+      "title_en": "Lin Chen-yu given NT$700,000 bail on retrial of detention; prosecutors appeal again",
+      "url": "https://news.pts.org.tw/article/840189",
+      "date": "2026-12-15",
+      "note": "Television report on the second bail ruling in the espionage case."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "徐春鶯犯反滲透法等罪一審判7年　二審首度開庭不開放旁聽",
+      "title_en": "Hsu Chun-ying, sentenced to 7 years under the Anti-Infiltration Act, has first appeal hearing behind closed doors",
+      "url": "https://www.cna.com.tw/news/asoc/202612150191.aspx",
+      "date": "2026-12-15",
+      "note": "The High Court closed the first appeal hearing to the public, citing national security."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "廈門翔安機場恐影響飛安　民航局已與中方達成共識【獨家】",
+      "title_en": "Exclusive: Civil Aeronautics Administration reaches consensus with China over Xiamen Xiang'an airport safety concerns",
+      "url": "https://www.cna.com.tw/news/ahel/202612150269.aspx",
+      "date": "2026-12-15",
+      "note": "Officials said Taiwan reached some agreement with China on airspace near Kinmen; details due Dec. 17."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Premier declines to comment on alleged submarine equipment smuggling",
+      "title_en": "Premier declines to comment on alleged submarine equipment smuggling",
+      "url": "https://focustaiwan.tw/politics/202612150015",
+      "date": "2026-12-15",
+      "note": "South Korean police are reported to be investigating exports of torpedo tubes to Taiwan; the premier cited secrecy."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "韓媒指警調查潛艦魚雷發射管 涉非法出口至台灣",
+      "title_en": "Korean media say police are investigating illegal export of submarine torpedo tubes to Taiwan",
+      "url": "https://news.pts.org.tw/article/840190",
+      "date": "2026-12-15",
+      "note": "Background on the Korean reports and the Narwhal submarine's sea trials."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "經濟學人：台灣從零打造潛艦　海鯤號擬明年1月交付",
+      "title_en": "The Economist: Taiwan built a submarine from scratch; Narwhal to be delivered in January",
+      "url": "https://www.cna.com.tw/news/aipl/202612150272.aspx",
+      "date": "2026-12-15",
+      "note": "CSBC's chairman told The Economist about U.S. help; the prototype is due for delivery in January."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "Taiwan to spend NT$32bn on drones",
+      "title_en": "Taiwan to spend NT$32bn on drones",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/15/2003869476",
+      "date": "2026-12-15",
+      "note": "The defense ministry opened a tender for five drone types; the defense budget finished its first committee review."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Taiwan military opens US$972 million tender for 5 drone types",
+      "title_en": "Taiwan military opens US$972 million tender for 5 drone types",
+      "url": "https://focustaiwan.tw/politics/202612150019",
+      "date": "2026-12-15",
+      "note": "Tender details, including the ban on Chinese-made components."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Taiwan's revised reservist training based on foreign models: MND",
+      "title_en": "Taiwan's revised reservist training based on foreign models: MND",
+      "url": "https://focustaiwan.tw/politics/202612150012",
+      "date": "2026-12-15",
+      "note": "The ministry defended four consecutive years of reservist call-ups after public complaints."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "遭爆誘設GNSS基準站「助共軍犯台」！GEODNET官網急關台灣站點",
+      "title_en": "GEODNET hides its Taiwan station map after reports it lured residents into hosting GNSS base stations",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5673431",
+      "date": "2026-12-15",
+      "note": "Security officials linked a foreign positioning service to China's defense industry."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "檢調偵辦詐領助理費案　約談國民黨台北市議員汪志冰",
+      "title_en": "Prosecutors question KMT Taipei councilor Wang Chih-ping in assistant-fee fraud probe",
+      "url": "https://www.cna.com.tw/news/asoc/202612150162.aspx",
+      "date": "2026-12-15",
+      "note": "Shilin prosecutors searched 10 sites and questioned nine defendants and three witnesses."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台北市議員汪志冰議會辦公室遭搜索　2助理隨檢調離去",
+      "title_en": "Taipei councilor Wang Chih-ping's council office searched; two aides leave with investigators",
+      "url": "https://www.cna.com.tw/news/asoc/202612150138.aspx",
+      "date": "2026-12-15",
+      "note": "Investigators spent three hours in the councilor's office."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "北市議員汪志冰疑涉詐領助理費 檢調搜索約談12人",
+      "title_en": "Taipei councilor Wang Chih-ping suspected of assistant-fee fraud; 12 questioned",
+      "url": "https://news.pts.org.tw/article/840188",
+      "date": "2026-12-15",
+      "note": "The case is being handled as possible corruption, 10 days before she was due to be sworn in again."
+    },
+    {
+      "beat": "politics",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "影音／七連霸剛連任！ 藍議員汪志冰疑涉詐助理費　檢調搜10處帶回9被告",
+      "title_en": "Just re-elected for a seventh term, KMT councilor Wang Chih-ping suspected of assistant-fee fraud",
+      "url": "https://news.tvbs.com.tw/politics/4065722",
+      "date": "2026-12-15",
+      "note": "Summary of the search of her office, service center and home."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "民進黨台南正副議長人選出爐　何博文：違反決議開除黨籍",
+      "title_en": "DPP picks Tainan council speaker candidates; party warns defectors will be expelled",
+      "url": "https://www.cna.com.tw/news/aipl/202612150244.aspx",
+      "date": "2026-12-15",
+      "note": "The DPP caucus picked its candidates for Tainan council speaker and deputy speaker; the party said defectors would be expelled."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "屏東縣議員當選人、萬巒鄉長林國順涉賄　羈押禁見",
+      "title_en": "Pingtung councilor-elect and township chief detained over vote buying",
+      "url": "https://www.cna.com.tw/news/asoc/202612150230.aspx",
+      "date": "2026-12-15",
+      "note": "A court ordered the township chief and councilor-elect held incommunicado."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "Chang Chun plans to sue over Hualien vote recount",
+      "title_en": "Chang Chun plans to sue over Hualien vote recount",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/15/2003869477",
+      "date": "2026-12-15",
+      "note": "The losing Hualien candidate will sue after a recount confirmed the Kuomintang's win."
+    },
+    {
+      "beat": "world",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "吳志中接受奧地利媒體專訪　強調台灣絕不能淪為大國談判籌碼",
+      "title_en": "Deputy Foreign Minister Wu Chih-chung tells Austrian paper Taiwan must never be a bargaining chip",
+      "url": "https://www.cna.com.tw/news/aipl/202612150322.aspx",
+      "date": "2026-12-15",
+      "note": "Interview with the Salzburger Nachrichten ahead of the Trump-Xi meeting."
+    },
+    {
+      "beat": "world",
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "G20聚焦關稅、AI風險 「川習四會」本週三登場",
+      "title_en": "G20 focuses on tariffs and AI risks; fourth Trump-Xi meeting on Wednesday",
+      "url": "https://news.pts.org.tw/article/840193",
+      "date": "2026-12-15",
+      "note": "The G20 summit in Florida, where Trump and Xi are due to meet on Wednesday."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "韓研究報告：台灣晶片產業對GDP成長貢獻為韓國2.5倍",
+      "title_en": "Korean study: Taiwan's chip industry contributes 2.5 times as much to growth as Korea's",
+      "url": "https://www.cna.com.tw/news/aopl/202612150275.aspx",
+      "date": "2026-12-15",
+      "note": "A South Korean report compares the two semiconductor industries' economic spillovers."
+    },
+    {
+      "beat": "energy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "經部：持續增氣減煤　兼顧穩定供電與減污",
+      "title_en": "Economy ministry: will keep adding gas and cutting coal for stable power and cleaner air",
+      "url": "https://www.cna.com.tw/news/afe/202612150329.aspx",
+      "date": "2026-12-15",
+      "note": "The ministry responded to an environmental report estimating health costs of a new gas plant."
+    },
+    {
+      "beat": "energy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "AI淨零／沃旭取得大肚1號840MW開發容量　規劃透過CPPA售電",
+      "title_en": "Orsted wins 840MW for Datu 1 offshore wind farm, plans corporate power sales",
+      "url": "https://www.cna.com.tw/news/afe/202612150318.aspx",
+      "date": "2026-12-15",
+      "note": "Results of the third round of offshore wind zone allocation."
+    },
+    {
+      "beat": "society",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Taiwan issues workplace AI guidelines, clarifies limits on layoffs",
+      "title_en": "Taiwan issues workplace AI guidelines, clarifies limits on layoffs",
+      "url": "https://focustaiwan.tw/society/202612150024",
+      "date": "2026-12-15",
+      "note": "Employers may not dismiss workers on grounds of AI adoption alone if the business is unchanged."
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "外送平台檢舉逾9成未結案　工會籲勞動部全面勞檢",
+      "title_en": "Over 90% of delivery-platform complaints unresolved; union urges full labor inspections",
+      "url": "https://www.cna.com.tw/news/ahel/202612150263.aspx",
+      "date": "2026-12-15",
+      "note": "Couriers' unions say platforms ignore the new delivery-worker law."
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "早期肺癌術後標靶納健保　估3500名病友受惠",
+      "title_en": "Health insurance covers post-surgery targeted therapy for early lung cancer; about 3,500 patients to benefit",
+      "url": "https://www.cna.com.tw/news/ahel/202612150306.aspx",
+      "date": "2026-12-15",
+      "note": "Coverage of a third-generation EGFR drug began Dec. 1."
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "橋頭出租宅爭議　台糖與承租商將朝合意解約方向辦理",
+      "title_en": "Qiaotou rental housing dispute: Taisugar and tenant firm move toward ending contract",
+      "url": "https://www.cna.com.tw/news/afe/202612150326.aspx",
+      "date": "2026-12-15",
+      "note": "Migrant workers moved out of a Taisugar housing project after local complaints."
+    },
+    {
+      "beat": "culture",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "歌詞涉抄襲朱德庸作品遭起訴　熱狗北院出庭否認犯罪",
+      "title_en": "Rapper MC HotDog denies in court that his lyrics plagiarized a cartoonist's work",
+      "url": "https://www.cna.com.tw/news/asoc/202612150276.aspx",
+      "date": "2026-12-15",
+      "note": "The rapper appeared at the Taipei District Court in a lyrics copyright case."
+    },
+    {
+      "beat": "culture",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "維也納柏林首席獨奏家合奏團訪台　7人編制音色百變",
+      "title_en": "Philharmonix ensemble of Vienna and Berlin players tours Taiwan",
+      "url": "https://www.cna.com.tw/news/acul/202612150310.aspx",
+      "date": "2026-12-15",
+      "note": "Concert review of the seven-member ensemble."
+    }
+  ]
+}

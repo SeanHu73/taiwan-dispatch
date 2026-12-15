@@ -1,0 +1,293 @@
+{
+  "id": "kmt-chair-mortgage-staff-pay",
+  "date": "2026-12-15",
+  "beat": "politics",
+  "headline": "Kuomintang chair moves to mortgage her home to pay party staff as an ally's jibe adds to post-election strain",
+  "headline_zh": "獨家》國民黨12月薪水恐發不出  鄭麗文擬抵押自宅貸款2500萬",
+  "context": "The Kuomintang lost ground in the Nov. 28 local elections; its assets were frozen after 2016, and it relies on donations and state subsidies to run.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "鄭麗文 (Cheng Li-wun), the chair of the 國民黨 (Kuomintang), is applying for a bank loan of NT$25 million secured on her own home to pay the party's staff (黨工) for December, party officials told the China Times and the Liberty Times on Tuesday. [1][2]",
+        "The China Times, which first reported the plan, said a bank had indicated a loan was possible. It said the party's election subsidy (選舉補助款) is not expected until February while December salaries are due at the end of the month, so the immediate task is to cover pay for December and January. [1] The Liberty Times quoted a party insider as saying the headquarters spends NT$30 million a month, a fifth of it on the 黃復興 (Huang Fu-hsing) veterans' branch, which Ms. Cheng made a first-level unit of the central party in August. [2]",
+        "A party official quoted by the Liberty Times said the party's tight finances were \"no longer news,\" that Ms. Cheng would take full responsibility for raising the money and make sure salaries were paid on time, and that \"this is not the time for infighting\" (translated). [2] 柯志恩 (Ko Chih-en), a Kuomintang legislator who heads the party's Kaohsiung branch, said on a television talk show on Tuesday evening, \"Everyone in the Kuomintang feels very embarrassed\" (translated), adding that no previous chair had gone that far. [4]",
+        "The news came as relations with the 民眾黨 (Taiwan People's Party) frayed. Its chair, 黃國昌 (Huang Kuo-chang), said on a radio program on Monday that Ms. Cheng's busiest task since the election had been finding online influencers and a cyber army (網軍) to push her messages; he then said he had thought the program was on a break, United Daily News reported. [5] 陳清龍 (Chen Ching-lung), who leads the party's legislative caucus, said on Tuesday that removing President 賴清德 (Lai Ching-te)'s government in 2028 was the opposition's common goal, but that Mr. Huang had heard nothing back while waiting for the Kuomintang's review. [5] Taipei's mayor, 蔣萬安 (Chiang Wan-an), said every party should keep reviewing itself and keep communicating with its ally party (友黨). [6]",
+        "Others defended Ms. Cheng. 許淑華 (Hsu Shu-hua), the magistrate of Nantou, said it was \"not quite fair\" to make her bear the result alone (translated). [7] 鄭照新 (Cheng Chao-hsin), a deputy mayor of Taichung, said Ms. Cheng had not rejected cooperation with the Taiwan People's Party and that grievances aired after the vote need not be seen as infighting (內鬥). [8]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The Kuomintang has had to raise its running costs from members and supporters since its party assets (黨產) were frozen in 2016, the Liberty Times reported. [2] The China Times recalled that a former chair, 洪秀柱 (Hung Hsiu-chu), gave up her own salary when the party struggled to pay staff, and that 吳敦義 (Wu Den-yih) had borrowed NT$140 million within half a year of taking over in August 2017. In the Nov. 28 elections the party lost one special municipality and five counties and cities, United Daily News said in an editorial. [10]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Within the blue camp the episode is read as a test of Ms. Cheng's hold on the party ahead of 2028. United Daily News said in an editorial that the party was \"still in chaos\" two weeks after the vote and urged the leadership to put its energy into self-examination rather than calling criticism infighting. [10] Ms. Ko said money did not decide elections, noting the party's 2018 local victories after its assets were seized, and that the party was \"clearly still at a low point\" (translated). [4]",
+        "Mr. Cheng Chao-hsin said on an online program, the China Times reported, that Taichung's mayor, 盧秀燕 (Lu Shiow-yen), would meet the legislative speaker, 韓國瑜 (Han Kuo-yu), and that possible 2028 candidates \"will certainly be discussed\" (translated). [9]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "No report quoted Ms. Cheng herself, and the loan had not been confirmed as approved. The figures come from unnamed party officials: the Liberty Times put monthly spending at NT$30 million, and the China Times did not give the size of the shortfall. [1][2] TVBS said election rally and publicity bills of more than NT$10 million were also still to be paid. [3]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "blue",
+      "outlets": "China Times, United Daily News, TVBS",
+      "text": "Broke the story and set it against the frozen assets and past chairs' money troubles; carried both critics and defenders of Ms. Cheng, while a United Daily News editorial faulted the leadership."
+    },
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Stressed the cost of the upgraded veterans' branch under Ms. Cheng and Ms. Ko's 'embarrassed' remark, placing the loan among calls for the chair to go."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "獨家》國民黨12月薪水恐發不出  鄭麗文擬抵押自宅貸款2500萬",
+      "title_en": "Exclusive: KMT may be unable to pay December salaries; Cheng Li-wun plans NT$25 million loan on her home",
+      "url": "https://www.chinatimes.com/realtimenews/20261215001812-260407",
+      "date": "2026-12-15"
+    },
+    {
+      "n": 2,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "鄭麗文擬抵押房產貸款2500萬發薪水 黨內人士：黃復興升格增開銷",
+      "title_en": "Cheng Li-wun plans NT$25 million mortgage to pay salaries; insider says upgraded Huang Fu-hsing branch adds costs",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5673639",
+      "date": "2026-12-15"
+    },
+    {
+      "n": 3,
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "國民黨缺糧12月薪水發不出！鄭麗文擬抵押房產　貸款2500萬救黨",
+      "title_en": "KMT short of cash for December pay; Cheng Li-wun plans to mortgage property for NT$25 million",
+      "url": "https://news.tvbs.com.tw/politics/4065510",
+      "date": "2026-12-15"
+    },
+    {
+      "n": 4,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "鄭麗文抵押房子借錢？柯志恩：國民黨所有人都覺得很丟臉",
+      "title_en": "Cheng Li-wun mortgaging her house? Ko Chih-en: everyone in the KMT feels embarrassed",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5673851",
+      "date": "2026-12-15"
+    },
+    {
+      "n": 5,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "黃國昌指鄭麗文找網軍洗訊息 白委：2028下架賴政府是在野共同目標",
+      "title_en": "Huang Kuo-chang says Cheng hired a cyber army; TPP legislators say ousting Lai in 2028 is the common goal",
+      "url": "https://udn.com/news/story/125082/9941013",
+      "date": "2026-12-15"
+    },
+    {
+      "n": 6,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "呼應黃國昌開砲鄭麗文？蔣萬安談黨務檢討：要和友黨保持溝通",
+      "title_en": "Echoing Huang's attack on Cheng? Chiang Wan-an says party must keep talking to its ally",
+      "url": "https://udn.com/news/story/125082/9940539",
+      "date": "2026-12-15"
+    },
+    {
+      "n": 7,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "鄭麗文遭砲轟檢討 許淑華說重話：地方靠自己、要她一人承擔不公平",
+      "title_en": "As Cheng faces criticism, Hsu Shu-hua says localities won on their own and blaming her alone is unfair",
+      "url": "https://udn.com/news/story/125082/9941447",
+      "date": "2026-12-15"
+    },
+    {
+      "n": 8,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "藍白選後各吐委屈 鄭照新：不必視為內鬥、鄭麗文未否定藍白合",
+      "title_en": "KMT and TPP air grievances; Cheng Chao-hsin says it is not infighting and Cheng has not rejected cooperation",
+      "url": "https://udn.com/news/story/125082/9941814",
+      "date": "2026-12-15"
+    },
+    {
+      "n": 9,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "盧秀燕拜會各方「先安內」  他曝會與韓國瑜討論2028可能人選",
+      "title_en": "Lu Shiow-yen visits party figures to 'settle the house first'; aide says she will discuss 2028 candidates with Han Kuo-yu",
+      "url": "https://www.chinatimes.com/realtimenews/20261215004671-260407",
+      "date": "2026-12-15"
+    },
+    {
+      "n": 10,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "聯合報黑白集／黨內檢討與網內互打",
+      "title_en": "UDN editorial: Party review versus infighting",
+      "url": "https://udn.com/news/story/7338/9940179",
+      "date": "2026-12-15"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "鄭麗文",
+      "pinyin": "zhèng lì wén",
+      "zhuyin": "ㄓㄥˋ ㄌㄧˋ ㄨㄣˊ",
+      "en": "Cheng Li-wun",
+      "note": "Chairwoman of the Kuomintang."
+    },
+    {
+      "zh": "國民黨",
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "Kuomintang (KMT), the main opposition party (blue camp)."
+    },
+    {
+      "zh": "黨工",
+      "pinyin": "dǎng gōng",
+      "zhuyin": "ㄉㄤˇ ㄍㄨㄥ",
+      "en": "party staff",
+      "note": "Salaried employees of a political party's headquarters and branches."
+    },
+    {
+      "zh": "選舉補助款",
+      "pinyin": "xuǎn jǔ bǔ zhù kuǎn",
+      "zhuyin": "ㄒㄩㄢˇ ㄐㄩˇ ㄅㄨˇ ㄓㄨˋ ㄎㄨㄢˇ",
+      "en": "election subsidy",
+      "note": "Public money paid to parties and candidates according to the votes they win."
+    },
+    {
+      "zh": "黃復興",
+      "pinyin": "huáng fù xīng",
+      "zhuyin": "ㄏㄨㄤˊ ㄈㄨˋ ㄒㄧㄥ",
+      "en": "Huang Fu-hsing",
+      "note": "The Kuomintang's branch for military veterans and their families."
+    },
+    {
+      "zh": "柯志恩",
+      "pinyin": "kē zhì ēn",
+      "zhuyin": "ㄎㄜ ㄓˋ ㄣ",
+      "en": "Ko Chih-en",
+      "note": "Kuomintang legislator who lost the 2026 Kaohsiung mayoral race."
+    },
+    {
+      "zh": "民眾黨",
+      "pinyin": "mín zhòng dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄓㄨㄥˋ ㄉㄤˇ",
+      "en": "Taiwan People's Party",
+      "note": "Taiwan People's Party (TPP), the smaller opposition party (white camp)."
+    },
+    {
+      "zh": "黃國昌",
+      "pinyin": "huáng guó chāng",
+      "zhuyin": "ㄏㄨㄤˊ ㄍㄨㄛˊ ㄔㄤ",
+      "en": "Huang Kuo-chang",
+      "note": "Chairman of the Taiwan People's Party."
+    },
+    {
+      "zh": "網軍",
+      "pinyin": "wǎng jūn",
+      "zhuyin": "ㄨㄤˇ ㄐㄩㄣ",
+      "en": "cyber army",
+      "note": "Organized online accounts used to push political messages."
+    },
+    {
+      "zh": "陳清龍",
+      "pinyin": "chén qīng lóng",
+      "zhuyin": "ㄔㄣˊ ㄑㄧㄥ ㄌㄨㄥˊ",
+      "en": "Chen Ching-lung",
+      "note": "Head of the Taiwan People's Party's Taichung branch."
+    },
+    {
+      "zh": "賴清德",
+      "pinyin": "lài qīng dé",
+      "zhuyin": "ㄌㄞˋ ㄑㄧㄥ ㄉㄜˊ",
+      "en": "Lai Ching-te",
+      "note": "President of Taiwan and chairman of the Democratic Progressive Party."
+    },
+    {
+      "zh": "蔣萬安",
+      "pinyin": "jiǎng wàn ān",
+      "zhuyin": "ㄐㄧㄤˇ ㄨㄢˋ ㄢ",
+      "en": "Chiang Wan-an",
+      "note": "Mayor of Taipei, Kuomintang."
+    },
+    {
+      "zh": "友黨",
+      "pinyin": "yǒu dǎng",
+      "zhuyin": "ㄧㄡˇ ㄉㄤˇ",
+      "en": "ally party",
+      "note": "A friendly party; Kuomintang and Taiwan People's Party politicians use it for each other."
+    },
+    {
+      "zh": "許淑華",
+      "pinyin": "xǔ shú huá",
+      "zhuyin": "ㄒㄩˇ ㄕㄨˊ ㄏㄨㄚˊ",
+      "en": "Hsu Shu-hua",
+      "note": "Magistrate of Nantou County, Kuomintang."
+    },
+    {
+      "zh": "鄭照新",
+      "pinyin": "zhèng zhào xīn",
+      "zhuyin": "ㄓㄥˋ ㄓㄠˋ ㄒㄧㄣ",
+      "en": "Cheng Chao-hsin",
+      "note": "Deputy mayor of Taichung and an aide to Mayor Lu Shiow-yen."
+    },
+    {
+      "zh": "內鬥",
+      "pinyin": "nèi dòu",
+      "zhuyin": "ㄋㄟˋ ㄉㄡˋ",
+      "en": "infighting",
+      "note": "Internal power struggles within a party or camp."
+    },
+    {
+      "zh": "黨產",
+      "pinyin": "dǎng chǎn",
+      "zhuyin": "ㄉㄤˇ ㄔㄢˇ",
+      "en": "party assets",
+      "note": "The Kuomintang's property and funds, much of it frozen or seized under a 2016 law on improperly acquired party assets."
+    },
+    {
+      "zh": "洪秀柱",
+      "pinyin": "hóng xiù zhù",
+      "zhuyin": "ㄏㄨㄥˊ ㄒㄧㄡˋ ㄓㄨˋ",
+      "en": "Hung Hsiu-chu",
+      "note": "Former Kuomintang chair (2016-2017)."
+    },
+    {
+      "zh": "吳敦義",
+      "pinyin": "wú dūn yì",
+      "zhuyin": "ㄨˊ ㄉㄨㄣ ㄧˋ",
+      "en": "Wu Den-yih",
+      "note": "Former Kuomintang chair (2017-2020) and former vice president."
+    },
+    {
+      "zh": "盧秀燕",
+      "pinyin": "lú xiù yàn",
+      "zhuyin": "ㄌㄨˊ ㄒㄧㄡˋ ㄧㄢˋ",
+      "en": "Lu Shiow-yen",
+      "note": "Mayor of Taichung, Kuomintang."
+    },
+    {
+      "zh": "韓國瑜",
+      "pinyin": "hán guó yú",
+      "zhuyin": "ㄏㄢˊ ㄍㄨㄛˊ ㄩˊ",
+      "en": "Han Kuo-yu",
+      "note": "Speaker of the Legislative Yuan, Kuomintang."
+    }
+  ],
+  "chart": null
+}

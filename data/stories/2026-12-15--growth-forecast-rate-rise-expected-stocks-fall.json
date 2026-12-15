@@ -1,0 +1,240 @@
+{
+  "id": "growth-forecast-rate-rise-expected-stocks-fall",
+  "date": "2026-12-15",
+  "beat": "economy",
+  "headline": "Forecasters raise Taiwan's growth estimate to 13.1 percent and expect a central bank rate rise as stocks fall",
+  "headline_zh": "國泰臺大上修台灣今年GDP至13.1％ 估央行本週升息半碼",
+  "context": "AI server exports have driven double-digit growth in Taiwan this year, while inflation has stayed above the central bank's 2 percent alert line since May.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "A research team from 國泰金 (Cathay Financial Holding) and National Taiwan University on Tuesday raised its forecast for Taiwan's economic growth this year to 13.1 percent from 11.6 percent, and said the central bank has room to raise its key rate by half a notch (半碼), or 0.125 percentage point, at its quarterly board meeting (理監事會) on Thursday. [1][2][3]",
+        "The team kept its 2027 forecast at 5.1 percent, below the 6.51 percent projected by the 主計總處 (Directorate-General of Budget, Accounting and Statistics), Focus Taiwan reported. [1][3] A Cathay manager said every US$100 billion cut in the capital spending of the big American cloud companies would take 0.8 percentage point off Taiwan's growth. [3]",
+        "Stocks fell on the same day. The 台股 (Taiwan stock market)'s main index dropped 926.11 points to close at 36,102.06, after dipping as low as 35,980, the Central News Agency reported. Investment trusts (投信) were net sellers of NT$21.399 billion, which an analyst attributed to investors redeeming exchange-traded funds. [6] The U.S. dollar rose NT$0.078 to close at NT$33.118. [9]",
+        "Figures released on Tuesday showed the toll of November's slide, when the index fell 4,092 points, or more than 9 percent. The 13 financial holding companies (金控) earned NT$22.723 billion that month, down 37 percent from October, though their January-to-November profit of NT$690.712 billion was up 23 percent and above their record for all of 2024, the Liberty Times reported. [7] Six large life insurers lost a combined NT$5.241 billion in November, the Central News Agency reported. [8]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The central bank has left rates unchanged for 10 straight quarters, the Commercial Times reported. [5] 徐之強 (Hsu Chih-chiang), the National Central University economist who leads the Cathay team, said inflation (通膨) has exceeded 2 percent every month since May and money supply (貨幣供給) growth has stayed above the top of the bank's 2.5 to 6.5 percent reference range. [2][3] Consumer prices rose 2.53 percent from a year earlier in November. [3] The Federal Reserve raised rates by a quarter point last week. [4]",
+        "The governor, 楊金龍 (Yang Chin-long), told legislators on Nov. 16 that he would watch whether inflation stays above 2 percent, what other major central banks do, and how strong the economy and lending are. [5] In a Commercial Times survey of financial firms published on Monday, 63.6 percent expected a half-notch rise, 9.1 percent a full notch, and nearly 30 percent no change. [4]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Economists who favor a rise call it preventive. 徐士勛 (Hsu Shih-Hsun) of National Chengchi University, a member of the Cathay team, said raising rates now would keep room to cut if the economy weakens next year. [2][3] Mr. Hsu Chih-chiang said the bank might instead raise reserve requirements or tighten credit rules. [2]",
+        "Others are cautious. 吳孟道 (Wu Meng-tao) of the 台灣經濟研究院 (Taiwan Institute of Economic Research) told the Central News Agency, as cited by the Commercial Times, that a rise could add to funding pressure on traditional industries and small businesses and that inflation below 3 percent leaves little pressure from prices; Fitch Ratings expects no increase this year or next. [5] Bankers surveyed by the Commercial Times expected the Taiwan dollar to trade between 32 and 32.9 per U.S. dollar in the first quarter even after a rise. [4]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The decision will be announced after Thursday's meeting. Forecasts for 2027 growth range from the Cathay team's 5.1 percent to the statistics agency's 6.51 percent. [3] The cause of Tuesday's heavy fund selling was an analyst's reading, not a confirmed figure. [6]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Reported the higher forecast and the expected rise, and the hit to financial groups' November profits from the stock slide."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, Commercial Times",
+      "text": "Gave the fullest case for a rise, with inflation and money-supply data, and surveyed the industry; also noted dissenting views. Coverage was similar across camps."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Focus Taiwan",
+      "text": "Added the forecast's risks for 2027 and the day's market figures."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "國泰臺大上修台灣今年GDP至13.1％ 估央行本週升息半碼",
+      "title_en": "Cathay-NTU raises Taiwan's 2026 GDP forecast to 13.1%, expects half-notch rate rise this week",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5673776",
+      "date": "2026-12-15"
+    },
+    {
+      "n": 2,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "通膨連7月逾2％、貨幣供給增幅超標 國泰台大團隊估央行本周升息半碼",
+      "title_en": "Inflation above 2% for 7 months and money supply over target: Cathay-NTU team expects half-notch rise this week",
+      "url": "https://udn.com/news/story/7252/9942152",
+      "date": "2026-12-15"
+    },
+    {
+      "n": 3,
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Cathay Financial raises Taiwan's 2026 GDP growth forecast to 13.1%",
+      "title_en": "Cathay Financial raises Taiwan's 2026 GDP growth forecast to 13.1%",
+      "url": "https://focustaiwan.tw/business/202612150022",
+      "date": "2026-12-15"
+    },
+    {
+      "n": 4,
+      "outlet": "Commercial Times",
+      "lean": "blue",
+      "title": "本報調查》央行Q4利率 3理由金融業7成押升息 新台幣走勢看法略見分歧",
+      "title_en": "Survey: 70% of financial firms bet on a fourth-quarter rate rise for three reasons; views on the Taiwan dollar differ",
+      "url": "https://www.ctee.com.tw/news/20261214700038-439901",
+      "date": "2026-12-14"
+    },
+    {
+      "n": 5,
+      "outlet": "Commercial Times",
+      "lean": "blue",
+      "title": "央行連10季按兵不動 12月會升息半碼？專家點出3大底氣 楊金龍盯3項指標",
+      "title_en": "Central bank on hold for 10 quarters: a half-notch rise in December? Experts cite three reasons; Yang watches three indicators",
+      "url": "https://www.ctee.com.tw/news/20261205700579-430301",
+      "date": "2026-12-05"
+    },
+    {
+      "n": 6,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台股跌926點投信賣超擴大　法人：因應ETF贖回變現",
+      "title_en": "Taiex falls 926 points as investment trusts sell more; analysts cite ETF redemptions",
+      "url": "https://www.cna.com.tw/news/afe/202612150289.aspx",
+      "date": "2026-12-15"
+    },
+    {
+      "n": 7,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "台股重挫拖累11月獲利 整體金控單月獲利月減37％",
+      "title_en": "Stock slump drags November profits; financial holding companies' monthly profit down 37%",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5673771",
+      "date": "2026-12-15"
+    },
+    {
+      "n": 8,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "AI疑慮衝擊台股下跌逾9%　6大壽險11月合計虧52億元",
+      "title_en": "AI doubts sink Taiex more than 9%; six big life insurers lose NT$5.2 billion in November",
+      "url": "https://www.cna.com.tw/news/afe/202612150290.aspx",
+      "date": "2026-12-15"
+    },
+    {
+      "n": 9,
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "U.S. dollar closes higher on Taipei forex market",
+      "title_en": "U.S. dollar closes higher on Taipei forex market",
+      "url": "https://focustaiwan.tw/business/202612150017",
+      "date": "2026-12-15"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "國泰金",
+      "pinyin": "guó tài jīn",
+      "zhuyin": "ㄍㄨㄛˊ ㄊㄞˋ ㄐㄧㄣ",
+      "en": "Cathay Financial Holding",
+      "note": "Taiwan's largest financial holding company by assets."
+    },
+    {
+      "zh": "半碼",
+      "pinyin": "bàn mǎ",
+      "zhuyin": "ㄅㄢˋ ㄇㄚˇ",
+      "en": "half a notch",
+      "note": "One 碼 is 0.25 percentage point, so half a 碼 is 0.125 point."
+    },
+    {
+      "zh": "理監事會",
+      "pinyin": "lǐ jiān shì huì",
+      "zhuyin": "ㄌㄧˇ ㄐㄧㄢ ㄕˋ ㄏㄨㄟˋ",
+      "en": "board meeting",
+      "note": "The central bank's quarterly board meeting, where interest rates are set."
+    },
+    {
+      "zh": "主計總處",
+      "pinyin": "zhǔ jì zǒng chù",
+      "zhuyin": "ㄓㄨˇ ㄐㄧˋ ㄗㄨㄥˇ ㄔㄨˋ",
+      "en": "Directorate-General of Budget, Accounting and Statistics",
+      "note": "Directorate-General of Budget, Accounting and Statistics (DGBAS), the cabinet statistics agency."
+    },
+    {
+      "zh": "台股",
+      "pinyin": "tái gǔ",
+      "zhuyin": "ㄊㄞˊ ㄍㄨˇ",
+      "en": "Taiwan stocks",
+      "note": "Shorthand for the Taiwan stock market and its main index."
+    },
+    {
+      "zh": "投信",
+      "pinyin": "tóu xìn",
+      "zhuyin": "ㄊㄡˊ ㄒㄧㄣˋ",
+      "en": "investment trusts",
+      "note": "Fund management companies, which run mutual funds and exchange-traded funds."
+    },
+    {
+      "zh": "金控",
+      "pinyin": "jīn kòng",
+      "zhuyin": "ㄐㄧㄣ ㄎㄨㄥˋ",
+      "en": "financial holding company",
+      "note": "A group that owns banks, insurers and brokerages."
+    },
+    {
+      "zh": "徐之強",
+      "pinyin": "xú zhī qiáng",
+      "zhuyin": "ㄒㄩˊ ㄓ ㄑㄧㄤˊ",
+      "en": "Hsu Chih-chiang",
+      "note": "National Central University economist who leads the Cathay Financial forecasting team."
+    },
+    {
+      "zh": "通膨",
+      "pinyin": "tōng péng",
+      "zhuyin": "ㄊㄨㄥ ㄆㄥˊ",
+      "en": "inflation",
+      "note": "Short for 通貨膨脹, a general rise in prices."
+    },
+    {
+      "zh": "貨幣供給",
+      "pinyin": "huò bì gōng jǐ",
+      "zhuyin": "ㄏㄨㄛˋ ㄅㄧˋ ㄍㄨㄥ ㄐㄧˇ",
+      "en": "money supply",
+      "note": "The amount of money in the economy; the central bank targets M2 growth of 2.5 to 6.5 percent."
+    },
+    {
+      "zh": "楊金龍",
+      "pinyin": "Yáng Jīnlóng",
+      "zhuyin": "ㄧㄤˊ ㄐㄧㄣ ㄌㄨㄥˊ",
+      "en": "Yang Chin-long",
+      "note": "Governor of Taiwan's central bank."
+    },
+    {
+      "zh": "徐士勛",
+      "pinyin": "xú shì xūn",
+      "zhuyin": "ㄒㄩˊ ㄕˋ ㄒㄩㄣ",
+      "en": "Hsu Shih-Hsun",
+      "note": "National Chengchi University economist on the Cathay Financial forecasting team."
+    },
+    {
+      "zh": "吳孟道",
+      "pinyin": "wú mèng dào",
+      "zhuyin": "ㄨˊ ㄇㄥˋ ㄉㄠˋ",
+      "en": "Wu Meng-tao",
+      "note": "Division director at the Taiwan Institute of Economic Research."
+    },
+    {
+      "zh": "台灣經濟研究院",
+      "pinyin": "tái wān jīng jì yán jiù yuàn",
+      "zhuyin": "ㄊㄞˊ ㄨㄢ ㄐㄧㄥ ㄐㄧˋ ㄧㄢˊ ㄐㄧㄡˋ ㄩㄢˋ",
+      "en": "Taiwan Institute of Economic Research",
+      "note": "Private economic think tank in Taipei, often shortened to 台經院."
+    }
+  ],
+  "chart": null
+}

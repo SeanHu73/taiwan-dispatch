@@ -1,0 +1,70 @@
+{
+  "audit": {
+    "checked": 152,
+    "corrected": 9,
+    "removed": 4
+  },
+  "blocked": [
+    "FTV (ftvnews.com.tw and www.ftvnews.com.tw) - HTTP 404 on the home page and on an article URL found by search; not used",
+    "The News Lens (thenewslens.com) - HTTP 403",
+    "Storm Media (storm.mg/articles) - HTTP 301 redirect to the article list; not used",
+    "TVBS article pages - the article body loads by script, so only the published summary on each page could be read; TVBS is cited only for what those summaries say",
+    "FTNN and n.yam.com - pages returned only a headline and teaser; not cited",
+    "Reuters, AP, Nikkei Asia, The Guardian and The Diplomat Taiwan pages - not reached this run (earlier runs found them blocked or paywalled); BBC Chinese was read as carried by Yahoo News Taiwan"
+  ],
+  "date": "2026-12-15",
+  "sentence": "Shanghai's vice mayor arrives for the Twin City Forum, the Kuomintang chair moves to mortgage her home to pay staff, and forecasters expect a rate rise as stocks fall.",
+  "source_count": 78,
+  "stories": [
+    {
+      "beat": "cross-strait",
+      "camps": [
+        "independent",
+        "green",
+        "blue",
+        "international"
+      ],
+      "context": "Taipei and Shanghai have held a yearly forum since 2010; it is one of the few official cross-strait channels left since Beijing cut formal talks in 2016.",
+      "headline": "Shanghai's vice mayor arrives for the Twin City Forum and tells a Taipei banquet the two sides are 'one family'",
+      "headline_zh": "雙城論壇12/16登場　上海副市長盧山率團抵台",
+      "id": "shanghai-vice-mayor-arrives-twin-city-forum"
+    },
+    {
+      "beat": "politics",
+      "camps": [
+        "blue",
+        "green"
+      ],
+      "context": "The Kuomintang lost ground in the Nov. 28 local elections; its assets were frozen after 2016, and it relies on donations and state subsidies to run.",
+      "headline": "Kuomintang chair moves to mortgage her home to pay party staff as an ally's jibe adds to post-election strain",
+      "headline_zh": "獨家》國民黨12月薪水恐發不出  鄭麗文擬抵押自宅貸款2500萬",
+      "id": "kmt-chair-mortgage-staff-pay"
+    },
+    {
+      "beat": "politics",
+      "camps": [
+        "independent",
+        "green",
+        "blue"
+      ],
+      "context": "The opposition Kuomintang and Taiwan People's Party control the legislature, which has not yet passed the government's 2027 budget.",
+      "headline": "Governing party starts a 21-day countdown on the budget and NT$10,000 handout as the opposition sets its own agenda",
+      "headline_zh": "綠：總預算三讀期限倒數21天　籲藍白民生優先別再拖",
+      "id": "budget-countdown-cash-handout"
+    },
+    {
+      "beat": "economy",
+      "camps": [
+        "green",
+        "blue",
+        "independent"
+      ],
+      "context": "AI server exports have driven double-digit growth in Taiwan this year, while inflation has stayed above the central bank's 2 percent alert line since May.",
+      "headline": "Forecasters raise Taiwan's growth estimate to 13.1 percent and expect a central bank rate rise as stocks fall",
+      "headline_zh": "國泰臺大上修台灣今年GDP至13.1％ 估央行本週升息半碼",
+      "id": "growth-forecast-rate-rise-expected-stocks-fall"
+    }
+  ],
+  "week": "2026-12-14",
+  "written_hour": 22
+}

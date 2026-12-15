@@ -1,0 +1,278 @@
+{
+  "id": "budget-countdown-cash-handout",
+  "date": "2026-12-15",
+  "beat": "politics",
+  "headline": "Governing party starts a 21-day countdown on the budget and NT$10,000 handout as the opposition sets its own agenda",
+  "headline_zh": "綠：總預算三讀期限倒數21天　籲藍白民生優先別再拖",
+  "context": "The opposition Kuomintang and Taiwan People's Party control the legislature, which has not yet passed the government's 2027 budget.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "The 民進黨 (Democratic Progressive Party) said on Tuesday that the 立法院 (Legislative Yuan) had 21 days left to pass the 2027 central government general budget (總預算) if every citizen is to receive a NT$10,000 cash payment (普發) before the Lunar New Year, and urged the opposition to stop delaying. [1][2]",
+        "Its spokeswoman, 林楚茵 (Lin Chu-yin), said the budget sets aside NT$235.7 billion for the payment, which the government calls a share of the \"AI dividend,\" and that under the cabinet's plan, payments could begin before the holiday if the budget passes its third reading (三讀) by Jan. 5 and the president promulgates it by Jan. 20. [2][3] She said the budget also funds a growth allowance (成長津貼) of NT$5,000 a month for each child under 18, paid in full below age 6 and half paid, half saved in an account from 6 to 17. [2] The party said the opposition's call for NT$20,000 per person would be illegal and unconstitutional and would require borrowing, at a total cost of NT$470 billion. [1]",
+        "葉元之 (Yeh Yuan-chih), a legislator of the 國民黨 (Kuomintang), said the governing party was shifting the blame. On the education and culture committee, he said, the governing party's co-convener, who schedules three agencies' budgets, had reviewed only the Education Ministry's so far, and the review had also slowed because many legislators ran in the local elections, the China Times reported. [4]",
+        "The same day, the Kuomintang and the 民眾黨 (Taiwan People's Party) used their majority in the 程序委員會 (Procedure Committee) to adopt the Taiwan People's Party's draft agenda for floor sessions on Dec. 18 and Dec. 22, the Central News Agency reported. It proposes inviting Premier 卓榮泰 (Cho Jung-tai) and 游盈隆 (Michael You), chairman of the 中選會 (Central Election Commission), to report on failures in election administration (選務). It also lists a motion to halt approvals of solar panels on reservoirs and a proposed inquiry into public investment in a company on whose board a sister of the Democratic Progressive Party legislator 蘇巧慧 (Su Chiao-hui) sits. [5]",
+        "Mr. Cho told legislators that in the coming weeks the cabinet would explain the revenue allocation law (財劃法) to each newly elected county and city leader, the China Times reported. 陳素月 (Chen Su-yueh), a Democratic Progressive Party legislator who will become magistrate of Changhua, said she supported the cabinet's version of the law. [7]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "Tuesday was the first anniversary of Mr. Cho's refusal on Dec. 15, 2025, to countersign (不副署) the legislature's second revision of the revenue allocation law, which kept it from taking effect, the first such refusal. The Liberty Times reported that he has now declined to countersign 11 bills in all, including the opposition's special act for a NT$20,000 handout. [6]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "At a forum reported by the Liberty Times, 賴中強 (Lai Chung-chiang), convener of the Economic Democracy Union think tank, argued that the refusals had become a constitutional convention (憲政慣例), noting that the legislature had not taken the matter to the Constitutional Court. A law professor at National Central University said legislators would not want to topple the cabinet (倒閣) through a no-confidence vote because it would expose them to dissolution, and that only the next presidential and legislative elections could break the deadlock. [6]",
+        "The blue camp's reading differs: Mr. Yeh accused the governing party of emotional blackmail, using voters' unfamiliarity with legislative procedure to blame the opposition for slow review. [4]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Whether the budget will pass by Jan. 5 is unclear: the two sides blame each other for the pace of committee review. [1][4] The full legislature has yet to vote on the agenda for Dec. 18. [5]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "SETN, Liberty Times",
+      "text": "Carried the governing party's countdown and details of the payment plan, and gave space to scholars defending the premier's refusals to countersign."
+    },
+    {
+      "camp": "blue",
+      "outlets": "China Times, TVBS",
+      "text": "Gave the Kuomintang's rebuttal that slow committee scheduling by governing-party conveners was to blame, alongside the premier's outreach to new local leaders."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency",
+      "text": "Reported the countdown and the opposition's floor agenda side by side."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "綠：總預算三讀期限倒數21天　籲藍白民生優先別再拖",
+      "title_en": "DPP: 21 days left to pass the general budget; urges KMT and TPP to put livelihoods first",
+      "url": "https://www.cna.com.tw/news/aipl/202612150156.aspx",
+      "date": "2026-12-15"
+    },
+    {
+      "n": 2,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "總預算三讀目標剩21天！民進黨籲藍白：別讓一萬元紅包卡在立法院過年",
+      "title_en": "21 days left to pass the budget; DPP urges opposition not to let the NT$10,000 'red envelope' get stuck",
+      "url": "https://www.setn.com/news/1956114",
+      "date": "2026-12-15"
+    },
+    {
+      "n": 3,
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "普發1萬「大紅包」農曆年前領得到？民進黨揭關鍵：只剩21天",
+      "title_en": "Will the NT$10,000 payment arrive before Lunar New Year? DPP says only 21 days remain",
+      "url": "https://news.tvbs.com.tw/politics/4065739",
+      "date": "2026-12-15"
+    },
+    {
+      "n": 4,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "普發1萬年前領不到怪在野黨？葉元之嗆：綠為何不排案審查",
+      "title_en": "Blame the opposition if the NT$10,000 is late? Yeh Yuan-chih asks why the DPP has not scheduled reviews",
+      "url": "https://www.chinatimes.com/realtimenews/20261215003741-260407",
+      "date": "2026-12-15"
+    },
+    {
+      "n": 5,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "九合一選務爭議　藍白擬邀卓榮泰、游盈隆專案報告",
+      "title_en": "Election administration disputes: KMT and TPP plan to summon Cho Jung-tai and Michael You to report",
+      "url": "https://www.cna.com.tw/news/aipl/202612150247.aspx",
+      "date": "2026-12-15"
+    },
+    {
+      "n": 6,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "行政院長11次不副署擋惡法 學者：已形成憲政慣例 程序否決權算不上獨裁",
+      "title_en": "Premier has refused to countersign 11 times; scholars say it is now a constitutional convention, not dictatorship",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5673802",
+      "date": "2026-12-15"
+    },
+    {
+      "n": 7,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "卓揆將邀當選縣市首長談財劃法 陳素月：期待面對面溝通",
+      "title_en": "Premier to invite newly elected local leaders to discuss revenue law; Chen Su-yueh welcomes talks",
+      "url": "https://www.chinatimes.com/realtimenews/20261215004481-260407",
+      "date": "2026-12-15"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "民進黨",
+      "pinyin": "mín jìn dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ",
+      "en": "Democratic Progressive Party",
+      "note": "Democratic Progressive Party, Taiwan's governing party (green camp)."
+    },
+    {
+      "zh": "立法院",
+      "pinyin": "lì fǎ yuàn",
+      "zhuyin": "ㄌㄧˋ ㄈㄚˇ ㄩㄢˋ",
+      "en": "Legislative Yuan",
+      "note": "Legislative Yuan, Taiwan's parliament."
+    },
+    {
+      "zh": "總預算",
+      "pinyin": "zǒng yù suàn",
+      "zhuyin": "ㄗㄨㄥˇ ㄩˋ ㄙㄨㄢˋ",
+      "en": "general budget",
+      "note": "The central government's annual budget, which the legislature must approve."
+    },
+    {
+      "zh": "普發",
+      "pinyin": "pǔ fā",
+      "zhuyin": "ㄆㄨˇ ㄈㄚ",
+      "en": "universal payment",
+      "note": "A cash payment made to every citizen."
+    },
+    {
+      "zh": "林楚茵",
+      "pinyin": "Lín Chǔ yīn",
+      "zhuyin": "ㄌㄧㄣˊ ㄔㄨˇ ㄧㄣ",
+      "en": "Lin Chu-yin",
+      "note": "Democratic Progressive Party legislator."
+    },
+    {
+      "zh": "三讀",
+      "pinyin": "sān dú",
+      "zhuyin": "ㄙㄢ ㄉㄨˊ",
+      "en": "third reading",
+      "note": "The final legislative vote that passes a bill or budget."
+    },
+    {
+      "zh": "成長津貼",
+      "pinyin": "chéng zhǎng jīn tiē",
+      "zhuyin": "ㄔㄥˊ ㄓㄤˇ ㄐㄧㄣ ㄊㄧㄝ",
+      "en": "growth allowance",
+      "note": "The government's planned monthly payment for children under 18."
+    },
+    {
+      "zh": "葉元之",
+      "pinyin": "yè yuán zhī",
+      "zhuyin": "ㄧㄝˋ ㄩㄢˊ ㄓ",
+      "en": "Yeh Yuan-chih",
+      "note": "Kuomintang legislator from New Taipei."
+    },
+    {
+      "zh": "國民黨",
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "Kuomintang (KMT), the main opposition party (blue camp)."
+    },
+    {
+      "zh": "民眾黨",
+      "pinyin": "mín zhòng dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄓㄨㄥˋ ㄉㄤˇ",
+      "en": "Taiwan People's Party",
+      "note": "Taiwan People's Party (TPP), the smaller opposition party (white camp)."
+    },
+    {
+      "zh": "程序委員會",
+      "pinyin": "chéng xù wěi yuán huì",
+      "zhuyin": "ㄔㄥˊ ㄒㄩˋ ㄨㄟˇ ㄩㄢˊ ㄏㄨㄟˋ",
+      "en": "Procedure Committee",
+      "note": "The legislative committee that decides which bills reach the floor for a first reading."
+    },
+    {
+      "zh": "卓榮泰",
+      "pinyin": "zhuó róng tài",
+      "zhuyin": "ㄓㄨㄛˊ ㄖㄨㄥˊ ㄊㄞˋ",
+      "en": "Cho Jung-tai",
+      "note": "Premier of Taiwan, Democratic Progressive Party."
+    },
+    {
+      "zh": "游盈隆",
+      "pinyin": "Yóu Yínglóng",
+      "zhuyin": "ㄧㄡˊ ㄧㄥˊ ㄌㄨㄥˊ",
+      "en": "Michael You",
+      "note": "Chairman of the Central Election Commission since April 2026."
+    },
+    {
+      "zh": "中選會",
+      "pinyin": "zhōng xuǎn huì",
+      "zhuyin": "ㄓㄨㄥ ㄒㄩㄢˇ ㄏㄨㄟˋ",
+      "en": "Central Election Commission",
+      "note": "Central Election Commission, which runs and certifies elections and referendums."
+    },
+    {
+      "zh": "選務",
+      "pinyin": "xuǎn wù",
+      "zhuyin": "ㄒㄩㄢˇ ㄨˋ",
+      "en": "election administration",
+      "note": "The running of elections: ballots, polling stations, counting."
+    },
+    {
+      "zh": "蘇巧慧",
+      "pinyin": "sū qiǎo huì",
+      "zhuyin": "ㄙㄨ ㄑㄧㄠˇ ㄏㄨㄟˋ",
+      "en": "Su Chiao-hui",
+      "note": "Democratic Progressive Party legislator and candidate for mayor of New Taipei."
+    },
+    {
+      "zh": "財劃法",
+      "pinyin": "cái huà fǎ",
+      "zhuyin": "ㄘㄞˊ ㄏㄨㄚˋ ㄈㄚˇ",
+      "en": "revenue allocation law",
+      "note": "Short for the Act Governing the Allocation of Government Revenues and Expenditures, which divides tax money between central and local governments."
+    },
+    {
+      "zh": "陳素月",
+      "pinyin": "chén sù yuè",
+      "zhuyin": "ㄔㄣˊ ㄙㄨˋ ㄩㄝˋ",
+      "en": "Chen Su-yueh",
+      "note": "Democratic Progressive Party legislator elected magistrate of Changhua in 2026."
+    },
+    {
+      "zh": "不副署",
+      "pinyin": "bù fù shǔ",
+      "zhuyin": "ㄅㄨˋ ㄈㄨˋ ㄕㄨˇ",
+      "en": "refuse to countersign",
+      "note": "The premier's refusal to countersign a law, which keeps it from being promulgated."
+    },
+    {
+      "zh": "賴中強",
+      "pinyin": "lài zhōng qiáng",
+      "zhuyin": "ㄌㄞˋ ㄓㄨㄥ ㄑㄧㄤˊ",
+      "en": "Lai Chung-chiang",
+      "note": "Convener of the Economic Democracy Union, a civic think tank."
+    },
+    {
+      "zh": "憲政慣例",
+      "pinyin": "xiàn zhèng guàn lì",
+      "zhuyin": "ㄒㄧㄢˋ ㄓㄥˋ ㄍㄨㄢˋ ㄌㄧˋ",
+      "en": "constitutional convention",
+      "note": "An unwritten practice treated as part of constitutional order."
+    },
+    {
+      "zh": "倒閣",
+      "pinyin": "dǎo gé",
+      "zhuyin": "ㄉㄠˇ ㄍㄜˊ",
+      "en": "topple the cabinet",
+      "note": "A no-confidence vote against the premier; if it passes, the president may dissolve the legislature."
+    }
+  ],
+  "chart": null
+}
