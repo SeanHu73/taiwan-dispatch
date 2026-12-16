@@ -1,0 +1,329 @@
+{
+  "id": "kmt-caucus-march-deadline-2028-nominee",
+  "date": "2026-12-16",
+  "beat": "politics",
+  "headline": "Kuomintang lawmakers demand a 2028 presidential nominee by mid-March as the party chair meets Lu Shiow-yen",
+  "headline_zh": "藍黨團決議明年3月中旬前提總統參選人　最大誠意推藍白合",
+  "context": "The Kuomintang lost control of six cities and counties in the Nov. 28 local elections; the next presidential election is in 2028.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Legislators of the 國民黨 (Kuomintang), Taiwan's main opposition party, resolved on Wednesday that the party must nominate its candidate for the 2028 presidential election (總統大選) by mid-March 2027, and said it should work \"with the greatest sincerity and goodwill\" toward cooperation with the 民眾黨 (Taiwan People's Party), known as blue-white cooperation (藍白合) (translated). [1]",
+        "The statement, titled \"Taiwan Must Win,\" came out of the first meeting of the party's legislative caucus (黨團) since the Nov. 28 local elections, which lasted about two and a half hours, the United Daily News reported. [1][3] It said the opposition must not repeat the split of 2024. [1] 傅崐萁 (Fu Kun-chi), the caucus leader, called the local elections the hardest race in nearly 20 years and said the caucus would invite possible candidates to speak to its legislators. [1] Asked whether the deadline had been discussed with the party chair, he said, \"This is the caucus's autonomy\" (translated). [5]",
+        "許宇甄 (Hsu Yu-chen), the caucus secretary-general, said the party had lost six cities and counties with nearly six million people, and that 盧秀燕 (Lu Shiow-yen), the mayor of Taichung, was willing to shoulder the 2028 race. [2] The party's headquarters replied through 陳以信 (Chen Yi-hsin), head of its culture and communications committee, that meeting the deadline would require working backward through nomination rules, registration and primaries, all approved by the 中常會 (Central Standing Committee), and that the party's rules \"should not be set or scrapped for one person\" (translated). [12]",
+        "The same afternoon, the party chair, 鄭麗文 (Cheng Li-wun), met Ms. Lu behind closed doors at the party's Taichung office for about an hour. [4] Ms. Lu said only that \"comrades meeting was very pleasant\" (translated). [4] 鄭照新 (Cheng Chao-hsin), a deputy mayor of Taichung, said they discussed what he called suspected judicial unfairness during the election, developments in local councils and how to pick the strongest candidates for coming legislative by-elections (補選). [4] Citing people at the meeting, the United Daily News reported that Ms. Cheng said the party would draft (徵召) by-election candidates rather than hold primaries, and would coordinate with other opposition parties. [6]",
+        "黃國昌 (Huang Kuo-chang), chairman of the Taiwan People's Party, said he had met Ms. Lu last week and did not rule out working with the Kuomintang, but that the two parties' liaison channel was currently \"closed for business\" (translated). [7] He said he would welcome 管中閔 (Kuan Chung-ming), a former president of National Taiwan University, into his party. [7]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "Mr. Fu named 韓國瑜 (Han Kuo-yu), the legislative speaker; 蔣萬安 (Chiang Wan-an), the mayor of Taipei; 侯友宜 (Hou Yu-ih), the mayor of New Taipei; 張善政 (Chang San-cheng), the mayor of Taoyuan; and Ms. Cheng among the party's talent. [2] Ms. Lu will visit two temples in Taoyuan on Thursday with Kuomintang legislator 牛煦庭 (Niu Hsu-ting), a trip he said fulfilled a vow made during last year's recall campaign, China Times reported. [8]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Kuomintang legislator 徐巧芯 (Hsu Chiao-hsin) said legislators agreed that mid-March was a reasonable date that would allow time for coordination without putting too much pressure on anyone. [3] Mr. Niu told a talk show, as reported by SETN, that any choice later than Lunar New Year would be dangerous and that the party was in a last-stand position. [11] Mr. Huang said his party would set out its 2028 plans at a chair election platform presentation on Thursday, but that nominations could start only after a new central committee approves rules. [7]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Reports differ on who would choose the party's at-large legislators (不分區立委). The Central News Agency and the Liberty Times reported the statement as saying the nominee would decide the list and its order; SETN quoted Mr. Fu as saying the nominee and party headquarters would nominate together, and Ms. Hsu said the same, according to the United Daily News. [1][10][9][3] Accounts of the Cheng-Lu meeting put its length at about an hour or 50 minutes. [4][6]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times, SETN",
+      "text": "Reported the caucus statement and the Cheng-Lu meeting at length, and SETN headlined Kuomintang legislators' urgency over the nomination timetable."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, China Times",
+      "text": "Gave detailed accounts from inside the Cheng-Lu meeting, including their embrace, and carried the party headquarters' reply that the timetable must follow party rules."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency",
+      "text": "Reported the caucus statement, the headquarters' position and Mr. Huang's comments on cooperation side by side."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "藍黨團決議明年3月中旬前提總統參選人　最大誠意推藍白合",
+      "title_en": "KMT caucus resolves to name presidential candidate by mid-March, pushes blue-white cooperation",
+      "url": "https://www.cna.com.tw/news/aipl/202612160343.aspx",
+      "date": "2026-12-16"
+    },
+    {
+      "n": 2,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "許宇甄：盧秀燕有意承擔2028選戰　盼盡快有結論",
+      "title_en": "Hsu Yu-chen: Lu Shiow-yen willing to take on 2028 race, hopes for a quick conclusion",
+      "url": "https://www.cna.com.tw/news/aipl/202612160289.aspx",
+      "date": "2026-12-16"
+    },
+    {
+      "n": 3,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "藍黨團大會討論2.5小時 徐巧芯：不分區名單由黨中央與總統候選人共定",
+      "title_en": "KMT caucus meets for 2.5 hours; Hsu Chiao-hsin says at-large list to be set by headquarters and nominee together",
+      "url": "https://udn.com/news/story/125082/9944470",
+      "date": "2026-12-16"
+    },
+    {
+      "n": 4,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "鄭麗文赴台中會談　盧秀燕：相見愉快互相打氣",
+      "title_en": "Cheng Li-wun holds talks in Taichung; Lu Shiow-yen says meeting was pleasant",
+      "url": "https://www.cna.com.tw/news/aipl/202612160336.aspx",
+      "date": "2026-12-16"
+    },
+    {
+      "n": 5,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "國民黨團啟動2028布局 傅崐萁：將邀潛在總統人選座談",
+      "title_en": "KMT caucus starts 2028 planning; Fu Kun-chi to invite potential presidential candidates",
+      "url": "https://www.chinatimes.com/realtimenews/20261216004330-260407",
+      "date": "2026-12-16"
+    },
+    {
+      "n": 6,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "閉門會50分鐘內容曝！鄭麗文「姐妹抱抱」感謝盧秀燕輔選、談立委補選",
+      "title_en": "Inside the 50-minute closed meeting: Cheng Li-wun hugs Lu Shiow-yen, thanks her for campaigning, discusses by-elections",
+      "url": "https://udn.com/news/story/6656/9944678",
+      "date": "2026-12-16"
+    },
+    {
+      "n": 7,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "黃國昌證實與盧秀燕見面　歡迎管中閔加入民眾黨",
+      "title_en": "Huang Kuo-chang confirms meeting Lu Shiow-yen, welcomes Kuan Chung-ming to join TPP",
+      "url": "https://www.cna.com.tw/news/aipl/202612160356.aspx",
+      "date": "2026-12-16"
+    },
+    {
+      "n": 8,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "盧秀燕赴桃「還願」引聯想！牛煦庭：天王天后快表態",
+      "title_en": "Lu Shiow-yen's Taoyuan temple visit stirs speculation; Niu Hsu-ting urges heavyweights to declare",
+      "url": "https://www.chinatimes.com/realtimenews/20261216004594-260407",
+      "date": "2026-12-16"
+    },
+    {
+      "n": 9,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "國民黨團發共同聲明：明年3月中完成總統候選人提名、藍白應全面合作",
+      "title_en": "KMT caucus joint statement: presidential nomination by mid-March, full blue-white cooperation",
+      "url": "https://www.setn.com/news/1956870",
+      "date": "2026-12-16"
+    },
+    {
+      "n": 10,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "國民黨團聲明「台灣必須贏」：總統候選人明年3月提名 藍白須合作",
+      "title_en": "KMT caucus statement 'Taiwan Must Win': presidential nominee in March, blue and white must cooperate",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5674930",
+      "date": "2026-12-16"
+    },
+    {
+      "n": 11,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "急了！藍委催農曆年前決定2028總統人選　激動喊：怕屁啊",
+      "title_en": "Anxious: KMT legislator urges 2028 nominee before Lunar New Year",
+      "url": "https://www.setn.com/news/1956768",
+      "date": "2026-12-16"
+    },
+    {
+      "n": 12,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "立院黨團共同聲明決議…候選人和黨中央共提不分區名單 國民黨回應",
+      "title_en": "Caucus statement says nominee and headquarters jointly name at-large list; KMT headquarters responds",
+      "url": "https://udn.com/news/story/125082/9944634",
+      "date": "2026-12-16"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "國民黨",
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "Kuomintang (KMT), the main opposition party (blue camp)."
+    },
+    {
+      "zh": "總統大選",
+      "pinyin": "zǒng tǒng dà xuǎn",
+      "zhuyin": "ㄗㄨㄥˇ ㄊㄨㄥˇ ㄉㄚˋ ㄒㄩㄢˇ",
+      "en": "presidential election",
+      "note": "Taiwan's presidential election, next held in January 2028."
+    },
+    {
+      "zh": "民眾黨",
+      "pinyin": "mín zhòng dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄓㄨㄥˋ ㄉㄤˇ",
+      "en": "Taiwan People's Party",
+      "note": "Taiwan People's Party (TPP), the smaller opposition party (white camp)."
+    },
+    {
+      "zh": "藍白合",
+      "pinyin": "lán bái hé",
+      "zhuyin": "ㄌㄢˊ ㄅㄞˊ ㄏㄜˊ",
+      "en": "blue-white cooperation",
+      "note": "Alliance of the Kuomintang (blue) and the Taiwan People's Party (white)."
+    },
+    {
+      "zh": "黨團",
+      "pinyin": "dǎng tuán",
+      "zhuyin": "ㄉㄤˇ ㄊㄨㄢˊ",
+      "en": "caucus",
+      "note": "A party's organized group in a legislature or council."
+    },
+    {
+      "zh": "傅崐萁",
+      "pinyin": "fù kūn qí",
+      "zhuyin": "ㄈㄨˋ ㄎㄨㄣ ㄑㄧˊ",
+      "en": "Fu Kun-chi",
+      "note": "Kuomintang legislator from Hualien and leader of the party's legislative caucus."
+    },
+    {
+      "zh": "許宇甄",
+      "pinyin": "Xǔ Yǔzhēn",
+      "zhuyin": "ㄒㄩˇ ㄩˇ ㄓㄣ",
+      "en": "Hsu Yu-chen",
+      "note": "Kuomintang legislator and secretary-general of the party's legislative caucus."
+    },
+    {
+      "zh": "盧秀燕",
+      "pinyin": "lú xiù yàn",
+      "zhuyin": "ㄌㄨˊ ㄒㄧㄡˋ ㄧㄢˋ",
+      "en": "Lu Shiow-yen",
+      "note": "Mayor of Taichung, Kuomintang."
+    },
+    {
+      "zh": "陳以信",
+      "pinyin": "Chén Yǐxìn",
+      "zhuyin": "ㄔㄣˊ ㄧˇ ㄒㄧㄣˋ",
+      "en": "Chen Yi-hsin",
+      "note": "Director of the Kuomintang's Culture and Communications Committee."
+    },
+    {
+      "zh": "中常會",
+      "pinyin": "zhōng cháng huì",
+      "zhuyin": "ㄓㄨㄥ ㄔㄤˊ ㄏㄨㄟˋ",
+      "en": "Central Standing Committee",
+      "note": "The Kuomintang's main decision-making body, which meets weekly."
+    },
+    {
+      "zh": "鄭麗文",
+      "pinyin": "zhèng lì wén",
+      "zhuyin": "ㄓㄥˋ ㄌㄧˋ ㄨㄣˊ",
+      "en": "Cheng Li-wun",
+      "note": "Chairwoman of the Kuomintang."
+    },
+    {
+      "zh": "鄭照新",
+      "pinyin": "zhèng zhào xīn",
+      "zhuyin": "ㄓㄥˋ ㄓㄠˋ ㄒㄧㄣ",
+      "en": "Cheng Chao-hsin",
+      "note": "Deputy mayor of Taichung and an aide to Mayor Lu Shiow-yen."
+    },
+    {
+      "zh": "補選",
+      "pinyin": "bǔ xuǎn",
+      "zhuyin": "ㄅㄨˇ ㄒㄩㄢˇ",
+      "en": "by-election",
+      "note": "An election to fill a vacant seat."
+    },
+    {
+      "zh": "徵召",
+      "pinyin": "zhēng zhào",
+      "zhuyin": "ㄓㄥ ㄓㄠˋ",
+      "en": "to draft (a candidate)",
+      "note": "Nomination by party headquarters instead of a primary."
+    },
+    {
+      "zh": "黃國昌",
+      "pinyin": "huáng guó chāng",
+      "zhuyin": "ㄏㄨㄤˊ ㄍㄨㄛˊ ㄔㄤ",
+      "en": "Huang Kuo-chang",
+      "note": "Chairman of the Taiwan People's Party."
+    },
+    {
+      "zh": "管中閔",
+      "pinyin": "guǎn zhōng mǐn",
+      "zhuyin": "ㄍㄨㄢˇ ㄓㄨㄥ ㄇㄧㄣˇ",
+      "en": "Kuan Chung-ming",
+      "note": "Economist and former president of National Taiwan University."
+    },
+    {
+      "zh": "牛煦庭",
+      "pinyin": "niú xù tíng",
+      "zhuyin": "ㄋㄧㄡˊ ㄒㄩˋ ㄊㄧㄥˊ",
+      "en": "Niu Hsu-ting",
+      "note": "Kuomintang legislator and party spokesman."
+    },
+    {
+      "zh": "徐巧芯",
+      "pinyin": "xú qiǎo xīn",
+      "zhuyin": "ㄒㄩˊ ㄑㄧㄠˇ ㄒㄧㄣ",
+      "en": "Hsu Chiao-hsin",
+      "note": "Kuomintang legislator from Taipei."
+    },
+    {
+      "zh": "韓國瑜",
+      "pinyin": "hán guó yú",
+      "zhuyin": "ㄏㄢˊ ㄍㄨㄛˊ ㄩˊ",
+      "en": "Han Kuo-yu",
+      "note": "Speaker of the Legislative Yuan, Kuomintang."
+    },
+    {
+      "zh": "蔣萬安",
+      "pinyin": "jiǎng wàn ān",
+      "zhuyin": "ㄐㄧㄤˇ ㄨㄢˋ ㄢ",
+      "en": "Chiang Wan-an",
+      "note": "Mayor of Taipei, Kuomintang."
+    },
+    {
+      "zh": "侯友宜",
+      "pinyin": "hóu yǒu yí",
+      "zhuyin": "ㄏㄡˊ ㄧㄡˇ ㄧˊ",
+      "en": "Hou Yu-ih",
+      "note": "Outgoing mayor of New Taipei, Kuomintang."
+    },
+    {
+      "zh": "張善政",
+      "pinyin": "zhāng shàn zhèng",
+      "zhuyin": "ㄓㄤ ㄕㄢˋ ㄓㄥˋ",
+      "en": "Chang San-cheng",
+      "note": "Kuomintang mayor of Taoyuan."
+    },
+    {
+      "zh": "不分區立委",
+      "pinyin": "bù fēn qū lì wěi",
+      "zhuyin": "ㄅㄨˋ ㄈㄣ ㄑㄩ ㄌㄧˋ ㄨㄟˇ",
+      "en": "at-large legislators",
+      "note": "Legislators elected from party lists by proportional vote rather than in districts."
+    }
+  ],
+  "chart": null
+}

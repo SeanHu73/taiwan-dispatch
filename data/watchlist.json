@@ -1,19 +1,20 @@
 {
   "issues": [
     {
+      "id": "ai-supply-chain-and-export-controls",
       "active": true,
       "added_by": "claude",
       "ask": false,
       "beat": "economy",
-      "latest": "Lai announced a plan to draw US$100 billion over 10 years for at least 2 gigawatts of AI computing, and Reuters reported Huang Le stayed involved in Megaspeed for months after leaving.",
+      "latest": "PTS reported, citing Reuters, that Nvidia paused some chip exports to China; Xinhua said Trump told Xi the US was willing to export more chips; TSMC chose Texas's Brazos County for a new site.",
       "name": "AI supply chain and U.S. export controls",
       "priority": false,
       "status": "heating",
-      "updated": "2026-12-12",
-      "why": "AI server and chip exports are driving double-digit growth, and the statistics agency names new U.S. licensing rules as the main risk to its 2027 forecast.",
-      "id": "ai-supply-chain-and-export-controls"
+      "updated": "2026-12-16",
+      "why": "AI server and chip exports are driving double-digit growth, and the statistics agency names new U.S. licensing rules as the main risk to its 2027 forecast."
     },
     {
+      "id": "cash-handout-and-countersignature",
       "active": true,
       "added_by": "claude",
       "ask": false,
@@ -23,114 +24,114 @@
       "priority": false,
       "status": "heating",
       "updated": "2026-12-15",
-      "why": "The premier refused to sign the opposition's NT$20,000 handout, and the cabinet's NT$10,000 alternative depends on the legislature passing the 2027 budget by Jan. 5.",
-      "id": "cash-handout-and-countersignature"
+      "why": "The premier refused to sign the opposition's NT$20,000 handout, and the cabinet's NT$10,000 alternative depends on the legislature passing the 2027 budget by Jan. 5."
     },
     {
+      "id": "central-bank-rates-and-taiwan-dollar",
       "active": true,
       "added_by": "claude",
       "ask": false,
       "beat": "economy",
-      "latest": "The Cathay-NTU team expects a 12.5-basis-point rise at the Dec. 17 meeting, as do 63.6% of firms in a Commercial Times survey; the Taiwan dollar closed at 33.118 on Dec. 15.",
+      "latest": "The Taiwan dollar closed at 33.098 on Dec. 16, the eve of the central bank's rate decision.",
       "name": "Central bank rates and the Taiwan dollar",
       "priority": false,
       "status": "heating",
-      "updated": "2026-12-15",
-      "why": "The central bank meets in December with bankers split on a rate rise, while the Taiwan dollar has weakened despite record growth.",
-      "id": "central-bank-rates-and-taiwan-dollar"
+      "updated": "2026-12-16",
+      "why": "The central bank meets in December with bankers split on a rate rise, while the Taiwan dollar has weakened despite record growth."
     },
     {
+      "id": "china-pressure-and-pla-patrols",
       "active": true,
       "added_by": "claude",
       "ask": false,
       "beat": "cross-strait",
-      "latest": "Prosecutors opened 139 national security cases from January to November, above 2025's 107, and security officials said foreign information operations continued after the election.",
+      "latest": "Taipei rejected Xinhua's report that Trump told Xi the US does not support the ideas and actions of Taiwan's leader; the security bureau said it monitors 630-plus businesses near bases.",
       "name": "Chinese pressure around the elections and PLA patrols",
       "priority": false,
       "status": "heating",
-      "updated": "2026-12-14",
-      "why": "Officials report state media campaigns against a Taipei candidate, and joint combat readiness patrols were reported twice in one week.",
-      "id": "china-pressure-and-pla-patrols"
+      "updated": "2026-12-16",
+      "why": "Officials report state media campaigns against a Taipei candidate, and joint combat readiness patrols were reported twice in one week."
     },
     {
+      "id": "cross-border-repression-laws",
       "active": true,
       "added_by": "claude",
       "ask": false,
       "beat": "society",
-      "latest": "A court again granted bail, at NT$700,000 with an ankle monitor, to former CTi journalist Lin Chen-yu in a spy case; prosecutors said they would appeal.",
+      "latest": "Prosecutors' appeal against bail for former CTi journalist Lin Chen-yu was sent to the Kaohsiung branch of the High Court on Dec. 16.",
       "name": "Cross-border repression and the Anti-Infiltration Act",
       "priority": false,
-      "status": "heating",
-      "updated": "2026-12-15",
-      "why": "A Hong Kong gang member was jailed for attacking Akio Yaita, and the cabinet is planning Anti-Infiltration Act amendments and studying a foreign agent registry.",
-      "id": "cross-border-repression-laws"
+      "status": "steady",
+      "updated": "2026-12-16",
+      "why": "A Hong Kong gang member was jailed for attacking Akio Yaita, and the cabinet is planning Anti-Infiltration Act amendments and studying a foreign agent registry."
     },
     {
+      "id": "election-recounts-and-ballot-handling",
       "active": true,
       "added_by": "claude",
       "ask": false,
       "beat": "politics",
-      "latest": "The Hualien District Court's recount confirmed Yu Shu-chen's win by 238 votes instead of 357; Chang Chun plans a suit to void the result, and Douliu's 27-vote mayoral race is recounted on Dec. 16.",
+      "latest": "The Douliu mayoral recount of nearly 60,000 ballots narrowed the gap; the KMT side said the result did not flip and the DPP side will weigh a suit once the court publishes the count.",
       "name": "Election recounts and ballot handling",
       "priority": false,
       "status": "steady",
-      "updated": "2026-12-14",
-      "why": "Court recounts in Hualien and Yunlin could change two magistrate results, and disputes over ballot handling are spreading.",
-      "id": "election-recounts-and-ballot-handling"
+      "updated": "2026-12-16",
+      "why": "Court recounts in Hualien and Yunlin could change two magistrate results, and disputes over ballot handling are spreading."
     },
     {
+      "id": "election-results-and-party-fallout",
       "active": true,
       "added_by": "claude",
       "ask": false,
       "beat": "politics",
-      "latest": "Party officials said Cheng Li-wun is seeking a NT$25 million loan on her home to pay December staff salaries, as TPP chair Huang Kuo-chang said she had hired online influencers.",
+      "latest": "KMT legislators demanded a 2028 presidential nominee by mid-March as Cheng Li-wun met Lu Shiow-yen; Huang Kuo-chang said the KMT-TPP liaison channel is 'closed for business'.",
       "name": "Local election results and party fallout",
       "priority": false,
       "status": "heating",
-      "updated": "2026-12-15",
-      "why": "Counting begins at 4 p.m. on Nov. 28, and the outcomes in Taipei, New Taipei, Taichung and Kaohsiung will shape leadership questions in both major parties ahead of 2028.",
-      "id": "election-results-and-party-fallout"
+      "updated": "2026-12-16",
+      "why": "Counting begins at 4 p.m. on Nov. 28, and the outcomes in Taipei, New Taipei, Taichung and Kaohsiung will shape leadership questions in both major parties ahead of 2028."
     },
     {
+      "id": "electricity-rate-review",
       "active": true,
       "added_by": "claude",
       "ask": false,
       "beat": "energy",
-      "latest": "KMT legislator Weng Hsiao-ling said the premier now promises no fuel or power price rises only until Lunar New Year, against a legislative resolution for a freeze to January 2028; the rate committee meets Dec. 16.",
+      "latest": "The Dec. 16 review left prices unchanged at an average NT$3.7823 per kWh; the ministry backs a household freeze to January 2028, and industrial prices may be reviewed in April.",
       "name": "December electricity rate review",
       "priority": false,
       "status": "steady",
-      "updated": "2026-12-12",
-      "why": "The rate committee meets in December to set prices from Jan. 1 after Taipower calculated a 12.83 percent increase and received a NT$71.1 billion subsidy.",
-      "id": "electricity-rate-review"
+      "updated": "2026-12-16",
+      "why": "The rate committee meets in December to set prices from Jan. 1 after Taipower calculated a 12.83 percent increase and received a NT$71.1 billion subsidy."
     },
     {
+      "id": "legislative-by-elections-2027",
       "active": true,
       "added_by": "claude",
       "ask": false,
       "beat": "politics",
-      "latest": "TPP councilor Chiang Ho-shu said he would run in the Taichung Dali-Taiping by-election and proposed a poll with the KMT to pick one candidate; the TPP's Taichung branch said no final decision had been made.",
+      "latest": "The KMT will draft Yang Chen-wu in Kinmen, and UDN reported Cheng Li-wun wants drafted candidates rather than primaries, coordinated with other opposition parties.",
       "name": "Legislative by-elections after the local vote",
       "priority": false,
       "status": "heating",
-      "updated": "2026-12-13",
-      "why": "Eight district legislators won local posts, so by-elections are due within three months of the Dec. 25 inauguration and will test both parties' leadership before 2028.",
-      "id": "legislative-by-elections-2027"
+      "updated": "2026-12-16",
+      "why": "Eight district legislators won local posts, so by-elections are due within three months of the Dec. 25 inauguration and will test both parties' leadership before 2028."
     },
     {
+      "id": "lithuania-office-name-dispute",
       "active": true,
       "added_by": "claude",
-      "ask": false,
+      "ask": true,
       "beat": "world",
       "latest": "Lithuania's economy minister said Taiwan had failed to deliver on investment pledges; Taiwan's foreign ministry cited about 21 million euros invested.",
       "name": "Lithuania and the Taiwanese office's name",
       "priority": false,
-      "status": "heating",
+      "status": "cooling",
       "updated": "2026-12-11",
-      "why": "Lithuania's leaders say they could revoke the office's legal status unilaterally while Taipei refuses to rename it, and Vilnius wants to restore ties with Beijing.",
-      "id": "lithuania-office-name-dispute"
+      "why": "Lithuania's leaders say they could revoke the office's legal status unilaterally while Taipei refuses to rename it, and Vilnius wants to restore ties with Beijing."
     },
     {
+      "id": "luzhou-nursing-homes-investigation",
       "active": true,
       "added_by": "claude",
       "ask": true,
@@ -140,10 +141,10 @@
       "priority": false,
       "status": "cooling",
       "updated": "2026-12-07",
-      "why": "Prosecutors have yet to indict, the health ministry begins unannounced inspections of psychiatric nursing homes next week, and the city says it will seek repayment of placement fees.",
-      "id": "luzhou-nursing-homes-investigation"
+      "why": "Prosecutors have yet to indict, the health ministry begins unannounced inspections of psychiatric nursing homes next week, and the city says it will seek repayment of placement fees."
     },
     {
+      "id": "nuclear-power-referendum",
       "active": true,
       "added_by": "claude",
       "ask": false,
@@ -153,10 +154,10 @@
       "priority": false,
       "status": "steady",
       "updated": "2026-12-12",
-      "why": "The Nov. 28 vote decides whether the government must abandon its nuclear-free policy, and any reactor restart would still need safety reviews.",
-      "id": "nuclear-power-referendum"
+      "why": "The Nov. 28 vote decides whether the government must abandon its nuclear-free policy, and any reactor restart would still need safety reviews."
     },
     {
+      "id": "nurse-staffing-ratios",
       "active": true,
       "added_by": "claude",
       "ask": false,
@@ -166,10 +167,10 @@
       "priority": false,
       "status": "new",
       "updated": "2026-12-12",
-      "why": "Binding shift-by-shift patient caps start at medical centers in 2027, and hospitals warn of bed closures while nurses press for faster, fuller rules.",
-      "id": "nurse-staffing-ratios"
+      "why": "Binding shift-by-shift patient caps start at medical centers in 2027, and hospitals warn of bed closures while nurses press for faster, fuller rules."
     },
     {
+      "id": "south-africa-office-and-label-dispute",
       "active": true,
       "added_by": "claude",
       "ask": true,
@@ -179,49 +180,49 @@
       "priority": false,
       "status": "cooling",
       "updated": "2026-12-09",
-      "why": "South Africa has moved to downgrade and relocate Taiwan's office and now labels Taiwanese travelers 'Taiwan, China'; Taipei is weighing countermeasures, including on chips.",
-      "id": "south-africa-office-and-label-dispute"
+      "why": "South Africa has moved to downgrade and relocate Taiwan's office and now labels Taiwanese travelers 'Taiwan, China'; Taipei is weighing countermeasures, including on chips."
     },
     {
+      "id": "stabilization-fund-expansion",
       "active": true,
       "added_by": "claude",
       "ask": false,
       "beat": "economy",
-      "latest": "The Taiex fell 926 points to 36,102 on Dec. 15 as investment trusts sold NT$21.4 billion, which an analyst linked to ETF redemptions.",
+      "latest": "The Taiex closed more than 700 points higher on Dec. 16 after an intraday fall of over 1,250 points, with dealers suspecting the stabilization fund stepped in.",
       "name": "Stabilization fund expansion",
       "priority": false,
       "status": "steady",
-      "updated": "2026-12-15",
-      "why": "Legislators of both main parties want to raise the market-support fund's NT$500 billion limit to NT$1 trillion or NT$2 trillion as AI-driven swings shake the Taiex.",
-      "id": "stabilization-fund-expansion"
+      "updated": "2026-12-16",
+      "why": "Legislators of both main parties want to raise the market-support fund's NT$500 billion limit to NT$1 trillion or NT$2 trillion as AI-driven swings shake the Taiex."
     },
     {
+      "id": "taipei-shanghai-twin-city-forum",
       "active": true,
       "added_by": "claude",
       "ask": false,
       "beat": "cross-strait",
-      "latest": "Shanghai Vice Mayor Lu Shan arrived with about 100 people and told a Taipei banquet the two sides are 'one family'; the forum, with agreements on fashion and transport, opens Dec. 16.",
+      "latest": "The 17th forum closed on Dec. 16 with memorandums on fashion and transport; Chiang Wan-an urged fewer standoffs, and the MAC said Chinese military harassment had not eased.",
       "name": "Taipei-Shanghai Twin City Forum",
       "priority": false,
-      "status": "heating",
-      "updated": "2026-12-15",
-      "why": "Taipei plans to host the forum in mid- to late December, and the Mainland Affairs Council says it will not approve Shanghai Taiwan affairs officials at deputy director level or above.",
-      "id": "taipei-shanghai-twin-city-forum"
+      "status": "cooling",
+      "updated": "2026-12-16",
+      "why": "Taipei plans to host the forum in mid- to late December, and the Mainland Affairs Council says it will not approve Shanghai Taiwan affairs officials at deputy director level or above."
     },
     {
+      "id": "us-arms-sale-package",
       "active": true,
       "added_by": "claude",
       "ask": false,
       "beat": "world",
-      "latest": "Scholars quoted by the Central News Agency expect the US$14 billion package to be approved in batches after the Trump-Xi meeting, possibly before the new Congress sits on Jan. 3.",
+      "latest": "After the fourth Trump-Xi meeting, Tamkang's Ma Chun-wei told PTS that announcing the US$14 billion package later would keep a bargaining chip in Trump's hands.",
       "name": "Pending US$14 billion U.S. arms sale",
       "priority": false,
-      "status": "heating",
-      "updated": "2026-12-14",
-      "why": "President Trump says a decision is coming on a US$14 billion package that has waited through three meetings with Xi Jinping, who is due in Florida in mid-December.",
-      "id": "us-arms-sale-package"
+      "status": "steady",
+      "updated": "2026-12-16",
+      "why": "President Trump says a decision is coming on a US$14 billion package that has waited through three meetings with Xi Jinping, who is due in Florida in mid-December."
     },
     {
+      "id": "us-section-301-tariffs",
       "active": true,
       "added_by": "claude",
       "ask": true,
@@ -231,21 +232,33 @@
       "priority": false,
       "status": "cooling",
       "updated": "2026-12-02",
-      "why": "Comments are due Jan. 5 and hearings start Jan. 25, 2027, before Washington fixes final rates and Taiwan sends its trade agreement to the Legislature.",
-      "id": "us-section-301-tariffs"
+      "why": "Comments are due Jan. 5 and hearings start Jan. 25, 2027, before Washington fixes final rates and Taiwan sends its trade agreement to the Legislature."
     },
     {
+      "id": "xiamen-airport-and-kinmen-links",
       "active": true,
       "added_by": "claude",
       "ask": false,
       "beat": "cross-strait",
-      "latest": "Transport officials told CNA the aviation authority reached some consensus with China on Xiang'an airport airspace near Kinmen; details are due Dec. 17.",
+      "latest": "China's Taiwan Affairs Office said the Xiamen and Kinmen airports set up an operations coordination mechanism; Xiang'an opens Jan. 21, 2027, and Taiwan's aviation authority briefs on Dec. 17.",
       "name": "Xiamen's Xiang'an airport and Kinmen links",
       "priority": false,
       "status": "steady",
-      "updated": "2026-12-15",
-      "why": "Xiamen's new airport about three kilometers from Kinmen opens at the end of 2026, raising flight-safety and ferry questions, while Beijing presses for a Kinmen-Xiamen bridge Taipei has not approved.",
-      "id": "xiamen-airport-and-kinmen-links"
+      "updated": "2026-12-16",
+      "why": "Xiamen's new airport about three kilometers from Kinmen opens at the end of 2026, raising flight-safety and ferry questions, while Beijing presses for a Kinmen-Xiamen bridge Taipei has not approved."
+    },
+    {
+      "id": "kmt-2028-presidential-nomination",
+      "active": true,
+      "added_by": "claude",
+      "ask": false,
+      "beat": "politics",
+      "latest": "The caucus's 'Taiwan Must Win' statement set a mid-March deadline; party headquarters said the timetable must follow party rules.",
+      "name": "Kuomintang 2028 presidential nomination",
+      "priority": false,
+      "status": "new",
+      "updated": "2026-12-16",
+      "why": "The Kuomintang caucus wants a nominee by mid-March 2027, and the choice will shape talks with the Taiwan People's Party before the 2028 election."
     }
   ]
 }

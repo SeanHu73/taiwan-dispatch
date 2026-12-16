@@ -1,0 +1,196 @@
+{
+  "id": "electricity-prices-unchanged-taipower-subsidy",
+  "date": "2026-12-16",
+  "beat": "energy",
+  "headline": "Electricity prices stay unchanged after a NT$71.1 billion subsidy to Taipower, and the ministry backs a household freeze to 2028",
+  "headline_zh": "115年下半年電價不調整　經部支持民生電價凍漲至117年1月",
+  "context": "Taiwan's electricity prices are set twice a year by a review committee under the economy ministry; the state-owned Taipower has absorbed higher fuel costs to keep prices down.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "A review committee under Taiwan's 經濟部 (Ministry of Economic Affairs) decided on Wednesday to leave electricity prices (電價) unchanged, citing a NT$71.1 billion supplementary budget (追加預算) for the state-owned 台電 (Taiwan Power Company) that the legislature recently approved, the Central News Agency reported. [1] The average price stays at NT$3.7823 per kilowatt-hour before tax, or NT$2.89 for homes and NT$4.27 for industry including tax, said 賴建信 (Lai Chien-hsin), a deputy economy minister. [1]",
+        "The decision was made at the year's third meeting of the electricity price review committee (電價費率審議會), which ran more than two and a half hours, the Liberty Times reported. [3] The ministry said fuel prices rose this year because of the war in the Middle East, and that Taipower's review put the price needed to cover costs at NT$4.142 per kilowatt-hour, meaning it absorbs about NT$1.39 on each kilowatt-hour of household power. [1]",
+        "Mr. Lai said Taipower had absorbed more than NT$75 billion of household power costs this year and had lost NT$36.4 billion through November before the subsidy (撥補). [1] With the subsidy and income from its property, he said, the company might avoid a loss for the year or even show a surplus. [1]",
+        "When the 立法院 (Legislative Yuan) approved the subsidy in November, it attached a main resolution (主決議) calling for oil and household power prices to be frozen (凍漲) until the end of January 2028, the Central News Agency reported; the Liberty Times said the resolution covers homes using up to 500 kilowatt-hours a month and small shops using up to 1,500. [1][3] The ministry said it supports keeping household power (民生用電) prices from rising before January 2028 and would say so at both reviews next year, but that the committee makes the final decision. Asked whether he backed the resolution, Mr. Lai said he had not guaranteed a freeze on oil and power prices to the end of January 2028. [1]",
+        "Mr. Lai said the government hoped gasoline would not cost more next year than this year's peak of NT$33.9 a liter for 95-octane. [1] The ministry cited a U.S. Department of Energy forecast that oil would fall from US$96 a barrel in 2026 to US$85 in 2027. [1]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "Industry representatives at the meeting said industrial power prices were already above Taipower's costs and should not rise again, the United Daily News and China Times reported. [4][5] Committee members discussed how demand from AI data centers affects the price structure, the Liberty Times reported. [3]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "An unnamed person familiar with the matter told China Times that if fuel costs stay high, Taipower may review raising industrial prices in April, especially for chipmakers and AI data centers. [5] The United Daily News wrote that observers expect household prices to stay frozen until January 2028 if fuel prices do not swing sharply, with chipmakers and data centers the likely targets of any industrial review. [4] The 台灣氣候行動網絡 (Taiwan Climate Action Network) said a long freeze would hurt the energy transition (能源轉型), weaken incentives for companies to save power and squeeze Taipower, whose borrowing has reached NT$1.87 trillion; it said a blanket freeze is not a precise way to help poor households, noting that electricity's share for the poorest 10 percent of households averaged about 2.2 percent from 2016 to 2025. [2]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Taipower said it would still lose money in December and that the value of its property income awaits appraisal, the United Daily News reported; Mr. Lai put the property gains at NT$7 billion to NT$10 billion, according to the paper. [4] The ministry described the decision as covering the second half of 2026; the next reviews are due in April and October 2027. [1][5]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Headlined a double freeze for industry and households and reported that committee members said industrial prices were already above cost."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, China Times",
+      "text": "Stressed the timing before the central bank's rate decision and reported that industrial prices for chipmakers and AI data centers could be reviewed in April."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency",
+      "text": "Reported the ministry's figures in detail and carried a climate group's criticism that the freeze undermines the energy transition."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "115年下半年電價不調整　經部支持民生電價凍漲至117年1月",
+      "title_en": "No electricity price change for the second half of 2026; ministry backs household freeze to January 2028",
+      "url": "https://www.cna.com.tw/news/afe/202612160338.aspx",
+      "date": "2026-12-16"
+    },
+    {
+      "n": 2,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "電價凍漲　環團：不利能源轉型盼檢討",
+      "title_en": "Power price freeze hurts the energy transition, environmental group says",
+      "url": "https://www.cna.com.tw/news/ahel/202612160333.aspx",
+      "date": "2026-12-16"
+    },
+    {
+      "n": 3,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "台電711億元撥補到手 經部：產業、民生電價雙凍漲",
+      "title_en": "Taipower gets NT$71.1 billion; ministry freezes both industrial and household prices",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5674717",
+      "date": "2026-12-16"
+    },
+    {
+      "n": 4,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "到2028年1月前民生電價將凍漲？經濟部表態支持",
+      "title_en": "Household power prices frozen until January 2028? Economy ministry says it supports it",
+      "url": "https://udn.com/news/story/7238/9944596",
+      "date": "2026-12-16"
+    },
+    {
+      "n": 5,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "經濟部凍漲明年民生電價 產業電價是否調整四月檢討",
+      "title_en": "Ministry freezes household power prices next year; industrial prices to be reviewed in April",
+      "url": "https://www.chinatimes.com/realtimenews/20261216004470-260410",
+      "date": "2026-12-16"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "經濟部",
+      "pinyin": "jīng jì bù",
+      "zhuyin": "ㄐㄧㄥ ㄐㄧˋ ㄅㄨˋ",
+      "en": "Ministry of Economic Affairs",
+      "note": "Ministry of Economic Affairs."
+    },
+    {
+      "zh": "電價",
+      "pinyin": "diàn jià",
+      "zhuyin": "ㄉㄧㄢˋ ㄐㄧㄚˋ",
+      "en": "electricity price",
+      "note": "Set by the economics ministry at periodic rate reviews."
+    },
+    {
+      "zh": "追加預算",
+      "pinyin": "zhuī jiā yù suàn",
+      "zhuyin": "ㄓㄨㄟ ㄐㄧㄚ ㄩˋ ㄙㄨㄢˋ",
+      "en": "supplementary budget",
+      "note": "Extra spending approved on top of the annual budget."
+    },
+    {
+      "zh": "台電",
+      "pinyin": "tái diàn",
+      "zhuyin": "ㄊㄞˊ ㄉㄧㄢˋ",
+      "en": "Taiwan Power Company",
+      "note": "Taiwan Power Company (Taipower), the state-run electricity utility."
+    },
+    {
+      "zh": "賴建信",
+      "pinyin": "lài jiàn xìn",
+      "zhuyin": "ㄌㄞˋ ㄐㄧㄢˋ ㄒㄧㄣˋ",
+      "en": "Lai Chien-hsin",
+      "note": "Vice minister of economic affairs."
+    },
+    {
+      "zh": "電價費率審議會",
+      "pinyin": "diàn jià fèi lǜ shěn yì huì",
+      "zhuyin": "ㄉㄧㄢˋ ㄐㄧㄚˋ ㄈㄟˋ ㄌㄩˋ ㄕㄣˇ ㄧˋ ㄏㄨㄟˋ",
+      "en": "electricity price review committee",
+      "note": "The economy ministry committee that reviews power prices, usually in spring and autumn."
+    },
+    {
+      "zh": "撥補",
+      "pinyin": "bō bǔ",
+      "zhuyin": "ㄅㄛ ㄅㄨˇ",
+      "en": "subsidy, government top-up",
+      "note": "Money the government transfers to cover a state company's losses."
+    },
+    {
+      "zh": "立法院",
+      "pinyin": "lì fǎ yuàn",
+      "zhuyin": "ㄌㄧˋ ㄈㄚˇ ㄩㄢˋ",
+      "en": "Legislative Yuan",
+      "note": "Legislative Yuan, Taiwan's parliament."
+    },
+    {
+      "zh": "主決議",
+      "pinyin": "zhǔ jué yì",
+      "zhuyin": "ㄓㄨˇ ㄐㄩㄝˊ ㄧˋ",
+      "en": "main resolution",
+      "note": "A resolution the legislature attaches to a bill or budget, stating conditions or demands."
+    },
+    {
+      "zh": "凍漲",
+      "pinyin": "dòng zhǎng",
+      "zhuyin": "ㄉㄨㄥˋ ㄓㄤˇ",
+      "en": "price freeze",
+      "note": "Holding a regulated price, such as power or fuel, at its current level."
+    },
+    {
+      "zh": "民生用電",
+      "pinyin": "mín shēng yòng diàn",
+      "zhuyin": "ㄇㄧㄣˊ ㄕㄥ ㄩㄥˋ ㄉㄧㄢˋ",
+      "en": "household electricity",
+      "note": "Power used by homes and small shops, as opposed to industry."
+    },
+    {
+      "zh": "台灣氣候行動網絡",
+      "pinyin": "tái wān qì hòu xíng dòng wǎng luò",
+      "zhuyin": "ㄊㄞˊ ㄨㄢ ㄑㄧˋ ㄏㄡˋ ㄒㄧㄥˊ ㄉㄨㄥˋ ㄨㄤˇ ㄌㄨㄛˋ",
+      "en": "Taiwan Climate Action Network",
+      "note": "An environmental group that studies climate and energy policy."
+    },
+    {
+      "zh": "能源轉型",
+      "pinyin": "néng yuán zhuǎn xíng",
+      "zhuyin": "ㄋㄥˊ ㄩㄢˊ ㄓㄨㄢˇ ㄒㄧㄥˊ",
+      "en": "energy transition",
+      "note": "The shift from fossil fuels toward renewable energy."
+    }
+  ],
+  "chart": null
+}

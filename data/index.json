@@ -1,5 +1,6 @@
 {
   "editions": [
+    "2026-12-16",
     "2026-12-15",
     "2026-12-14",
     "2026-12-13",
@@ -21,6 +22,7 @@
     "2026-11-27"
   ],
   "linkdays": [
+    "2026-12-16",
     "2026-12-15",
     "2026-12-14",
     "2026-12-13",
@@ -163,6 +165,12 @@
       "kmt-chair-mortgage-staff-pay",
       "budget-countdown-cash-handout",
       "growth-forecast-rate-rise-expected-stocks-fall"
+    ],
+    "2026-12-16": [
+      "taipei-rejects-xinhua-trump-xi-account",
+      "taiwan-japan-economic-framework-arrangement",
+      "electricity-prices-unchanged-taipower-subsidy",
+      "kmt-caucus-march-deadline-2028-nominee"
     ]
   },
   "context": [

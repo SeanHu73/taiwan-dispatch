@@ -1,0 +1,301 @@
+{
+  "id": "taipei-rejects-xinhua-trump-xi-account",
+  "date": "2026-12-16",
+  "beat": "cross-strait",
+  "headline": "Taipei rejects Beijing's account that Trump told Xi he does not support Taiwan's leader, as the Twin City Forum closes",
+  "headline_zh": "川習4會　陸委會：台海現狀不因中共錯假敘事改變",
+  "context": "Donald Trump and Xi Jinping met four times in 2026; after each meeting Chinese state media have published accounts of what was said about Taiwan.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Taiwan's government on Wednesday rejected a Chinese state media account that said President Trump told China's leader, 習近平 (Xi Jinping), at a dinner in Miami that the United States did not support the ideas and actions of Taiwan's leader. [2][3] The 外交部 (Ministry of Foreign Affairs) called the report Beijing's usual \"cognitive operation\" aimed at misleading the world about American policy toward Taiwan (translated). [2][3]",
+        "Mr. Trump hosted Mr. Xi for dinner on Tuesday evening, U.S. time, after the Group of 20 summit in Miami ended, their fourth meeting (川習會) this year. [1][2] The White House had not issued a statement on the meeting as of Wednesday evening, the Public Television Service reported. [5] The Xinhua news agency said Mr. Xi set out China's position on Taiwan and that Mr. Trump said U.S. policy toward Taiwan (對台政策) was unchanged and that Washington \"does not support the ideas and actions of the leader of the Taiwan region\" (translated). [1][3]",
+        "The 陸委會 (Mainland Affairs Council) said the Republic of China and the People's Republic of China are not subordinate to each other, which it called the status quo (現狀) that what it described as the Chinese Communist Party's false narrative would not change. It accused Beijing of cognitive warfare (認知戰). \"No amount of lies can change the facts,\" the council said (translated). [1][4]",
+        "In Taipei, the annual 雙城論壇 (Twin City Forum) with Shanghai ended the same day. 蔣萬安 (Chiang Wan-an), the mayor of Taipei, said in his closing remarks: \"The less we hear the roar of aircraft and vessels from both sides of the Taiwan Strait and the fewer confrontations (對峙) we see, the more shared good and beauty will come from peaceful dialogue between our two cities.\" [7] Asked whether he was blaming Taiwan as well, Mr. Chiang said he strongly condemned military aircraft or warships harassing Taiwan. [7] The cities signed two memorandums, on fashion and transport, bringing the total to 51 since 2010, the Central News Agency reported. [7]",
+        "陳斌華 (Chen Binhua), a spokesman for China's 國台辦 (Taiwan Affairs Office), said, \"I have no comment on Mr. Chiang's remarks.\" [7][8] The Mainland Affairs Council said Chinese military harassment had not eased in recent days and that \"the public can judge for itself whether the forum has improved cross-strait relations.\" [7][8] A governing-party legislator, 林俊憲 (Lin Chun-hsien), mocked Beijing for not calling Mr. Chiang mayor, while Kuomintang legislator 翁曉玲 (Weng Hsiao-ling) said his words reflected Taiwanese people's wish for peace. [9][10]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "After the leaders' Nov. 19 meeting in Shenzhen, Xinhua reported that Mr. Trump said the United States \"does not support Taiwan independence.\" [11] 張五岳 (Chang Wu-ueh), a senior adviser at Tamkang University's cross-strait center, said then that Beijing has long wanted Washington to change \"does not support\" to \"opposes,\" and that \"does not support\" had been the American position since 1998. [11]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Attention has turned to a pending US$14 billion arms sale (軍售) to Taiwan, the Public Television Service reported. 馬準威 (Ma Chun-wei), an assistant professor at Tamkang University, told the broadcaster that with U.S.-China trade talks unsettled, announcing the sale later would be more rational for Mr. Trump because it keeps a bargaining chip in hand, though the contest between the two American parties over the issue was a variable (translated). [5] 蔡明彥 (Tsai Ming-yen), director-general of the 國安局 (National Security Bureau), said whether the U.S.-China trade truce is extended would be the \"thermometer\" for reading the meeting (translated). [5] The truce is due to expire on Jan. 10, and the U.S. trade representative, Jamieson Greer, said it could be extended briefly, the broadcaster reported. [6]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The White House had not released its own account of the dinner by Wednesday evening, so the reported wording on Taiwan comes from Xinhua alone. [5][6] Taiwan's defense ministry reported two Chinese military aircraft sorties, seven naval vessels and one government ship around Taiwan in the 24 hours to 6 a.m. Wednesday, the Central News Agency reported; the Taipei Times reported that Chinese military activity continued during the Shanghai delegation's visit. [7][12]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times, Taipei Times",
+      "text": "Led with the council's rebuttal of Xinhua and gave space to Mr. Lin's mockery of Beijing for calling Mr. Chiang \"Mr.\" rather than mayor; the Taipei Times stressed that Chinese military activity continued during the forum."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, China Times",
+      "text": "Reported the council's rebuttal without comment; China Times highlighted Ms. Weng's praise for Mr. Chiang's remarks; she said both governments needed to reduce hostility."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Focus Taiwan, Public Television Service",
+      "text": "Set out both ministries' statements and Beijing's response, and added that the White House had released nothing on the Taiwan exchange, along with analysts' views on the arms sale."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "川習4會　陸委會：台海現狀不因中共錯假敘事改變",
+      "title_en": "Fourth Trump-Xi meeting: MAC says the Taiwan Strait status quo will not change because of the CCP's false narrative",
+      "url": "https://www.cna.com.tw/news/acn/202612160325.aspx",
+      "date": "2026-12-16"
+    },
+    {
+      "n": 2,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "川習4會　外交部：北京誤導國際有關美國對台政策認知",
+      "title_en": "Fourth Trump-Xi meeting: Foreign ministry says Beijing is misleading the world about U.S. Taiwan policy",
+      "url": "https://www.cna.com.tw/news/aipl/202612160278.aspx",
+      "date": "2026-12-16"
+    },
+    {
+      "n": 3,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "川普不支持台灣領導人想法？陸委會轟中共在川習會操作",
+      "title_en": "Trump does not support Taiwan's leader's ideas? MAC slams CCP manipulation of the Trump-Xi meeting",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5674915",
+      "date": "2026-12-16"
+    },
+    {
+      "n": 4,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "新華社稱川普不支持台灣領導人舉動 陸委會批：操作對台錯誤敘事",
+      "title_en": "Xinhua says Trump does not support Taiwan leader's actions; MAC says Beijing is pushing a false narrative",
+      "url": "https://udn.com/news/story/7331/9944400",
+      "date": "2026-12-16"
+    },
+    {
+      "n": 5,
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "中方公布川習四會談及台灣與晶片 白宮尚未發布會談聲明",
+      "title_en": "China says fourth Trump-Xi meeting covered Taiwan and chips; White House has not issued a statement",
+      "url": "https://news.pts.org.tw/article/840362",
+      "date": "2026-12-16"
+    },
+    {
+      "n": 6,
+      "outlet": "Public Television Service",
+      "lean": "independent",
+      "title": "G20峰會落幕 川習四會晚宴會談2.5小時",
+      "title_en": "G20 summit ends; fourth Trump-Xi meeting held over a 2.5-hour dinner",
+      "url": "https://news.pts.org.tw/article/840363",
+      "date": "2026-12-16"
+    },
+    {
+      "n": 7,
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Taipei mayor urges fewer cross-strait standoffs, MAC responds",
+      "title_en": "Taipei mayor urges fewer cross-strait standoffs, MAC responds",
+      "url": "https://focustaiwan.tw/politics/202612160018",
+      "date": "2026-12-16"
+    },
+    {
+      "n": 8,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "評價雙城論壇  陸委會：中共未停止對台武力威嚇",
+      "title_en": "Assessing the Twin City Forum, MAC says the CCP has not stopped military intimidation of Taiwan",
+      "url": "https://www.cna.com.tw/news/acn/202612160243.aspx",
+      "date": "2026-12-16"
+    },
+    {
+      "n": 9,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "雙城論壇談和平！國台辦僅稱「蔣先生」 林俊憲酸：連聲市長都聽不見",
+      "title_en": "Peace talk at the Twin City Forum, but the TAO only says 'Mr. Chiang'; Lin Chun-hsien mocks: not even a 'mayor'",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5674905",
+      "date": "2026-12-16"
+    },
+    {
+      "n": 10,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "蔣萬安雙城論壇籲減少機艦對峙  她讚：反映台灣人民共同心聲",
+      "title_en": "Chiang calls for fewer aircraft and ship standoffs at the Twin City Forum; legislator says it reflects Taiwanese people's shared wish",
+      "url": "https://www.chinatimes.com/realtimenews/20261216004209-260407",
+      "date": "2026-12-16"
+    },
+    {
+      "n": 11,
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "China's claim on Trump's Taiwan stance signals no U.S. policy shift: Scholars",
+      "title_en": "China's claim on Trump's Taiwan stance signals no U.S. policy shift: Scholars",
+      "url": "https://focustaiwan.tw/politics/202611230018",
+      "date": "2026-11-23"
+    },
+    {
+      "n": 12,
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "Chiang calls for less confrontation with China at Twin-City forum",
+      "title_en": "Chiang calls for less confrontation with China at Twin-City forum",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/16/2003869576",
+      "date": "2026-12-16"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "習近平",
+      "pinyin": "xí jìn píng",
+      "zhuyin": "ㄒㄧˊ ㄐㄧㄣˋ ㄆㄧㄥˊ",
+      "en": "Xi Jinping",
+      "note": "Leader of China and the Chinese Communist Party."
+    },
+    {
+      "zh": "外交部",
+      "pinyin": "wàijiāobù",
+      "zhuyin": "ㄨㄞˋ ㄐㄧㄠ ㄅㄨˋ",
+      "en": "Ministry of Foreign Affairs",
+      "note": "Taiwan's foreign ministry."
+    },
+    {
+      "zh": "川習會",
+      "pinyin": "chuān xí huì",
+      "zhuyin": "ㄔㄨㄢ ㄒㄧˊ ㄏㄨㄟˋ",
+      "en": "Trump-Xi meeting",
+      "note": "Press shorthand for a meeting between Donald Trump (川普) and Xi Jinping."
+    },
+    {
+      "zh": "對台政策",
+      "pinyin": "duì tái zhèng cè",
+      "zhuyin": "ㄉㄨㄟˋ ㄊㄞˊ ㄓㄥˋ ㄘㄜˋ",
+      "en": "Taiwan policy",
+      "note": "A government's policy toward Taiwan; in the news usually the United States' policy."
+    },
+    {
+      "zh": "陸委會",
+      "pinyin": "lù wěi huì",
+      "zhuyin": "ㄌㄨˋ ㄨㄟˇ ㄏㄨㄟˋ",
+      "en": "Mainland Affairs Council",
+      "note": "Mainland Affairs Council, the cabinet agency for China policy."
+    },
+    {
+      "zh": "認知戰",
+      "pinyin": "rèn zhī zhàn",
+      "zhuyin": "ㄖㄣˋ ㄓ ㄓㄢˋ",
+      "en": "cognitive warfare",
+      "note": "Taiwan's term for Chinese efforts to shape opinion through propaganda and disinformation."
+    },
+    {
+      "zh": "現狀",
+      "pinyin": "xiàn zhuàng",
+      "zhuyin": "ㄒㄧㄢˋ ㄓㄨㄤˋ",
+      "en": "status quo",
+      "note": "The existing situation across the Taiwan Strait, which all sides claim to defend while defining it differently."
+    },
+    {
+      "zh": "雙城論壇",
+      "pinyin": "shuāng chéng lùn tán",
+      "zhuyin": "ㄕㄨㄤ ㄔㄥˊ ㄌㄨㄣˋ ㄊㄢˊ",
+      "en": "Twin City Forum",
+      "note": "The annual Taipei-Shanghai city forum."
+    },
+    {
+      "zh": "蔣萬安",
+      "pinyin": "jiǎng wàn ān",
+      "zhuyin": "ㄐㄧㄤˇ ㄨㄢˋ ㄢ",
+      "en": "Chiang Wan-an",
+      "note": "Mayor of Taipei, Kuomintang."
+    },
+    {
+      "zh": "對峙",
+      "pinyin": "duì zhì",
+      "zhuyin": "ㄉㄨㄟˋ ㄓˋ",
+      "en": "standoff, confrontation",
+      "note": "Two sides facing off; used for military standoffs in the Taiwan Strait."
+    },
+    {
+      "zh": "國台辦",
+      "pinyin": "guó tái bàn",
+      "zhuyin": "ㄍㄨㄛˊ ㄊㄞˊ ㄅㄢˋ",
+      "en": "Taiwan Affairs Office",
+      "note": "Taiwan Affairs Office, Beijing's agency for Taiwan policy."
+    },
+    {
+      "zh": "陳斌華",
+      "pinyin": "chén bīn huá",
+      "zhuyin": "ㄔㄣˊ ㄅㄧㄣ ㄏㄨㄚˊ",
+      "en": "Chen Binhua",
+      "note": "Spokesman for China's Taiwan Affairs Office."
+    },
+    {
+      "zh": "張五岳",
+      "pinyin": "zhāng wǔ yuè",
+      "zhuyin": "ㄓㄤ ㄨˇ ㄩㄝˋ",
+      "en": "Chang Wu-ueh",
+      "note": "Senior adviser at Tamkang University's cross-strait relations center."
+    },
+    {
+      "zh": "軍售",
+      "pinyin": "jūn shòu",
+      "zhuyin": "ㄐㄩㄣ ㄕㄡˋ",
+      "en": "arms sale",
+      "note": "Sales of U.S. weapons to Taiwan, which Washington approves package by package."
+    },
+    {
+      "zh": "馬準威",
+      "pinyin": "mǎ zhǔn wēi",
+      "zhuyin": "ㄇㄚˇ ㄓㄨㄣˇ ㄨㄟ",
+      "en": "Ma Chun-wei",
+      "note": "Assistant professor of international affairs and strategic studies at Tamkang University."
+    },
+    {
+      "zh": "蔡明彥",
+      "pinyin": "cài míng yàn",
+      "zhuyin": "ㄘㄞˋ ㄇㄧㄥˊ ㄧㄢˋ",
+      "en": "Tsai Ming-yen",
+      "note": "Director-general of Taiwan's National Security Bureau."
+    },
+    {
+      "zh": "國安局",
+      "pinyin": "guó ān jú",
+      "zhuyin": "ㄍㄨㄛˊ ㄢ ㄐㄩˊ",
+      "en": "National Security Bureau",
+      "note": "National Security Bureau, Taiwan's main intelligence agency."
+    },
+    {
+      "zh": "林俊憲",
+      "pinyin": "Lín Jùnxiàn",
+      "zhuyin": "ㄌㄧㄣˊ ㄐㄩㄣˋ ㄒㄧㄢˋ",
+      "en": "Lin Chun-hsien",
+      "note": "Democratic Progressive Party legislator."
+    },
+    {
+      "zh": "翁曉玲",
+      "pinyin": "wēng xiǎo líng",
+      "zhuyin": "ㄨㄥ ㄒㄧㄠˇ ㄌㄧㄥˊ",
+      "en": "Weng Hsiao-ling",
+      "note": "Kuomintang legislator and law professor."
+    }
+  ],
+  "chart": null
+}

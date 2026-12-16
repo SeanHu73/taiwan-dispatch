@@ -1,0 +1,70 @@
+{
+  "audit": {
+    "checked": 146,
+    "corrected": 10,
+    "removed": 8
+  },
+  "blocked": [
+    "The Reporter (twreporter.org) - the home page loads its article list by script; no article could be found or read",
+    "Reuters copy on investing.com - page returned no article text; the same Reuters report was read as carried by The Standard",
+    "Taipei Times latest-news page (taipeitimes.com/News/latest) - HTTP 404; articles were reached from the home page instead",
+    "FTV, Storm Media, The News Lens, CommonWealth, Nikkei Asia, BBC, The Guardian, NHK and The Diplomat - not reached this run (not attempted; earlier runs found several blocked or paywalled)",
+    "Xinhua - its readout of the Dec. 15 Trump-Xi dinner was not found by search; its wording is cited as reported by CNA, Liberty Times, United Daily News and PTS"
+  ],
+  "date": "2026-12-16",
+  "sentence": "Taipei rejects Beijing's account of what Trump told Xi about Taiwan, Taiwan and Japan sign an economic framework, power prices stay frozen, and Kuomintang lawmakers demand a nominee by March.",
+  "source_count": 104,
+  "stories": [
+    {
+      "beat": "cross-strait",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ],
+      "context": "Donald Trump and Xi Jinping met four times in 2026; after each meeting Chinese state media have published accounts of what was said about Taiwan.",
+      "headline": "Taipei rejects Beijing's account that Trump told Xi he does not support Taiwan's leader, as the Twin City Forum closes",
+      "headline_zh": "川習4會　陸委會：台海現狀不因中共錯假敘事改變",
+      "id": "taipei-rejects-xinhua-trump-xi-account"
+    },
+    {
+      "beat": "world",
+      "camps": [
+        "blue",
+        "green",
+        "independent",
+        "international"
+      ],
+      "context": "Taiwan and Japan have no formal diplomatic ties; quasi-official associations in Taipei and Tokyo sign agreements on their behalf, and Taiwan has long sought a free trade deal with Japan.",
+      "headline": "Taiwan and Japan sign an economic framework arrangement covering five areas of cooperation",
+      "headline_zh": "台日簽署經濟架構協議　聚焦經濟韌性與創新等5優先領域",
+      "id": "taiwan-japan-economic-framework-arrangement"
+    },
+    {
+      "beat": "energy",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ],
+      "context": "Taiwan's electricity prices are set twice a year by a review committee under the economy ministry; the state-owned Taipower has absorbed higher fuel costs to keep prices down.",
+      "headline": "Electricity prices stay unchanged after a NT$71.1 billion subsidy to Taipower, and the ministry backs a household freeze to 2028",
+      "headline_zh": "115年下半年電價不調整　經部支持民生電價凍漲至117年1月",
+      "id": "electricity-prices-unchanged-taipower-subsidy"
+    },
+    {
+      "beat": "politics",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ],
+      "context": "The Kuomintang lost control of six cities and counties in the Nov. 28 local elections; the next presidential election is in 2028.",
+      "headline": "Kuomintang lawmakers demand a 2028 presidential nominee by mid-March as the party chair meets Lu Shiow-yen",
+      "headline_zh": "藍黨團決議明年3月中旬前提總統參選人　最大誠意推藍白合",
+      "id": "kmt-caucus-march-deadline-2028-nominee"
+    }
+  ],
+  "week": "2026-12-14",
+  "written_hour": 22
+}

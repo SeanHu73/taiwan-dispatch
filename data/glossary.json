@@ -88,7 +88,8 @@
         "2026-12-03--beijing-taitung-fruit-after-vote",
         "2026-12-10--mac-132-lose-status-entertainers-warned",
         "2026-12-14--national-security-cases-pass-last-year",
-        "2026-12-15--shanghai-vice-mayor-arrives-twin-city-forum"
+        "2026-12-15--shanghai-vice-mayor-arrives-twin-city-forum",
+        "2026-12-16--taipei-rejects-xinhua-trump-xi-account"
       ]
     },
     "台灣民主實驗室": {
@@ -155,7 +156,8 @@
         "2026-12-14--kmt-nomination-timing-feud",
         "2026-12-15--shanghai-vice-mayor-arrives-twin-city-forum",
         "2026-12-15--kmt-chair-mortgage-staff-pay",
-        "2026-12-15--budget-countdown-cash-handout"
+        "2026-12-15--budget-countdown-cash-handout",
+        "2026-12-16--kmt-caucus-march-deadline-2028-nominee"
       ]
     },
     "傅崐萁": {
@@ -168,7 +170,8 @@
         "2026-11-27--china-interference-warnings-election-eve",
         "2026-11-28--hualien-yunlin-too-close-to-call",
         "2026-12-06--kmt-tpp-alliance-strains-vote-count-questions",
-        "2026-12-14--hualien-recount-confirms-yu"
+        "2026-12-14--hualien-recount-confirms-yu",
+        "2026-12-16--kmt-caucus-march-deadline-2028-nominee"
       ]
     },
     "中山大學": {
@@ -199,7 +202,8 @@
         "2026-12-08--twin-city-forum-shanghai-delegation-approved",
         "2026-12-10--mac-132-lose-status-entertainers-warned",
         "2026-12-11--sef-staff-refused-entertainers-citizenship",
-        "2026-12-15--shanghai-vice-mayor-arrives-twin-city-forum"
+        "2026-12-15--shanghai-vice-mayor-arrives-twin-city-forum",
+        "2026-12-16--taipei-rejects-xinhua-trump-xi-account"
       ]
     },
     "國安局": {
@@ -209,7 +213,8 @@
       "note": "National Security Bureau, Taiwan's main intelligence agency.",
       "first_seen": "2026-11-27",
       "stories": [
-        "2026-11-27--china-interference-warnings-election-eve"
+        "2026-11-27--china-interference-warnings-election-eve",
+        "2026-12-16--taipei-rejects-xinhua-trump-xi-account"
       ]
     },
     "官媒": {
@@ -483,7 +488,9 @@
         "2026-12-11--sef-staff-refused-entertainers-citizenship",
         "2026-12-14--national-security-cases-pass-last-year",
         "2026-12-15--shanghai-vice-mayor-arrives-twin-city-forum",
-        "2026-12-15--kmt-chair-mortgage-staff-pay"
+        "2026-12-15--kmt-chair-mortgage-staff-pay",
+        "2026-12-16--kmt-caucus-march-deadline-2028-nominee",
+        "2026-12-16--taipei-rejects-xinhua-trump-xi-account"
       ]
     },
     "韓國瑜": {
@@ -497,7 +504,8 @@
         "2026-12-02--kmt-chair-apologizes-by-election-race",
         "2026-12-08--kmt-lawmakers-press-cheng-line-2028",
         "2026-12-09--kmt-tpp-2028-plans-by-election-rules",
-        "2026-12-15--kmt-chair-mortgage-staff-pay"
+        "2026-12-15--kmt-chair-mortgage-staff-pay",
+        "2026-12-16--kmt-caucus-march-deadline-2028-nominee"
       ]
     },
     "盧秀燕": {
@@ -518,7 +526,8 @@
         "2026-12-12--yunlin-recount-upholds-liu-hualien-suit",
         "2026-12-13--parties-regroup-after-local-elections",
         "2026-12-14--kmt-nomination-timing-feud",
-        "2026-12-15--kmt-chair-mortgage-staff-pay"
+        "2026-12-15--kmt-chair-mortgage-staff-pay",
+        "2026-12-16--kmt-caucus-march-deadline-2028-nominee"
       ]
     },
     "朱立倫": {
@@ -561,7 +570,8 @@
         "2026-12-13--parties-regroup-after-local-elections",
         "2026-12-14--kmt-nomination-timing-feud",
         "2026-12-15--kmt-chair-mortgage-staff-pay",
-        "2026-12-15--budget-countdown-cash-handout"
+        "2026-12-15--budget-countdown-cash-handout",
+        "2026-12-16--kmt-caucus-march-deadline-2028-nominee"
       ]
     },
     "鄭麗文": {
@@ -588,7 +598,8 @@
         "2026-12-12--lai-smart-nation-plan-2gw-compute",
         "2026-12-13--parties-regroup-after-local-elections",
         "2026-12-14--kmt-nomination-timing-feud",
-        "2026-12-15--kmt-chair-mortgage-staff-pay"
+        "2026-12-15--kmt-chair-mortgage-staff-pay",
+        "2026-12-16--kmt-caucus-march-deadline-2028-nominee"
       ]
     },
     "賴清德": {
@@ -665,7 +676,8 @@
         "2026-12-07--huang-kuo-chang-poll-plan-2028",
         "2026-12-08--kmt-lawmakers-press-cheng-line-2028",
         "2026-12-09--kmt-tpp-2028-plans-by-election-rules",
-        "2026-12-10--cabinet-drops-nuclear-free-homeland"
+        "2026-12-10--cabinet-drops-nuclear-free-homeland",
+        "2026-12-16--kmt-caucus-march-deadline-2028-nominee"
       ]
     },
     "中選會": {
@@ -1021,7 +1033,8 @@
       "first_seen": "2026-11-27",
       "stories": [
         "2026-11-27--nuclear-free-homeland-referendum-eve",
-        "2026-12-09--kmt-tpp-2028-plans-by-election-rules"
+        "2026-12-09--kmt-tpp-2028-plans-by-election-rules",
+        "2026-12-16--kmt-caucus-march-deadline-2028-nominee"
       ]
     },
     "李敏": {
@@ -1086,7 +1099,8 @@
         "2026-12-11--sef-staff-refused-entertainers-citizenship",
         "2026-12-12--kmt-warns-stock-tax-shortfall-budget",
         "2026-12-12--nurse-patient-ratios-binding-2027",
-        "2026-12-15--budget-countdown-cash-handout"
+        "2026-12-15--budget-countdown-cash-handout",
+        "2026-12-16--electricity-prices-unchanged-taipower-subsidy"
       ]
     },
     "全國廢核行動平台": {
@@ -1170,7 +1184,8 @@
       "first_seen": "2026-11-27",
       "stories": [
         "2026-11-27--nuclear-free-homeland-referendum-eve",
-        "2026-12-10--cabinet-drops-nuclear-free-homeland"
+        "2026-12-10--cabinet-drops-nuclear-free-homeland",
+        "2026-12-16--electricity-prices-unchanged-taipower-subsidy"
       ]
     },
     "台電": {
@@ -1183,7 +1198,8 @@
         "2026-11-27--nuclear-free-homeland-referendum-eve",
         "2026-11-29--nuclear-restart-next-steps",
         "2026-12-04--nuclear-referendum-certified-restart-options",
-        "2026-12-10--cabinet-drops-nuclear-free-homeland"
+        "2026-12-10--cabinet-drops-nuclear-free-homeland",
+        "2026-12-16--electricity-prices-unchanged-taipower-subsidy"
       ]
     },
     "蘇彥圖": {
@@ -1404,7 +1420,8 @@
         "2026-12-06--moea-weighs-wider-chip-export-controls",
         "2026-12-09--south-africa-lithuania-office-pressure",
         "2026-12-10--cabinet-drops-nuclear-free-homeland",
-        "2026-12-10--nvidia-filing-taiwan-customer-review"
+        "2026-12-10--nvidia-filing-taiwan-customer-review",
+        "2026-12-16--electricity-prices-unchanged-taipower-subsidy"
       ]
     },
     "龔明鑫": {
@@ -1569,7 +1586,8 @@
         "2026-12-08--kmt-lawmakers-press-cheng-line-2028",
         "2026-12-10--mac-132-lose-status-entertainers-warned",
         "2026-12-11--sef-staff-refused-entertainers-citizenship",
-        "2026-12-13--xi-heads-to-miami-taiwan-arms-package"
+        "2026-12-13--xi-heads-to-miami-taiwan-arms-package",
+        "2026-12-16--taipei-rejects-xinhua-trump-xi-account"
       ]
     },
     "王智盛": {
@@ -1644,7 +1662,8 @@
         "2026-12-08--twin-city-forum-shanghai-delegation-approved",
         "2026-12-10--mac-132-lose-status-entertainers-warned",
         "2026-12-11--sef-staff-refused-entertainers-citizenship",
-        "2026-12-15--shanghai-vice-mayor-arrives-twin-city-forum"
+        "2026-12-15--shanghai-vice-mayor-arrives-twin-city-forum",
+        "2026-12-16--taipei-rejects-xinhua-trump-xi-account"
       ]
     },
     "認知作戰": {
@@ -2079,7 +2098,8 @@
         "2026-12-09--kmt-tpp-2028-plans-by-election-rules",
         "2026-12-13--parties-regroup-after-local-elections",
         "2026-12-14--kmt-nomination-timing-feud",
-        "2026-12-15--kmt-chair-mortgage-staff-pay"
+        "2026-12-15--kmt-chair-mortgage-staff-pay",
+        "2026-12-16--kmt-caucus-march-deadline-2028-nominee"
       ]
     },
     "法務部": {
@@ -2128,7 +2148,8 @@
         "2026-12-02--kmt-chair-apologizes-by-election-race",
         "2026-12-05--lu-shiow-yen-kmt-tpp-question-2028",
         "2026-12-09--kmt-tpp-2028-plans-by-election-rules",
-        "2026-12-13--parties-regroup-after-local-elections"
+        "2026-12-13--parties-regroup-after-local-elections",
+        "2026-12-16--kmt-caucus-march-deadline-2028-nominee"
       ]
     },
     "議員席次": {
@@ -2148,7 +2169,8 @@
       "note": "A party's organized group in a legislature or council.",
       "first_seen": "2026-11-28",
       "stories": [
-        "2026-11-28--kmt-review-tpp-gains-by-elections"
+        "2026-11-28--kmt-review-tpp-gains-by-elections",
+        "2026-12-16--kmt-caucus-march-deadline-2028-nominee"
       ]
     },
     "區域立委": {
@@ -2723,7 +2745,8 @@
       "stories": [
         "2026-11-29--gigabyte-gb300-malaysia-sample",
         "2026-12-01--nvidia-congress-taiwan-suppliers",
-        "2026-12-11--taiex-sixth-largest-drop-ai-financing"
+        "2026-12-11--taiex-sixth-largest-drop-ai-financing",
+        "2026-12-16--taiwan-japan-economic-framework-arrangement"
       ]
     },
     "陳以信": {
@@ -2742,7 +2765,8 @@
         "2026-12-08--kmt-lawmakers-press-cheng-line-2028",
         "2026-12-09--kmt-tpp-2028-plans-by-election-rules",
         "2026-12-10--cabinet-drops-nuclear-free-homeland",
-        "2026-12-12--lai-smart-nation-plan-2gw-compute"
+        "2026-12-12--lai-smart-nation-plan-2gw-compute",
+        "2026-12-16--kmt-caucus-march-deadline-2028-nominee"
       ]
     },
     "逼宮": {
@@ -2857,7 +2881,8 @@
         "2026-12-07--huang-kuo-chang-poll-plan-2028",
         "2026-12-08--kmt-lawmakers-press-cheng-line-2028",
         "2026-12-09--kmt-tpp-2028-plans-by-election-rules",
-        "2026-12-13--parties-regroup-after-local-elections"
+        "2026-12-13--parties-regroup-after-local-elections",
+        "2026-12-16--kmt-caucus-march-deadline-2028-nominee"
       ]
     },
     "核三廠": {
@@ -2921,7 +2946,8 @@
       "note": "Set by the economics ministry at periodic rate reviews.",
       "first_seen": "2026-11-29",
       "stories": [
-        "2026-11-29--nuclear-restart-next-steps"
+        "2026-11-29--nuclear-restart-next-steps",
+        "2026-12-16--electricity-prices-unchanged-taipower-subsidy"
       ]
     },
     "公民投票法": {
@@ -3729,7 +3755,8 @@
         "2026-11-30--kmt-review-calls-for-cheng-to-go",
         "2026-12-02--kmt-chair-apologizes-by-election-race",
         "2026-12-08--kmt-lawmakers-press-cheng-line-2028",
-        "2026-12-09--kmt-tpp-2028-plans-by-election-rules"
+        "2026-12-09--kmt-tpp-2028-plans-by-election-rules",
+        "2026-12-16--kmt-caucus-march-deadline-2028-nominee"
       ]
     },
     "王鴻薇": {
@@ -4281,7 +4308,8 @@
       "first_seen": "2026-12-01",
       "stories": [
         "2026-12-01--kinmen-magistrate-elect-beijing-visit",
-        "2026-12-07--huang-kuo-chang-poll-plan-2028"
+        "2026-12-07--huang-kuo-chang-poll-plan-2028",
+        "2026-12-16--taipei-rejects-xinhua-trump-xi-account"
       ]
     },
     "閉門約談": {
@@ -4428,7 +4456,8 @@
         "2026-12-07--huang-kuo-chang-poll-plan-2028",
         "2026-12-09--kmt-tpp-2028-plans-by-election-rules",
         "2026-12-12--kmt-warns-stock-tax-shortfall-budget",
-        "2026-12-14--kmt-nomination-timing-feud"
+        "2026-12-14--kmt-nomination-timing-feud",
+        "2026-12-16--kmt-caucus-march-deadline-2028-nominee"
       ]
     },
     "朱鳳蓮": {
@@ -5046,7 +5075,9 @@
       "first_seen": "2026-12-03",
       "stories": [
         "2026-12-03--yaita-assault-hong-kong-gang-sentence",
-        "2026-12-09--south-africa-lithuania-office-pressure"
+        "2026-12-09--south-africa-lithuania-office-pressure",
+        "2026-12-16--taipei-rejects-xinhua-trump-xi-account",
+        "2026-12-16--taiwan-japan-economic-framework-arrangement"
       ]
     },
     "黃帝穎": {
@@ -5347,7 +5378,8 @@
       "note": "Taiwan's presidential election, next held in January 2028.",
       "first_seen": "2026-12-05",
       "stories": [
-        "2026-12-05--lu-shiow-yen-kmt-tpp-question-2028"
+        "2026-12-05--lu-shiow-yen-kmt-tpp-question-2028",
+        "2026-12-16--kmt-caucus-march-deadline-2028-nominee"
       ]
     },
     "太陽": {
@@ -5516,7 +5548,8 @@
       "first_seen": "2026-12-05",
       "stories": [
         "2026-12-05--tsmc-arizona-fifth-fab-trump-figure",
-        "2026-12-13--xi-heads-to-miami-taiwan-arms-package"
+        "2026-12-13--xi-heads-to-miami-taiwan-arms-package",
+        "2026-12-16--taipei-rejects-xinhua-trump-xi-account"
       ]
     },
     "中國海警": {
@@ -5962,7 +5995,8 @@
       "first_seen": "2026-12-08",
       "stories": [
         "2026-12-08--cho-defends-countersign-refusals-nuclear-mix",
-        "2026-12-09--lai-backs-cho-countersign-refusal"
+        "2026-12-09--lai-backs-cho-countersign-refusal",
+        "2026-12-16--taipei-rejects-xinhua-trump-xi-account"
       ]
     },
     "預算法": {
@@ -6063,7 +6097,8 @@
       "note": "Kuomintang mayor of Taoyuan.",
       "first_seen": "2026-12-08",
       "stories": [
-        "2026-12-08--kmt-lawmakers-press-cheng-line-2028"
+        "2026-12-08--kmt-lawmakers-press-cheng-line-2028",
+        "2026-12-16--kmt-caucus-march-deadline-2028-nominee"
       ]
     },
     "徐巧芯": {
@@ -6073,7 +6108,8 @@
       "note": "Kuomintang legislator from Taipei.",
       "first_seen": "2026-12-08",
       "stories": [
-        "2026-12-08--kmt-lawmakers-press-cheng-line-2028"
+        "2026-12-08--kmt-lawmakers-press-cheng-line-2028",
+        "2026-12-16--kmt-caucus-march-deadline-2028-nominee"
       ]
     },
     "馬英九": {
@@ -6268,7 +6304,8 @@
       "first_seen": "2026-12-09",
       "stories": [
         "2026-12-09--kmt-tpp-2028-plans-by-election-rules",
-        "2026-12-13--parties-regroup-after-local-elections"
+        "2026-12-13--parties-regroup-after-local-elections",
+        "2026-12-16--kmt-caucus-march-deadline-2028-nominee"
       ]
     },
     "徐國勇": {
@@ -7545,7 +7582,8 @@
       "note": "Press shorthand for a meeting between Donald Trump (川普) and Xi Jinping.",
       "first_seen": "2026-12-13",
       "stories": [
-        "2026-12-13--xi-heads-to-miami-taiwan-arms-package"
+        "2026-12-13--xi-heads-to-miami-taiwan-arms-package",
+        "2026-12-16--taipei-rejects-xinhua-trump-xi-account"
       ]
     },
     "魏嘉賢": {
@@ -7865,7 +7903,8 @@
       "note": "Deputy mayor of Taichung and an aide to Mayor Lu Shiow-yen.",
       "first_seen": "2026-12-15",
       "stories": [
-        "2026-12-15--kmt-chair-mortgage-staff-pay"
+        "2026-12-15--kmt-chair-mortgage-staff-pay",
+        "2026-12-16--kmt-caucus-march-deadline-2028-nominee"
       ]
     },
     "內鬥": {
@@ -8096,6 +8135,326 @@
       "first_seen": "2026-12-15",
       "stories": [
         "2026-12-15--growth-forecast-rate-rise-expected-stocks-fall"
+      ]
+    },
+    "追加預算": {
+      "pinyin": "zhuī jiā yù suàn",
+      "zhuyin": "ㄓㄨㄟ ㄐㄧㄚ ㄩˋ ㄙㄨㄢˋ",
+      "en": "supplementary budget",
+      "note": "Extra spending approved on top of the annual budget.",
+      "first_seen": "2026-12-16",
+      "stories": [
+        "2026-12-16--electricity-prices-unchanged-taipower-subsidy"
+      ]
+    },
+    "電價費率審議會": {
+      "pinyin": "diàn jià fèi lǜ shěn yì huì",
+      "zhuyin": "ㄉㄧㄢˋ ㄐㄧㄚˋ ㄈㄟˋ ㄌㄩˋ ㄕㄣˇ ㄧˋ ㄏㄨㄟˋ",
+      "en": "electricity price review committee",
+      "note": "The economy ministry committee that reviews power prices, usually in spring and autumn.",
+      "first_seen": "2026-12-16",
+      "stories": [
+        "2026-12-16--electricity-prices-unchanged-taipower-subsidy"
+      ]
+    },
+    "撥補": {
+      "pinyin": "bō bǔ",
+      "zhuyin": "ㄅㄛ ㄅㄨˇ",
+      "en": "subsidy, government top-up",
+      "note": "Money the government transfers to cover a state company's losses.",
+      "first_seen": "2026-12-16",
+      "stories": [
+        "2026-12-16--electricity-prices-unchanged-taipower-subsidy"
+      ]
+    },
+    "主決議": {
+      "pinyin": "zhǔ jué yì",
+      "zhuyin": "ㄓㄨˇ ㄐㄩㄝˊ ㄧˋ",
+      "en": "main resolution",
+      "note": "A resolution the legislature attaches to a bill or budget, stating conditions or demands.",
+      "first_seen": "2026-12-16",
+      "stories": [
+        "2026-12-16--electricity-prices-unchanged-taipower-subsidy"
+      ]
+    },
+    "凍漲": {
+      "pinyin": "dòng zhǎng",
+      "zhuyin": "ㄉㄨㄥˋ ㄓㄤˇ",
+      "en": "price freeze",
+      "note": "Holding a regulated price, such as power or fuel, at its current level.",
+      "first_seen": "2026-12-16",
+      "stories": [
+        "2026-12-16--electricity-prices-unchanged-taipower-subsidy"
+      ]
+    },
+    "民生用電": {
+      "pinyin": "mín shēng yòng diàn",
+      "zhuyin": "ㄇㄧㄣˊ ㄕㄥ ㄩㄥˋ ㄉㄧㄢˋ",
+      "en": "household electricity",
+      "note": "Power used by homes and small shops, as opposed to industry.",
+      "first_seen": "2026-12-16",
+      "stories": [
+        "2026-12-16--electricity-prices-unchanged-taipower-subsidy"
+      ]
+    },
+    "台灣氣候行動網絡": {
+      "pinyin": "tái wān qì hòu xíng dòng wǎng luò",
+      "zhuyin": "ㄊㄞˊ ㄨㄢ ㄑㄧˋ ㄏㄡˋ ㄒㄧㄥˊ ㄉㄨㄥˋ ㄨㄤˇ ㄌㄨㄛˋ",
+      "en": "Taiwan Climate Action Network",
+      "note": "An environmental group that studies climate and energy policy.",
+      "first_seen": "2026-12-16",
+      "stories": [
+        "2026-12-16--electricity-prices-unchanged-taipower-subsidy"
+      ]
+    },
+    "能源轉型": {
+      "pinyin": "néng yuán zhuǎn xíng",
+      "zhuyin": "ㄋㄥˊ ㄩㄢˊ ㄓㄨㄢˇ ㄒㄧㄥˊ",
+      "en": "energy transition",
+      "note": "The shift from fossil fuels toward renewable energy.",
+      "first_seen": "2026-12-16",
+      "stories": [
+        "2026-12-16--electricity-prices-unchanged-taipower-subsidy"
+      ]
+    },
+    "管中閔": {
+      "pinyin": "guǎn zhōng mǐn",
+      "zhuyin": "ㄍㄨㄢˇ ㄓㄨㄥ ㄇㄧㄣˇ",
+      "en": "Kuan Chung-ming",
+      "note": "Economist and former president of National Taiwan University.",
+      "first_seen": "2026-12-16",
+      "stories": [
+        "2026-12-16--kmt-caucus-march-deadline-2028-nominee"
+      ]
+    },
+    "不分區立委": {
+      "pinyin": "bù fēn qū lì wěi",
+      "zhuyin": "ㄅㄨˋ ㄈㄣ ㄑㄩ ㄌㄧˋ ㄨㄟˇ",
+      "en": "at-large legislators",
+      "note": "Legislators elected from party lists by proportional vote rather than in districts.",
+      "first_seen": "2026-12-16",
+      "stories": [
+        "2026-12-16--kmt-caucus-march-deadline-2028-nominee"
+      ]
+    },
+    "對台政策": {
+      "pinyin": "duì tái zhèng cè",
+      "zhuyin": "ㄉㄨㄟˋ ㄊㄞˊ ㄓㄥˋ ㄘㄜˋ",
+      "en": "Taiwan policy",
+      "note": "A government's policy toward Taiwan; in the news usually the United States' policy.",
+      "first_seen": "2026-12-16",
+      "stories": [
+        "2026-12-16--taipei-rejects-xinhua-trump-xi-account"
+      ]
+    },
+    "認知戰": {
+      "pinyin": "rèn zhī zhàn",
+      "zhuyin": "ㄖㄣˋ ㄓ ㄓㄢˋ",
+      "en": "cognitive warfare",
+      "note": "Taiwan's term for Chinese efforts to shape opinion through propaganda and disinformation.",
+      "first_seen": "2026-12-16",
+      "stories": [
+        "2026-12-16--taipei-rejects-xinhua-trump-xi-account"
+      ]
+    },
+    "現狀": {
+      "pinyin": "xiàn zhuàng",
+      "zhuyin": "ㄒㄧㄢˋ ㄓㄨㄤˋ",
+      "en": "status quo",
+      "note": "The existing situation across the Taiwan Strait, which all sides claim to defend while defining it differently.",
+      "first_seen": "2026-12-16",
+      "stories": [
+        "2026-12-16--taipei-rejects-xinhua-trump-xi-account"
+      ]
+    },
+    "對峙": {
+      "pinyin": "duì zhì",
+      "zhuyin": "ㄉㄨㄟˋ ㄓˋ",
+      "en": "standoff, confrontation",
+      "note": "Two sides facing off; used for military standoffs in the Taiwan Strait.",
+      "first_seen": "2026-12-16",
+      "stories": [
+        "2026-12-16--taipei-rejects-xinhua-trump-xi-account"
+      ]
+    },
+    "陳斌華": {
+      "pinyin": "chén bīn huá",
+      "zhuyin": "ㄔㄣˊ ㄅㄧㄣ ㄏㄨㄚˊ",
+      "en": "Chen Binhua",
+      "note": "Spokesman for China's Taiwan Affairs Office.",
+      "first_seen": "2026-12-16",
+      "stories": [
+        "2026-12-16--taipei-rejects-xinhua-trump-xi-account"
+      ]
+    },
+    "張五岳": {
+      "pinyin": "zhāng wǔ yuè",
+      "zhuyin": "ㄓㄤ ㄨˇ ㄩㄝˋ",
+      "en": "Chang Wu-ueh",
+      "note": "Senior adviser at Tamkang University's cross-strait relations center.",
+      "first_seen": "2026-12-16",
+      "stories": [
+        "2026-12-16--taipei-rejects-xinhua-trump-xi-account"
+      ]
+    },
+    "馬準威": {
+      "pinyin": "mǎ zhǔn wēi",
+      "zhuyin": "ㄇㄚˇ ㄓㄨㄣˇ ㄨㄟ",
+      "en": "Ma Chun-wei",
+      "note": "Assistant professor of international affairs and strategic studies at Tamkang University.",
+      "first_seen": "2026-12-16",
+      "stories": [
+        "2026-12-16--taipei-rejects-xinhua-trump-xi-account"
+      ]
+    },
+    "蔡明彥": {
+      "pinyin": "cài míng yàn",
+      "zhuyin": "ㄘㄞˋ ㄇㄧㄥˊ ㄧㄢˋ",
+      "en": "Tsai Ming-yen",
+      "note": "Director-general of Taiwan's National Security Bureau.",
+      "first_seen": "2026-12-16",
+      "stories": [
+        "2026-12-16--taipei-rejects-xinhua-trump-xi-account"
+      ]
+    },
+    "經濟架構協議": {
+      "pinyin": "jīng jì jià gòu xié yì",
+      "zhuyin": "ㄐㄧㄥ ㄐㄧˋ ㄐㄧㄚˋ ㄍㄡˋ ㄒㄧㄝˊ ㄧˋ",
+      "en": "economic framework arrangement",
+      "note": "A deal that sets up a structure for economic cooperation and talks, short of a free trade agreement.",
+      "first_seen": "2026-12-16",
+      "stories": [
+        "2026-12-16--taiwan-japan-economic-framework-arrangement"
+      ]
+    },
+    "貿易便捷化": {
+      "pinyin": "mào yì biàn jié huà",
+      "zhuyin": "ㄇㄠˋ ㄧˋ ㄅㄧㄢˋ ㄐㄧㄝˊ ㄏㄨㄚˋ",
+      "en": "trade facilitation",
+      "note": "Making customs and trade procedures simpler and faster.",
+      "first_seen": "2026-12-16",
+      "stories": [
+        "2026-12-16--taiwan-japan-economic-framework-arrangement"
+      ]
+    },
+    "謝長廷": {
+      "pinyin": "xiè cháng tíng",
+      "zhuyin": "ㄒㄧㄝˋ ㄔㄤˊ ㄊㄧㄥˊ",
+      "en": "Frank Hsieh",
+      "note": "Chairman of the Taiwan-Japan Relations Association.",
+      "first_seen": "2026-12-16",
+      "stories": [
+        "2026-12-16--taiwan-japan-economic-framework-arrangement"
+      ]
+    },
+    "台灣日本關係協會": {
+      "pinyin": "tái wān rì běn guān xì xié huì",
+      "zhuyin": "ㄊㄞˊ ㄨㄢ ㄖˋ ㄅㄣˇ ㄍㄨㄢ ㄒㄧˋ ㄒㄧㄝˊ ㄏㄨㄟˋ",
+      "en": "Taiwan-Japan Relations Association",
+      "note": "The Taipei body that handles relations with Japan in the absence of diplomatic ties.",
+      "first_seen": "2026-12-16",
+      "stories": [
+        "2026-12-16--taiwan-japan-economic-framework-arrangement"
+      ]
+    },
+    "行政院經貿談判辦公室": {
+      "pinyin": "xíng zhèng yuàn jīng mào tán pàn bàn gōng shì",
+      "zhuyin": "ㄒㄧㄥˊ ㄓㄥˋ ㄩㄢˋ ㄐㄧㄥ ㄇㄠˋ ㄊㄢˊ ㄆㄢˋ ㄅㄢˋ ㄍㄨㄥ ㄕˋ",
+      "en": "Office of Trade Negotiations",
+      "note": "The cabinet office that negotiates Taiwan's trade agreements; often shortened to 經貿辦.",
+      "first_seen": "2026-12-16",
+      "stories": [
+        "2026-12-16--taiwan-japan-economic-framework-arrangement"
+      ]
+    },
+    "供應鏈韌性": {
+      "pinyin": "gōng yìng liàn rèn xìng",
+      "zhuyin": "ㄍㄨㄥ ㄧㄥˋ ㄌㄧㄢˋ ㄖㄣˋ ㄒㄧㄥˋ",
+      "en": "supply chain resilience",
+      "note": "The ability of supply chains to withstand shocks; a recurring theme in Taiwan's trade talks.",
+      "first_seen": "2026-12-16",
+      "stories": [
+        "2026-12-16--taiwan-japan-economic-framework-arrangement"
+      ]
+    },
+    "總合外交": {
+      "pinyin": "zǒng hé wài jiāo",
+      "zhuyin": "ㄗㄨㄥˇ ㄏㄜˊ ㄨㄞˋ ㄐㄧㄠ",
+      "en": "total diplomacy",
+      "note": "The foreign ministry's name for its overall approach to diplomacy, under which it counts trade deals as diplomatic results.",
+      "first_seen": "2026-12-16",
+      "stories": [
+        "2026-12-16--taiwan-japan-economic-framework-arrangement"
+      ]
+    },
+    "徐崇欽": {
+      "pinyin": "xú chóng qīn",
+      "zhuyin": "ㄒㄩˊ ㄔㄨㄥˊ ㄑㄧㄣ",
+      "en": "Benjamin Hsu",
+      "note": "Chief of staff of the Office of Trade Negotiations.",
+      "first_seen": "2026-12-16",
+      "stories": [
+        "2026-12-16--taiwan-japan-economic-framework-arrangement"
+      ]
+    },
+    "自由貿易協定": {
+      "pinyin": "zì yóu mào yì xié dìng",
+      "zhuyin": "ㄗˋ ㄧㄡˊ ㄇㄠˋ ㄧˋ ㄒㄧㄝˊ ㄉㄧㄥˋ",
+      "en": "free trade agreement",
+      "note": "A deal cutting tariffs and opening markets; often shortened to FTA.",
+      "first_seen": "2026-12-16",
+      "stories": [
+        "2026-12-16--taiwan-japan-economic-framework-arrangement"
+      ]
+    },
+    "補充性協議": {
+      "pinyin": "bǔ chōng xìng xié yì",
+      "zhuyin": "ㄅㄨˇ ㄔㄨㄥ ㄒㄧㄥˋ ㄒㄧㄝˊ ㄧˋ",
+      "en": "supplementary agreement",
+      "note": "An add-on agreement signed under a broader framework.",
+      "first_seen": "2026-12-16",
+      "stories": [
+        "2026-12-16--taiwan-japan-economic-framework-arrangement"
+      ]
+    },
+    "堆積木": {
+      "pinyin": "duī jī mù",
+      "zhuyin": "ㄉㄨㄟ ㄐㄧ ㄇㄨˋ",
+      "en": "stacking building blocks",
+      "note": "Officials' image for adding agreements one by one onto a framework.",
+      "first_seen": "2026-12-16",
+      "stories": [
+        "2026-12-16--taiwan-japan-economic-framework-arrangement"
+      ]
+    },
+    "張建一": {
+      "pinyin": "zhāng jiàn yī",
+      "zhuyin": "ㄓㄤ ㄐㄧㄢˋ ㄧ",
+      "en": "Chang Chien-yi",
+      "note": "President of the Taiwan Institute of Economic Research.",
+      "first_seen": "2026-12-16",
+      "stories": [
+        "2026-12-16--taiwan-japan-economic-framework-arrangement"
+      ]
+    },
+    "台經院": {
+      "pinyin": "tái jīng yuàn",
+      "zhuyin": "ㄊㄞˊ ㄐㄧㄥ ㄩㄢˋ",
+      "en": "Taiwan Institute of Economic Research",
+      "note": "Taipei economic think tank.",
+      "first_seen": "2026-12-16",
+      "stories": [
+        "2026-12-16--taiwan-japan-economic-framework-arrangement"
+      ]
+    },
+    "劉大年": {
+      "pinyin": "liú dà nián",
+      "zhuyin": "ㄌㄧㄡˊ ㄉㄚˋ ㄋㄧㄢˊ",
+      "en": "Liu Da-nien",
+      "note": "Director of the regional development research center at the Chung-Hua Institution for Economic Research.",
+      "first_seen": "2026-12-16",
+      "stories": [
+        "2026-12-16--taiwan-japan-economic-framework-arrangement"
       ]
     }
   }
