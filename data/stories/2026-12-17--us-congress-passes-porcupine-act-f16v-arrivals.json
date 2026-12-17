@@ -1,0 +1,217 @@
+{
+  "id": "us-congress-passes-porcupine-act-f16v-arrivals",
+  "date": "2026-12-17",
+  "beat": "world",
+  "headline": "U.S. Congress sends Trump a bill to speed arms sales to Taiwan as more F-16V fighters arrive",
+  "headline_zh": "美眾院通過「豪豬法案」 加速對台軍售、提升待遇層級",
+  "context": "Delays in U.S. arms deliveries and a pending US$14 billion package have become political issues in Taipei.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "The U.S. House of Representatives on Dec. 16 passed the PORCUPINE Act, known in Taiwan as the 豪豬法案 (Porcupine Act), a bill to speed up arms sales (軍售) to Taiwan, by voice vote (口頭表決), sending it to President Trump to sign, United Daily News and the Taipei Times reported. [3][2] The Senate passed its version in December last year. [1][2]",
+        "The bill would give Taiwan \"NATO Plus\" (北約+) status under the U.S. Arms Export Control Act, the treatment given to Japan, South Korea, Israel, Australia and New Zealand, according to the 台灣人公共事務會 (Formosan Association for Public Affairs), a group that has long pushed for it. [3][2] It would shorten Congress's certification period for larger sales and transfers to 15 days, as for key NATO allies, and remove the need for presidential approval when other governments transfer U.S.-made defense items to Taiwan. [3][2]",
+        "Senator Pete Ricketts, the Republican who introduced the bill in May last year, wrote on X that it \"makes it easier for us to send arms to Taiwan and deter threats from Communist China.\" [1] Representative Ami Bera, a Democratic co-sponsor, wrote: \"As Beijing continues to exert pressure on Taiwan, the United States must remain steadfast in our commitment to Taiwan's self-defense.\" [1] Mr. Bera also urged the government on the House floor to move ahead with a US$14 billion arms package that Congress pre-approved in January, the Taipei Times reported. [2]",
+        "許宇甄 (Hsu Yu-chen), secretary-general of the 國民黨 (Kuomintang) caucus in the legislature, said the party welcomed the bill but that delivery on schedule mattered more: more than US$30 billion of U.S. arms sold to Taiwan had not been delivered, and a second package worth US$14 billion had waited half a year for Mr. Trump's approval. [4][5] Hsu Yu-chen noted that the legislature had passed a NT$780 billion special act (特別條例) for arms purchases in May. [5]",
+        "Separately, the 空軍 (Air Force) said the first three jets of the third batch of new F-16 Block 70 fighters, also called F-16V, would land on Dec. 18 at 志航基地 (Chihhang Air Base) in Taitung, with a second wave to follow as arranged with the United States. [6] Taiwan has ordered 66 of the jets for NT$247.2 billion, and five arrived in two batches on Oct. 2 and Nov. 8, the Central News Agency reported. [6] PTS reported that deliveries could reach 11 jets by the end of the year. [7]",
+        "PTS also reported that, according to a 國防部 (Ministry of National Defense) report to the legislature, delivery of AGM-154C precision munitions for Taiwan's upgraded older F-16s had slipped to 2028 because the U.S. side must restart a production line. [7]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "Representative Raja Krishnamoorthi, a Democrat, said at a congressional event on Dec. 16 that Mr. Trump had delayed the US$14 billion package for seven months and should change course immediately, the Liberty Times reported. [8] PTS noted that Mr. Trump told Reuters after his fourth meeting with Xi Jinping that the two had not talked much about Taiwan, and that the White House said U.S. policy toward Taiwan had not changed. [7]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "The bill becomes law once Mr. Trump signs it. [1] Representative Mast, chairman of the House Foreign Affairs Committee, said the United States would make sure Taiwan gets the weapons it wants \"in greater numbers and faster,\" PTS reported (translated from PTS's Chinese). [7] An editor at 全球防衛雜誌 (Global Defense Magazine) told PTS that the U.S. defense industry blames late deliveries on limited capacity while Congress wants to speed sales to compete with China. [7] The Kuomintang, through Hsu Yu-chen, argued that faster procedures matter less than on-time delivery, a point carried by both the Liberty Times and United Daily News. [4][5]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Accounts of how long the US$14 billion package has waited differ: Hsu Yu-chen said half a year and Mr. Krishnamoorthi said seven months. [5][8] PTS's headline said six F-16Vs would arrive on Dec. 18, while the Air Force told the Central News Agency that the first wave would be three. [7][6]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times, Taipei Times",
+      "text": "Set out the bill's provisions and U.S. lawmakers' statements of support, including calls for Mr. Trump not to delay arms sales."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News",
+      "text": "Reported the bill's passage and gave prominence to the Kuomintang's point that more than US$30 billion of weapons remain undelivered."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, PTS",
+      "text": "Paired the bill with the F-16V deliveries and reported continuing delays in other munitions."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "美眾院通過「豪豬法案」 加速對台軍售、提升待遇層級",
+      "title_en": "U.S. House passes PORCUPINE Act, speeding arms sales to Taiwan and raising its status",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5675232",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 2,
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "US House passes bill designating Taiwan 'NATO Plus'",
+      "title_en": "US House passes bill designating Taiwan 'NATO Plus'",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/17/2003869640",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 3,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "美國會通過豪豬法案 加速對台軍售流程！待川普簽署生效",
+      "title_en": "U.S. Congress passes PORCUPINE Act to speed arms sales to Taiwan; awaits Trump's signature",
+      "url": "https://udn.com/news/story/6813/9945193",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 4,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "樂見美國會豪豬法案加速對台軍售流程 許宇甄：逾300億美元未交貨",
+      "title_en": "Hsu Yu-chen welcomes PORCUPINE Act but says over US$30 billion undelivered",
+      "url": "https://udn.com/news/story/10930/9945930",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 5,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "美眾院通過「豪豬法案」加速對台軍售 許宇甄：如期交付才是重點",
+      "title_en": "House passes PORCUPINE Act; Hsu Yu-chen: on-time delivery is what matters",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5675441",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 6,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "第3批首3架F-16V飛交返國　12/18飛抵台東志航基地",
+      "title_en": "First three jets of third F-16V batch to reach Taitung's Chihhang base on Dec. 18",
+      "url": "https://www.cna.com.tw/news/aipl/202612170322.aspx",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 7,
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "我向美新購66架F-16V 預計明天第三批6架抵台",
+      "title_en": "Of 66 new F-16Vs bought from U.S., third batch of six due tomorrow",
+      "url": "https://news.pts.org.tw/article/840525",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 8,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "美國會議員促落實對台承諾 籲川普勿延遲軍售",
+      "title_en": "U.S. lawmakers urge commitment to Taiwan, call on Trump not to delay arms sales",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5675218",
+      "date": "2026-12-17"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "豪豬法案",
+      "pinyin": "háo zhū fǎ àn",
+      "zhuyin": "ㄏㄠˊ ㄓㄨ ㄈㄚˇ ㄢˋ",
+      "en": "Porcupine Act",
+      "note": "Taiwan's name for the U.S. PORCUPINE Act; 豪豬 means porcupine."
+    },
+    {
+      "zh": "軍售",
+      "pinyin": "jūn shòu",
+      "zhuyin": "ㄐㄩㄣ ㄕㄡˋ",
+      "en": "arms sale",
+      "note": "Sales of U.S. weapons to Taiwan, a constant subject of Taiwan's news."
+    },
+    {
+      "zh": "口頭表決",
+      "pinyin": "kǒu tóu biǎo jué",
+      "zhuyin": "ㄎㄡˇ ㄊㄡˊ ㄅㄧㄠˇ ㄐㄩㄝˊ",
+      "en": "voice vote",
+      "note": "A vote by calling out ayes and noes, without a recorded count."
+    },
+    {
+      "zh": "北約",
+      "pinyin": "Běi yuē",
+      "zhuyin": "ㄅㄟˇ ㄩㄝ",
+      "en": "NATO",
+      "note": "Short for the North Atlantic Treaty Organization."
+    },
+    {
+      "zh": "台灣人公共事務會",
+      "pinyin": "Tái wān rén Gōng gòng Shì wù Huì",
+      "zhuyin": "ㄊㄞˊ ㄨㄢ ㄖㄣˊ ㄍㄨㄥ ㄍㄨㄥˋ ㄕˋ ㄨˋ ㄏㄨㄟˋ",
+      "en": "Formosan Association for Public Affairs",
+      "note": "A group that long pushed for the PORCUPINE Act, known as FAPA."
+    },
+    {
+      "zh": "許宇甄",
+      "pinyin": "Xǔ Yǔzhēn",
+      "zhuyin": "ㄒㄩˇ ㄩˇ ㄓㄣ",
+      "en": "Hsu Yu-chen",
+      "note": "Kuomintang legislator and secretary-general of its legislative caucus."
+    },
+    {
+      "zh": "國民黨",
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "The main opposition party."
+    },
+    {
+      "zh": "特別條例",
+      "pinyin": "tè bié tiáo lì",
+      "zhuyin": "ㄊㄜˋ ㄅㄧㄝˊ ㄊㄧㄠˊ ㄌㄧˋ",
+      "en": "special act",
+      "note": "A law that sets aside a budget outside the regular one, often for arms purchases."
+    },
+    {
+      "zh": "空軍",
+      "pinyin": "kōng jūn",
+      "zhuyin": "ㄎㄨㄥ ㄐㄩㄣ",
+      "en": "Air Force",
+      "note": "Taiwan's air force."
+    },
+    {
+      "zh": "志航基地",
+      "pinyin": "Zhì háng Jī dì",
+      "zhuyin": "ㄓˋ ㄏㄤˊ ㄐㄧ ㄉㄧˋ",
+      "en": "Chihhang Air Base",
+      "note": "Air base in Taitung where the new F-16Vs land."
+    },
+    {
+      "zh": "國防部",
+      "pinyin": "guó fáng bù",
+      "zhuyin": "ㄍㄨㄛˊ ㄈㄤˊ ㄅㄨˋ",
+      "en": "Ministry of National Defense",
+      "note": "Taiwan's defense ministry."
+    },
+    {
+      "zh": "全球防衛雜誌",
+      "pinyin": "Quán qiú Fáng wèi Zá zhì",
+      "zhuyin": "ㄑㄩㄢˊ ㄑㄧㄡˊ ㄈㄤˊ ㄨㄟˋ ㄗㄚˊ ㄓˋ",
+      "en": "Global Defense Magazine",
+      "note": "A Taiwanese military affairs magazine."
+    }
+  ],
+  "chart": null
+}

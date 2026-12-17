@@ -1,0 +1,73 @@
+{
+  "audit": {
+    "checked": 168,
+    "corrected": 8,
+    "removed": 8
+  },
+  "blocked": [
+    "SETN (setn.com) - the latest-news page returned no article links to this run's reader; no SETN article was read",
+    "FTV (ftvnews.com.tw/realtime) - HTTP 404",
+    "The Reporter (twreporter.org) - home page loads its article list by script; no article was found",
+    "Bloomberg (bloomberg.com) - Hon Hai/Nvidia story is paywalled; not opened",
+    "Economic Daily News Bloomberg feed on Megaspeed (money.udn.com/money/story/5599/9945922) - full text behind a member login; not used",
+    "United Daily News report on the State Department cable (udn.com/news/story/7314/9945690) - article body not delivered to this run; the same paper's follow-up was used instead",
+    "CommonWealth, Storm Media, The News Lens, Nikkei Asia, BBC, The Guardian, NHK and The Diplomat - not reached this run (not attempted)",
+    "CBS News report on the cable - not opened; its contents are cited as reported by United Daily News and the Liberty Times"
+  ],
+  "date": "2026-12-17",
+  "sentence": "Taiwan's central bank raises rates and eases housing-loan curbs, Taipei vows wider chip export controls amid smuggling claims, a spy suspect is detained again, and Congress passes a Taiwan arms bill.",
+  "source_count": 83,
+  "stories": [
+    {
+      "beat": "economy",
+      "camps": [
+        "blue",
+        "green",
+        "independent",
+        "international"
+      ],
+      "context": "Taiwan's central bank sets interest rates quarterly and also caps how much banks may lend against property to cool the housing market.",
+      "headline": "Central bank raises rates for the first time since 2024 and loosens limits on housing loans",
+      "headline_zh": "楊金龍定調預防性升息半碼　是否進入升息循環將逐季觀察",
+      "id": "central-bank-raises-rates-eases-housing-curbs"
+    },
+    {
+      "beat": "economy",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ],
+      "context": "The United States restricts sales of advanced AI chips to China; Taiwan makes most of the world's high-value chips.",
+      "headline": "Taiwan says it will widen chip export controls as a U.S. cable and a Foxconn theft case put it at the center of Nvidia smuggling claims",
+      "headline_zh": "美議員查輝達晶片流向　經部：積極研議擴大出口管制",
+      "id": "taiwan-to-widen-chip-export-controls-smuggling-claims"
+    },
+    {
+      "beat": "politics",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ],
+      "context": "Lin Chen-yu, a former CTi anchor, is accused of working with Chinese nationals; because the charges include corruption, his case falls under Taiwan's citizen-judge trials.",
+      "headline": "Former TV anchor accused of spying for China is detained again as the justice minister and the judiciary clash over his trial",
+      "headline_zh": "林宸佑涉共諜案二度交保遭撤銷　法院更裁羈押禁見",
+      "id": "ma-de-espionage-case-detention-court-clash"
+    },
+    {
+      "beat": "world",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ],
+      "context": "Delays in U.S. arms deliveries and a pending US$14 billion package have become political issues in Taipei.",
+      "headline": "U.S. Congress sends Trump a bill to speed arms sales to Taiwan as more F-16V fighters arrive",
+      "headline_zh": "美眾院通過「豪豬法案」 加速對台軍售、提升待遇層級",
+      "id": "us-congress-passes-porcupine-act-f16v-arrivals"
+    }
+  ],
+  "week": "2026-12-14",
+  "written_hour": 22
+}

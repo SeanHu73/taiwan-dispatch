@@ -1,5 +1,6 @@
 {
   "editions": [
+    "2026-12-17",
     "2026-12-16",
     "2026-12-15",
     "2026-12-14",
@@ -22,6 +23,7 @@
     "2026-11-27"
   ],
   "linkdays": [
+    "2026-12-17",
     "2026-12-16",
     "2026-12-15",
     "2026-12-14",
@@ -171,6 +173,12 @@
       "taiwan-japan-economic-framework-arrangement",
       "electricity-prices-unchanged-taipower-subsidy",
       "kmt-caucus-march-deadline-2028-nominee"
+    ],
+    "2026-12-17": [
+      "central-bank-raises-rates-eases-housing-curbs",
+      "taiwan-to-widen-chip-export-controls-smuggling-claims",
+      "ma-de-espionage-case-detention-court-clash",
+      "us-congress-passes-porcupine-act-f16v-arrivals"
     ]
   },
   "context": [

@@ -1,0 +1,287 @@
+{
+  "id": "central-bank-raises-rates-eases-housing-curbs",
+  "date": "2026-12-17",
+  "beat": "economy",
+  "headline": "Central bank raises rates for the first time since 2024 and loosens limits on housing loans",
+  "headline_zh": "楊金龍定調預防性升息半碼　是否進入升息循環將逐季觀察",
+  "context": "Taiwan's central bank sets interest rates quarterly and also caps how much banks may lend against property to cool the housing market.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Taiwan's 中央銀行 (Central Bank) raised its benchmark discount rate (重貼現率) by half a notch (半碼), or 0.125 percentage point, to 2.125 percent on Thursday, and at the same time loosened four limits on housing loans, the Central News Agency reported. [1][2] Both changes take effect on Dec. 18. [3][6]",
+        "The bank's governor, 楊金龍 (Yang Chin-long), called the move a \"preventive rate rise\" (預防性升息) (translated) and said the board's decision was unanimous. [1][4] He said price increases were spreading: the number of items in the consumer price index (消費者物價指數) whose prices rose went from 218, carrying 71.0 percent of the index's weight, in January and February to 283, carrying 87.7 percent, in October and November. [1]",
+        "The bank raised its forecast for this year's economic growth to 13.5 percent, from 11.48 percent in September, and expects 7.08 percent in 2027. It put consumer price inflation at 2.07 percent this year and 2.02 percent next year. [1][4]",
+        "On housing, the bank removed the cap on the loan-to-value ratio (貸款成數) for an individual's second home loan. [2] It raised the cap from 30 percent to 40 percent for home loans to companies, for individuals buying luxury homes (高價住宅) or a third home, and for developers' unsold homes. [2] The luxury threshold rises to NT$80 million from NT$70 million in Taipei, to NT$70 million from NT$60 million in New Taipei and to NT$50 million from NT$40 million elsewhere, and a rule on loans secured by idle industrial land was dropped. [2]",
+        "United Daily News reported the bank as saying that property loans' share of all bank lending, which it calls real estate loan concentration (不動產貸款集中度), fell to 33.73 percent at the end of October from a peak of 37.61 percent in June 2024, the lowest since April 2006. [3] Mr. Yang denied that developers had pressed for the easing and said, \"Home prices are not something the central bank can control\" (translated). [2] He said any further easing would go \"step by step.\" [2]",
+        "The Central News Agency calculated that on a NT$10 million, 30-year mortgage at the five largest banks' average rate of 2.312 percent, a full pass-through would add NT$643 a month. [6] The rate on government-subsidized youth home loans (青安貸款) would rise to 1.9 percent from 1.775 percent for the first three years, the Liberty Times reported. [5] The Taiwan stock index rose 1,400.71 points to 38,267.23 after a rebound in U.S. technology shares, while the New Taiwan dollar (新台幣) weakened to 33.12 to the U.S. dollar, a more than three-week low. [7]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The bank had left rates unchanged for ten meetings in a row, since the second quarter of 2024, after last raising them in March 2024 from 1.875 percent. [4][8] It has also used selective credit controls (選擇性信用管制), limits on lending against property, and tightened them for a seventh time in 2024; TVBS said Thursday's move was the third loosening within a year, and a larger one than before. [8]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Mr. Yang said it was too early to say whether a cycle of rate rises had begun and that the bank would decide quarter by quarter. [1] Reuters reported that Capital Economics expects the rate to stay at 2.125 percent through 2027, while Hsu Chih-chi of First Capital Management expects one more rise in the first half of 2027 and called the unanimous vote a hawkish signal. [4]",
+        "A Colliers International director told United Daily News that the housing market would see flat volumes and stable prices in 2027, and a brokerage analyst told TVBS that the easing was unlikely to reignite the market while credit stays tight. [10][8] A property think-tank head told the Liberty Times that buyers fear being unable to borrow more than higher rates. [9] Developers' groups asked for the grace period on second-home loans to be restored. [11]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The outlets describe the rate's level differently: the Central News Agency said it is the highest in 18 years, and Reuters said it is the highest since November 2008, when it stood at 2.75 percent, or in almost 20 years. [1][4] How much of the rise banks pass on to borrowers is up to them; TVBS reported, citing a survey by the Yungching property group, that median first-home mortgage rates had already reached 2.73 percent before the decision. [12]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Stressed the higher cost for youth home loan borrowers and quoted analysts saying access to credit matters more to buyers than the rate rise."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, TVBS",
+      "text": "Stressed the breadth of the housing easing, the fall in loan concentration and the gains for people trading up, with analysts expecting no surge in prices."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency",
+      "text": "Carried the governor's reasoning at length, including his denial of developer pressure and his view that the rise will not do much for the currency."
+    },
+    {
+      "camp": "international",
+      "outlets": "Reuters",
+      "text": "Put the rise in the context of booming tech exports and the Nvidia turmoil, and set out economists' split views on further rises."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "楊金龍定調預防性升息半碼　是否進入升息循環將逐季觀察",
+      "title_en": "Yang calls half-notch rise preventive; whether a hiking cycle has begun will be watched quarter by quarter",
+      "url": "https://www.cna.com.tw/news/afe/202612170338.aspx",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 2,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "房市管制4鬆綁　楊金龍：抵銷升息衝擊、房價再飆漲機率不高",
+      "title_en": "Four housing curbs eased; Yang: offsets rate impact, renewed price surge unlikely",
+      "url": "https://www.cna.com.tw/news/afe/202612170319.aspx",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 3,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "央行升息半碼 取消第二戶房貸成數上限、豪宅線調高千萬元",
+      "title_en": "Central bank raises rates by half a notch, scraps second-home loan cap and lifts luxury threshold by NT$10 million",
+      "url": "https://udn.com/news/story/7239/9946564",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 4,
+      "outlet": "Reuters (as carried by WTAQ)",
+      "lean": "international",
+      "title": "Taiwan hikes benchmark interest rate to curb inflation for first time in three years",
+      "title_en": "Taiwan hikes benchmark interest rate to curb inflation for first time in three years",
+      "url": "https://wtaq.com/2026/12/17/taiwan-hikes-benchmark-interest-rate-to-curb-inflation-for-first-time-in-three-years/",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 5,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "央行升息半碼  青安3.0利率1.9％起跳",
+      "title_en": "Central bank rate rise lifts youth home loan rate to 1.9%",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5676081",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 6,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "央行升息半碼房貸族壓力增　青安貸款利率1.9%起跳",
+      "title_en": "Rate rise adds pressure on mortgage holders; youth loan rate starts at 1.9%",
+      "url": "https://www.cna.com.tw/news/afe/202612170340.aspx",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 7,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "股匯不同調　台股漲1400點新台幣收33.12元逾3週新低",
+      "title_en": "Stocks and currency diverge: Taiex up 1,400 points, NT dollar at 33.12, a more than three-week low",
+      "url": "https://www.cna.com.tw/news/afe/202612170291.aspx",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 8,
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "央行升息半碼！一手升息、一手鬆綁　房貸族承壓、換屋族有福",
+      "title_en": "Central bank raises rates and loosens curbs: pressure on mortgage holders, relief for people trading up",
+      "url": "https://news.tvbs.com.tw/money/4066787",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 9,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "央行升息月增600元只是小事？專家揭殘酷真相：民營早就破3% 大家更怕「借不到」",
+      "title_en": "Is NT$600 more a month a small matter? Expert: private banks already above 3%, buyers fear not getting loans",
+      "url": "https://estate.ltn.com.tw/article/29701",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 10,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "央行四大鬆綁利多 高力黃舒衛：三件事抑制讓房市沒有報復性噴出行情",
+      "title_en": "Four easing measures; Colliers' Huang: three factors will prevent a rebound surge in housing",
+      "url": "https://udn.com/news/story/7239/9946939",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 11,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "央行鬆綁房市管制　建築業者籲恢復第2戶寬限期",
+      "title_en": "Central bank eases housing curbs; developers call for second-home grace period to return",
+      "url": "https://www.cna.com.tw/news/afe/202612170326.aspx",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 12,
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "央行沒升息照漲！房貸利率已升逾2.5碼　銀行醞釀再出手",
+      "title_en": "Mortgage rates already up more than 2.5 notches before the decision; banks weigh further rises",
+      "url": "https://news.tvbs.com.tw/money/4066689",
+      "date": "2026-12-17"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "中央銀行",
+      "pinyin": "zhōng yāng yín háng",
+      "zhuyin": "ㄓㄨㄥ ㄧㄤ ㄧㄣˊ ㄏㄤˊ",
+      "en": "Central Bank",
+      "note": "Taiwan's central bank, which sets interest rates and manages the currency."
+    },
+    {
+      "zh": "重貼現率",
+      "pinyin": "chóng tiē xiàn lǜ",
+      "zhuyin": "ㄔㄨㄥˊ ㄊㄧㄝ ㄒㄧㄢˋ ㄌㄩˋ",
+      "en": "discount rate",
+      "note": "The central bank's benchmark policy rate, the one reported when it 'raises rates'."
+    },
+    {
+      "zh": "半碼",
+      "pinyin": "bàn mǎ",
+      "zhuyin": "ㄅㄢˋ ㄇㄚˇ",
+      "en": "half a notch",
+      "note": "Market slang for 0.125 percentage point; one 'notch' (碼) is 0.25 point."
+    },
+    {
+      "zh": "楊金龍",
+      "pinyin": "Yáng Jīnlóng",
+      "zhuyin": "ㄧㄤˊ ㄐㄧㄣ ㄌㄨㄥˊ",
+      "en": "Yang Chin-long",
+      "note": "Governor of the central bank."
+    },
+    {
+      "zh": "預防性升息",
+      "pinyin": "yù fáng xìng shēng xí",
+      "zhuyin": "ㄩˋ ㄈㄤˊ ㄒㄧㄥˋ ㄕㄥ ㄒㄧˊ",
+      "en": "preventive rate rise",
+      "note": "A rate rise made to head off inflation before it takes hold."
+    },
+    {
+      "zh": "消費者物價指數",
+      "pinyin": "xiāo fèi zhě wù jià zhǐ shù",
+      "zhuyin": "ㄒㄧㄠ ㄈㄟˋ ㄓㄜˇ ㄨˋ ㄐㄧㄚˋ ㄓˇ ㄕㄨˋ",
+      "en": "consumer price index",
+      "note": "The main inflation measure, often shortened to CPI."
+    },
+    {
+      "zh": "貸款成數",
+      "pinyin": "dài kuǎn chéng shù",
+      "zhuyin": "ㄉㄞˋ ㄎㄨㄢˇ ㄔㄥˊ ㄕㄨˋ",
+      "en": "loan-to-value ratio",
+      "note": "The share of a property's value a bank may lend, counted in tenths (成)."
+    },
+    {
+      "zh": "高價住宅",
+      "pinyin": "gāo jià zhù zhái",
+      "zhuyin": "ㄍㄠ ㄐㄧㄚˋ ㄓㄨˋ ㄓㄞˊ",
+      "en": "luxury homes",
+      "note": "Homes above a price threshold set by the central bank, which face tighter loan limits."
+    },
+    {
+      "zh": "不動產貸款集中度",
+      "pinyin": "bú dòng chǎn dài kuǎn jí zhōng dù",
+      "zhuyin": "ㄅㄨˊ ㄉㄨㄥˋ ㄔㄢˇ ㄉㄞˋ ㄎㄨㄢˇ ㄐㄧˊ ㄓㄨㄥ ㄉㄨˋ",
+      "en": "real estate loan concentration",
+      "note": "Property loans as a share of banks' total lending, the central bank's main housing gauge."
+    },
+    {
+      "zh": "青安貸款",
+      "pinyin": "qīng ān dài kuǎn",
+      "zhuyin": "ㄑㄧㄥ ㄢ ㄉㄞˋ ㄎㄨㄢˇ",
+      "en": "youth home loans",
+      "note": "Government-subsidized mortgages for young first-time buyers."
+    },
+    {
+      "zh": "新台幣",
+      "pinyin": "xīn tái bì",
+      "zhuyin": "ㄒㄧㄣ ㄊㄞˊ ㄅㄧˋ",
+      "en": "New Taiwan dollar",
+      "note": "Taiwan's currency."
+    },
+    {
+      "zh": "選擇性信用管制",
+      "pinyin": "xuǎn zé xìng xìn yòng guǎn zhì",
+      "zhuyin": "ㄒㄩㄢˇ ㄗㄜˊ ㄒㄧㄥˋ ㄒㄧㄣˋ ㄩㄥˋ ㄍㄨㄢˇ ㄓˋ",
+      "en": "selective credit controls",
+      "note": "Central bank limits on mortgage lending aimed at property speculation."
+    }
+  ],
+  "chart": {
+    "title": "The central bank expects growth to slow next year after an exceptional 2026",
+    "subtitle": "Central bank forecasts, percent (Dec. 17, 2026)",
+    "type": "bar",
+    "rows": [
+      {
+        "label": "GDP growth 2026",
+        "value": 13.5,
+        "party": null
+      },
+      {
+        "label": "GDP growth 2027",
+        "value": 7.08,
+        "party": null
+      },
+      {
+        "label": "CPI inflation 2026",
+        "value": 2.07,
+        "party": null
+      },
+      {
+        "label": "CPI inflation 2027",
+        "value": 2.02,
+        "party": null
+      }
+    ],
+    "source": "Central Bank of the Republic of China (Taiwan), as reported by the Central News Agency",
+    "source_url": "https://www.cna.com.tw/news/afe/202612170338.aspx"
+  }
+}

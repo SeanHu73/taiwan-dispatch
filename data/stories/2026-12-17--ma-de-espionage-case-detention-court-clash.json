@@ -1,0 +1,310 @@
+{
+  "id": "ma-de-espionage-case-detention-court-clash",
+  "date": "2026-12-17",
+  "beat": "politics",
+  "headline": "Former TV anchor accused of spying for China is detained again as the justice minister and the judiciary clash over his trial",
+  "headline_zh": "林宸佑涉共諜案二度交保遭撤銷　法院更裁羈押禁見",
+  "context": "Lin Chen-yu, a former CTi anchor, is accused of working with Chinese nationals; because the charges include corruption, his case falls under Taiwan's citizen-judge trials.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "The 橋頭地方法院 (Ciaotou District Court) on Thursday evening ordered 林宸佑 (Lin Chen-yu), a former anchor at 中天 (CTi) television known on air as 馬德 (Ma De), back into detention (羈押) and barred him from visits (禁見), hours after a higher court overturned its second decision to free him on bail, the Central News Agency reported. [1]",
+        "Prosecutors have charged Mr. Lin under the 反滲透法 (Anti-Infiltration Act) and corruption and money-laundering laws, accusing him of making videos attacking certain politicians on Chinese nationals' instructions and of letting his bank account carry bribes to military personnel; they seek 12 years. [1] He was detained in January and freed on NT$500,000 bail on Dec. 4. [1] After prosecutors appealed, the court on Dec. 15 again granted bail (交保), at NT$700,000 with an electronic ankle monitor, and prosecutors appealed again. [1][2]",
+        "In a statement, the court said it had granted bail because the time limit on his detention was running out, and that the new detention would count toward a total of nine months, after which he must be freed if no verdict has been reached. [1][2] It said prosecutors had indicted him before the documents' secrecy classification was assessed, leaving it waiting nearly seven months. [1] The 橋頭地檢署 (Ciaotou District Prosecutors Office) replied the same night that the law does not require evidence disclosure to be finished before a case is moved out of the citizen-judge system, and that it had asked for an ordinary trial in mid-May. [5]",
+        "In the 立法院 (Legislative Yuan), because the corruption charges put the case before 國民法官 (citizen judges), 鄭銘謙 (Cheng Ming-chien), the justice minister, told a committee that it involves military and state secrets that should not be shown to lay judges, and that granting bail had opened a major breach in national security. [3][4] 高金枝 (Kao Chin-chih), secretary-general of the 司法院 (Judicial Yuan), said the trial format and detention were separate questions and that prosecutors had to provide evidence. [3] When Mr. Cheng told her not to interrupt, she replied that it was because he was lying, United Daily News and the Liberty Times reported. [3][4] The 法務部 (Ministry of Justice) later said Mr. Cheng had spoken truthfully. [4]",
+        "梁文傑 (Liang Wen-chieh), spokesman for the 陸委會 (Mainland Affairs Council), said courts should not treat national security cases as ordinary ones, citing a defendant in another espionage case who cut off his electronic monitor on Sept. 6 and fled to China. [6] 黃國昌 (Huang Kuo-chang), chairman of the 民眾黨 (Taiwan People's Party), said Mr. Cheng should resign. [7]",
+        "Also on Thursday, the 台中地方法院 (Taichung District Court) ordered the detention of the chairman of the 中國和平統一黨 (literally the China Peaceful Unification Party), whom prosecutors accuse of using money from hostile foreign forces to recruit would-be neighborhood chief candidates, after a higher court overturned his bail. [8] The 最高法院 (Supreme Court) upheld a 10-year sentence under the 國家安全法 (National Security Act) for a former aide to a 民進黨 (Democratic Progressive Party) city councilor who recruited for an organization on China's behalf. [9]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The defendant cited by Mr. Liang, a former office director for a legislator, fled by fishing boat on Oct. 28 after being freed on bail, the Liberty Times reported. [6]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "The justice ministry said it would keep discussing with the Judicial Yuan an amendment to keep national security cases away from citizen judges, and Ms. Kao said the Judicial Yuan was open to such a change. [4][3] Under the court's ruling, Mr. Lin must be released if no verdict is reached within the nine-month total. [1][2] The green-leaning Liberty Times gave prominence to Mr. Liang's call for courts to treat such cases with special care, while the blue-leaning China Times led with Mr. Huang's attack on the minister. [6][7]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The Liberty Times said Mr. Lin had been held for nearly 11 months, while the court referred to a nine-month total; the reports did not explain how the two figures relate. [2] The court and prosecutors blame each other for the delay over whether citizen judges will hear the case, and the court has not yet ruled on the prosecutors' request. [1][4][5]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Stressed the national security risk of bail, the Mainland Affairs Council's warning and the justice ministry's rebuttal of the Judicial Yuan."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, China Times",
+      "text": "Focused on the open quarrel between the court and prosecutors and between the minister and the Judicial Yuan, and on the Taiwan People's Party's call for the minister to resign."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Focus Taiwan",
+      "text": "Reported the court's statement in full and grouped the ruling with other national security cases decided the same day."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "林宸佑涉共諜案二度交保遭撤銷　法院更裁羈押禁見",
+      "title_en": "Second bail ruling for Lin Chen-yu in espionage case overturned; court orders detention without visits",
+      "url": "https://www.cna.com.tw/news/asoc/202612170303.aspx",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 2,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "「馬德」涉共諜案重開羈押庭  橋院今晚裁定收押禁見",
+      "title_en": "Ma De espionage case: Ciaotou court reopens detention hearing and orders him held tonight",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5676082",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 3,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "馬德案誰審？法務部長嗆司法院秘書長「不要插嘴」 反挨批「你說謊」",
+      "title_en": "Who tries the Ma De case? Justice minister tells Judicial Yuan secretary-general 'don't interrupt' and is accused of lying",
+      "url": "https://udn.com/news/story/7321/9945781",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 4,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "批高金枝不尊重鄭銘謙！戰火燒出立院 法務部發聲明反擊",
+      "title_en": "Justice ministry statement says Kao disrespected Cheng as dispute spreads beyond the legislature",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5676118",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 5,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "橋頭院、檢為馬德案隔空交火 橋頭地檢署3點反擊橋頭地院",
+      "title_en": "Ciaotou court and prosecutors trade fire over Ma De case; prosecutors rebut court in three points",
+      "url": "https://udn.com/news/story/7321/9947136",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 6,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "「馬德」涉共諜竟可交保  梁文傑：不要當成一般案件",
+      "title_en": "Ma De got bail in espionage case; Liang Wen-chieh: do not treat it as an ordinary case",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5676189",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 7,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "白批鄭銘謙「檢調淪當權者鷹犬」 嗆「該自請下台」",
+      "title_en": "TPP says Cheng has made prosecutors 'hounds of those in power' and should resign",
+      "url": "https://www.chinatimes.com/realtimenews/20261217005003-260407",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 8,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "中國和平統一黨主席涉介選　台中地院改裁羈押禁見",
+      "title_en": "China Peaceful Unification Party chairman accused of election interference; Taichung court now orders detention",
+      "url": "https://www.cna.com.tw/news/asoc/202612170333.aspx",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 9,
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Ex-DPP aide gets 10-year sentence for founding group for China",
+      "title_en": "Ex-DPP aide gets 10-year sentence for founding group for China",
+      "url": "https://focustaiwan.tw/politics/202612170021",
+      "date": "2026-12-17"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "橋頭地方法院",
+      "pinyin": "qiáo tóu dì fāng fǎ yuàn",
+      "zhuyin": "ㄑㄧㄠˊ ㄊㄡˊ ㄉㄧˋ ㄈㄤ ㄈㄚˇ ㄩㄢˋ",
+      "en": "Ciaotou District Court",
+      "note": "District court in Kaohsiung's Ciaotou district."
+    },
+    {
+      "zh": "林宸佑",
+      "pinyin": "Lín Chényòu",
+      "zhuyin": "ㄌㄧㄣˊ ㄔㄣˊ ㄧㄡˋ",
+      "en": "Lin Chen-yu",
+      "note": "Former CTi television anchor charged in an espionage case."
+    },
+    {
+      "zh": "中天",
+      "pinyin": "Zhōng tiān",
+      "zhuyin": "ㄓㄨㄥ ㄊㄧㄢ",
+      "en": "CTi",
+      "note": "A Taiwanese television news group where Lin Chen-yu worked."
+    },
+    {
+      "zh": "馬德",
+      "pinyin": "Mǎ Dé",
+      "zhuyin": "ㄇㄚˇ ㄉㄜˊ",
+      "en": "Ma De",
+      "note": "Lin Chen-yu's on-air name, used in most headlines about the case."
+    },
+    {
+      "zh": "羈押",
+      "pinyin": "jī yā",
+      "zhuyin": "ㄐㄧ ㄧㄚ",
+      "en": "detention",
+      "note": "Holding a suspect in custody before or during trial."
+    },
+    {
+      "zh": "禁見",
+      "pinyin": "jìn jiàn",
+      "zhuyin": "ㄐㄧㄣˋ ㄐㄧㄢˋ",
+      "en": "barred from visits",
+      "note": "A detainee may not receive visitors or letters, to stop collusion."
+    },
+    {
+      "zh": "反滲透法",
+      "pinyin": "Fǎn Shèntòu Fǎ",
+      "zhuyin": "ㄈㄢˇ ㄕㄣˋ ㄊㄡˋ ㄈㄚˇ",
+      "en": "Anti-Infiltration Act",
+      "note": "A law against political activity directed or funded by hostile foreign forces."
+    },
+    {
+      "zh": "交保",
+      "pinyin": "jiāo bǎo",
+      "zhuyin": "ㄐㄧㄠ ㄅㄠˇ",
+      "en": "release on bail",
+      "note": "Release from custody against a payment."
+    },
+    {
+      "zh": "橋頭地檢署",
+      "pinyin": "Qiáo tóu Dì jiǎn shǔ",
+      "zhuyin": "ㄑㄧㄠˊ ㄊㄡˊ ㄉㄧˋ ㄐㄧㄢˇ ㄕㄨˇ",
+      "en": "Ciaotou District Prosecutors Office",
+      "note": "Prosecutors handling the Lin Chen-yu case."
+    },
+    {
+      "zh": "立法院",
+      "pinyin": "lì fǎ yuàn",
+      "zhuyin": "ㄌㄧˋ ㄈㄚˇ ㄩㄢˋ",
+      "en": "Legislative Yuan",
+      "note": "Taiwan's legislature."
+    },
+    {
+      "zh": "國民法官",
+      "pinyin": "guó mín fǎ guān",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄈㄚˇ ㄍㄨㄢ",
+      "en": "citizen judges",
+      "note": "Lay people who sit with professional judges in serious criminal trials."
+    },
+    {
+      "zh": "鄭銘謙",
+      "pinyin": "Zhèng Míngqiān",
+      "zhuyin": "ㄓㄥˋ ㄇㄧㄥˊ ㄑㄧㄢ",
+      "en": "Cheng Ming-chien",
+      "note": "Minister of justice."
+    },
+    {
+      "zh": "高金枝",
+      "pinyin": "Gāo Jīnzhī",
+      "zhuyin": "ㄍㄠ ㄐㄧㄣ ㄓ",
+      "en": "Kao Chin-chih",
+      "note": "Secretary-general of the Judicial Yuan."
+    },
+    {
+      "zh": "司法院",
+      "pinyin": "Sī fǎ Yuàn",
+      "zhuyin": "ㄙ ㄈㄚˇ ㄩㄢˋ",
+      "en": "Judicial Yuan",
+      "note": "The branch of government that runs Taiwan's courts."
+    },
+    {
+      "zh": "法務部",
+      "pinyin": "fǎ wù bù",
+      "zhuyin": "ㄈㄚˇ ㄨˋ ㄅㄨˋ",
+      "en": "Ministry of Justice",
+      "note": "The ministry that oversees prosecutors."
+    },
+    {
+      "zh": "梁文傑",
+      "pinyin": "Liáng Wénjié",
+      "zhuyin": "ㄌㄧㄤˊ ㄨㄣˊ ㄐㄧㄝˊ",
+      "en": "Liang Wen-chieh",
+      "note": "Spokesman for the Mainland Affairs Council."
+    },
+    {
+      "zh": "陸委會",
+      "pinyin": "lù wěi huì",
+      "zhuyin": "ㄌㄨˋ ㄨㄟˇ ㄏㄨㄟˋ",
+      "en": "Mainland Affairs Council",
+      "note": "The cabinet body in charge of China policy."
+    },
+    {
+      "zh": "黃國昌",
+      "pinyin": "huáng guó chāng",
+      "zhuyin": "ㄏㄨㄤˊ ㄍㄨㄛˊ ㄔㄤ",
+      "en": "Huang Kuo-chang",
+      "note": "Chairman of the Taiwan People's Party."
+    },
+    {
+      "zh": "民眾黨",
+      "pinyin": "mín zhòng dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄓㄨㄥˋ ㄉㄤˇ",
+      "en": "Taiwan People's Party",
+      "note": "An opposition party."
+    },
+    {
+      "zh": "台中地方法院",
+      "pinyin": "Tái zhōng Dì fāng Fǎ yuàn",
+      "zhuyin": "ㄊㄞˊ ㄓㄨㄥ ㄉㄧˋ ㄈㄤ ㄈㄚˇ ㄩㄢˋ",
+      "en": "Taichung District Court",
+      "note": "District court for Taichung."
+    },
+    {
+      "zh": "中國和平統一黨",
+      "pinyin": "Zhōng guó Hé píng Tǒng yī Dǎng",
+      "zhuyin": "ㄓㄨㄥ ㄍㄨㄛˊ ㄏㄜˊ ㄆㄧㄥˊ ㄊㄨㄥˇ ㄧ ㄉㄤˇ",
+      "en": "China Peaceful Unification Party (literal)",
+      "note": "A party whose chairman is accused of election interference."
+    },
+    {
+      "zh": "最高法院",
+      "pinyin": "Zuì gāo Fǎ yuàn",
+      "zhuyin": "ㄗㄨㄟˋ ㄍㄠ ㄈㄚˇ ㄩㄢˋ",
+      "en": "Supreme Court",
+      "note": "Taiwan's highest court for civil and criminal appeals."
+    },
+    {
+      "zh": "國家安全法",
+      "pinyin": "guó jiā ān quán fǎ",
+      "zhuyin": "ㄍㄨㄛˊ ㄐㄧㄚ ㄢ ㄑㄩㄢˊ ㄈㄚˇ",
+      "en": "National Security Act",
+      "note": "The law used in most cases of spying for China."
+    },
+    {
+      "zh": "民進黨",
+      "pinyin": "mín jìn dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ",
+      "en": "Democratic Progressive Party",
+      "note": "The governing party."
+    }
+  ],
+  "chart": null
+}

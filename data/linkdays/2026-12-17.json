@@ -1,0 +1,715 @@
+{
+  "date": "2026-12-17",
+  "week": "2026-12-14",
+  "summaries": {
+    "all": "The day's links cover the central bank's first rate rise since 2024 and its looser housing-loan rules, the U.S. inquiry into Nvidia chips reaching China via Taiwan, the Ma De espionage case, U.S. arms legislation and F-16V deliveries, plus the Hualien election lawsuit, the Xiamen airport deal and Kuomintang manoeuvring for 2028.",
+    "economy": "Coverage of the central bank's rate rise and housing easing, markets, the stabilization fund and the Nvidia chip smuggling inquiry, including the Foxconn subsidiary case.",
+    "politics": "The Ma De detention and the justice minister's clash with the Judicial Yuan, the Hualien election lawsuit, and opposition talk about the 2028 presidential nomination.",
+    "cross-strait": "The Mainland Affairs Council's rejection of Xinhua's Trump-Xi account, analysis of the repeated summits, the Xiamen airport flight-safety arrangement and submarine delivery.",
+    "world": "The PORCUPINE Act and F-16V deliveries, and the widening U.S. congressional scrutiny of Nvidia and Commerce Secretary Lutnick.",
+    "society": "A court ruling on a lawyer fined over a China trip, Taiwan's first local Zika case, higher welfare allowances and a final national security sentence.",
+    "culture": "The Mainland Affairs Council's warning after singer Kenji Wu took a role in a Chinese state arts federation."
+  },
+  "links": [
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "央行升息半碼、大幅鬆綁房市管制　關鍵問答一次看",
+      "title_en": "Rate rise and sweeping easing of housing curbs: key questions answered",
+      "url": "https://www.cna.com.tw/news/afe/202612170361.aspx",
+      "date": "2026-12-17",
+      "note": "The governor's answers on inflation, the currency, developer pressure and bank lending."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "央行升息半碼、房市管制4大鬆綁　房仲：正面助益大於衝擊",
+      "title_en": "Brokers say housing easing helps more than the rate rise hurts",
+      "url": "https://www.cna.com.tw/news/afe/202612170341.aspx",
+      "date": "2026-12-17",
+      "note": "Property brokers expect transactions to recover gradually."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "央行：AI紛擾無礙台灣出口成長　今年非K型經濟",
+      "title_en": "Central bank: AI turmoil will not stop export growth; no K-shaped economy this year",
+      "url": "https://www.cna.com.tw/news/afe/202612170343.aspx",
+      "date": "2026-12-17",
+      "note": "The bank says demand for Taiwan's exports is intact despite market swings."
+    },
+    {
+      "beat": "economy",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "楊金龍揭「升息+鬆綁房市」原因！否認誤判通膨、建商施壓",
+      "title_en": "Yang explains rate rise and housing easing, denies misjudging inflation or developer pressure",
+      "url": "https://news.tvbs.com.tw/money/4066786",
+      "date": "2026-12-17",
+      "note": "TVBS account of the governor's news conference."
+    },
+    {
+      "beat": "economy",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "央行利率終結連10凍！ 升息半碼、房市信用管制大鬆綁！",
+      "title_en": "Central bank ends ten straight holds with a half-notch rise and broad housing easing",
+      "url": "https://www.chinatimes.com/realtimenews/20261217004871-260410",
+      "date": "2026-12-17",
+      "note": "China Times report on the decision."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Consensus builds to double Taiwan stabilization fund to NT$1 trillion",
+      "title_en": "Consensus builds to double Taiwan stabilization fund to NT$1 trillion",
+      "url": "https://focustaiwan.tw/business/202612170016",
+      "date": "2026-12-17",
+      "note": "A legislative hearing discussed enlarging the state market stabilization fund."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "中國企業新招規避美國AI算力管制　微信赫見有人兜售輝達晶片",
+      "title_en": "Chinese firms find new ways around U.S. AI compute controls; Nvidia chips offered on WeChat",
+      "url": "https://www.cna.com.tw/news/acn/202612170140.aspx",
+      "date": "2026-12-17",
+      "note": "How Chinese companies are getting restricted chips."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "美管制晶背供電　經部將反映產業需求、爭取更便利措施",
+      "title_en": "U.S. controls backside power delivery; ministry will relay industry needs",
+      "url": "https://www.cna.com.tw/news/afe/202612170302.aspx",
+      "date": "2026-12-17",
+      "note": "The economy ministry responds to new U.S. technology controls."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台灣高鐵東京簽約增購N700ST　58組車隊估增逾7成運能",
+      "title_en": "Taiwan High Speed Rail signs in Tokyo to buy more N700ST trains",
+      "url": "https://www.cna.com.tw/news/aopl/202612170346.aspx",
+      "date": "2026-12-17",
+      "note": "The rail operator orders more trains, raising its fleet to 58 sets."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "花蓮驗票差距縮至238票　張峻提選舉、當選無效之訴",
+      "title_en": "Hualien recount gap narrows to 238 votes; Chang Chun sues to void election",
+      "url": "https://www.cna.com.tw/news/aipl/202612170060.aspx",
+      "date": "2026-12-17",
+      "note": "The independent runner-up filed suits after the recount."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "Hualien independent candidate sues to void election after recount",
+      "title_en": "Hualien independent candidate sues to void election after recount",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/17/2003869643",
+      "date": "2026-12-17",
+      "note": "English report on the Hualien lawsuit."
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "張峻提選舉無效之訴 花縣長當選人游淑貞喊話：莫因敗選霸凌花蓮",
+      "title_en": "Chang Chun sues; magistrate-elect Yu Shu-chen says do not bully Hualien over defeat",
+      "url": "https://udn.com/news/story/125082/9946740",
+      "date": "2026-12-17",
+      "note": "The Kuomintang winner's response to the suit."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "遭指司法介入北市長選舉  法務部發聲明駁斥",
+      "title_en": "Justice ministry rejects claim that prosecutors intervened in the Taipei mayoral race",
+      "url": "https://www.cna.com.tw/news/asoc/202612170314.aspx",
+      "date": "2026-12-17",
+      "note": "The ministry denies a newspaper report on campaign tactics."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "傅崐萁：盡快推出總統人選是順應民意　不是黨內互打",
+      "title_en": "Fu Kun-chi: naming a presidential candidate soon follows public opinion, not infighting",
+      "url": "https://www.cna.com.tw/news/aipl/202612170205.aspx",
+      "date": "2026-12-17",
+      "note": "The Kuomintang caucus convener defends the call for an early 2028 nominee."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Lu says 2028 presidential election not discussed at meeting with KMT chair",
+      "title_en": "Lu says 2028 presidential election not discussed at meeting with KMT chair",
+      "url": "https://focustaiwan.tw/politics/202612170014",
+      "date": "2026-12-17",
+      "note": "Taichung's mayor on her meeting with Cheng Li-wun."
+    },
+    {
+      "beat": "politics",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "迎戰2028黃國昌再表態 不排斥與國民黨合作",
+      "title_en": "Huang Kuo-chang again says he does not rule out working with the Kuomintang for 2028",
+      "url": "https://news.pts.org.tw/article/840518",
+      "date": "2026-12-17",
+      "note": "The Taiwan People's Party leader on opposition cooperation."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "Notes from Central Taiwan: Cheng Li-wun: 2015 redux?",
+      "title_en": "Notes from Central Taiwan: Cheng Li-wun: 2015 redux?",
+      "url": "https://www.taipeitimes.com/News/feat/archives/2026/12/17/2003869601",
+      "date": "2026-12-17",
+      "note": "Column comparing the Kuomintang's 2028 nomination fight with 2015."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "賴總統：重視貫徹軍紀　期勉國軍幹部以身作則",
+      "title_en": "President Lai: military discipline matters; officers should lead by example",
+      "url": "https://www.cna.com.tw/news/aipl/202612170362.aspx",
+      "date": "2026-12-17",
+      "note": "Lai rebuked two students laughing during his speech at the National Defense University."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "川習四會　陸委會：新華社通稿是曲解",
+      "title_en": "Fourth Trump-Xi meeting: MAC says Xinhua's account is a distortion",
+      "url": "https://www.cna.com.tw/news/acn/202612170307.aspx",
+      "date": "2026-12-17",
+      "note": "The Mainland Affairs Council on Beijing's version of the Trump-Xi dinner."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "川習一年會四次　分析：邊際效用遞減",
+      "title_en": "Four Trump-Xi meetings in a year: analysts see diminishing returns",
+      "url": "https://www.cna.com.tw/news/acn/202612170258.aspx",
+      "date": "2026-12-17",
+      "note": "Analysis of the repeated summits."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "廈門翔安機場將啟用　陸委會：兩岸透過既有協議進行技術性溝通",
+      "title_en": "Xiamen Xiang'an airport to open; MAC says technical talks were held under existing agreements",
+      "url": "https://www.cna.com.tw/news/acn/202612170281.aspx",
+      "date": "2026-12-17",
+      "note": "The council on talks over the new airport near Kinmen."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "Consensus reached on Xiamen airport: CAA",
+      "title_en": "Consensus reached on Xiamen airport: CAA",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/17/2003869606",
+      "date": "2026-12-17",
+      "note": "Taiwan's aviation authority on flight-safety arrangements."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "廈門翔安機場距金門機場十公里 民航局：已簽協議確保飛安",
+      "title_en": "Xiamen airport 10 km from Kinmen airport; aviation authority says agreement ensures safety",
+      "url": "https://news.pts.org.tw/article/840527",
+      "date": "2026-12-17",
+      "note": "PTS on the aviation briefing."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "外媒指海鯤號明年1月交付 台船：未承諾交艦日期",
+      "title_en": "Foreign media say Hai Kun submarine to be delivered in January; CSBC says no date promised",
+      "url": "https://news.pts.org.tw/article/840530",
+      "date": "2026-12-17",
+      "note": "The shipbuilder on the indigenous submarine's delivery."
+    },
+    {
+      "beat": "culture",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "吳克群出席中國文聯  梁文傑：加入就是向中共效忠",
+      "title_en": "Singer Kenji Wu attends China Federation of Literary and Art Circles; MAC: joining means pledging loyalty to the Communist Party",
+      "url": "https://www.cna.com.tw/news/acn/202612170299.aspx",
+      "date": "2026-12-17",
+      "note": "The Mainland Affairs Council on a Taiwanese singer's role in a Chinese state body."
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "律師揪團赴陸交流遭法務部罰10萬　法院判撤銷裁罰",
+      "title_en": "Court overturns NT$100,000 fine on lawyer who led a group trip to China",
+      "url": "https://www.cna.com.tw/news/asoc/202612170354.aspx",
+      "date": "2026-12-17",
+      "note": "An administrative court sides with a Kuomintang member fined over a China exchange."
+    },
+    {
+      "beat": "society",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "台中男子確診茲卡病毒 國內首度出現本土案例",
+      "title_en": "Taichung man confirmed with Zika, Taiwan's first locally acquired case",
+      "url": "https://news.pts.org.tw/article/840510",
+      "date": "2026-12-17",
+      "note": "Health authorities report a local Zika infection."
+    },
+    {
+      "beat": "society",
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "Cabinet approves higher pensions, welfare payments for 3.18 million",
+      "title_en": "Cabinet approves higher pensions, welfare payments for 3.18 million",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/17/2003869645",
+      "date": "2026-12-17",
+      "note": "The national pension, elderly farmers' allowance and six welfare allowances rise, with back pay from Dec. 28."
+    },
+    {
+      "beat": "world",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "黃仁勳風暴越燒越大！不只盧特尼克  美議員將矛頭指向FBI",
+      "title_en": "Nvidia storm widens: U.S. lawmaker targets the FBI as well as Lutnick",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5676264",
+      "date": "2026-12-17",
+      "note": "A House Democrat asks why the FBI and Justice Department did not act on Megaspeed."
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "綠營議員前助理黃取榮為中國發展組織　判刑10年定讞",
+      "title_en": "Former green-camp councilor's aide gets final 10-year sentence for building a group for China",
+      "url": "https://www.cna.com.tw/news/asoc/202612170214.aspx",
+      "date": "2026-12-17",
+      "note": "Chinese-language report on the Supreme Court ruling."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "楊金龍定調預防性升息半碼　是否進入升息循環將逐季觀察",
+      "title_en": "Yang calls half-notch rise preventive; whether a hiking cycle has begun will be watched quarter by quarter",
+      "url": "https://www.cna.com.tw/news/afe/202612170338.aspx",
+      "date": "2026-12-17",
+      "note": "Source for: Central bank raises rates for the first time since 2024 and loosens limits on housing loans"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "房市管制4鬆綁　楊金龍：抵銷升息衝擊、房價再飆漲機率不高",
+      "title_en": "Four housing curbs eased; Yang: offsets rate impact, renewed price surge unlikely",
+      "url": "https://www.cna.com.tw/news/afe/202612170319.aspx",
+      "date": "2026-12-17",
+      "note": "Source for: Central bank raises rates for the first time since 2024 and loosens limits on housing loans"
+    },
+    {
+      "beat": "economy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "央行升息半碼 取消第二戶房貸成數上限、豪宅線調高千萬元",
+      "title_en": "Central bank raises rates by half a notch, scraps second-home loan cap and lifts luxury threshold by NT$10 million",
+      "url": "https://udn.com/news/story/7239/9946564",
+      "date": "2026-12-17",
+      "note": "Source for: Central bank raises rates for the first time since 2024 and loosens limits on housing loans"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Reuters (as carried by WTAQ)",
+      "lean": "international",
+      "title": "Taiwan hikes benchmark interest rate to curb inflation for first time in three years",
+      "title_en": "Taiwan hikes benchmark interest rate to curb inflation for first time in three years",
+      "url": "https://wtaq.com/2026/12/17/taiwan-hikes-benchmark-interest-rate-to-curb-inflation-for-first-time-in-three-years/",
+      "date": "2026-12-17",
+      "note": "Source for: Central bank raises rates for the first time since 2024 and loosens limits on housing loans"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "央行升息半碼  青安3.0利率1.9％起跳",
+      "title_en": "Central bank rate rise lifts youth home loan rate to 1.9%",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5676081",
+      "date": "2026-12-17",
+      "note": "Source for: Central bank raises rates for the first time since 2024 and loosens limits on housing loans"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "央行升息半碼房貸族壓力增　青安貸款利率1.9%起跳",
+      "title_en": "Rate rise adds pressure on mortgage holders; youth loan rate starts at 1.9%",
+      "url": "https://www.cna.com.tw/news/afe/202612170340.aspx",
+      "date": "2026-12-17",
+      "note": "Source for: Central bank raises rates for the first time since 2024 and loosens limits on housing loans"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "股匯不同調　台股漲1400點新台幣收33.12元逾3週新低",
+      "title_en": "Stocks and currency diverge: Taiex up 1,400 points, NT dollar at 33.12, a more than three-week low",
+      "url": "https://www.cna.com.tw/news/afe/202612170291.aspx",
+      "date": "2026-12-17",
+      "note": "Source for: Central bank raises rates for the first time since 2024 and loosens limits on housing loans"
+    },
+    {
+      "beat": "economy",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "央行升息半碼！一手升息、一手鬆綁　房貸族承壓、換屋族有福",
+      "title_en": "Central bank raises rates and loosens curbs: pressure on mortgage holders, relief for people trading up",
+      "url": "https://news.tvbs.com.tw/money/4066787",
+      "date": "2026-12-17",
+      "note": "Source for: Central bank raises rates for the first time since 2024 and loosens limits on housing loans"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "央行升息月增600元只是小事？專家揭殘酷真相：民營早就破3% 大家更怕「借不到」",
+      "title_en": "Is NT$600 more a month a small matter? Expert: private banks already above 3%, buyers fear not getting loans",
+      "url": "https://estate.ltn.com.tw/article/29701",
+      "date": "2026-12-17",
+      "note": "Source for: Central bank raises rates for the first time since 2024 and loosens limits on housing loans"
+    },
+    {
+      "beat": "economy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "央行四大鬆綁利多 高力黃舒衛：三件事抑制讓房市沒有報復性噴出行情",
+      "title_en": "Four easing measures; Colliers' Huang: three factors will prevent a rebound surge in housing",
+      "url": "https://udn.com/news/story/7239/9946939",
+      "date": "2026-12-17",
+      "note": "Source for: Central bank raises rates for the first time since 2024 and loosens limits on housing loans"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "央行鬆綁房市管制　建築業者籲恢復第2戶寬限期",
+      "title_en": "Central bank eases housing curbs; developers call for second-home grace period to return",
+      "url": "https://www.cna.com.tw/news/afe/202612170326.aspx",
+      "date": "2026-12-17",
+      "note": "Source for: Central bank raises rates for the first time since 2024 and loosens limits on housing loans"
+    },
+    {
+      "beat": "economy",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "央行沒升息照漲！房貸利率已升逾2.5碼　銀行醞釀再出手",
+      "title_en": "Mortgage rates already up more than 2.5 notches before the decision; banks weigh further rises",
+      "url": "https://news.tvbs.com.tw/money/4066689",
+      "date": "2026-12-17",
+      "note": "Source for: Central bank raises rates for the first time since 2024 and loosens limits on housing loans"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "美議員查輝達晶片流向　經部：積極研議擴大出口管制",
+      "title_en": "U.S. senator probes where Nvidia chips went; economy ministry studying wider export controls",
+      "url": "https://www.cna.com.tw/news/afe/202612170321.aspx",
+      "date": "2026-12-17",
+      "note": "Source for: Taiwan says it will widen chip export controls as a U.S. cable and a Foxconn theft case put it at the center of Nvidia smuggling claims"
+    },
+    {
+      "beat": "economy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "美早示警AI晶片經台走私輸中 政院：經濟部持續協助檢調打擊不法",
+      "title_en": "U.S. warned early of AI chips smuggled to China via Taiwan; Cabinet says economy ministry is helping prosecutors",
+      "url": "https://udn.com/news/story/7314/9945835",
+      "date": "2026-12-17",
+      "note": "Source for: Taiwan says it will widen chip export controls as a U.S. cable and a Foxconn theft case put it at the center of Nvidia smuggling claims"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "美指輝達高階AI晶片自台灣走私中國 經濟部：數起案件司法調查中",
+      "title_en": "U.S. says high-end Nvidia chips smuggled to China from Taiwan; ministry says several cases under investigation",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5676126",
+      "date": "2026-12-17",
+      "note": "Source for: Taiwan says it will widen chip export controls as a U.S. cable and a Foxconn theft case put it at the center of Nvidia smuggling claims"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "鴻佰員工傳竊輝達晶片　鴻海：違法零容忍涉案人員已解僱",
+      "title_en": "Ingrasys staff reportedly stole Nvidia chips; Foxconn says it has zero tolerance and fired those involved",
+      "url": "https://www.cna.com.tw/news/afe/202612170280.aspx",
+      "date": "2026-12-17",
+      "note": "Source for: Taiwan says it will widen chip export controls as a U.S. cable and a Foxconn theft case put it at the center of Nvidia smuggling claims"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "內神通外鬼？鴻海子公司鴻佰「輝達AI晶片被偷」 11人收押",
+      "title_en": "Inside job? Nvidia AI chips stolen from Foxconn unit Ingrasys; 11 detained",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5676075",
+      "date": "2026-12-17",
+      "note": "Source for: Taiwan says it will widen chip export controls as a U.S. cable and a Foxconn theft case put it at the center of Nvidia smuggling claims"
+    },
+    {
+      "beat": "economy",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "旗下鴻佰科技員工涉竊輝達晶片 鴻海：主動報案並全力配合調查",
+      "title_en": "Ingrasys staff suspected of stealing Nvidia chips; Foxconn says it reported the case and is cooperating",
+      "url": "https://news.pts.org.tw/article/840523",
+      "date": "2026-12-17",
+      "note": "Source for: Taiwan says it will widen chip export controls as a U.S. cable and a Foxconn theft case put it at the center of Nvidia smuggling claims"
+    },
+    {
+      "beat": "economy",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "美商務部長將赴參議院作證 將聚焦輝達晶片管制議題",
+      "title_en": "U.S. commerce secretary to testify in Senate on Nvidia chip controls",
+      "url": "https://news.pts.org.tw/article/840522",
+      "date": "2026-12-17",
+      "note": "Source for: Taiwan says it will widen chip export controls as a U.S. cable and a Foxconn theft case put it at the center of Nvidia smuggling claims"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Economic Daily News (United Daily News group)",
+      "lean": "blue",
+      "title": "盧特尼克大考前夕…傳參院要求輝達董座出席作證 說明晶片為何流入大陸",
+      "title_en": "Before Lutnick's test, Senate reportedly asks Nvidia chairman to testify on chips reaching China",
+      "url": "https://udn.com/news/story/6813/9947099",
+      "date": "2026-12-17",
+      "note": "Source for: Taiwan says it will widen chip export controls as a U.S. cable and a Foxconn theft case put it at the center of Nvidia smuggling claims"
+    },
+    {
+      "beat": "economy",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "Megaspeed遲未列黑名單 輝達85萬顆晶片流向待查！兩黨砲轟美商務部",
+      "title_en": "Megaspeed long kept off blacklist; both parties attack Commerce over 850,000 Nvidia chips",
+      "url": "https://www.chinatimes.com/realtimenews/20261217005250-260408",
+      "date": "2026-12-17",
+      "note": "Source for: Taiwan says it will widen chip export controls as a U.S. cable and a Foxconn theft case put it at the center of Nvidia smuggling claims"
+    },
+    {
+      "beat": "economy",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "盧特尼克聽證會／商務部長可能下台？美參院兩黨追查輝達晶片流入中國",
+      "title_en": "Lutnick hearing: could the commerce secretary go? Senate parties pursue Nvidia chips in China",
+      "url": "https://news.tvbs.com.tw/world/4066889",
+      "date": "2026-12-17",
+      "note": "Source for: Taiwan says it will widen chip export controls as a U.S. cable and a Foxconn theft case put it at the center of Nvidia smuggling claims"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "貝森特：輝達H200是美國銷中最先進晶片　未來門檻將提高",
+      "title_en": "Bessent: Nvidia H200 is the most advanced U.S. chip sold to China; bar will rise",
+      "url": "https://www.cna.com.tw/news/aopl/202612170306.aspx",
+      "date": "2026-12-17",
+      "note": "Source for: Taiwan says it will widen chip export controls as a U.S. cable and a Foxconn theft case put it at the center of Nvidia smuggling claims"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "林宸佑涉共諜案二度交保遭撤銷　法院更裁羈押禁見",
+      "title_en": "Second bail ruling for Lin Chen-yu in espionage case overturned; court orders detention without visits",
+      "url": "https://www.cna.com.tw/news/asoc/202612170303.aspx",
+      "date": "2026-12-17",
+      "note": "Source for: Former TV anchor accused of spying for China is detained again as the justice minister and the judiciary clash over his trial"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "「馬德」涉共諜案重開羈押庭  橋院今晚裁定收押禁見",
+      "title_en": "Ma De espionage case: Ciaotou court reopens detention hearing and orders him held tonight",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5676082",
+      "date": "2026-12-17",
+      "note": "Source for: Former TV anchor accused of spying for China is detained again as the justice minister and the judiciary clash over his trial"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "馬德案誰審？法務部長嗆司法院秘書長「不要插嘴」 反挨批「你說謊」",
+      "title_en": "Who tries the Ma De case? Justice minister tells Judicial Yuan secretary-general 'don't interrupt' and is accused of lying",
+      "url": "https://udn.com/news/story/7321/9945781",
+      "date": "2026-12-17",
+      "note": "Source for: Former TV anchor accused of spying for China is detained again as the justice minister and the judiciary clash over his trial"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "批高金枝不尊重鄭銘謙！戰火燒出立院 法務部發聲明反擊",
+      "title_en": "Justice ministry statement says Kao disrespected Cheng as dispute spreads beyond the legislature",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5676118",
+      "date": "2026-12-17",
+      "note": "Source for: Former TV anchor accused of spying for China is detained again as the justice minister and the judiciary clash over his trial"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "橋頭院、檢為馬德案隔空交火 橋頭地檢署3點反擊橋頭地院",
+      "title_en": "Ciaotou court and prosecutors trade fire over Ma De case; prosecutors rebut court in three points",
+      "url": "https://udn.com/news/story/7321/9947136",
+      "date": "2026-12-17",
+      "note": "Source for: Former TV anchor accused of spying for China is detained again as the justice minister and the judiciary clash over his trial"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "「馬德」涉共諜竟可交保  梁文傑：不要當成一般案件",
+      "title_en": "Ma De got bail in espionage case; Liang Wen-chieh: do not treat it as an ordinary case",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5676189",
+      "date": "2026-12-17",
+      "note": "Source for: Former TV anchor accused of spying for China is detained again as the justice minister and the judiciary clash over his trial"
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "白批鄭銘謙「檢調淪當權者鷹犬」 嗆「該自請下台」",
+      "title_en": "TPP says Cheng has made prosecutors 'hounds of those in power' and should resign",
+      "url": "https://www.chinatimes.com/realtimenews/20261217005003-260407",
+      "date": "2026-12-17",
+      "note": "Source for: Former TV anchor accused of spying for China is detained again as the justice minister and the judiciary clash over his trial"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "中國和平統一黨主席涉介選　台中地院改裁羈押禁見",
+      "title_en": "China Peaceful Unification Party chairman accused of election interference; Taichung court now orders detention",
+      "url": "https://www.cna.com.tw/news/asoc/202612170333.aspx",
+      "date": "2026-12-17",
+      "note": "Source for: Former TV anchor accused of spying for China is detained again as the justice minister and the judiciary clash over his trial"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Ex-DPP aide gets 10-year sentence for founding group for China",
+      "title_en": "Ex-DPP aide gets 10-year sentence for founding group for China",
+      "url": "https://focustaiwan.tw/politics/202612170021",
+      "date": "2026-12-17",
+      "note": "Source for: Former TV anchor accused of spying for China is detained again as the justice minister and the judiciary clash over his trial"
+    },
+    {
+      "beat": "world",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "美眾院通過「豪豬法案」 加速對台軍售、提升待遇層級",
+      "title_en": "U.S. House passes PORCUPINE Act, speeding arms sales to Taiwan and raising its status",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5675232",
+      "date": "2026-12-17",
+      "note": "Source for: U.S. Congress sends Trump a bill to speed arms sales to Taiwan as more F-16V fighters arrive"
+    },
+    {
+      "beat": "world",
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "US House passes bill designating Taiwan 'NATO Plus'",
+      "title_en": "US House passes bill designating Taiwan 'NATO Plus'",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/17/2003869640",
+      "date": "2026-12-17",
+      "note": "Source for: U.S. Congress sends Trump a bill to speed arms sales to Taiwan as more F-16V fighters arrive"
+    },
+    {
+      "beat": "world",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "美國會通過豪豬法案 加速對台軍售流程！待川普簽署生效",
+      "title_en": "U.S. Congress passes PORCUPINE Act to speed arms sales to Taiwan; awaits Trump's signature",
+      "url": "https://udn.com/news/story/6813/9945193",
+      "date": "2026-12-17",
+      "note": "Source for: U.S. Congress sends Trump a bill to speed arms sales to Taiwan as more F-16V fighters arrive"
+    },
+    {
+      "beat": "world",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "樂見美國會豪豬法案加速對台軍售流程 許宇甄：逾300億美元未交貨",
+      "title_en": "Hsu Yu-chen welcomes PORCUPINE Act but says over US$30 billion undelivered",
+      "url": "https://udn.com/news/story/10930/9945930",
+      "date": "2026-12-17",
+      "note": "Source for: U.S. Congress sends Trump a bill to speed arms sales to Taiwan as more F-16V fighters arrive"
+    },
+    {
+      "beat": "world",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "美眾院通過「豪豬法案」加速對台軍售 許宇甄：如期交付才是重點",
+      "title_en": "House passes PORCUPINE Act; Hsu Yu-chen: on-time delivery is what matters",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5675441",
+      "date": "2026-12-17",
+      "note": "Source for: U.S. Congress sends Trump a bill to speed arms sales to Taiwan as more F-16V fighters arrive"
+    },
+    {
+      "beat": "world",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "第3批首3架F-16V飛交返國　12/18飛抵台東志航基地",
+      "title_en": "First three jets of third F-16V batch to reach Taitung's Chihhang base on Dec. 18",
+      "url": "https://www.cna.com.tw/news/aipl/202612170322.aspx",
+      "date": "2026-12-17",
+      "note": "Source for: U.S. Congress sends Trump a bill to speed arms sales to Taiwan as more F-16V fighters arrive"
+    },
+    {
+      "beat": "world",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "我向美新購66架F-16V 預計明天第三批6架抵台",
+      "title_en": "Of 66 new F-16Vs bought from U.S., third batch of six due tomorrow",
+      "url": "https://news.pts.org.tw/article/840525",
+      "date": "2026-12-17",
+      "note": "Source for: U.S. Congress sends Trump a bill to speed arms sales to Taiwan as more F-16V fighters arrive"
+    },
+    {
+      "beat": "world",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "美國會議員促落實對台承諾 籲川普勿延遲軍售",
+      "title_en": "U.S. lawmakers urge commitment to Taiwan, call on Trump not to delay arms sales",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5675218",
+      "date": "2026-12-17",
+      "note": "Source for: U.S. Congress sends Trump a bill to speed arms sales to Taiwan as more F-16V fighters arrive"
+    }
+  ]
+}

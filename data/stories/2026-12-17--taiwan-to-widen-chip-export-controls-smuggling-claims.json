@@ -1,0 +1,257 @@
+{
+  "id": "taiwan-to-widen-chip-export-controls-smuggling-claims",
+  "date": "2026-12-17",
+  "beat": "economy",
+  "headline": "Taiwan says it will widen chip export controls as a U.S. cable and a Foxconn theft case put it at the center of Nvidia smuggling claims",
+  "headline_zh": "美議員查輝達晶片流向　經部：積極研議擴大出口管制",
+  "context": "The United States restricts sales of advanced AI chips to China; Taiwan makes most of the world's high-value chips.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Taiwan's 經濟部 (Ministry of Economic Affairs) said on Thursday that it was working with other agencies to widen export controls (出口管制) on high-end chips and servers, after a U.S. diplomatic cable described networks in and around Taiwan as a route for smuggling (走私) 輝達 (Nvidia) chips to China and a U.S. senator sought records of Nvidia exports to Taiwan and nine other countries. [1][2][3]",
+        "The ministry said it had been helping prosecutors and that several cases had entered judicial investigation (司法調查), which it would not describe. [1] It said wider rules would meet Taiwan's export-control commitments under the 台美對等貿易協定 (Taiwan-U.S. Agreement on Reciprocal Trade), and that exporters of strategic high-tech goods (戰略性高科技貨品) must already declare the end use and the end user (最終使用者). [1] It said the U.S. inquiry, begun with a Dec. 10 letter from Senator Elizabeth Warren to the Commerce Department, concerned Nvidia's internal controls. [1]",
+        "The cable, reviewed by CBS News, was sent by State Department officials at the 美國在台協會 (American Institute in Taiwan) and said that at least US$1.2 billion of controlled Nvidia chips and hardware had been smuggled into China over 18 months through networks based in and around Taiwan, United Daily News reported. [2] The Liberty Times said the cable was sent in June and that the chips included Nvidia's Blackwell Ultra. [3] United Daily News said officials had named 12 suspected companies, against which the Commerce Department took no action. [2] 李慧芝 (Li Hui-chih), spokesperson for the 行政院 (Executive Yuan), said the two governments had an existing channel on export controls and were in close contact. [2][7]",
+        "In a separate case, 鴻海 (Foxconn) said it had reported irregularities to the police and dismissed the staff involved, after media reports that nearly 100 Nvidia chips had disappeared from the Hukou plant in Hsinchu of its subsidiary 鴻佰科技 (Ingrasys Technology). [4] The Central News Agency, citing media reports, said at least 10 managers and employees were suspected of selling the chips to Hong Kong and mainland China and that their value was estimated at more than NT$20 million. [4] The Liberty Times reported that 11 people had been detained and that at least 90 chips had been sold to China. [5] The 新竹地檢署 (Hsinchu District Prosecutors Office) said the case was under investigation and declined to say more. [6]",
+        "In Washington, Commerce Secretary Howard Lutnick was due to testify on Thursday evening, Taiwan time, before the Senate Banking Committee about why Nvidia chips kept reaching China; TVBS reported, citing CNN, that a Singapore company, Megaspeed, is at the center of the inquiry. [7][10] Senator Chuck Schumer, the incoming majority leader, asked why Mr. Lutnick had approved selling more than 850,000 AI chips to companies linked to China's military, China Times reported. [9]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "Washington has tried since 2022 to limit China's access to advanced semiconductors, out of concern they could strengthen Beijing's military. [11] Scott Bessent, the U.S. Treasury secretary, said this week that 97 percent of high-value chips are made in Taiwan, the Central News Agency reported, citing Reuters. [11]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "PTS quoted a senior industry consultant as saying that Taiwanese companies' bases in Southeast Asia and China could face export limits that would hit their revenue, and scholars as saying that AI server assemblers whose locations or shipping routes overlap with those of smugglers could face stricter U.S. limits. [7] The economy ministry did not say when wider rules would be proposed. [1] On the U.S. side, the Economic Daily News, citing Reuters, quoted a White House official as saying that President Trump would keep Mr. Lutnick unless something went badly wrong. [8]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Details of the Foxconn case differ by outlet: the Central News Agency, citing media reports, said nearly 100 chips worth more than NT$20 million and at least 10 suspects, while the Liberty Times said 11 people were detained, at least 90 chips went to China and the loss could exceed NT$60 million, an estimate it attributed to people in the industry. [4][5] Prosecutors have not confirmed where the chips went. [6] The US$1.2 billion figure is the cable's own estimate as reported by CBS News. [2]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Reported that the cable called Taiwan the epicenter of smuggling and gave the most detailed account of the detentions in the Foxconn case."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, Economic Daily News, China Times, TVBS",
+      "text": "Headlined Taiwan as a smuggling hub and gave heavy attention to the political pressure on Mr. Lutnick in Washington."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, PTS",
+      "text": "Led with the economy ministry's response; PTS added warnings about the possible cost to Taiwanese server makers."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "美議員查輝達晶片流向　經部：積極研議擴大出口管制",
+      "title_en": "U.S. senator probes where Nvidia chips went; economy ministry studying wider export controls",
+      "url": "https://www.cna.com.tw/news/afe/202612170321.aspx",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 2,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "美早示警AI晶片經台走私輸中 政院：經濟部持續協助檢調打擊不法",
+      "title_en": "U.S. warned early of AI chips smuggled to China via Taiwan; Cabinet says economy ministry is helping prosecutors",
+      "url": "https://udn.com/news/story/7314/9945835",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 3,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "美指輝達高階AI晶片自台灣走私中國 經濟部：數起案件司法調查中",
+      "title_en": "U.S. says high-end Nvidia chips smuggled to China from Taiwan; ministry says several cases under investigation",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5676126",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 4,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "鴻佰員工傳竊輝達晶片　鴻海：違法零容忍涉案人員已解僱",
+      "title_en": "Ingrasys staff reportedly stole Nvidia chips; Foxconn says it has zero tolerance and fired those involved",
+      "url": "https://www.cna.com.tw/news/afe/202612170280.aspx",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 5,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "內神通外鬼？鴻海子公司鴻佰「輝達AI晶片被偷」 11人收押",
+      "title_en": "Inside job? Nvidia AI chips stolen from Foxconn unit Ingrasys; 11 detained",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5676075",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 6,
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "旗下鴻佰科技員工涉竊輝達晶片 鴻海：主動報案並全力配合調查",
+      "title_en": "Ingrasys staff suspected of stealing Nvidia chips; Foxconn says it reported the case and is cooperating",
+      "url": "https://news.pts.org.tw/article/840523",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 7,
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "美商務部長將赴參議院作證 將聚焦輝達晶片管制議題",
+      "title_en": "U.S. commerce secretary to testify in Senate on Nvidia chip controls",
+      "url": "https://news.pts.org.tw/article/840522",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 8,
+      "outlet": "Economic Daily News (United Daily News group)",
+      "lean": "blue",
+      "title": "盧特尼克大考前夕…傳參院要求輝達董座出席作證 說明晶片為何流入大陸",
+      "title_en": "Before Lutnick's test, Senate reportedly asks Nvidia chairman to testify on chips reaching China",
+      "url": "https://udn.com/news/story/6813/9947099",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 9,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "Megaspeed遲未列黑名單 輝達85萬顆晶片流向待查！兩黨砲轟美商務部",
+      "title_en": "Megaspeed long kept off blacklist; both parties attack Commerce over 850,000 Nvidia chips",
+      "url": "https://www.chinatimes.com/realtimenews/20261217005250-260408",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 10,
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "盧特尼克聽證會／商務部長可能下台？美參院兩黨追查輝達晶片流入中國",
+      "title_en": "Lutnick hearing: could the commerce secretary go? Senate parties pursue Nvidia chips in China",
+      "url": "https://news.tvbs.com.tw/world/4066889",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 11,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "貝森特：輝達H200是美國銷中最先進晶片　未來門檻將提高",
+      "title_en": "Bessent: Nvidia H200 is the most advanced U.S. chip sold to China; bar will rise",
+      "url": "https://www.cna.com.tw/news/aopl/202612170306.aspx",
+      "date": "2026-12-17"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "經濟部",
+      "pinyin": "jīng jì bù",
+      "zhuyin": "ㄐㄧㄥ ㄐㄧˋ ㄅㄨˋ",
+      "en": "Ministry of Economic Affairs",
+      "note": "Taiwan's economy ministry, which also runs export licensing."
+    },
+    {
+      "zh": "出口管制",
+      "pinyin": "chū kǒu guǎn zhì",
+      "zhuyin": "ㄔㄨ ㄎㄡˇ ㄍㄨㄢˇ ㄓˋ",
+      "en": "export controls",
+      "note": "Government limits on what may be sold abroad and to whom."
+    },
+    {
+      "zh": "走私",
+      "pinyin": "zǒu sī",
+      "zhuyin": "ㄗㄡˇ ㄙ",
+      "en": "smuggling",
+      "note": "Moving goods across borders illegally."
+    },
+    {
+      "zh": "輝達",
+      "pinyin": "huī dá",
+      "zhuyin": "ㄏㄨㄟ ㄉㄚˊ",
+      "en": "Nvidia",
+      "note": "The U.S. maker of AI chips at the center of the smuggling inquiries."
+    },
+    {
+      "zh": "司法調查",
+      "pinyin": "sī fǎ diào chá",
+      "zhuyin": "ㄙ ㄈㄚˇ ㄉㄧㄠˋ ㄔㄚˊ",
+      "en": "judicial investigation",
+      "note": "A case being handled by prosecutors or the courts."
+    },
+    {
+      "zh": "台美對等貿易協定",
+      "pinyin": "Tái Měi duì děng mào yì xié dìng",
+      "zhuyin": "ㄊㄞˊ ㄇㄟˇ ㄉㄨㄟˋ ㄉㄥˇ ㄇㄠˋ ㄧˋ ㄒㄧㄝˊ ㄉㄧㄥˋ",
+      "en": "Taiwan-U.S. Agreement on Reciprocal Trade",
+      "note": "The trade deal with the United States, known by its English initials ART."
+    },
+    {
+      "zh": "戰略性高科技貨品",
+      "pinyin": "zhàn lüè xìng gāo kē jì huò pǐn",
+      "zhuyin": "ㄓㄢˋ ㄌㄩㄝˋ ㄒㄧㄥˋ ㄍㄠ ㄎㄜ ㄐㄧˋ ㄏㄨㄛˋ ㄆㄧㄣˇ",
+      "en": "strategic high-tech goods",
+      "note": "Sensitive technology whose export needs a permit in Taiwan."
+    },
+    {
+      "zh": "最終使用者",
+      "pinyin": "zuì zhōng shǐ yòng zhě",
+      "zhuyin": "ㄗㄨㄟˋ ㄓㄨㄥ ㄕˇ ㄩㄥˋ ㄓㄜˇ",
+      "en": "end user",
+      "note": "The final buyer an exporter must declare for controlled goods."
+    },
+    {
+      "zh": "美國在台協會",
+      "pinyin": "Měi guó Zài Tái Xié huì",
+      "zhuyin": "ㄇㄟˇ ㄍㄨㄛˊ ㄗㄞˋ ㄊㄞˊ ㄒㄧㄝˊ ㄏㄨㄟˋ",
+      "en": "American Institute in Taiwan",
+      "note": "The U.S. office in Taiwan, known by its initials AIT."
+    },
+    {
+      "zh": "李慧芝",
+      "pinyin": "lǐ huì zhī",
+      "zhuyin": "ㄌㄧˇ ㄏㄨㄟˋ ㄓ",
+      "en": "Li Hui-chih",
+      "note": "Spokesperson for the Executive Yuan."
+    },
+    {
+      "zh": "行政院",
+      "pinyin": "xíng zhèng yuàn",
+      "zhuyin": "ㄒㄧㄥˊ ㄓㄥˋ ㄩㄢˋ",
+      "en": "Executive Yuan",
+      "note": "Taiwan's cabinet, led by the premier."
+    },
+    {
+      "zh": "鴻海",
+      "pinyin": "Hónghǎi",
+      "zhuyin": "ㄏㄨㄥˊ ㄏㄞˇ",
+      "en": "Foxconn",
+      "note": "Hon Hai Precision Industry, the parent company of Ingrasys."
+    },
+    {
+      "zh": "鴻佰科技",
+      "pinyin": "Hóng bǎi Kē jì",
+      "zhuyin": "ㄏㄨㄥˊ ㄅㄞˇ ㄎㄜ ㄐㄧˋ",
+      "en": "Ingrasys Technology",
+      "note": "A Foxconn subsidiary that builds cloud and AI server hardware."
+    },
+    {
+      "zh": "新竹地檢署",
+      "pinyin": "Xīn zhú Dì jiǎn shǔ",
+      "zhuyin": "ㄒㄧㄣ ㄓㄨˊ ㄉㄧˋ ㄐㄧㄢˇ ㄕㄨˇ",
+      "en": "Hsinchu District Prosecutors Office",
+      "note": "Prosecutors for the Hsinchu area, home to much of Taiwan's tech industry."
+    }
+  ],
+  "chart": null
+}
