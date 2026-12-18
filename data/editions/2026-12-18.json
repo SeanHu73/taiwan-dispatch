@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-18",
+  "week": "2026-12-14",
+  "written_hour": 22,
+  "sentence": "Taiwan's legislature frees funds for the NT$10,000 handout, Taipower files a Kuosheng restart plan, an appeals court spares a police killer, and Washington disputes Beijing's account of Trump's Taiwan remarks.",
+  "source_count": 79,
+  "blocked": [
+    "Reuters (reuters.com/world/asia-pacific) - HTTP 401 to this run's reader; no Reuters article was opened (Reuters quotes are cited as carried by CNA and China Times)",
+    "AP (apnews.com/hub/taiwan) - HTTP 403",
+    "The Guardian (theguardian.com/world/taiwan) - HTTP 403",
+    "The Diplomat (thediplomat.com) - HTTP 403",
+    "FTV (ftvnews.com.tw/realtime) - HTTP 404",
+    "Nikkei Asia Taiwan page loaded but listed no article links readable without scripts; BBC topic page tried returned no Taiwan articles; no international outlet's article was read this run",
+    "The Reporter, CommonWealth, Storm Media, The News Lens, NHK - not reached this run (not attempted)"
+  ],
+  "audit": {
+    "checked": 164,
+    "corrected": 3,
+    "removed": 5
+  },
+  "stories": [
+    {
+      "id": "legislature-clears-early-funding-cash-handout",
+      "beat": "politics",
+      "headline": "Legislature lets the cabinet tap NT$235.7 billion for the NT$10,000 handout before the budget passes",
+      "headline_zh": "立院通過總預算普發1萬先予動支案　白投反對綠全數棄權",
+      "context": "The opposition controls the legislature, which has not finished reviewing the 2027 budget; the cabinet's NT$10,000 handout is one item in that budget.",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ]
+    },
+    {
+      "id": "us-disputes-beijing-account-trump-taiwan-remarks",
+      "beat": "world",
+      "headline": "U.S. official calls Beijing's account of Trump's Taiwan remarks inaccurate as three more F-16Vs arrive",
+      "headline_zh": "川習4會談台灣 美國務院官員：中方引述不準確",
+      "context": "President Trump has met Xi Jinping four times this year, and after each meeting Beijing has published its own account of what was said about Taiwan.",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ]
+    },
+    {
+      "id": "taipower-files-kuosheng-restart-plan",
+      "beat": "energy",
+      "headline": "Taipower asks the nuclear regulator to approve a plan to restart the Kuosheng plant",
+      "headline_zh": "核二重啟邁出關鍵一步 再運轉計畫今正式送核安會審查",
+      "context": "Taiwan shut its last reactor in May 2025; a Nov. 28 referendum backed dropping the nuclear-free policy, and the regulator approved a restart plan for Maanshan in September.",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ]
+    },
+    {
+      "id": "high-court-spares-tainan-police-killer-death",
+      "beat": "society",
+      "headline": "Appeals court replaces death sentences with life in the killing of two Tainan police officers",
+      "headline_zh": "台南殺警案兇嫌二審撤銷死刑 高分院：並非全無改善可能性",
+      "context": "Taiwan keeps the death penalty, but a 2024 Constitutional Court ruling limited it to the most serious crimes and required unanimous decisions by judges.",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ]
+    }
+  ]
+}

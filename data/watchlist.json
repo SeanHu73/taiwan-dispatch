@@ -19,11 +19,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "politics",
-      "latest": "The DPP said the budget must pass by Jan. 5 for the NT$10,000 payment to start before Lunar New Year; KMT legislator Yeh Yuan-chih blamed slow scheduling by DPP committee conveners.",
+      "latest": "The legislature on Dec. 18 let the cabinet use NT$235.7 billion for the NT$10,000 handout before the 2027 budget passes, 45-8 with 40 DPP abstentions; the full budget is still under review.",
       "name": "Cash handout and the countersignature fight",
       "priority": false,
       "status": "heating",
-      "updated": "2026-12-15",
+      "updated": "2026-12-18",
       "why": "The premier refused to sign the opposition's NT$20,000 handout, and the cabinet's NT$10,000 alternative depends on the legislature passing the 2027 budget by Jan. 5."
     },
     {
@@ -45,11 +45,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "cross-strait",
-      "latest": "The Mainland Affairs Council again called Xinhua's account of the Trump-Xi dinner a distortion; analysts quoted by CNA saw diminishing returns from the repeated summits.",
+      "latest": "A State Department official called China's quote of Trump on Taiwan's leader inaccurate; the MAC's Shen Yu-chung said Beijing was stoking doubt about President Lai.",
       "name": "Chinese pressure around the elections and PLA patrols",
       "priority": false,
       "status": "steady",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "why": "Officials report state media campaigns against a Taipei candidate, and joint combat readiness patrols were reported twice in one week."
     },
     {
@@ -110,11 +110,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "politics",
-      "latest": "The KMT will draft Yang Chen-wu in Kinmen, and UDN reported Cheng Li-wun wants drafted candidates rather than primaries, coordinated with other opposition parties.",
+      "latest": "The Central Election Commission set March 13 for by-elections to eight legislative seats; candidate registration runs Jan. 4 to 8.",
       "name": "Legislative by-elections after the local vote",
       "priority": false,
       "status": "heating",
-      "updated": "2026-12-16",
+      "updated": "2026-12-18",
       "why": "Eight district legislators won local posts, so by-elections are due within three months of the Dec. 25 inauguration and will test both parties' leadership before 2028."
     },
     {
@@ -147,13 +147,13 @@
       "id": "nuclear-power-referendum",
       "active": true,
       "added_by": "claude",
-      "ask": true,
+      "ask": false,
       "beat": "energy",
-      "latest": "The KMT said Lai's AI computing plan relies on the same 25 gas units planned before the referendum and gives no role to small modular reactors; the economy minister said Taiwan has no power shortage.",
+      "latest": "Taipower submitted a restart plan for the Kuosheng plant to the Nuclear Safety Commission on Dec. 18; approval would still leave a results review and a license renewal.",
       "name": "Nuclear power referendum and restarts",
       "priority": false,
-      "status": "cooling",
-      "updated": "2026-12-12",
+      "status": "heating",
+      "updated": "2026-12-18",
       "why": "The Nov. 28 vote decides whether the government must abandon its nuclear-free policy, and any reactor restart would still need safety reviews."
     },
     {
@@ -214,11 +214,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "world",
-      "latest": "The U.S. House passed the PORCUPINE Act on Dec. 16, sending it to Trump; the KMT said the US$14 billion package still awaits approval, and the first third-batch F-16Vs land Dec. 18.",
+      "latest": "Three more F-16Vs arrived on Dec. 18, bringing deliveries to 8 of 66; a scholar quoted by the Liberty Times expects the US$14 billion package in the first half of 2027.",
       "name": "Pending US$14 billion U.S. arms sale",
       "priority": false,
       "status": "heating",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "why": "President Trump says a decision is coming on a US$14 billion package that has waited through three meetings with Xi Jinping, who is due in Florida in mid-December."
     },
     {
@@ -253,11 +253,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "politics",
-      "latest": "KMT caucus convener Fu Kun-chi said naming a 2028 candidate soon follows public opinion and is not infighting.",
+      "latest": "TPP chairman Huang Kuo-chang said the TPP plans to name its 2028 candidate by March and denied coordinating the timing with the KMT.",
       "name": "Kuomintang 2028 presidential nomination",
       "priority": false,
       "status": "steady",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "why": "The Kuomintang caucus wants a nominee by mid-March 2027, and the choice will shape talks with the Taiwan People's Party before the 2028 election."
     }
   ]

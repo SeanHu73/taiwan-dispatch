@@ -1,0 +1,232 @@
+{
+  "id": "taipower-files-kuosheng-restart-plan",
+  "date": "2026-12-18",
+  "beat": "energy",
+  "headline": "Taipower asks the nuclear regulator to approve a plan to restart the Kuosheng plant",
+  "headline_zh": "核二重啟邁出關鍵一步 再運轉計畫今正式送核安會審查",
+  "context": "Taiwan shut its last reactor in May 2025; a Nov. 28 referendum backed dropping the nuclear-free policy, and the regulator approved a restart plan for Maanshan in September.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "The state-run 台電 (Taiwan Power Company) on Dec. 18 submitted a plan to restart the 核二廠 (Second Nuclear Power Plant), known as Kuosheng, in New Taipei to the 核安會 (Nuclear Safety Commission), together with an application to renew the plant's operating license (運轉執照), the Central News Agency and United Daily News reported. [1][2]",
+        "Taipower said the restart plan (再運轉計畫) covers five areas: the reactors' current status and schedule, staffing and training, refurbishment work and regular maintenance, operating procedures, and quality assurance and inspection. [1][2] The utility stressed that submitting the plan did not mean a restart had been approved: it must carry out the plan and its safety checks, pass the commission's review and receive a renewed license before the reactors can run again. [1][2][3]",
+        "The commission said it would first check that the documents were complete and then review their substance, drawing on its review of the Maanshan plant's plan, with a team of outside experts and its own staff. It said it would approve the plan only after confirming that it met quality-assurance requirements, would ask local governments for their views and would hold local briefings to gather public comment. [4][2]",
+        "Taipower is also carrying out its own safety inspection (自主安全檢查) of the plant, covering aging management, radiation issues and earthquake safety, and will submit those assessments separately, the commission and United Daily News reported. [4][2] The Liberty Times reported that problems removing fuel from the reactor cores had delayed the inspection until some fuel rods were taken out in September. [3]",
+        "China Times reported that the plan had been ready around October but that the 經濟部 (Ministry of Economic Affairs) held it back while the outcome of the nuclear referendum was unknown. [5] 龔明鑫 (Kung Ming-hsin), the economics minister, told legislators on Dec. 9 that the ministry expected to submit the plan before the end of the year, the Liberty Times reported. [3]",
+        "Also on Dec. 18, the Taipei District Court convicted a former Kuosheng plant manager on four counts of taking bribes over procurement contracts and sentenced him to terms of three years and eight months to four years and six months; he had already been sentenced to seven years in a separate bribery case, the Central News Agency reported. [6]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "Kuosheng's Unit 1 began decommissioning (除役) on Dec. 28, 2021, and Unit 2 on March 15, 2023, after each reached 40 years of operation; Taiwan became nuclear-free on May 17, 2025, when the last reactor at the 核三廠 (Third Nuclear Power Plant), Maanshan, shut down. [1] A referendum (公投) held with the Nov. 28 local elections to abandon the nuclear-free homeland (非核家園) policy passed with about 7.43 million votes in favor, the Liberty Times and China Times reported. [3][7]",
+        "On Dec. 10, the cabinet approved an amendment to the 環境基本法 (Environment Basic Act) that removes the words \"nuclear-free homeland\" and writes into law three conditions for nuclear power: assured safety, a solution for nuclear waste and social consensus, United Daily News reported. [8] The commission approved Maanshan's restart plan on Sept. 24, about six months after Taipower filed it on March 27. [3]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Approval of the plan would leave two further steps, the Liberty Times reported: the commission must review a report on how Taipower carried out the plan and the results of its self-inspection before any license is renewed. [3] Citing the Maanshan process, the paper said a self-inspection takes about 18 months to two years and that Taipower could finish Maanshan's report in the second half of 2027 at the earliest, and it expected Kuosheng's preparation to be shorter now that inspections have started. [3] Premier 卓榮泰 (Cho Jung-tai) has said nuclear power is not in the government's supply projections through 2035 but could be reconsidered for plants that pass safety inspections, the Central News Agency reported. [1]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Neither Taipower nor the commission gave a date for a possible restart of either plant. How much time the earlier fuel removal saves at Kuosheng is the Liberty Times's expectation and was not quantified. [3]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Laid out the remaining approval steps and timelines, and reported the corruption verdict against a former plant manager on the same day."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, China Times",
+      "text": "Called the filing a key step toward restart; China Times stressed that the plan had been held back until after the referendum."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency",
+      "text": "Presented the filing as another sign of a shift in energy policy and recalled the premier's conditional stance on nuclear power."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Taipower submits plan to restart Second Nuclear Power Plant",
+      "title_en": "Taipower submits plan to restart Second Nuclear Power Plant",
+      "url": "https://focustaiwan.tw/business/202612180015",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 2,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "核二重啟邁出關鍵一步 再運轉計畫今正式送核安會審查",
+      "title_en": "Key step toward restarting Kuosheng: restart plan formally sent to the Nuclear Safety Commission today",
+      "url": "https://udn.com/news/story/7238/9948944",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 3,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "核電+1！台電核二再運轉計畫今送核安會  尚有2大關要闖",
+      "title_en": "Nuclear +1: Taipower sends Kuosheng restart plan to regulator today, two hurdles remain",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5677066",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 4,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "核二廠送再運轉計畫書 核安會將蒐集民意納入審查參考",
+      "title_en": "Kuosheng restart plan submitted; regulator will gather public views for its review",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5677337",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 5,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "拖公投後才出手！核二再運轉計畫今送審 重啟作業起跑",
+      "title_en": "Held until after the referendum: Kuosheng restart plan submitted today as restart work begins",
+      "url": "https://www.chinatimes.com/realtimenews/20261218003600-260410",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 6,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "核二廠前廠長曾文煌涉貪遭判7年  另涉4罪再判刑",
+      "title_en": "Former Kuosheng plant manager, already sentenced to 7 years for graft, sentenced again on four counts",
+      "url": "https://www.cna.com.tw/news/asoc/202612180325.aspx",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 7,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "台電核二廠再運轉計畫送審 核安會：符合品保要求才會核定",
+      "title_en": "Taipower submits Kuosheng restart plan; regulator will approve only if quality-assurance requirements are met",
+      "url": "https://www.chinatimes.com/realtimenews/20261218003704-260405",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 8,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "回應公投 政院修法拿掉「非核家園」經部：未聞台積電說缺水電土地",
+      "title_en": "Responding to referendum, cabinet amends law to remove 'nuclear-free homeland'; ministry says TSMC has not reported shortages of water, power or land",
+      "url": "https://udn.com/news/story/6839/9941482",
+      "date": "2026-12-15"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "台電",
+      "pinyin": "tái diàn",
+      "zhuyin": "ㄊㄞˊ ㄉㄧㄢˋ",
+      "en": "Taiwan Power Company",
+      "note": "Taiwan Power Company (Taipower), the state-run electricity utility."
+    },
+    {
+      "zh": "核二廠",
+      "pinyin": "hé èr chǎng",
+      "zhuyin": "ㄏㄜˊ ㄦˋ ㄔㄤˇ",
+      "en": "Second Nuclear Power Plant (Kuosheng)",
+      "note": "The nuclear plant in New Taipei whose two reactors were retired in 2021 and 2023."
+    },
+    {
+      "zh": "核安會",
+      "pinyin": "hé ān huì",
+      "zhuyin": "ㄏㄜˊ ㄢ ㄏㄨㄟˋ",
+      "en": "Nuclear Safety Commission",
+      "note": "The nuclear regulator that reviews restart plans and issues licenses."
+    },
+    {
+      "zh": "經濟部",
+      "pinyin": "jīng jì bù",
+      "zhuyin": "ㄐㄧㄥ ㄐㄧˋ ㄅㄨˋ",
+      "en": "Ministry of Economic Affairs",
+      "note": "Ministry of Economic Affairs, which oversees Taipower."
+    },
+    {
+      "zh": "龔明鑫",
+      "pinyin": "gōng míng xīn",
+      "zhuyin": "ㄍㄨㄥ ㄇㄧㄥˊ ㄒㄧㄣ",
+      "en": "Kung Ming-hsin",
+      "note": "Minister of economic affairs."
+    },
+    {
+      "zh": "核三廠",
+      "pinyin": "hé sān chǎng",
+      "zhuyin": "ㄏㄜˊ ㄙㄢ ㄔㄤˇ",
+      "en": "Third Nuclear Power Plant (Maanshan)",
+      "note": "The plant in Pingtung County whose last reactor shut in May 2025."
+    },
+    {
+      "zh": "卓榮泰",
+      "pinyin": "zhuó róng tài",
+      "zhuyin": "ㄓㄨㄛˊ ㄖㄨㄥˊ ㄊㄞˋ",
+      "en": "Cho Jung-tai",
+      "note": "Premier of Taiwan, Democratic Progressive Party."
+    },
+    {
+      "zh": "運轉執照",
+      "pinyin": "yùn zhuǎn zhí zhào",
+      "zhuyin": "ㄩㄣˋ ㄓㄨㄢˇ ㄓˊ ㄓㄠˋ",
+      "en": "operating license",
+      "note": "The license a reactor needs to run; Kuosheng's must be renewed before any restart."
+    },
+    {
+      "zh": "再運轉計畫",
+      "pinyin": "zài yùn zhuǎn jì huà",
+      "zhuyin": "ㄗㄞˋ ㄩㄣˋ ㄓㄨㄢˇ ㄐㄧˋ ㄏㄨㄚˋ",
+      "en": "restart plan (re-operation plan)",
+      "note": "The plan Taipower must file with the regulator to bring a retired reactor back into service."
+    },
+    {
+      "zh": "自主安全檢查",
+      "pinyin": "zì zhǔ ān quán jiǎn chá",
+      "zhuyin": "ㄗˋ ㄓㄨˇ ㄢ ㄑㄩㄢˊ ㄐㄧㄢˇ ㄔㄚˊ",
+      "en": "self-conducted safety inspection",
+      "note": "Taipower's own checks on aging, radiation and earthquake safety, reviewed by the regulator."
+    },
+    {
+      "zh": "除役",
+      "pinyin": "chú yì",
+      "zhuyin": "ㄔㄨˊ ㄧˋ",
+      "en": "decommissioning",
+      "note": "Retiring a power plant or unit from service."
+    },
+    {
+      "zh": "公投",
+      "pinyin": "gōng tóu",
+      "zhuyin": "ㄍㄨㄥ ㄊㄡˊ",
+      "en": "referendum",
+      "note": "A national or local vote on a policy question."
+    },
+    {
+      "zh": "非核家園",
+      "pinyin": "fēi hé jiā yuán",
+      "zhuyin": "ㄈㄟ ㄏㄜˊ ㄐㄧㄚ ㄩㄢˊ",
+      "en": "nuclear-free homeland",
+      "note": "The policy goal of ending nuclear power in Taiwan."
+    },
+    {
+      "zh": "環境基本法",
+      "pinyin": "huán jìng jī běn fǎ",
+      "zhuyin": "ㄏㄨㄢˊ ㄐㄧㄥˋ ㄐㄧ ㄅㄣˇ ㄈㄚˇ",
+      "en": "Environment Basic Act",
+      "note": "The framework environmental law whose Article 23 set the nuclear-free goal."
+    }
+  ],
+  "chart": null
+}

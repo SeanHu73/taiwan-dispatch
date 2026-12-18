@@ -1,0 +1,796 @@
+{
+  "date": "2026-12-18",
+  "week": "2026-12-14",
+  "summaries": {
+    "all": "The day's links follow the legislature's vote on the NT$10,000 handout and the by-election date, Taipower's Kuosheng restart filing and a corruption verdict at the plant, the reaction to an appeals court sparing a police killer, and the dispute over Beijing's account of Trump's Taiwan remarks. They also cover a deadly warship fire, a new espionage indictment and markets.",
+    "politics": "The handout vote, the March 13 by-elections, and early manoeuvring over 2028 nominations in both opposition parties.",
+    "world": "The State Department's rebuttal of Xinhua, F-16V deliveries, U.S. tariff terms and a report on the U.S.-China-Russia summit declaration.",
+    "energy": "Taipower's Kuosheng restart filing and a bribery verdict against a former plant manager.",
+    "society": "The appeals ruling in the Tainan police killings, a fatal fire on a navy frigate and a local Zika case.",
+    "cross-strait": "Two retired Air Force officers indicted in a China-linked spy ring, and a British think tank's study of the Taiwan Strait.",
+    "economy": "The stock market's week, banks' deposit-rate rises, the Nvidia chip theft probe at Hon Hai, and the stabilization fund debate.",
+    "culture": "CNA's list of Taiwan's top 10 stories of 2026."
+  },
+  "links": [
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "立院通過總預算普發1萬先予動支案　白投反對綠全數棄權",
+      "title_en": "Legislature passes advance use of budget for NT$10,000 handout; TPP votes against, DPP abstains",
+      "url": "https://www.cna.com.tw/news/aipl/202612180247.aspx",
+      "date": "2026-12-18",
+      "note": "Source for: Legislature lets the cabinet tap NT$235.7 billion for the NT$10,000 handout before the budget passes"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Taiwan's NT$10,000 cash handout moves closer to reality",
+      "title_en": "Taiwan's NT$10,000 cash handout moves closer to reality",
+      "url": "https://focustaiwan.tw/politics/202612180014",
+      "date": "2026-12-18",
+      "note": "Source for: Legislature lets the cabinet tap NT$235.7 billion for the NT$10,000 handout before the budget passes"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "普發現金1萬可先動支　綠批藍切割預算、白批綠不表態",
+      "title_en": "NT$10,000 can be spent in advance; DPP says KMT carves up budget, TPP says DPP took no stand",
+      "url": "https://www.cna.com.tw/news/aipl/202612180304.aspx",
+      "date": "2026-12-18",
+      "note": "Source for: Legislature lets the cabinet tap NT$235.7 billion for the NT$10,000 handout before the budget passes"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "普發現金1萬可先動支　政院：全力配合執行農曆年前領取",
+      "title_en": "NT$10,000 can be spent in advance; cabinet will do its utmost so it is paid before Lunar New Year",
+      "url": "https://www.cna.com.tw/news/aipl/202612180290.aspx",
+      "date": "2026-12-18",
+      "note": "Source for: Legislature lets the cabinet tap NT$235.7 billion for the NT$10,000 handout before the budget passes"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "普發1萬綠營立委全棄權  林楚茵揭原因：不應丟包其他預算",
+      "title_en": "DPP legislators all abstain on NT$10,000; Lin Chu-yin explains: other budget items should not be abandoned",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5677231",
+      "date": "2026-12-18",
+      "note": "Source for: Legislature lets the cabinet tap NT$235.7 billion for the NT$10,000 handout before the budget passes"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "Early cash payout proposal advanced to second reading",
+      "title_en": "Early cash payout proposal advanced to second reading",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/18/2003869707",
+      "date": "2026-12-18",
+      "note": "Source for: Legislature lets the cabinet tap NT$235.7 billion for the NT$10,000 handout before the budget passes"
+    },
+    {
+      "beat": "politics",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "普發1萬先行動支二讀通過 賴清德：請行政團隊做好準備",
+      "title_en": "Advance use for NT$10,000 passes second reading; Lai asks government to prepare",
+      "url": "https://news.pts.org.tw/article/840662",
+      "date": "2026-12-18",
+      "note": "Source for: Legislature lets the cabinet tap NT$235.7 billion for the NT$10,000 handout before the budget passes"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "立院通過普發一萬…賴總統：力拚春節前發放 遺憾總預算審查仍延宕",
+      "title_en": "Legislature passes NT$10,000; President Lai: aim to pay before Lunar New Year, regrets budget review still delayed",
+      "url": "https://udn.com/news/story/6656/9949063",
+      "date": "2026-12-18",
+      "note": "Source for: Legislature lets the cabinet tap NT$235.7 billion for the NT$10,000 handout before the budget passes"
+    },
+    {
+      "beat": "politics",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "總預算案牽動普發1萬時程 總統府籲明年1/5前完成三讀",
+      "title_en": "General budget affects NT$10,000 timetable; Presidential Office urges third reading by Jan. 5",
+      "url": "https://news.pts.org.tw/article/840574",
+      "date": "2026-12-18",
+      "note": "Source for: Legislature lets the cabinet tap NT$235.7 billion for the NT$10,000 handout before the budget passes"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Taiwan to hold by-elections for 8 legislative seats March 13",
+      "title_en": "Taiwan to hold by-elections for 8 legislative seats March 13",
+      "url": "https://focustaiwan.tw/politics/202612180013",
+      "date": "2026-12-18",
+      "note": "Source for: Legislature lets the cabinet tap NT$235.7 billion for the NT$10,000 handout before the budget passes"
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "普發一萬最快1/26入帳！「5大領取方式」、資格與截止日一次看",
+      "title_en": "NT$10,000 could be deposited from Jan. 26 at the earliest: five ways to collect, eligibility and deadlines",
+      "url": "https://www.setn.com/news/1958118",
+      "date": "2026-12-18",
+      "note": "Source for: Legislature lets the cabinet tap NT$235.7 billion for the NT$10,000 handout before the budget passes"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "普發1萬先動支案過關 許宇甄嗆綠棄權：想當政治籌碼？",
+      "title_en": "NT$10,000 advance-use motion passes; Hsu Yu-chen asks if DPP abstained to use it as a political chip",
+      "url": "https://udn.com/news/story/6656/9949183",
+      "date": "2026-12-18",
+      "note": "Source for: Legislature lets the cabinet tap NT$235.7 billion for the NT$10,000 handout before the budget passes"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "藍急推普發1萬先動支 白委當面酸：國民黨怕「這2件事」",
+      "title_en": "KMT rushes NT$10,000 advance use; TPP legislator mocks KMT for fearing two things",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5677090",
+      "date": "2026-12-18",
+      "note": "Source for: Legislature lets the cabinet tap NT$235.7 billion for the NT$10,000 handout before the budget passes"
+    },
+    {
+      "beat": "world",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "US official disputes China's account of Trump's Taiwan remarks to Xi",
+      "title_en": "US official disputes China's account of Trump's Taiwan remarks to Xi",
+      "url": "https://focustaiwan.tw/politics/202612180003",
+      "date": "2026-12-18",
+      "note": "Source for: U.S. official calls Beijing's account of Trump's Taiwan remarks inaccurate as three more F-16Vs arrive"
+    },
+    {
+      "beat": "world",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "川習4會談台灣 美國務院官員：中方引述不準確",
+      "title_en": "Taiwan at the fourth Trump-Xi meeting: State Department official says China's quote is inaccurate",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5676337",
+      "date": "2026-12-17",
+      "note": "Source for: U.S. official calls Beijing's account of Trump's Taiwan remarks inaccurate as three more F-16Vs arrive"
+    },
+    {
+      "beat": "world",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "川普向習近平表態不挺賴清德？ 美國務院澄清：北京引述不準確",
+      "title_en": "Did Trump tell Xi he doesn't back Lai? State Department clarifies: Beijing's quote inaccurate",
+      "url": "https://www.chinatimes.com/realtimenews/20261218001599-260408",
+      "date": "2026-12-18",
+      "note": "Source for: U.S. official calls Beijing's account of Trump's Taiwan remarks inaccurate as three more F-16Vs arrive"
+    },
+    {
+      "beat": "world",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "沈有忠駁中方超譯：美反對片面改變現狀 也可譯「反對大陸領導人企圖」",
+      "title_en": "Shen Yu-chung rebuts China's over-translation: U.S. opposition to unilateral change could be read as opposing the mainland leader's attempts",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5676540",
+      "date": "2026-12-18",
+      "note": "Source for: U.S. official calls Beijing's account of Trump's Taiwan remarks inaccurate as three more F-16Vs arrive"
+    },
+    {
+      "beat": "world",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "批陸操作美方「疑賴論」 沈有忠：美對台政策不變",
+      "title_en": "Shen Yu-chung accuses Beijing of stoking doubts about Lai, says U.S. Taiwan policy unchanged",
+      "url": "https://udn.com/news/story/7331/9948348",
+      "date": "2026-12-18",
+      "note": "Source for: U.S. official calls Beijing's account of Trump's Taiwan remarks inaccurate as three more F-16Vs arrive"
+    },
+    {
+      "beat": "world",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "3 more F-16Vs purchased from U.S. arrive in Taiwan",
+      "title_en": "3 more F-16Vs purchased from U.S. arrive in Taiwan",
+      "url": "https://focustaiwan.tw/politics/202612180007",
+      "date": "2026-12-18",
+      "note": "Source for: U.S. official calls Beijing's account of Trump's Taiwan remarks inaccurate as three more F-16Vs arrive"
+    },
+    {
+      "beat": "world",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "空軍F-16V第三批3架今上午抵台 雙座機將延後抵達",
+      "title_en": "Three jets of the Air Force's third F-16V batch arrive this morning; two-seater delayed",
+      "url": "https://udn.com/news/story/10930/9948210",
+      "date": "2026-12-18",
+      "note": "Source for: U.S. official calls Beijing's account of Trump's Taiwan remarks inaccurate as three more F-16Vs arrive"
+    },
+    {
+      "beat": "world",
+      "outlet": "Want Daily (China Times)",
+      "lean": "blue",
+      "title": "新聞透視》當G20抹掉0 當北京也學會「切香腸」",
+      "title_en": "News analysis: when the G20 drops the zero, and Beijing learns salami slicing",
+      "url": "https://www.chinatimes.com/realtimenews/20261218004239-260409",
+      "date": "2026-12-18",
+      "note": "Source for: U.S. official calls Beijing's account of Trump's Taiwan remarks inaccurate as three more F-16Vs arrive"
+    },
+    {
+      "beat": "world",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "G20峰會落幕 學者：140億美元對台軍售 明年上半年樂觀看待",
+      "title_en": "After G20, scholar optimistic about US$14 billion Taiwan arms sale in first half of next year",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5676812",
+      "date": "2026-12-18",
+      "note": "Source for: U.S. official calls Beijing's account of Trump's Taiwan remarks inaccurate as three more F-16Vs arrive"
+    },
+    {
+      "beat": "world",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "川習會⋯美國務院指陸涉台表述不準確 學者憂：川普本人較少親自反駁",
+      "title_en": "State Department says China's Taiwan wording inaccurate; scholar worries Trump himself seldom rebuts",
+      "url": "https://udn.com/news/story/7331/9948599",
+      "date": "2026-12-18",
+      "note": "Source for: U.S. official calls Beijing's account of Trump's Taiwan remarks inaccurate as three more F-16Vs arrive"
+    },
+    {
+      "beat": "world",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "川習一年四會能化解美中對抗？學者：見面頻繁不代表互信升溫",
+      "title_en": "Can four Trump-Xi meetings in a year defuse rivalry? Scholars: frequent meetings do not mean more trust",
+      "url": "https://www.chinatimes.com/realtimenews/20261218002439-260409",
+      "date": "2026-12-18",
+      "note": "Source for: U.S. official calls Beijing's account of Trump's Taiwan remarks inaccurate as three more F-16Vs arrive"
+    },
+    {
+      "beat": "world",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "第三批F-16 BLK70戰機順利抵達  明天雙人座抵台成焦點",
+      "title_en": "Third batch of F-16 Block 70s arrives; two-seater expected tomorrow is the focus",
+      "url": "https://def.ltn.com.tw/article/breakingnews/5676637",
+      "date": "2026-12-18",
+      "note": "Source for: U.S. official calls Beijing's account of Trump's Taiwan remarks inaccurate as three more F-16Vs arrive"
+    },
+    {
+      "beat": "world",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "第3批F-16新式戰機抵台 飛官比「21」手勢降落台東",
+      "title_en": "Third batch of new F-16s arrives; pilots flash '21' sign on landing in Taitung",
+      "url": "https://news.pts.org.tw/article/840573",
+      "date": "2026-12-18",
+      "note": "Source for: U.S. official calls Beijing's account of Trump's Taiwan remarks inaccurate as three more F-16Vs arrive"
+    },
+    {
+      "beat": "energy",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Taipower submits plan to restart Second Nuclear Power Plant",
+      "title_en": "Taipower submits plan to restart Second Nuclear Power Plant",
+      "url": "https://focustaiwan.tw/business/202612180015",
+      "date": "2026-12-18",
+      "note": "Source for: Taipower asks the nuclear regulator to approve a plan to restart the Kuosheng plant"
+    },
+    {
+      "beat": "energy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "核二重啟邁出關鍵一步 再運轉計畫今正式送核安會審查",
+      "title_en": "Key step toward restarting Kuosheng: restart plan formally sent to the Nuclear Safety Commission today",
+      "url": "https://udn.com/news/story/7238/9948944",
+      "date": "2026-12-18",
+      "note": "Source for: Taipower asks the nuclear regulator to approve a plan to restart the Kuosheng plant"
+    },
+    {
+      "beat": "energy",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "核電+1！台電核二再運轉計畫今送核安會  尚有2大關要闖",
+      "title_en": "Nuclear +1: Taipower sends Kuosheng restart plan to regulator today, two hurdles remain",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5677066",
+      "date": "2026-12-18",
+      "note": "Source for: Taipower asks the nuclear regulator to approve a plan to restart the Kuosheng plant"
+    },
+    {
+      "beat": "energy",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "核二廠送再運轉計畫書 核安會將蒐集民意納入審查參考",
+      "title_en": "Kuosheng restart plan submitted; regulator will gather public views for its review",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5677337",
+      "date": "2026-12-18",
+      "note": "Source for: Taipower asks the nuclear regulator to approve a plan to restart the Kuosheng plant"
+    },
+    {
+      "beat": "energy",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "拖公投後才出手！核二再運轉計畫今送審 重啟作業起跑",
+      "title_en": "Held until after the referendum: Kuosheng restart plan submitted today as restart work begins",
+      "url": "https://www.chinatimes.com/realtimenews/20261218003600-260410",
+      "date": "2026-12-18",
+      "note": "Source for: Taipower asks the nuclear regulator to approve a plan to restart the Kuosheng plant"
+    },
+    {
+      "beat": "energy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "核二廠前廠長曾文煌涉貪遭判7年  另涉4罪再判刑",
+      "title_en": "Former Kuosheng plant manager, already sentenced to 7 years for graft, sentenced again on four counts",
+      "url": "https://www.cna.com.tw/news/asoc/202612180325.aspx",
+      "date": "2026-12-18",
+      "note": "Source for: Taipower asks the nuclear regulator to approve a plan to restart the Kuosheng plant"
+    },
+    {
+      "beat": "energy",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "台電核二廠再運轉計畫送審 核安會：符合品保要求才會核定",
+      "title_en": "Taipower submits Kuosheng restart plan; regulator will approve only if quality-assurance requirements are met",
+      "url": "https://www.chinatimes.com/realtimenews/20261218003704-260405",
+      "date": "2026-12-18",
+      "note": "Source for: Taipower asks the nuclear regulator to approve a plan to restart the Kuosheng plant"
+    },
+    {
+      "beat": "energy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "回應公投 政院修法拿掉「非核家園」經部：未聞台積電說缺水電土地",
+      "title_en": "Responding to referendum, cabinet amends law to remove 'nuclear-free homeland'; ministry says TSMC has not reported shortages of water, power or land",
+      "url": "https://udn.com/news/story/6839/9941482",
+      "date": "2026-12-15",
+      "note": "Source for: Taipower asks the nuclear regulator to approve a plan to restart the Kuosheng plant"
+    },
+    {
+      "beat": "society",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "High court overturns death sentences in Tainan police killings",
+      "title_en": "High court overturns death sentences in Tainan police killings",
+      "url": "https://focustaiwan.tw/society/202612180012",
+      "date": "2026-12-18",
+      "note": "Source for: Appeals court replaces death sentences with life in the killing of two Tainan police officers"
+    },
+    {
+      "beat": "society",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "台南殺警案兇嫌二審撤銷死刑 高分院：並非全無改善可能性",
+      "title_en": "Second-instance court lifts death sentence in Tainan police killings; court says rehabilitation not entirely impossible",
+      "url": "https://news.pts.org.tw/article/840577",
+      "date": "2026-12-18",
+      "note": "Source for: Appeals court replaces death sentences with life in the killing of two Tainan police officers"
+    },
+    {
+      "beat": "society",
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "Death sentence changed to life imprisonment in police double murder",
+      "title_en": "Death sentence changed to life imprisonment in police double murder",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/18/2003869706",
+      "date": "2026-12-18",
+      "note": "Source for: Appeals court replaces death sentences with life in the killing of two Tainan police officers"
+    },
+    {
+      "beat": "society",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "林信吾殺2警二審改判無期 台南高分檢將上訴",
+      "title_en": "Killer of two officers gets life on appeal; Tainan high prosecutors will appeal",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5676913",
+      "date": "2026-12-18",
+      "note": "Source for: Appeals court replaces death sentences with life in the killing of two Tainan police officers"
+    },
+    {
+      "beat": "society",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "殺警案林信吾改判無期徒刑 黃偉哲：無法接受",
+      "title_en": "Police killer's sentence changed to life; Huang Wei-che: unacceptable",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5677020",
+      "date": "2026-12-18",
+      "note": "Source for: Appeals court replaces death sentences with life in the killing of two Tainan police officers"
+    },
+    {
+      "beat": "society",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "林信吾殺2警逃死！王世堅轟法官沽名釣譽：下台！",
+      "title_en": "Killer of two officers escapes death; Wang Shih-chien tells judges to step down",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5677351",
+      "date": "2026-12-18",
+      "note": "Source for: Appeals court replaces death sentences with life in the killing of two Tainan police officers"
+    },
+    {
+      "beat": "society",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "林信吾殺兩警改判逃死 侯友宜為家屬抱屈：深感痛心",
+      "title_en": "Killer of two officers spared death; Hou Yu-ih speaks for families: deeply pained",
+      "url": "https://udn.com/news/story/7321/9948974",
+      "date": "2026-12-18",
+      "note": "Source for: Appeals court replaces death sentences with life in the killing of two Tainan police officers"
+    },
+    {
+      "beat": "society",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "殺警案酒癮成免死理由 衛福部：成癮不當然構成免責、減刑或免死理由",
+      "title_en": "Alcoholism cited to spare police killer; health ministry: addiction is not automatically grounds for exemption, reduction or sparing death",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5677274",
+      "date": "2026-12-18",
+      "note": "Source for: Appeals court replaces death sentences with life in the killing of two Tainan police officers"
+    },
+    {
+      "beat": "society",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "台南殺警案大逆轉！一審判兩死刑、二審變無期 律師嘆：想翻案非常困難",
+      "title_en": "Reversal in Tainan police killings: two death sentences become life; lawyer says overturning it will be very hard",
+      "url": "https://udn.com/news/story/7321/9949352",
+      "date": "2026-12-18",
+      "note": "Source for: Appeals court replaces death sentences with life in the killing of two Tainan police officers"
+    },
+    {
+      "beat": "society",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "殺警犯二審免死 想翻盤？律師揭三審法律審高門檻",
+      "title_en": "Police killer spared at second instance; lawyer explains high bar at third-instance review",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5676903",
+      "date": "2026-12-18",
+      "note": "Source for: Appeals court replaces death sentences with life in the killing of two Tainan police officers"
+    },
+    {
+      "beat": "society",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "殺警案被告因「酒癮」逃死？專家：控制不住的是喝酒不是殺人",
+      "title_en": "Police-killing defendant spared over alcoholism? Expert: what they can't control is drinking, not killing",
+      "url": "https://www.chinatimes.com/realtimenews/20261218004448-260405",
+      "date": "2026-12-18",
+      "note": "Source for: Appeals court replaces death sentences with life in the killing of two Tainan police officers"
+    },
+    {
+      "beat": "society",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "台南殺警案逆轉逃死！媒體人沉痛批評：對家屬最殘忍的凌遲",
+      "title_en": "Tainan police killer spared death; commentator calls it the cruelest torment for the families",
+      "url": "https://www.chinatimes.com/realtimenews/20261218004344-260404",
+      "date": "2026-12-18",
+      "note": "Source for: Appeals court replaces death sentences with life in the killing of two Tainan police officers"
+    },
+    {
+      "beat": "society",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Navy petty officer dies after fire breaks out during warship maintenance",
+      "title_en": "Navy petty officer dies after fire breaks out during warship maintenance",
+      "url": "https://focustaiwan.tw/society/202612180017",
+      "date": "2026-12-18",
+      "note": "A fire during welding on the frigate Yi Yang at the Suao naval base killed a petty officer; the Navy will investigate with prosecutors."
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "宜陽軍艦火警上士殉職　賴總統要求查明原因檢討工安",
+      "title_en": "Petty officer dies in Yi Yang warship fire; President Lai orders cause found and work safety reviewed",
+      "url": "https://www.cna.com.tw/news/aipl/202612180313.aspx",
+      "date": "2026-12-18",
+      "note": "President Lai ordered an inquiry into the warship fire."
+    },
+    {
+      "beat": "society",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "「宜陽軍艦」火警！39歲士官殉職 　賴清德指示：查明原因、檢討工安",
+      "title_en": "Yi Yang warship fire kills 39-year-old petty officer; Lai orders cause found and work safety reviewed",
+      "url": "https://www.setn.com/news/1958066",
+      "date": "2026-12-18",
+      "note": "SETN's report on the warship fire and the president's response."
+    },
+    {
+      "beat": "society",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "蘇澳軍港「宜陽號」火警 1士官送醫搶救不治",
+      "title_en": "Fire on the Yi Yang at Suao naval port; petty officer dies after rescue attempt",
+      "url": "https://news.pts.org.tw/article/840682",
+      "date": "2026-12-18",
+      "note": "PTS report on the naval base fire."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "2 retired Air Force officers indicted in China-linked espionage case",
+      "title_en": "2 retired Air Force officers indicted in China-linked espionage case",
+      "url": "https://focustaiwan.tw/society/202612180011",
+      "date": "2026-12-18",
+      "note": "Taipei prosecutors indicted two retired Air Force officers in a spy network run for a Chinese military liaison bureau."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "退役上校周宇平涉共諜案 依國安法起訴",
+      "title_en": "Retired colonel indicted under National Security Act in China spy case",
+      "url": "https://news.pts.org.tw/article/840681",
+      "date": "2026-12-18",
+      "note": "PTS on the indictment of a retired Air Force colonel."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "英智庫：中國挑戰台海秩序　大國應釐清現狀定義與強化規範",
+      "title_en": "British think tank: China challenges Taiwan Strait order; major powers should define the status quo and strengthen norms",
+      "url": "https://www.cna.com.tw/news/aipl/202612180280.aspx",
+      "date": "2026-12-18",
+      "note": "CNA report on a British think tank study of China's challenge to the Taiwan Strait order."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "黃國昌：民眾黨總統人選擬3月出爐　時程未與藍串通",
+      "title_en": "Huang Kuo-chang: TPP presidential pick planned for March; timing not coordinated with KMT",
+      "url": "https://www.cna.com.tw/news/aipl/202612180329.aspx",
+      "date": "2026-12-18",
+      "note": "TPP chairman Huang Kuo-chang said the party's 2028 nominee should be chosen by March."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "蔣萬安證實見鄭麗文　提聽取國民黨團聲音等3建議",
+      "title_en": "Chiang Wan-an confirms meeting Cheng Li-wun, makes three suggestions including listening to the KMT caucus",
+      "url": "https://www.cna.com.tw/news/aipl/202612180309.aspx",
+      "date": "2026-12-18",
+      "note": "Taipei's mayor met the Kuomintang chairwoman as the party debates its 2028 nominee."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "甫完成6連霸　苗縣議員楊恭林涉賄選遭羈押",
+      "title_en": "Miaoli councilor detained over vote-buying just after winning sixth term",
+      "url": "https://www.cna.com.tw/news/aloc/202612180327.aspx",
+      "date": "2026-12-18",
+      "note": "A newly re-elected Miaoli County councilor was detained in a vote-buying case."
+    },
+    {
+      "beat": "politics",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "中選會公布立委補選日期 明年3/13投票",
+      "title_en": "CEC announces legislative by-election date: voting on March 13 next year",
+      "url": "https://news.pts.org.tw/article/840661",
+      "date": "2026-12-18",
+      "note": "PTS on the by-election date."
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "8席立委補選日期出爐！明年3月13日投票 預計12月29日發布選舉公告",
+      "title_en": "Date set for eight legislative by-elections: voting March 13, notice expected Dec. 29",
+      "url": "https://udn.com/news/story/125082/9948767",
+      "date": "2026-12-18",
+      "note": "Gives the by-election calendar, including candidate registration from Jan. 4 to 8."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "國民黨丟包3.6兆總預算！吳思瑤：要看清藍營的包藏禍心",
+      "title_en": "KMT abandons NT$3.6 trillion of the budget, a DPP legislator says",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5677212",
+      "date": "2026-12-18",
+      "note": "A DPP legislator's argument that the handout is 6 percent of the budget and the rest is left waiting."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "普發1萬有望先予動支 卓榮泰致謝仍盼總預算如期通過",
+      "title_en": "Advance use for NT$10,000 likely; Premier Cho thanks legislature but hopes budget passes on time",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5676912",
+      "date": "2026-12-18",
+      "note": "The premier's response before the vote."
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "普發現金1萬動支案 民進黨為了「這理由」40票全棄權",
+      "title_en": "Why all 40 DPP legislators abstained on the NT$10,000 advance-use motion",
+      "url": "https://www.chinatimes.com/realtimenews/20261218003783-260407",
+      "date": "2026-12-18",
+      "note": "China Times on the DPP's reasons for abstaining."
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "普發1萬先行動支案過關！ 他從卓揆副署與否揭玄機",
+      "title_en": "NT$10,000 advance-use motion passes; legislator reads meaning into whether the premier countersigns",
+      "url": "https://www.chinatimes.com/realtimenews/20261218003733-260407",
+      "date": "2026-12-18",
+      "note": "A Kuomintang legislator on why the handout was separated from the budget."
+    },
+    {
+      "beat": "energy",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "核二廠前廠長曾文煌涉貪千萬 勾結廠商索取回扣涉4罪再被判刑",
+      "title_en": "Former Kuosheng plant manager, accused of NT$10 million graft, sentenced again on four counts",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5676979",
+      "date": "2026-12-18",
+      "note": "Details of the procurement bribery case at the Kuosheng plant."
+    },
+    {
+      "beat": "energy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "核二前廠長曾文煌貪汙已判7年 收賄1100萬「四條罪」再判刑",
+      "title_en": "Former Kuosheng manager already sentenced to 7 years for graft; sentenced again on four counts",
+      "url": "https://udn.com/news/story/7321/9948630",
+      "date": "2026-12-18",
+      "note": "UDN on the same corruption verdict."
+    },
+    {
+      "beat": "energy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "核二廠再運轉計畫送核安會審查 台電：堅守核安第一",
+      "title_en": "Kuosheng restart plan sent to regulator; Taipower: nuclear safety first",
+      "url": "https://udn.com/news/story/7238/9948858",
+      "date": "2026-12-18",
+      "note": "Taipower's statement on the filing."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台股本週上漲1622點　上市公司總市值回升至126兆元",
+      "title_en": "Taiex gains 1,622 points this week; listed companies' market value back to NT$126 trillion",
+      "url": "https://www.cna.com.tw/news/afe/202612180276.aspx",
+      "date": "2026-12-18",
+      "note": "Weekly stock market wrap."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Taiwan shares close up 0.44%",
+      "title_en": "Taiwan shares close up 0.44%",
+      "url": "https://focustaiwan.tw/business/202612180008",
+      "date": "2026-12-18",
+      "note": "Daily stock market close."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "央行升息　國銀存款利率12/21起調整",
+      "title_en": "After central bank rate rise, banks adjust deposit rates from Dec. 21",
+      "url": "https://www.cna.com.tw/news/afe/202612180298.aspx",
+      "date": "2026-12-18",
+      "note": "Banks pass on the central bank's Dec. 17 rate increase."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "Hon Hai cooperating in Nvidia chip theft probe",
+      "title_en": "Hon Hai cooperating in Nvidia chip theft probe",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/18/2003869700",
+      "date": "2026-12-18",
+      "note": "Foxconn's response to the case of missing Nvidia chips."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "Deputy minister reveals tough stock rescue",
+      "title_en": "Deputy minister reveals tough stock rescue",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/18/2003869648",
+      "date": "2026-12-18",
+      "note": "Legislative hearing on expanding the National Stabilization Fund."
+    },
+    {
+      "beat": "world",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "美301報告豁免2232項台貨！對等關稅降至15%不疊加 產學看雙贏",
+      "title_en": "U.S. 301 report exempts 2,232 Taiwanese goods; reciprocal tariff cut to 15% without stacking",
+      "url": "https://www.setn.com/news/1958061",
+      "date": "2026-12-18",
+      "note": "Economists' views on the U.S. tariff terms for Taiwan."
+    },
+    {
+      "beat": "world",
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "US report links Taiwan frigate needs to US shipbuilding revival",
+      "title_en": "US report links Taiwan frigate needs to US shipbuilding revival",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/18/2003869708",
+      "date": "2026-12-18",
+      "note": "A U.S. congressional report on Taiwan's frigate needs."
+    },
+    {
+      "beat": "world",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "深圳峰會內幕》二戰同盟入和平宣言? 美提「中華民國」中方知難而退",
+      "title_en": "Inside the Shenzhen summit: U.S. asked for 'Republic of China' if WWII alliance was mentioned; Beijing backed off",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5677377",
+      "date": "2026-12-18",
+      "note": "Liberty Times summary of a South China Morning Post report on drafting of the U.S.-China-Russia summit declaration."
+    },
+    {
+      "beat": "world",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "中國稱川普不挺賴清德 美國務院駁斥：與盟友站在一起",
+      "title_en": "China says Trump doesn't back Lai; State Department rebuts: we stand with allies",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5676409",
+      "date": "2026-12-18",
+      "note": "Earlier report of the State Department's statement."
+    },
+    {
+      "beat": "world",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Taiwan accuses Beijing of distorting Trump's remarks at dinner with Xi",
+      "title_en": "Taiwan accuses Beijing of distorting Trump's remarks at dinner with Xi",
+      "url": "https://focustaiwan.tw/politics/202612170023",
+      "date": "2026-12-17",
+      "note": "The Mainland Affairs Council's first response to Xinhua's account."
+    },
+    {
+      "beat": "society",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Taiwan reports first local Zika virus case in 23 years",
+      "title_en": "Taiwan reports first local Zika virus case in 23 years",
+      "url": "https://focustaiwan.tw/society/202612170018",
+      "date": "2026-12-17",
+      "note": "Health authorities report a locally acquired Zika case."
+    },
+    {
+      "beat": "society",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "台南殺2警案二審逆轉改判無期！PTT炸鍋轟：殺不夠多不判死？",
+      "title_en": "Tainan police killings reversed to life on appeal; PTT users erupt",
+      "url": "https://news.tvbs.com.tw/local/4067406",
+      "date": "2026-12-18",
+      "note": "Online reaction to the police-killing ruling."
+    },
+    {
+      "beat": "culture",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "2026台灣10大新聞　九合一大選、台股市值躍升全球第4領銜",
+      "title_en": "2026 Taiwan top 10 news: local elections and Taiwan's stock market rising to world's fourth largest lead",
+      "url": "https://www.cna.com.tw/news/ahel/202612180060.aspx",
+      "date": "2026-12-18",
+      "note": "CNA's year-end list of the top domestic news stories."
+    }
+  ]
+}

@@ -1,5 +1,6 @@
 {
   "editions": [
+    "2026-12-18",
     "2026-12-17",
     "2026-12-16",
     "2026-12-15",
@@ -23,6 +24,7 @@
     "2026-11-27"
   ],
   "linkdays": [
+    "2026-12-18",
     "2026-12-17",
     "2026-12-16",
     "2026-12-15",
@@ -51,6 +53,12 @@
     "2026-11-23"
   ],
   "stories": {
+    "2026-12-18": [
+      "legislature-clears-early-funding-cash-handout",
+      "us-disputes-beijing-account-trump-taiwan-remarks",
+      "taipower-files-kuosheng-restart-plan",
+      "high-court-spares-tainan-police-killer-death"
+    ],
     "2026-12-12": [
       "yunlin-recount-upholds-liu-hualien-suit",
       "kmt-warns-stock-tax-shortfall-budget",

@@ -1,0 +1,289 @@
+{
+  "id": "us-disputes-beijing-account-trump-taiwan-remarks",
+  "date": "2026-12-18",
+  "beat": "world",
+  "headline": "U.S. official calls Beijing's account of Trump's Taiwan remarks inaccurate as three more F-16Vs arrive",
+  "headline_zh": "川習4會談台灣 美國務院官員：中方引述不準確",
+  "context": "President Trump has met Xi Jinping four times this year, and after each meeting Beijing has published its own account of what was said about Taiwan.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "A U.S. State Department official said on Dec. 17 that China's account of what President Trump told 習近平 (Xi Jinping) about Taiwan was inaccurate, and that U.S. policy toward Taiwan had not changed, the Central News Agency reported. [1][2]",
+        "Mr. Trump hosted Mr. Xi at a dinner in Doral, Florida, on Dec. 15 after the G20 summit, their fourth meeting this year. [1] China's Xinhua news agency reported that Mr. Trump said U.S. policy on Taiwan was unchanged and that Washington \"does not support the views and actions of the leader of the Taiwan region,\" and 郭嘉昆 (Guo Jiakun), a spokesman for the 中國外交部 (Chinese Foreign Ministry), repeated that account. [1]",
+        "\"We do not intend to disclose the president's private conversations, but that is an inaccurate quote from China's foreign ministry,\" the official told the news agency. [1] The official said the United States remained committed to its one China policy (一個中國政策), guided by the 台灣關係法 (Taiwan Relations Act), the three U.S.-China joint communiqués and the 六項保證 (Six Assurances). [1][2] China Times, citing Reuters, reported that a State Department official gave the same statement to Japan's Yomiuri Shimbun. [3] The White House did not release a readout of the meeting, and Mr. Trump told Reuters that \"Taiwan was very little discussed, actually.\" [1]",
+        "沈有忠 (Shen Yu-chung), deputy minister of the 陸委會 (Mainland Affairs Council), said on Dec. 18 that Chinese state outlets often distort or \"over-translate\" (超譯) what the United States says, as part of cognitive warfare (認知戰). [4][5] He said Beijing was now going beyond fostering doubt about the United States, known in Taiwan as 疑美論 (U.S. skepticism), to fostering doubt about President 賴清德 (Lai Ching-te). [5] Using Beijing's own logic, he said, Washington's opposition to unilateral changes to the status quo (現狀) could equally be translated as opposition to any attempt by China's leader to change it. [4]",
+        "Separately, three more F-16V Block 70 fighters landed at 志航基地 (Chihhang Air Base) in Taitung at about 11 a.m. on Dec. 18, bringing deliveries to eight of the 66 jets Taiwan ordered, the 空軍 (Air Force) said. [6][13] They are the first three of a third batch of six that includes the first two-seat jet; the rest will follow in line with U.S. support arrangements. [6][7] The United States approved the sale in 2019 for about US$8 billion; deliveries were due to run from 2023 to 2026 but were delayed by technical problems. [6]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "A Want Daily analysis carried by China Times compared Beijing's accounts of the four meetings this year. It said Xinhua's formal readouts attributed no statement on Taiwan to Mr. Trump after the meetings in May and September, reported him saying the United States did not support Taiwan independence after the November meeting in Shenzhen, and this time put words about \"the leader of the Taiwan region\" in his mouth. [8] Taiwan is also waiting for Mr. Trump to approve a US$14 billion arms package (軍售), China Times reported. [3]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "At a Taipei forum on Dec. 18, a Taipei Medical University professor said Mr. Trump rarely rebuts Beijing's readings himself and that an official's words carry less weight than the president's: \"We must pay attention not only to what Trump says, but to what he chooses not to say\" (translated). [9][10] Another scholar said Beijing could later cast arms sales or Taiwan's own defense efforts as lacking Washington's support. [9][10] A third, quoted by China Times, suggested Taiwan could read Xinhua's wording as a signal and use it to talk about stable exchanges. [11] A fourth, according to the Liberty Times, said he was optimistic the US$14 billion package would be announced in the first half of 2027. [9] Mr. Shen said Beijing would keep up gray-zone pressure before its Communist Party congress next year. [5]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "What Mr. Trump said about Taiwan at the dinner is not known; the State Department declined to say, and Mr. Trump said only that the subject was little discussed. [1] Reports differ on when the remaining three F-16Vs will arrive: United Daily News said they were expected before Christmas, and the Liberty Times said the two-seat jet could arrive as early as Dec. 19; the Air Force did not give a date. [7][12][6]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Led with the State Department's rebuttal and the Mainland Affairs Council's charge of distortion, and carried scholars' optimism about the pending arms package."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, China Times",
+      "text": "Stressed scholars' concern that Mr. Trump himself stays silent, and a Want Daily analysis arguing that Beijing has advanced its wording step by step and that calling it cognitive warfare is not an adequate response."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, PTS",
+      "text": "Reported the official's statement in full and the F-16V deliveries without commentary."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "US official disputes China's account of Trump's Taiwan remarks to Xi",
+      "title_en": "US official disputes China's account of Trump's Taiwan remarks to Xi",
+      "url": "https://focustaiwan.tw/politics/202612180003",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 2,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "川習4會談台灣 美國務院官員：中方引述不準確",
+      "title_en": "Taiwan at the fourth Trump-Xi meeting: State Department official says China's quote is inaccurate",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5676337",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 3,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "川普向習近平表態不挺賴清德？ 美國務院澄清：北京引述不準確",
+      "title_en": "Did Trump tell Xi he doesn't back Lai? State Department clarifies: Beijing's quote inaccurate",
+      "url": "https://www.chinatimes.com/realtimenews/20261218001599-260408",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 4,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "沈有忠駁中方超譯：美反對片面改變現狀 也可譯「反對大陸領導人企圖」",
+      "title_en": "Shen Yu-chung rebuts China's over-translation: U.S. opposition to unilateral change could be read as opposing the mainland leader's attempts",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5676540",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 5,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "批陸操作美方「疑賴論」 沈有忠：美對台政策不變",
+      "title_en": "Shen Yu-chung accuses Beijing of stoking doubts about Lai, says U.S. Taiwan policy unchanged",
+      "url": "https://udn.com/news/story/7331/9948348",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 6,
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "3 more F-16Vs purchased from U.S. arrive in Taiwan",
+      "title_en": "3 more F-16Vs purchased from U.S. arrive in Taiwan",
+      "url": "https://focustaiwan.tw/politics/202612180007",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 7,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "空軍F-16V第三批3架今上午抵台 雙座機將延後抵達",
+      "title_en": "Three jets of the Air Force's third F-16V batch arrive this morning; two-seater delayed",
+      "url": "https://udn.com/news/story/10930/9948210",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 8,
+      "outlet": "Want Daily (China Times)",
+      "lean": "blue",
+      "title": "新聞透視》當G20抹掉0 當北京也學會「切香腸」",
+      "title_en": "News analysis: when the G20 drops the zero, and Beijing learns salami slicing",
+      "url": "https://www.chinatimes.com/realtimenews/20261218004239-260409",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 9,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "G20峰會落幕 學者：140億美元對台軍售 明年上半年樂觀看待",
+      "title_en": "After G20, scholar optimistic about US$14 billion Taiwan arms sale in first half of next year",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5676812",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 10,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "川習會⋯美國務院指陸涉台表述不準確 學者憂：川普本人較少親自反駁",
+      "title_en": "State Department says China's Taiwan wording inaccurate; scholar worries Trump himself seldom rebuts",
+      "url": "https://udn.com/news/story/7331/9948599",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 11,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "川習一年四會能化解美中對抗？學者：見面頻繁不代表互信升溫",
+      "title_en": "Can four Trump-Xi meetings in a year defuse rivalry? Scholars: frequent meetings do not mean more trust",
+      "url": "https://www.chinatimes.com/realtimenews/20261218002439-260409",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 12,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "第三批F-16 BLK70戰機順利抵達  明天雙人座抵台成焦點",
+      "title_en": "Third batch of F-16 Block 70s arrives; two-seater expected tomorrow is the focus",
+      "url": "https://def.ltn.com.tw/article/breakingnews/5676637",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 13,
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "第3批F-16新式戰機抵台 飛官比「21」手勢降落台東",
+      "title_en": "Third batch of new F-16s arrives; pilots flash '21' sign on landing in Taitung",
+      "url": "https://news.pts.org.tw/article/840573",
+      "date": "2026-12-18"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "習近平",
+      "pinyin": "xí jìn píng",
+      "zhuyin": "ㄒㄧˊ ㄐㄧㄣˋ ㄆㄧㄥˊ",
+      "en": "Xi Jinping",
+      "note": "Leader of China and the Chinese Communist Party."
+    },
+    {
+      "zh": "郭嘉昆",
+      "pinyin": "guō jiā kūn",
+      "zhuyin": "ㄍㄨㄛ ㄐㄧㄚ ㄎㄨㄣ",
+      "en": "Guo Jiakun",
+      "note": "Spokesman for China's Foreign Ministry."
+    },
+    {
+      "zh": "中國外交部",
+      "pinyin": "zhōng guó wài jiāo bù",
+      "zhuyin": "ㄓㄨㄥ ㄍㄨㄛˊ ㄨㄞˋ ㄐㄧㄠ ㄅㄨˋ",
+      "en": "Chinese Foreign Ministry",
+      "note": "China's foreign ministry in Beijing."
+    },
+    {
+      "zh": "沈有忠",
+      "pinyin": "shěn yǒu zhōng",
+      "zhuyin": "ㄕㄣˇ ㄧㄡˇ ㄓㄨㄥ",
+      "en": "Shen Yu-chung",
+      "note": "Deputy minister of the Mainland Affairs Council."
+    },
+    {
+      "zh": "陸委會",
+      "pinyin": "lù wěi huì",
+      "zhuyin": "ㄌㄨˋ ㄨㄟˇ ㄏㄨㄟˋ",
+      "en": "Mainland Affairs Council",
+      "note": "The cabinet agency for China policy."
+    },
+    {
+      "zh": "賴清德",
+      "pinyin": "lài qīng dé",
+      "zhuyin": "ㄌㄞˋ ㄑㄧㄥ ㄉㄜˊ",
+      "en": "Lai Ching-te",
+      "note": "President of Taiwan, Democratic Progressive Party."
+    },
+    {
+      "zh": "志航基地",
+      "pinyin": "zhì háng jī dì",
+      "zhuyin": "ㄓˋ ㄏㄤˊ ㄐㄧ ㄉㄧˋ",
+      "en": "Chihhang Air Base",
+      "note": "Air base in Taitung where new F-16Vs land."
+    },
+    {
+      "zh": "空軍",
+      "pinyin": "kōng jūn",
+      "zhuyin": "ㄎㄨㄥ ㄐㄩㄣ",
+      "en": "Air Force",
+      "note": "Taiwan's Air Force."
+    },
+    {
+      "zh": "一個中國政策",
+      "pinyin": "yí ge zhōng guó zhèng cè",
+      "zhuyin": "ㄧˊ ˙ㄍㄜ ㄓㄨㄥ ㄍㄨㄛˊ ㄓㄥˋ ㄘㄜˋ",
+      "en": "one China policy",
+      "note": "The U.S. position acknowledging Beijing's view of Taiwan without endorsing it."
+    },
+    {
+      "zh": "台灣關係法",
+      "pinyin": "tái wān guān xì fǎ",
+      "zhuyin": "ㄊㄞˊ ㄨㄢ ㄍㄨㄢ ㄒㄧˋ ㄈㄚˇ",
+      "en": "Taiwan Relations Act",
+      "note": "The U.S. law that governs Washington's unofficial relations with Taiwan, including arms sales."
+    },
+    {
+      "zh": "六項保證",
+      "pinyin": "liù xiàng bǎo zhèng",
+      "zhuyin": "ㄌㄧㄡˋ ㄒㄧㄤˋ ㄅㄠˇ ㄓㄥˋ",
+      "en": "Six Assurances",
+      "note": "A set of U.S. assurances to Taiwan that Washington cites alongside the Taiwan Relations Act."
+    },
+    {
+      "zh": "超譯",
+      "pinyin": "chāo yì",
+      "zhuyin": "ㄔㄠ ㄧˋ",
+      "en": "over-translation",
+      "note": "Reading more into someone's words than they said."
+    },
+    {
+      "zh": "認知戰",
+      "pinyin": "rèn zhī zhàn",
+      "zhuyin": "ㄖㄣˋ ㄓ ㄓㄢˋ",
+      "en": "cognitive warfare",
+      "note": "Taiwan's term for Chinese efforts to shape opinion through propaganda and disinformation."
+    },
+    {
+      "zh": "疑美論",
+      "pinyin": "yí měi lùn",
+      "zhuyin": "ㄧˊ ㄇㄟˇ ㄌㄨㄣˋ",
+      "en": "U.S. skepticism",
+      "note": "The argument that the United States cannot be relied on to help Taiwan."
+    },
+    {
+      "zh": "現狀",
+      "pinyin": "xiàn zhuàng",
+      "zhuyin": "ㄒㄧㄢˋ ㄓㄨㄤˋ",
+      "en": "status quo",
+      "note": "The existing situation across the Taiwan Strait."
+    },
+    {
+      "zh": "軍售",
+      "pinyin": "jūn shòu",
+      "zhuyin": "ㄐㄩㄣ ㄕㄡˋ",
+      "en": "arms sale",
+      "note": "A sale of weapons, usually U.S. weapons to Taiwan."
+    }
+  ],
+  "chart": null
+}

@@ -1,0 +1,295 @@
+{
+  "id": "high-court-spares-tainan-police-killer-death",
+  "date": "2026-12-18",
+  "beat": "society",
+  "headline": "Appeals court replaces death sentences with life in the killing of two Tainan police officers",
+  "headline_zh": "台南殺警案兇嫌二審撤銷死刑 高分院：並非全無改善可能性",
+  "context": "Taiwan keeps the death penalty, but a 2024 Constitutional Court ruling limited it to the most serious crimes and required unanimous decisions by judges.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "The 台灣高等法院台南分院 (Tainan Branch of the Taiwan High Court) on Dec. 18 overturned two death sentences (死刑) given to a man for killing two police officers in Tainan in August 2022 and sentenced him instead to life imprisonment (無期徒刑), citing a diagnosis of severe alcohol use disorder (酒精使用障礙症), the Central News Agency reported. [1]",
+        "The man, 50, fatally stabbed the officers, aged 36 and 27, on Aug. 22, 2022, while on the run after failing to return to prison from a two-day furlough, according to the news agency. [1] PTS reported that the officers had been tracing a stolen vehicle. [2] The Tainan District Court sentenced him to death in November 2023 on two counts of robbery-murder. [1]",
+        "The appeals court said the disorder is a mental illness recognized under the 精神衛生法 (Mental Health Act) and that heavy drinking before the attack had affected his impulse control. It found that this was not enough to reduce his sentence under the Criminal Code, but said whether his culpability was reduced enough to rule out execution was a separate question. Citing international human rights norms and earlier Supreme Court rulings, it concluded he should not be sentenced to death even though the crimes were among the most serious. [1][3] It also said, after reviewing the psychiatric report, interviews and prison counseling records, that his rehabilitation and reintegration into society (再社會化) could not be entirely ruled out. [1][2]",
+        "The 台南高分檢 (Tainan Branch of the Taiwan High Prosecutors Office) said it deeply regretted the ruling, that it departed from the public's sense of justice, and that it would appeal (上訴) once it received the written judgment. [4] The 警政署 (National Police Agency) said it hoped prosecutors would appeal. [2] One officer's elder sister fainted in court; another sister told the Central News Agency that the ruling amounted to condoning crime. [1]",
+        "Tainan's mayor, 黃偉哲 (Huang Wei-che), said he respected the court but could not accept the ruling. [5] 王世堅 (Wang Shih-chien), a 民進黨 (Democratic Progressive Party) legislator, wrote on Facebook that judges who lacked the courage to impose the death penalty should leave the bench. [6] 侯友宜 (Hou Yu-ih), the mayor of New Taipei and a former head of the police agency, said he was deeply pained. [7]",
+        "The director of the 衛福部 (Ministry of Health and Welfare)'s mental health department said addiction does not in itself justify exemption from punishment, a lighter sentence or exclusion from the death penalty, and that a severe alcohol use disorder is not the same as a \"severe patient\" under the Mental Health Act. [8]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "A 2024 ruling by the 憲法法庭 (Constitutional Court) requires that a death sentence be reserved for the most serious crimes and be agreed unanimously (一致決) by the judges on the panels at each level, lawyers told United Daily News. [9] After the killings, the law was changed to bar inmates convicted of serious violent crimes and murder from minimum-security prisons (外役監) and to clarify when police may fire their weapons, PTS reported. [2]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Lawyers quoted by United Daily News said a reversal at the 最高法院 (Supreme Court) would be difficult. One said the key question there would be whether severe alcohol use disorder counts as the kind of mental disability that bars execution under international human rights standards; another said that under the 2024 ruling, a dissent by any judge blocks a death sentence. [9] A lawyer quoted by the Liberty Times noted that the Supreme Court reviews only questions of law, so prosecutors must show the ruling violated the law. [10] An addiction specialist quoted by China Times said alcohol use disorder has never exempted anyone from the death penalty: \"What they cannot control is drinking, not killing\" (translated). The specialist also urged courts to explain rulings in prominent cases more fully. [11]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "A lawyer told United Daily News that at least one of the six judges in the two trials had voted against the death penalty; the court has not said so, and the full judgment had not been delivered to prosecutors. [9][4] A commentator quoted by China Times said that people serving life terms in Taiwan can apply for parole after 25 years. [12]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times, Taipei Times",
+      "text": "Gave prominence to anger from Democratic Progressive Party figures and the mayor of Tainan, and to the health ministry's view that addiction is no automatic defense; the Taipei Times set out the court's reasoning in detail."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, China Times",
+      "text": "Focused on lawyers' analysis of the unanimity rule and on experts and commentators critical of the ruling, and reported the grief of New Taipei's Kuomintang mayor."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, PTS",
+      "text": "Set out the court's reasoning and the families' reaction; PTS added the legal changes made after the killings. Coverage in all camps was critical of the ruling."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "High court overturns death sentences in Tainan police killings",
+      "title_en": "High court overturns death sentences in Tainan police killings",
+      "url": "https://focustaiwan.tw/society/202612180012",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 2,
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "台南殺警案兇嫌二審撤銷死刑 高分院：並非全無改善可能性",
+      "title_en": "Second-instance court lifts death sentence in Tainan police killings; court says rehabilitation not entirely impossible",
+      "url": "https://news.pts.org.tw/article/840577",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 3,
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "Death sentence changed to life imprisonment in police double murder",
+      "title_en": "Death sentence changed to life imprisonment in police double murder",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/18/2003869706",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 4,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "林信吾殺2警二審改判無期 台南高分檢將上訴",
+      "title_en": "Killer of two officers gets life on appeal; Tainan high prosecutors will appeal",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5676913",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 5,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "殺警案林信吾改判無期徒刑 黃偉哲：無法接受",
+      "title_en": "Police killer's sentence changed to life; Huang Wei-che: unacceptable",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5677020",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 6,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "林信吾殺2警逃死！王世堅轟法官沽名釣譽：下台！",
+      "title_en": "Killer of two officers escapes death; Wang Shih-chien tells judges to step down",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5677351",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 7,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "林信吾殺兩警改判逃死 侯友宜為家屬抱屈：深感痛心",
+      "title_en": "Killer of two officers spared death; Hou Yu-ih speaks for families: deeply pained",
+      "url": "https://udn.com/news/story/7321/9948974",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 8,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "殺警案酒癮成免死理由 衛福部：成癮不當然構成免責、減刑或免死理由",
+      "title_en": "Alcoholism cited to spare police killer; health ministry: addiction is not automatically grounds for exemption, reduction or sparing death",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5677274",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 9,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "台南殺警案大逆轉！一審判兩死刑、二審變無期 律師嘆：想翻案非常困難",
+      "title_en": "Reversal in Tainan police killings: two death sentences become life; lawyer says overturning it will be very hard",
+      "url": "https://udn.com/news/story/7321/9949352",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 10,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "殺警犯二審免死 想翻盤？律師揭三審法律審高門檻",
+      "title_en": "Police killer spared at second instance; lawyer explains high bar at third-instance review",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5676903",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 11,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "殺警案被告因「酒癮」逃死？專家：控制不住的是喝酒不是殺人",
+      "title_en": "Police-killing defendant spared over alcoholism? Expert: what they can't control is drinking, not killing",
+      "url": "https://www.chinatimes.com/realtimenews/20261218004448-260405",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 12,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "台南殺警案逆轉逃死！媒體人沉痛批評：對家屬最殘忍的凌遲",
+      "title_en": "Tainan police killer spared death; commentator calls it the cruelest torment for the families",
+      "url": "https://www.chinatimes.com/realtimenews/20261218004344-260404",
+      "date": "2026-12-18"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "台灣高等法院台南分院",
+      "pinyin": "tái wān gāo děng fǎ yuàn tái nán fēn yuàn",
+      "zhuyin": "ㄊㄞˊ ㄨㄢ ㄍㄠ ㄉㄥˇ ㄈㄚˇ ㄩㄢˋ ㄊㄞˊ ㄋㄢˊ ㄈㄣ ㄩㄢˋ",
+      "en": "Tainan Branch of the Taiwan High Court",
+      "note": "The appeals court for cases from Tainan and nearby areas."
+    },
+    {
+      "zh": "台南高分檢",
+      "pinyin": "tái nán gāo fēn jiǎn",
+      "zhuyin": "ㄊㄞˊ ㄋㄢˊ ㄍㄠ ㄈㄣ ㄐㄧㄢˇ",
+      "en": "Tainan Branch of the Taiwan High Prosecutors Office",
+      "note": "The prosecutors who handle appeals before the Tainan branch of the High Court."
+    },
+    {
+      "zh": "警政署",
+      "pinyin": "jǐng zhèng shǔ",
+      "zhuyin": "ㄐㄧㄥˇ ㄓㄥˋ ㄕㄨˇ",
+      "en": "National Police Agency",
+      "note": "Taiwan's national police headquarters."
+    },
+    {
+      "zh": "黃偉哲",
+      "pinyin": "huáng wěi zhé",
+      "zhuyin": "ㄏㄨㄤˊ ㄨㄟˇ ㄓㄜˊ",
+      "en": "Huang Wei-che",
+      "note": "Mayor of Tainan until Dec. 25, 2026."
+    },
+    {
+      "zh": "王世堅",
+      "pinyin": "wáng shì jiān",
+      "zhuyin": "ㄨㄤˊ ㄕˋ ㄐㄧㄢ",
+      "en": "Wang Shih-chien",
+      "note": "Democratic Progressive Party legislator."
+    },
+    {
+      "zh": "民進黨",
+      "pinyin": "mín jìn dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ",
+      "en": "Democratic Progressive Party",
+      "note": "Taiwan's governing party."
+    },
+    {
+      "zh": "侯友宜",
+      "pinyin": "hóu yǒu yí",
+      "zhuyin": "ㄏㄡˊ ㄧㄡˇ ㄧˊ",
+      "en": "Hou Yu-ih",
+      "note": "Outgoing mayor of New Taipei, Kuomintang, and a former head of the National Police Agency."
+    },
+    {
+      "zh": "衛福部",
+      "pinyin": "wèi fú bù",
+      "zhuyin": "ㄨㄟˋ ㄈㄨˊ ㄅㄨˋ",
+      "en": "Ministry of Health and Welfare",
+      "note": "Ministry of Health and Welfare."
+    },
+    {
+      "zh": "憲法法庭",
+      "pinyin": "xiàn fǎ fǎ tíng",
+      "zhuyin": "ㄒㄧㄢˋ ㄈㄚˇ ㄈㄚˇ ㄊㄧㄥˊ",
+      "en": "Constitutional Court",
+      "note": "Taiwan's constitutional tribunal."
+    },
+    {
+      "zh": "最高法院",
+      "pinyin": "zuì gāo fǎ yuàn",
+      "zhuyin": "ㄗㄨㄟˋ ㄍㄠ ㄈㄚˇ ㄩㄢˋ",
+      "en": "Supreme Court",
+      "note": "Taiwan's highest court for criminal and civil appeals."
+    },
+    {
+      "zh": "死刑",
+      "pinyin": "sǐ xíng",
+      "zhuyin": "ㄙˇ ㄒㄧㄥˊ",
+      "en": "death penalty",
+      "note": "Capital punishment, which Taiwan retains."
+    },
+    {
+      "zh": "無期徒刑",
+      "pinyin": "wú qí tú xíng",
+      "zhuyin": "ㄨˊ ㄑㄧˊ ㄊㄨˊ ㄒㄧㄥˊ",
+      "en": "life imprisonment",
+      "note": "A life sentence."
+    },
+    {
+      "zh": "酒精使用障礙症",
+      "pinyin": "jiǔ jīng shǐ yòng zhàng ài zhèng",
+      "zhuyin": "ㄐㄧㄡˇ ㄐㄧㄥ ㄕˇ ㄩㄥˋ ㄓㄤˋ ㄞˋ ㄓㄥˋ",
+      "en": "alcohol use disorder",
+      "note": "The medical diagnosis for problem drinking, graded mild to severe."
+    },
+    {
+      "zh": "精神衛生法",
+      "pinyin": "jīng shén wèi shēng fǎ",
+      "zhuyin": "ㄐㄧㄥ ㄕㄣˊ ㄨㄟˋ ㄕㄥ ㄈㄚˇ",
+      "en": "Mental Health Act",
+      "note": "The law that defines mental illness and governs psychiatric care."
+    },
+    {
+      "zh": "再社會化",
+      "pinyin": "zài shè huì huà",
+      "zhuyin": "ㄗㄞˋ ㄕㄜˋ ㄏㄨㄟˋ ㄏㄨㄚˋ",
+      "en": "reintegration into society",
+      "note": "A convict's capacity to return to normal social life, weighed by courts in sentencing."
+    },
+    {
+      "zh": "上訴",
+      "pinyin": "shàng sù",
+      "zhuyin": "ㄕㄤˋ ㄙㄨˋ",
+      "en": "appeal",
+      "note": "To take a court ruling to a higher court."
+    },
+    {
+      "zh": "一致決",
+      "pinyin": "yí zhì jué",
+      "zhuyin": "ㄧˊ ㄓˋ ㄐㄩㄝˊ",
+      "en": "unanimous decision",
+      "note": "A decision all judges on a panel must agree to."
+    },
+    {
+      "zh": "外役監",
+      "pinyin": "wài yì jiān",
+      "zhuyin": "ㄨㄞˋ ㄧˋ ㄐㄧㄢ",
+      "en": "minimum-security prison",
+      "note": "An open prison where inmates work and may receive home leave."
+    }
+  ],
+  "chart": null
+}
