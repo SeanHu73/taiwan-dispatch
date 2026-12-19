@@ -6,11 +6,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "economy",
-      "latest": "The economy ministry said it will widen export controls on high-end chips and servers after a U.S. cable on smuggling via Taiwan; Foxconn dismissed Ingrasys staff over missing Nvidia chips.",
+      "latest": "The U.S. put 10 Taiwanese companies and two individuals on its Entity List over AI chip diversion; Accton said its English name was wrongly listed as an alias of a logistics firm.",
       "name": "AI supply chain and U.S. export controls",
       "priority": false,
       "status": "heating",
-      "updated": "2026-12-17",
+      "updated": "2026-12-19",
       "why": "AI server and chip exports are driving double-digit growth, and the statistics agency names new U.S. licensing rules as the main risk to its 2027 forecast."
     },
     {
@@ -45,11 +45,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "cross-strait",
-      "latest": "A State Department official called China's quote of Trump on Taiwan's leader inaccurate; the MAC's Shen Yu-chung said Beijing was stoking doubt about President Lai.",
+      "latest": "Trump called Taiwan-made chips 'made in China' and said Taiwan barely came up with Xi; a U.S. official said Taiwan policy is unchanged and Taipei said 'Made in Taiwan' is Made in Taiwan.",
       "name": "Chinese pressure around the elections and PLA patrols",
       "priority": false,
       "status": "steady",
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "why": "Officials report state media campaigns against a Taipei candidate, and joint combat readiness patrols were reported twice in one week."
     },
     {
@@ -58,11 +58,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "society",
-      "latest": "The Ciaotou court returned Lin Chen-yu to detention on Dec. 17 after a second bail ruling was overturned; the justice minister and the Judicial Yuan clashed over a citizen-judge trial.",
+      "latest": "Three detective agency staff admitted in court on Dec. 18 to tailing two online critics of China on Beijing's behalf; a verdict is due in January 2027.",
       "name": "Cross-border repression and the Anti-Infiltration Act",
       "priority": false,
       "status": "heating",
-      "updated": "2026-12-17",
+      "updated": "2026-12-19",
       "why": "A Hong Kong gang member was jailed for attacking Akio Yaita, and the cabinet is planning Anti-Infiltration Act amendments and studying a foreign agent registry."
     },
     {
@@ -84,11 +84,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "politics",
-      "latest": "KMT legislators demanded a 2028 presidential nominee by mid-March as Cheng Li-wun met Lu Shiow-yen; Huang Kuo-chang said the KMT-TPP liaison channel is 'closed for business'.",
+      "latest": "New Taipei mayor-elect Lee Shu-chuan named TPP secretary-general Chou Yu-hsiu a deputy mayor, and Huang Kuo-chang was re-elected TPP chair unopposed with 6,141 votes.",
       "name": "Local election results and party fallout",
       "priority": false,
       "status": "heating",
-      "updated": "2026-12-16",
+      "updated": "2026-12-19",
       "why": "Counting begins at 4 p.m. on Nov. 28, and the outcomes in Taipei, New Taipei, Taichung and Kaohsiung will shape leadership questions in both major parties ahead of 2028."
     },
     {
@@ -110,11 +110,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "politics",
-      "latest": "The Central Election Commission set March 13 for by-elections to eight legislative seats; candidate registration runs Jan. 4 to 8.",
+      "latest": "The DPP's by-election coordinating group meets Dec. 23 to discuss candidates for the eight seats.",
       "name": "Legislative by-elections after the local vote",
       "priority": false,
       "status": "heating",
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "why": "Eight district legislators won local posts, so by-elections are due within three months of the Dec. 25 inauguration and will test both parties' leadership before 2028."
     },
     {
@@ -259,6 +259,19 @@
       "status": "steady",
       "updated": "2026-12-18",
       "why": "The Kuomintang caucus wants a nominee by mid-March 2027, and the choice will shape talks with the Taiwan People's Party before the 2028 election."
+    },
+    {
+      "id": "taichung-zika-outbreak",
+      "active": true,
+      "added_by": "claude",
+      "ask": false,
+      "beat": "society",
+      "latest": "The disease agency found four breeding sites and caught 10 tiger mosquitoes for testing; Taichung asked people to avoid a Taiping trail until Jan. 17.",
+      "name": "Taiwan's first local Zika case",
+      "priority": false,
+      "status": "new",
+      "updated": "2026-12-19",
+      "why": "Health officials are testing mosquitoes and screening hikers in Taichung to learn whether the virus has been spreading unnoticed."
     }
   ]
 }

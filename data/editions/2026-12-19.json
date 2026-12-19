@@ -1,0 +1,73 @@
+{
+  "audit": {
+    "checked": 162,
+    "corrected": 9,
+    "removed": 6
+  },
+  "blocked": [
+    "Focus Taiwan (focustaiwan.tw) - HTTP 403",
+    "CommonWealth (cw.com.tw) and The News Lens (thenewslens.com) - HTTP 403",
+    "FTV (ftvnews.com.tw/realtime) - HTTP 404; SETN (setn.com) list page redirected and was not read",
+    "Reuters, AP, BBC, The Guardian, The Diplomat - not opened directly; Reuters, Bloomberg and AFP text was read only as carried by the Taipei Times and Liberty Times",
+    "Nikkei Asia Taiwan page listed no readable article links; NHK World news page returned an empty shell",
+    "Storm Media - list page redirected and was not read; The Reporter homepage loaded but had no item on today's stories",
+    "Web search index returned no results for the Dec. 18-19 events, so outlets were read directly"
+  ],
+  "date": "2026-12-19",
+  "sentence": "Washington blacklists 10 Taiwanese firms over AI chip diversion, a TPP official joins New Taipei's Kuomintang government, Trump calls Taiwan's chips 'made in China,' and Taichung tackles Taiwan's first local Zika case.",
+  "source_count": 84,
+  "stories": [
+    {
+      "beat": "economy",
+      "camps": [
+        "blue",
+        "green",
+        "independent",
+        "international"
+      ],
+      "context": "Washington bars the most advanced AI chips from China and has stepped up action against smuggling of chips and servers through third places, including Taiwan.",
+      "headline": "U.S. blacklists 10 Taiwanese companies and two individuals over AI chip diversion",
+      "headline_zh": "美新增47實體出口管制黑名單　台灣10企業2人入列",
+      "id": "us-blacklists-ten-taiwan-firms-chip-diversion"
+    },
+    {
+      "beat": "politics",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ],
+      "context": "The Kuomintang and the smaller Taiwan People's Party cooperated in the Nov. 28 local elections and are negotiating whether to field joint candidates in 2028.",
+      "headline": "New Taipei's incoming Kuomintang mayor makes the Taiwan People's Party's secretary-general a deputy mayor",
+      "headline_zh": "李四川公布小內閣　民眾黨秘書長周榆修任新北副市長",
+      "id": "tpp-secretary-general-new-taipei-deputy-mayor"
+    },
+    {
+      "beat": "world",
+      "camps": [
+        "blue",
+        "green",
+        "independent",
+        "international"
+      ],
+      "context": "Beijing claims Taiwan as its territory; Washington acknowledges but does not endorse that position, and Taiwan makes most of the world's most advanced chips.",
+      "headline": "Trump says chips made in Taiwan are 'made in China'; Taipei answers that 'Made in Taiwan' is Made in Taiwan",
+      "headline_zh": "川普稱晶片中國製造　美方澄清：對台政策、半導體政策沒有改變",
+      "id": "trump-calls-taiwan-chips-made-in-china"
+    },
+    {
+      "beat": "society",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ],
+      "context": "Zika, spread mainly by mosquitoes, is usually mild but can cause birth defects; Taiwan had recorded only imported cases until a Taichung man was confirmed on Dec. 17.",
+      "headline": "Health officials find mosquito breeding sites and screen hikers after Taiwan's first locally acquired Zika case",
+      "headline_zh": "首例本土茲卡　查獲4陽性孳生源、10白線斑蚊成蚊待驗",
+      "id": "taichung-first-local-zika-case-mosquito-hunt"
+    }
+  ],
+  "week": "2026-12-14",
+  "written_hour": 22
+}

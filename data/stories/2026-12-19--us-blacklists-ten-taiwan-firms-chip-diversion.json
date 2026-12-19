@@ -1,0 +1,302 @@
+{
+  "id": "us-blacklists-ten-taiwan-firms-chip-diversion",
+  "date": "2026-12-19",
+  "beat": "economy",
+  "headline": "U.S. blacklists 10 Taiwanese companies and two individuals over AI chip diversion",
+  "headline_zh": "美新增47實體出口管制黑名單　台灣10企業2人入列",
+  "context": "Washington bars the most advanced AI chips from China and has stepped up action against smuggling of chips and servers through third places, including Taiwan.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "The United States Commerce Department's 工業暨安全局 (Bureau of Industry and Security) on Friday, U.S. time, added 47 entities to its export blacklist, the Entity List (實體清單), and 10 companies and two individuals among them are listed under Taiwan, the Central News Agency reported. [1]",
+        "Eight of the Taiwanese companies and the two individuals were listed for diverting advanced semiconductors and servers used to develop cutting-edge \"superintelligence\" (超級智慧) technology to unauthorized end users, according to the 28-page Federal Register document cited by the agency. [1] Two other companies, 瑞仕通科技 (Redstone Auto Electrics) and 阿普洛科技 (Alprotek Technology), were judged to pose an unacceptable risk of diverting advanced computing products to China and of having delayed, evaded or misled U.S. end-use checks; they received a \"footnote 4\" designation that extends the controls to some products made outside the United States. [1]",
+        "The eight include 德晉科技 (Skardin Industrial), a company traded on Taiwan's over-the-counter market, and the logistics company 華運國際物流 (Fortune Global Logistics). [1] The rule, which also lists an Indonesian unit of the Singapore data center operator Megaspeed, took effect on Friday. [1]",
+        "Taiwan's 經濟部 (Ministry of Economic Affairs) said on Saturday that some of the listed companies and individuals had already been indicted (起訴) by Taiwanese district prosecutors' offices (地檢署) in related cases. [2][7] It said it would study the companies' export records, visit them to check for breaches of Taiwan's trade laws and warn trade associations. [2][7]",
+        "The listing gives \"Accton Technology Corporation\" as an alias (別名) of Fortune Global Logistics. That is the English name of the network equipment maker 智邦科技 (Accton Technology), which said in a statement on Saturday evening that it is not a listed entity and has no ownership or control ties to Fortune Global. [3][6][8] Accton said its dealings were limited to a warehouse lease and a customs and trucking contract, which it has suspended, and that it would ask the bureau to remove its name. [3][8] Skardin said the U.S. action stemmed from the private conduct of a former employee, surnamed Wang, whom it dismissed in July, and that it was weighing hiring an international legal team to seek removal from the list. [3]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The listing follows months of scrutiny in Washington over 輝達 (Nvidia) chips that reached China. The Liberty Times reported that the list ties together two cases that had been treated separately: a scheme that Taiwan's 基隆地檢署 (Keelung District Prosecutors Office) uncovered to disguise the origin of Supermicro servers, which the paper said involved Skardin, 飛虎智能 (Flying Tiger Technology) and a trading company, and a U.S. case in which a Dec. 8 superseding indictment said a Chinese businessman financed purchases of Nvidia servers worth more than US$2.5 billion for Megaspeed and its customers. [5]",
+        "In Washington, Commerce Secretary Howard Lutnick told the Senate Banking Committee on Thursday, \"I think we have a rule coming out within the next couple of weeks that will require a chipmaker to put location verification software on their chips,\" according to Reuters and Bloomberg as carried by the Taipei Times. [9]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "劉佩真 (Liu Pei-chen), who heads the industry database at the 台灣經濟研究院 (Taiwan Institute of Economic Research), told the Central News Agency that U.S. compliance checks on Taiwan's chip and AI supply chain had been fully upgraded, and that suppliers would face stricter limits on taking orders, shipping and vetting customers, which could add to shipment delays and administrative costs for component and server makers. She said the short-term effect on leading manufacturers would be limited. [4]",
+        "A strategist at 台新投顧 (Taishin Investment Advisory) told the agency that 台積電 (Taiwan Semiconductor Manufacturing Co.), 鴻海 (Foxconn) and 廣達 (Quanta Computer) were not hit, but that second-tier companies were under pressure, and that server assemblers and chip distributors would have to trace \"their customers' customers\" (translated). [4] The Liberty Times wrote that U.S. enforcement now reaches the whole chain of third-country transshipment (轉運), customs brokers and remote rental of computing power. [5]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The economy ministry did not say which of the listed companies or individuals had already been indicted. [2] Whether the Commerce Department will remove Accton's name from the Fortune Global entry, and whether Skardin's request to be delisted will succeed, is not known. [3]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Stressed how the list ties together the Taiwanese and U.S. smuggling cases and headlined Accton's surprise appearance as an alias, quoting its statement that it only rented a warehouse."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, Commercial Times",
+      "text": "Led with the economy ministry's investigation and Accton's clarification; coverage of the facts was similar to that of other outlets."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency",
+      "text": "Detailed the Federal Register listing and carried analysts' warnings about shipment delays and compliance costs for second-tier suppliers."
+    },
+    {
+      "camp": "international",
+      "outlets": "Reuters, Bloomberg (as carried by the Taipei Times)",
+      "text": "Focused on the Washington side: Mr. Lutnick's testimony and a coming rule to require location tracking in chips."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "美新增47實體出口管制黑名單　台灣10企業2人入列",
+      "title_en": "U.S. adds 47 entities to export control blacklist; 10 Taiwanese companies and 2 individuals listed",
+      "url": "https://www.cna.com.tw/news/afe/202612190024.aspx",
+      "date": "2026-12-19"
+    },
+    {
+      "n": 2,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台企遭列美國出口管制清單　經部：部分已被地檢署起訴",
+      "title_en": "Taiwanese firms put on U.S. export control list; economy ministry says some already indicted by prosecutors",
+      "url": "https://www.cna.com.tw/news/afe/202612190106.aspx",
+      "date": "2026-12-19"
+    },
+    {
+      "n": 3,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "智邦：非屬美列管實體　與華運無股權關係將申請BIS更正",
+      "title_en": "Accton: not a listed entity, has no equity ties to Fortune Global, will ask BIS for a correction",
+      "url": "https://www.cna.com.tw/news/afe/202612190163.aspx",
+      "date": "2026-12-19"
+    },
+    {
+      "n": 4,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "美增出口管制清單　專家：恐加劇零組件與伺服器代工廠出貨遞延",
+      "title_en": "U.S. expands export control list; experts say component and server makers' shipment delays may worsen",
+      "url": "https://www.cna.com.tw/news/afe/202612190121.aspx",
+      "date": "2026-12-19"
+    },
+    {
+      "n": 5,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "一文看懂》黃樂案整合收網 BIS如何封殺非法跨國轉運",
+      "title_en": "Explainer: the Alice Huang case is rolled up; how BIS is shutting down illegal cross-border transshipment",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5677756",
+      "date": "2026-12-19"
+    },
+    {
+      "n": 6,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "躺著也中槍？智邦驚現美管制黑名單  智邦：只是租倉庫",
+      "title_en": "Caught in the crossfire? Accton's name appears on U.S. blacklist; Accton says it only rented a warehouse",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5678060",
+      "date": "2026-12-19"
+    },
+    {
+      "n": 7,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "美國出口管制名單新增47個實體！台灣12個實體入列 經濟部啟動調查",
+      "title_en": "U.S. export control list adds 47 entities, 12 of them Taiwanese; economy ministry opens inquiry",
+      "url": "https://udn.com/news/story/7238/9950364",
+      "date": "2026-12-19"
+    },
+    {
+      "n": 8,
+      "outlet": "Commercial Times",
+      "lean": "blue",
+      "title": "智邦澄清非美出口管制列管實體 全面暫停涉及華運作業",
+      "title_en": "Accton clarifies it is not a U.S.-listed entity and suspends all work involving Fortune Global",
+      "url": "https://www.chinatimes.com/realtimenews/20261219002955-260410",
+      "date": "2026-12-19"
+    },
+    {
+      "n": 9,
+      "outlet": "Reuters and Bloomberg (as carried by the Taipei Times)",
+      "lean": "international",
+      "title": "Lutnick says chip-tracking requirement in the works",
+      "title_en": "Lutnick says chip-tracking requirement in the works",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/19/2003869715",
+      "date": "2026-12-19"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "工業暨安全局",
+      "pinyin": "gōng yè jì ān quán jú",
+      "zhuyin": "ㄍㄨㄥ ㄧㄝˋ ㄐㄧˋ ㄢ ㄑㄩㄢˊ ㄐㄩˊ",
+      "en": "Bureau of Industry and Security",
+      "note": "The U.S. Commerce Department agency that runs export controls, often called BIS."
+    },
+    {
+      "zh": "實體清單",
+      "pinyin": "shí tǐ qīng dān",
+      "zhuyin": "ㄕˊ ㄊㄧˇ ㄑㄧㄥ ㄉㄢ",
+      "en": "Entity List",
+      "note": "U.S. Commerce Department list of companies that need licenses to receive American technology."
+    },
+    {
+      "zh": "超級智慧",
+      "pinyin": "chāo jí zhì huì",
+      "zhuyin": "ㄔㄠ ㄐㄧˊ ㄓˋ ㄏㄨㄟˋ",
+      "en": "superintelligence",
+      "note": "The term used in Taiwan's press for the U.S. category of most advanced AI that export rules aim to keep from China."
+    },
+    {
+      "zh": "瑞仕通科技",
+      "pinyin": "ruì shì tōng kē jì",
+      "zhuyin": "ㄖㄨㄟˋ ㄕˋ ㄊㄨㄥ ㄎㄜ ㄐㄧˋ",
+      "en": "Redstone Auto Electrics",
+      "note": "Taiwanese company given the strictest U.S. Entity List designation in December 2026."
+    },
+    {
+      "zh": "阿普洛科技",
+      "pinyin": "ā pǔ luò kē jì",
+      "zhuyin": "ㄚ ㄆㄨˇ ㄌㄨㄛˋ ㄎㄜ ㄐㄧˋ",
+      "en": "Alprotek Technology",
+      "note": "Company listed under both Taiwan and China on the U.S. Entity List in December 2026."
+    },
+    {
+      "zh": "德晉科技",
+      "pinyin": "dé jìn kē jì",
+      "zhuyin": "ㄉㄜˊ ㄐㄧㄣˋ ㄎㄜ ㄐㄧˋ",
+      "en": "Skardin Industrial",
+      "note": "Over-the-counter-listed Taiwanese company that runs AI data centers; put on the U.S. Entity List in December 2026."
+    },
+    {
+      "zh": "華運國際物流",
+      "pinyin": "huá yùn guó jì wù liú",
+      "zhuyin": "ㄏㄨㄚˊ ㄩㄣˋ ㄍㄨㄛˊ ㄐㄧˋ ㄨˋ ㄌㄧㄡˊ",
+      "en": "Fortune Global Logistics",
+      "note": "Taiwanese logistics and customs company put on the U.S. Entity List in December 2026."
+    },
+    {
+      "zh": "經濟部",
+      "pinyin": "jīng jì bù",
+      "zhuyin": "ㄐㄧㄥ ㄐㄧˋ ㄅㄨˋ",
+      "en": "Ministry of Economic Affairs",
+      "note": "Ministry of Economic Affairs."
+    },
+    {
+      "zh": "起訴",
+      "pinyin": "qǐsù",
+      "zhuyin": "ㄑㄧˇ ㄙㄨˋ",
+      "en": "indict",
+      "note": "Prosecutors' formal decision to bring charges in court."
+    },
+    {
+      "zh": "地檢署",
+      "pinyin": "dì jiǎn shǔ",
+      "zhuyin": "ㄉㄧˋ ㄐㄧㄢˇ ㄕㄨˇ",
+      "en": "district prosecutors office",
+      "note": "Short for 地方檢察署, the prosecutors' office attached to each district court."
+    },
+    {
+      "zh": "別名",
+      "pinyin": "bié míng",
+      "zhuyin": "ㄅㄧㄝˊ ㄇㄧㄥˊ",
+      "en": "alias",
+      "note": "Another name under which a company or person is known."
+    },
+    {
+      "zh": "智邦科技",
+      "pinyin": "zhì bāng kē jì",
+      "zhuyin": "ㄓˋ ㄅㄤ ㄎㄜ ㄐㄧˋ",
+      "en": "Accton Technology",
+      "note": "Taiwanese maker of network switches whose English name appeared as an alias on the U.S. Entity List."
+    },
+    {
+      "zh": "輝達",
+      "pinyin": "huī dá",
+      "zhuyin": "ㄏㄨㄟ ㄉㄚˊ",
+      "en": "Nvidia",
+      "note": "The U.S. maker of AI chips, whose servers are largely assembled by Taiwanese firms."
+    },
+    {
+      "zh": "基隆地檢署",
+      "pinyin": "jī lóng dì jiǎn shǔ",
+      "zhuyin": "ㄐㄧ ㄌㄨㄥˊ ㄉㄧˋ ㄐㄧㄢˇ ㄕㄨˇ",
+      "en": "Keelung District Prosecutors Office",
+      "note": "Prosecutors' office in the port city of Keelung."
+    },
+    {
+      "zh": "飛虎智能",
+      "pinyin": "fēi hǔ zhì néng",
+      "zhuyin": "ㄈㄟ ㄏㄨˇ ㄓˋ ㄋㄥˊ",
+      "en": "Flying Tiger Technology",
+      "note": "Taiwanese company put on the U.S. Entity List in December 2026."
+    },
+    {
+      "zh": "劉佩真",
+      "pinyin": "liú pèi zhēn",
+      "zhuyin": "ㄌㄧㄡˊ ㄆㄟˋ ㄓㄣ",
+      "en": "Liu Pei-chen",
+      "note": "Researcher who heads the industry database at the Taiwan Institute of Economic Research."
+    },
+    {
+      "zh": "台灣經濟研究院",
+      "pinyin": "tái wān jīng jì yán jiù yuàn",
+      "zhuyin": "ㄊㄞˊ ㄨㄢ ㄐㄧㄥ ㄐㄧˋ ㄧㄢˊ ㄐㄧㄡˋ ㄩㄢˋ",
+      "en": "Taiwan Institute of Economic Research",
+      "note": "Private economic think tank in Taipei, often shortened to 台經院."
+    },
+    {
+      "zh": "台新投顧",
+      "pinyin": "tái xīn tóu gù",
+      "zhuyin": "ㄊㄞˊ ㄒㄧㄣ ㄊㄡˊ ㄍㄨˋ",
+      "en": "Taishin Investment Advisory",
+      "note": "Investment advisory arm of the Taishin financial group."
+    },
+    {
+      "zh": "台積電",
+      "pinyin": "tái jī diàn",
+      "zhuyin": "ㄊㄞˊ ㄐㄧ ㄉㄧㄢˋ",
+      "en": "Taiwan Semiconductor Manufacturing Co.",
+      "note": "The world's largest contract chipmaker and the biggest stock on Taiwan's market."
+    },
+    {
+      "zh": "鴻海",
+      "pinyin": "Hónghǎi",
+      "zhuyin": "ㄏㄨㄥˊ ㄏㄞˇ",
+      "en": "Foxconn",
+      "note": "Hon Hai Precision Industry, the Taiwanese contract manufacturer known abroad as Foxconn."
+    },
+    {
+      "zh": "廣達",
+      "pinyin": "guǎng dá",
+      "zhuyin": "ㄍㄨㄤˇ ㄉㄚˊ",
+      "en": "Quanta Computer",
+      "note": "Taiwanese contract maker of servers and laptops."
+    },
+    {
+      "zh": "轉運",
+      "pinyin": "zhuǎnyùn",
+      "zhuyin": "ㄓㄨㄢˇ ㄩㄣˋ",
+      "en": "transshipment",
+      "note": "Routing goods through a third country, a common way to evade export controls."
+    }
+  ],
+  "chart": null
+}

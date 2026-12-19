@@ -1,0 +1,220 @@
+{
+  "id": "taichung-first-local-zika-case-mosquito-hunt",
+  "date": "2026-12-19",
+  "beat": "society",
+  "headline": "Health officials find mosquito breeding sites and screen hikers after Taiwan's first locally acquired Zika case",
+  "headline_zh": "首例本土茲卡　查獲4陽性孳生源、10白線斑蚊成蚊待驗",
+  "context": "Zika, spread mainly by mosquitoes, is usually mild but can cause birth defects; Taiwan had recorded only imported cases until a Taichung man was confirmed on Dec. 17.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Taiwan's 疾管署 (Centers for Disease Control) said on Saturday that it had found four breeding sites (孳生源) holding larvae of the Asian tiger mosquito (白線斑蚊) around the home and haunts of the country's first locally acquired case (本土病例) of Zika virus (茲卡病毒), and had caught 10 adult mosquitoes to test for the virus, the Central News Agency reported. [1]",
+        "The patient, a man in his 60s in Taichung, was confirmed on Dec. 17 as the first local case since Taiwan began routine testing for Zika in 2003. He had sought medical care three times and remains in the hospital. [1] During his incubation period he spent time in the city's Dali, Taiping and East districts and on a hiking trail in Taiping, the 咬人狗坑步道 (Yaorengoukeng trail). [1] His symptoms began on Dec. 11 and he was first reported as a suspected case of dengue fever (登革熱), Taiwan's 公共衛生師公會 (public health professionals' association) said, according to the Liberty Times. [4]",
+        "The 台中市政府 (Taichung City Government) set up three screening stations (篩檢站) at the trail on Saturday and Sunday and asked people who had been in the area to be tested. It said 11 household members and close contacts were being monitored and none had symptoms, and it asked people to stay off the trail until Jan. 17 unless necessary. [2] People who refuse epidemic-control measures can be fined up to NT$300,000, and those who fail to clear breeding sites after notice can be fined NT$3,000 to NT$15,000, the city's health bureau said. [3][5]",
+        "林明誠 (Lin Ming-cheng), a deputy director-general of the disease agency, visited Taichung on Friday and Saturday. The agency said it had placed 20 egg traps to monitor mosquito numbers and was assessing whether to sample wastewater at the patient's home, and that inspectors from the 環境部 (Ministry of Environment) had checked 260 households and removed 13 water-holding containers. [1]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The disease agency tests about 6,000 suspected dengue and chikungunya cases a year for Zika as well. [1] Imported cases have numbered five or fewer each year from 2017 to 2025, and three this year as of Dec. 16, United Daily News reported, citing the agency. [7] Zika spreads mainly through mosquito bites but also through sex and from mother to child; most infections cause no or mild symptoms, but infection during pregnancy can cause microcephaly and other defects, Taichung's health bureau said. [2] The bureau told the Liberty Times that 75 to 80 percent of Zika infections show no symptoms, compared with 30 to 75 percent for dengue, and that the virus can be passed on through bodily fluids for up to three months. [3]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "黃立民 (Huang Li-min), an infectious disease specialist at 台大兒童醫院 (National Taiwan University Children's Hospital), told United Daily News that a local case meant the virus had entered Taiwan and that \"if there is one case, there may be a second\" (translated). [7] He said the virus's genetic sequence was most similar to a case imported from Thailand in 2023, which meant either that it had circulated unnoticed since then or that it arrived recently from a strain not yet in databases. He said testing a sample of 100 to 200 residents for antibodies would show the scale: a single-digit share would not be very serious, while more than 10 percent, let alone 20 or 30 percent, would mean a more serious outbreak that may have lasted some time. [6]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "How the man was infected is not known, and test results on the trapped mosquitoes are pending. [1] Whether the virus has been spreading for years or arrived recently cannot yet be determined, Dr. Huang said. [6]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Reported hikers ignoring warning notices at the trail, the city's fines and public health experts' warnings of a hidden chain of transmission."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News",
+      "text": "Gave prominence to Dr. Huang's warning that the virus may have circulated unnoticed since 2023; coverage otherwise resembled that of other outlets."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency",
+      "text": "Focused on the disease agency's field work: breeding sites, mosquito traps and screening stations."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "首例本土茲卡　查獲4陽性孳生源、10白線斑蚊成蚊待驗",
+      "title_en": "First local Zika case: four positive breeding sites found, 10 adult tiger mosquitoes to be tested",
+      "url": "https://www.cna.com.tw/news/ahel/202612190161.aspx",
+      "date": "2026-12-19"
+    },
+    {
+      "n": 2,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "中市府在咬人狗坑步道設篩檢站　防茲卡病毒疫情擴散",
+      "title_en": "Taichung sets up screening stations on Yaorengoukeng trail to stop Zika spread",
+      "url": "https://www.cna.com.tw/news/ahel/202612190057.aspx",
+      "date": "2026-12-19"
+    },
+    {
+      "n": 3,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "本土茲卡現蹤台中 8成無症狀 還能「人傳人」長達3個月",
+      "title_en": "Local Zika appears in Taichung; 80 percent show no symptoms and it can pass between people for up to three months",
+      "url": "https://health.ltn.com.tw/article/breakingnews/5677346",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 4,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "健康網》國內首例本土茲卡病毒 公衛師示警：隱形傳播鏈潛伏",
+      "title_en": "Taiwan's first local Zika case: public health professionals warn of a hidden chain of transmission",
+      "url": "https://health.ltn.com.tw/article/breakingnews/5676695",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 5,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "台中本土茲卡男曾去「咬人狗坑」 中市今明設3採檢站",
+      "title_en": "Taichung Zika patient had visited trail; city sets up three testing stations",
+      "url": "https://health.ltn.com.tw/article/breakingnews/5678112",
+      "date": "2026-12-19"
+    },
+    {
+      "n": 6,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "本土茲卡病毒序列與泰國相似 醫直指2種可能：恐疫情多年卻不自知",
+      "title_en": "Local Zika sequence resembles Thai strain; doctor sees two possibilities, including years of unnoticed spread",
+      "url": "https://udn.com/news/story/7266/9950280",
+      "date": "2026-12-19"
+    },
+    {
+      "n": 7,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "國內出現首例本土茲卡 黃立民：有一可能就有二",
+      "title_en": "Taiwan's first local Zika case; Huang Li-min: where there is one, there may be two",
+      "url": "https://udn.com/news/story/7266/9947404",
+      "date": "2026-12-18"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "疾管署",
+      "pinyin": "jí guǎn shǔ",
+      "zhuyin": "ㄐㄧˊ ㄍㄨㄢˇ ㄕㄨˇ",
+      "en": "Centers for Disease Control",
+      "note": "Short for 疾病管制署, Taiwan's disease control agency under the health ministry."
+    },
+    {
+      "zh": "孳生源",
+      "pinyin": "zī shēng yuán",
+      "zhuyin": "ㄗ ㄕㄥ ㄩㄢˊ",
+      "en": "breeding sites",
+      "note": "Standing water where mosquitoes lay eggs and larvae grow."
+    },
+    {
+      "zh": "白線斑蚊",
+      "pinyin": "bái xiàn bān wén",
+      "zhuyin": "ㄅㄞˊ ㄒㄧㄢˋ ㄅㄢ ㄨㄣˊ",
+      "en": "Asian tiger mosquito",
+      "note": "Aedes albopictus, a mosquito species that can carry dengue and Zika."
+    },
+    {
+      "zh": "本土病例",
+      "pinyin": "běn tǔ bìng lì",
+      "zhuyin": "ㄅㄣˇ ㄊㄨˇ ㄅㄧㄥˋ ㄌㄧˋ",
+      "en": "locally acquired case",
+      "note": "An infection caught inside Taiwan, as opposed to an imported (境外移入) case."
+    },
+    {
+      "zh": "茲卡病毒",
+      "pinyin": "zī kǎ bìng dú",
+      "zhuyin": "ㄗ ㄎㄚˇ ㄅㄧㄥˋ ㄉㄨˊ",
+      "en": "Zika virus",
+      "note": "Mosquito-borne virus that can cause birth defects if a pregnant woman is infected."
+    },
+    {
+      "zh": "咬人狗坑步道",
+      "pinyin": "yǎo rén gǒu kēng bù dào",
+      "zhuyin": "ㄧㄠˇ ㄖㄣˊ ㄍㄡˇ ㄎㄥ ㄅㄨˋ ㄉㄠˋ",
+      "en": "Yaorengoukeng trail",
+      "note": "Hiking trail in Taichung's Taiping District, named a Zika risk area in December 2026."
+    },
+    {
+      "zh": "登革熱",
+      "pinyin": "dēng gé rè",
+      "zhuyin": "ㄉㄥ ㄍㄜˊ ㄖㄜˋ",
+      "en": "dengue fever",
+      "note": "Mosquito-borne disease whose symptoms resemble those of Zika."
+    },
+    {
+      "zh": "台中市政府",
+      "pinyin": "tái zhōng shì zhèng fǔ",
+      "zhuyin": "ㄊㄞˊ ㄓㄨㄥ ㄕˋ ㄓㄥˋ ㄈㄨˇ",
+      "en": "Taichung City Government",
+      "note": "The government of Taichung, a city in central Taiwan."
+    },
+    {
+      "zh": "篩檢站",
+      "pinyin": "shāi jiǎn zhàn",
+      "zhuyin": "ㄕㄞ ㄐㄧㄢˇ ㄓㄢˋ",
+      "en": "screening station",
+      "note": "A temporary site where people can be tested for an infection."
+    },
+    {
+      "zh": "林明誠",
+      "pinyin": "lín míng chéng",
+      "zhuyin": "ㄌㄧㄣˊ ㄇㄧㄥˊ ㄔㄥˊ",
+      "en": "Lin Ming-cheng",
+      "note": "Deputy director-general of Taiwan's Centers for Disease Control."
+    },
+    {
+      "zh": "環境部",
+      "pinyin": "huán jìng bù",
+      "zhuyin": "ㄏㄨㄢˊ ㄐㄧㄥˋ ㄅㄨˋ",
+      "en": "Ministry of Environment",
+      "note": "Taiwan's environment ministry."
+    },
+    {
+      "zh": "黃立民",
+      "pinyin": "huáng lì mín",
+      "zhuyin": "ㄏㄨㄤˊ ㄌㄧˋ ㄇㄧㄣˊ",
+      "en": "Huang Li-min",
+      "note": "Pediatric infectious disease specialist at National Taiwan University Children's Hospital."
+    },
+    {
+      "zh": "台大兒童醫院",
+      "pinyin": "tái dà ér tóng yī yuàn",
+      "zhuyin": "ㄊㄞˊ ㄉㄚˋ ㄦˊ ㄊㄨㄥˊ ㄧ ㄩㄢˋ",
+      "en": "National Taiwan University Children's Hospital",
+      "note": "Children's hospital of National Taiwan University Hospital in Taipei."
+    },
+    {
+      "zh": "公共衛生師公會",
+      "pinyin": "gōng gòng wèi shēng shī gōng huì",
+      "zhuyin": "ㄍㄨㄥ ㄍㄨㄥˋ ㄨㄟˋ ㄕㄥ ㄕ ㄍㄨㄥ ㄏㄨㄟˋ",
+      "en": "public health professionals' association",
+      "note": "Professional body of Taiwan's licensed public health professionals."
+    }
+  ],
+  "chart": null
+}

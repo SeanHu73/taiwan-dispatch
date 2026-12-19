@@ -1,5 +1,6 @@
 {
   "editions": [
+    "2026-12-19",
     "2026-12-18",
     "2026-12-17",
     "2026-12-16",
@@ -24,6 +25,7 @@
     "2026-11-27"
   ],
   "linkdays": [
+    "2026-12-19",
     "2026-12-18",
     "2026-12-17",
     "2026-12-16",
@@ -187,6 +189,12 @@
       "taiwan-to-widen-chip-export-controls-smuggling-claims",
       "ma-de-espionage-case-detention-court-clash",
       "us-congress-passes-porcupine-act-f16v-arrivals"
+    ],
+    "2026-12-19": [
+      "us-blacklists-ten-taiwan-firms-chip-diversion",
+      "tpp-secretary-general-new-taipei-deputy-mayor",
+      "trump-calls-taiwan-chips-made-in-china",
+      "taichung-first-local-zika-case-mosquito-hunt"
     ]
   },
   "context": [

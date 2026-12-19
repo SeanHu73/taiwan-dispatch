@@ -1,0 +1,250 @@
+{
+  "id": "trump-calls-taiwan-chips-made-in-china",
+  "date": "2026-12-19",
+  "beat": "world",
+  "headline": "Trump says chips made in Taiwan are 'made in China'; Taipei answers that 'Made in Taiwan' is Made in Taiwan",
+  "headline_zh": "川普稱晶片中國製造　美方澄清：對台政策、半導體政策沒有改變",
+  "context": "Beijing claims Taiwan as its territory; Washington acknowledges but does not endorse that position, and Taiwan makes most of the world's most advanced chips.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "President Trump said several times on Friday that chips are \"made in China\" (中國製造) while discussing U.S. export controls, before also saying they were made in Taiwan, the Central News Agency reported. A U.S. official then told the agency that neither U.S. chip export policy nor Taiwan policy (對台政策) had changed. [1]",
+        "Mr. Trump spoke to reporters at Mar-a-Lago, his Florida club, as he received South Korea's president, Lee Jae-myung. According to the agency's Chinese rendering, translated back into English, he said: \"The chips are made in the country everybody is talking about. To be exact, they're made in Taiwan, they're made in China.\" [1] Agence France-Presse, as carried by the Liberty Times, reported that he made the remarks while referring to questions put to Commerce Secretary Howard Lutnick, who was criticized by members of Congress this week over Nvidia chips smuggled into China. [4]",
+        "The U.S. official, speaking on background, said: \"Our Taiwan policy has not changed. We do not support any unilateral change to the status quo (現狀)\" (translated from the Chinese). [1]",
+        "Asked at the same appearance whether China had quoted him correctly after his Dec. 15 dinner with 習近平 (Xi Jinping), China's leader, Mr. Trump said, \"We barely talked about Taiwan at all,\" and that he wanted to see peace between the two sides (translated). [2] China's foreign ministry had said Mr. Trump told Mr. Xi that the United States did \"not support the ideas and actions of the leader of the Taiwan region\" (translated); a State Department official said on Thursday that the Chinese account was inaccurate. [2]",
+        "Taiwan's 外交部 (Ministry of Foreign Affairs) said on Saturday that the Republic of China, Taiwan, and the People's Republic of China are \"not subordinate to each other\" (互不隸屬) and that \"Made in Taiwan\" (台灣製造) is \"Made in Taiwan\" (translated). [3][5] 蕭光偉 (Hsiao Kuang-wei), the ministry's spokesman, said communication between Taipei and Washington was smooth and that senior U.S. officials had repeatedly said U.S. policy was unchanged. [3][5] The ministry said it would keep talking with the United States and like-minded countries about \"related erroneous statements\" (錯誤論述, translated); the Liberty Times reported this as the ministry calling Mr. Trump's remark erroneous. [3][5][8]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "AFP noted that China claims Taiwan as part of its territory and has threatened to take it by force, while the United States only acknowledges Beijing's position. [4] Smuggling of Nvidia chips to China has become a focus in Washington, and Congress is considering a bill to further restrict China's access to advanced chips and chipmaking equipment, the Central News Agency reported. Mr. Trump said recently that he was willing to allow sales of less advanced chips to China. [1] The State Department official cited on Thursday said U.S. policy rests on the 台灣關係法 (Taiwan Relations Act), the three U.S.-China communiqués and the 六項保證 (Six Assurances). [2]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "In United Daily News, 馬準威 (Ma Chun-wei), an assistant professor at 淡江大學 (Tamkang University), said the remark was probably deliberate \"strategic lip service\" (口惠, translated) meant as a gesture to Mr. Xi, not a change in official policy. [6] 楊永明 (Yang Yung-ming), a former deputy secretary-general of the 國安會 (National Security Council), told the paper the remark was neither deliberate nor a slip but reflected Mr. Trump's view that, under \"America First\" and a strategic pullback, the distinction between Taiwan and China no longer matters much to him. [6]",
+        "A United Daily News commentary argued that Mr. Trump was telling Congress that chips made in China cannot be kept from China, and that in doing so he slipped in the idea that Taiwan is part of China; it said the remark would have no immediate effect. [7]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "No English transcript was checked in this run, and the Chinese renderings differ: United Daily News's commentary quoted Mr. Trump as also saying \"We don't make chips.\" [1][7] Whether the remark reflects Mr. Trump's own view or, as officials said, no change in policy is disputed among the scholars quoted. [1][6]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Led with the foreign ministry's statement that 'Made in Taiwan is Made in Taiwan' and its description of the remark as erroneous, alongside the U.S. clarification."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News",
+      "text": "Ran scholars' readings that the remark was lip service to Mr. Xi or a sign that Mr. Trump no longer distinguishes Taiwan from China, and a commentary saying it 'was not a random foolish remark.'"
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency",
+      "text": "Reported the remark with an immediate U.S. official's clarification, and Mr. Trump's comment that Taiwan barely came up with Mr. Xi."
+    },
+    {
+      "camp": "international",
+      "outlets": "AFP (as carried by the Liberty Times)",
+      "text": "Placed the remark in the dispute over Nvidia chip smuggling and Mr. Lutnick's handling of export controls."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "川普稱晶片中國製造　美方澄清：對台政策、半導體政策沒有改變",
+      "title_en": "Trump says chips made in China; U.S. clarifies Taiwan and semiconductor policies unchanged",
+      "url": "https://www.cna.com.tw/news/aipl/202612190023.aspx",
+      "date": "2026-12-19"
+    },
+    {
+      "n": 2,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "川普：與習近平晚宴幾乎沒談台灣　美國希望兩岸和平",
+      "title_en": "Trump: Taiwan barely discussed at dinner with Xi; U.S. hopes for cross-strait peace",
+      "url": "https://www.cna.com.tw/news/aipl/202612190017.aspx",
+      "date": "2026-12-19"
+    },
+    {
+      "n": 3,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "外交部：台灣製造深獲肯定　台美溝通管道順暢互信良好",
+      "title_en": "Foreign ministry: 'Made in Taiwan' is widely recognized; Taiwan-U.S. channels smooth, trust good",
+      "url": "https://www.cna.com.tw/news/aipl/202612190112.aspx",
+      "date": "2026-12-19"
+    },
+    {
+      "n": 4,
+      "outlet": "AFP (as carried by the Liberty Times)",
+      "lean": "international",
+      "title": "川普說台灣生產的晶片是「中國製造」！一句話引爆爭議",
+      "title_en": "Trump says chips produced in Taiwan are 'made in China,' sparking controversy",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5677504",
+      "date": "2026-12-19"
+    },
+    {
+      "n": 5,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "川普稱台製晶片是「中國製造」 外交部：錯誤論述",
+      "title_en": "Trump calls Taiwan-made chips 'made in China'; foreign ministry: erroneous statement",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5677783",
+      "date": "2026-12-19"
+    },
+    {
+      "n": 6,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "川普稱台製晶片「中國製造」 學者：策略性口惠、兩岸區別弱化",
+      "title_en": "Trump calls Taiwan-made chips 'made in China'; scholars: strategic lip service, weakening distinction across the strait",
+      "url": "https://udn.com/news/story/6809/9950475",
+      "date": "2026-12-19"
+    },
+    {
+      "n": 7,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "【重磅快評】台灣晶片即中國製造 這不是川普興之所至的蠢話",
+      "title_en": "Commentary: Taiwan's chips are made in China; this was not a random foolish remark by Trump",
+      "url": "https://udn.com/news/story/11091/9950503",
+      "date": "2026-12-19"
+    },
+    {
+      "n": 8,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "川普頻喊「晶片都陸製」 我外交部強調：台灣製造就是台灣製造",
+      "title_en": "Trump keeps saying chips are mainland-made; foreign ministry stresses 'Made in Taiwan is Made in Taiwan'",
+      "url": "https://udn.com/news/story/6656/9950429",
+      "date": "2026-12-19"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "中國製造",
+      "pinyin": "zhōng guó zhì zào",
+      "zhuyin": "ㄓㄨㄥ ㄍㄨㄛˊ ㄓˋ ㄗㄠˋ",
+      "en": "made in China",
+      "note": "Label of Chinese origin; in Taiwan's news usually contrasted with 台灣製造."
+    },
+    {
+      "zh": "對台政策",
+      "pinyin": "duì tái zhèng cè",
+      "zhuyin": "ㄉㄨㄟˋ ㄊㄞˊ ㄓㄥˋ ㄘㄜˋ",
+      "en": "Taiwan policy",
+      "note": "A government's policy toward Taiwan; in the news usually the United States' policy."
+    },
+    {
+      "zh": "現狀",
+      "pinyin": "xiàn zhuàng",
+      "zhuyin": "ㄒㄧㄢˋ ㄓㄨㄤˋ",
+      "en": "status quo",
+      "note": "In cross-strait news, the current situation in which Taiwan governs itself without formal independence."
+    },
+    {
+      "zh": "習近平",
+      "pinyin": "xí jìn píng",
+      "zhuyin": "ㄒㄧˊ ㄐㄧㄣˋ ㄆㄧㄥˊ",
+      "en": "Xi Jinping",
+      "note": "Leader of China and the Chinese Communist Party."
+    },
+    {
+      "zh": "外交部",
+      "pinyin": "wàijiāobù",
+      "zhuyin": "ㄨㄞˋ ㄐㄧㄠ ㄅㄨˋ",
+      "en": "Ministry of Foreign Affairs",
+      "note": "Taiwan's foreign ministry."
+    },
+    {
+      "zh": "互不隸屬",
+      "pinyin": "hù bù lì shǔ",
+      "zhuyin": "ㄏㄨˋ ㄅㄨˋ ㄌㄧˋ ㄕㄨˇ",
+      "en": "not subordinate to each other",
+      "note": "Taiwan government formula that the Republic of China (Taiwan) and the People's Republic of China are not part of each other."
+    },
+    {
+      "zh": "台灣製造",
+      "pinyin": "tái wān zhì zào",
+      "zhuyin": "ㄊㄞˊ ㄨㄢ ㄓˋ ㄗㄠˋ",
+      "en": "Made in Taiwan",
+      "note": "Label of Taiwanese origin, which the government promotes as a mark of trusted supply."
+    },
+    {
+      "zh": "蕭光偉",
+      "pinyin": "xiāo guāng wěi",
+      "zhuyin": "ㄒㄧㄠ ㄍㄨㄤ ㄨㄟˇ",
+      "en": "Hsiao Kuang-wei",
+      "note": "Spokesman of Taiwan's Ministry of Foreign Affairs."
+    },
+    {
+      "zh": "錯誤論述",
+      "pinyin": "cuò wù lùn shù",
+      "zhuyin": "ㄘㄨㄛˋ ㄨˋ ㄌㄨㄣˋ ㄕㄨˋ",
+      "en": "erroneous statements",
+      "note": "Phrase the government uses when rebutting claims about Taiwan's status."
+    },
+    {
+      "zh": "台灣關係法",
+      "pinyin": "tái wān guān xì fǎ",
+      "zhuyin": "ㄊㄞˊ ㄨㄢ ㄍㄨㄢ ㄒㄧˋ ㄈㄚˇ",
+      "en": "Taiwan Relations Act",
+      "note": "The U.S. law that governs Washington's unofficial relations with Taiwan, including arms sales."
+    },
+    {
+      "zh": "六項保證",
+      "pinyin": "liù xiàng bǎo zhèng",
+      "zhuyin": "ㄌㄧㄡˋ ㄒㄧㄤˋ ㄅㄠˇ ㄓㄥˋ",
+      "en": "Six Assurances",
+      "note": "A set of U.S. assurances to Taiwan that Washington cites alongside the Taiwan Relations Act."
+    },
+    {
+      "zh": "馬準威",
+      "pinyin": "mǎ zhǔn wēi",
+      "zhuyin": "ㄇㄚˇ ㄓㄨㄣˇ ㄨㄟ",
+      "en": "Ma Chun-wei",
+      "note": "Assistant professor of international affairs and strategic studies at Tamkang University."
+    },
+    {
+      "zh": "淡江大學",
+      "pinyin": "Dànjiāng Dàxué",
+      "zhuyin": "ㄉㄢˋ ㄐㄧㄤ ㄉㄚˋ ㄒㄩㄝˊ",
+      "en": "Tamkang University",
+      "note": "Private university in New Taipei."
+    },
+    {
+      "zh": "口惠",
+      "pinyin": "kǒu huì",
+      "zhuyin": "ㄎㄡˇ ㄏㄨㄟˋ",
+      "en": "lip service",
+      "note": "Promises or gestures in words only."
+    },
+    {
+      "zh": "楊永明",
+      "pinyin": "yáng yǒng míng",
+      "zhuyin": "ㄧㄤˊ ㄩㄥˇ ㄇㄧㄥˊ",
+      "en": "Yang Yung-ming",
+      "note": "Former deputy secretary-general of Taiwan's National Security Council."
+    },
+    {
+      "zh": "國安會",
+      "pinyin": "guó ān huì",
+      "zhuyin": "ㄍㄨㄛˊ ㄢ ㄏㄨㄟˋ",
+      "en": "National Security Council",
+      "note": "National Security Council, which advises Taiwan's president."
+    }
+  ],
+  "chart": null
+}
