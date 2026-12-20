@@ -1,0 +1,616 @@
+{
+  "date": "2026-12-20",
+  "links": [
+    {
+      "beat": "economy",
+      "date": "2026-12-20",
+      "lean": "independent",
+      "note": "Source for: Cathay United Bank shuts some verification functions after a wave of foreign login attempts",
+      "outlet": "Central News Agency",
+      "title": "國泰世華證實網銀遭異常登入　部分身分驗證功能暫時關閉",
+      "title_en": "Cathay United Bank confirms abnormal online banking logins, temporarily shuts some identity verification functions",
+      "url": "https://www.cna.com.tw/news/afe/202612200061.aspx"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-20",
+      "lean": "independent",
+      "note": "Source for: Cathay United Bank shuts some verification functions after a wave of foreign login attempts",
+      "outlet": "Central News Agency",
+      "title": "國泰世華：成功阻擋攻擊來源侵入　客戶帳戶資料安全無虞",
+      "title_en": "Cathay United Bank: attack source blocked, customer accounts and data safe",
+      "url": "https://www.cna.com.tw/news/afe/202612200152.aspx"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-20",
+      "lean": "green",
+      "note": "Source for: Cathay United Bank shuts some verification functions after a wave of foreign login attempts",
+      "outlet": "Liberty Times",
+      "title": "國泰世華爆境外IP登入！一票用戶沒操作卻收「驗證碼」 銀行回應了",
+      "title_en": "Foreign IP logins at Cathay United Bank: many users get verification codes without doing anything; the bank responds",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5678427"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-20",
+      "lean": "blue",
+      "note": "Source for: Cathay United Bank shuts some verification functions after a wave of foreign login attempts",
+      "outlet": "United Daily News",
+      "title": "國泰世華銀遭外部攻擊 宣布啟動安全應變機制",
+      "title_en": "Cathay United Bank hit by outside attack, activates security response",
+      "url": "https://udn.com/news/story/7239/9951305"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-20",
+      "lean": "blue",
+      "note": "Source for: Cathay United Bank shuts some verification functions after a wave of foreign login attempts",
+      "outlet": "China Times",
+      "title": "國泰世華網銀、智能助理遭駭 最新聲明：客戶帳戶資料安全無虞",
+      "title_en": "Cathay United Bank online banking and chatbot hacked; latest statement says customer accounts and data are safe",
+      "url": "https://www.chinatimes.com/realtimenews/20261220002722-260410"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-20",
+      "lean": "independent",
+      "note": "Source for: Cathay United Bank shuts some verification functions after a wave of foreign login attempts",
+      "outlet": "Public Television Service",
+      "title": "國泰世華證實遭外部攻擊 暫時關閉部分身分驗證功能",
+      "title_en": "Cathay United Bank confirms outside attack, temporarily shuts some identity verification functions",
+      "url": "https://news.pts.org.tw/article/840792"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-20",
+      "lean": "independent",
+      "note": "Source for: Cathay United Bank shuts some verification functions after a wave of foreign login attempts",
+      "outlet": "Public Television Service",
+      "title": "AI工具發展助長網路攻擊 政府網路服務網單月遭駭破億次",
+      "title_en": "AI tools fuel cyberattacks; government network hit more than 100 million times in one month",
+      "url": "https://news.pts.org.tw/article/840779"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-09",
+      "lean": "green",
+      "note": "Source for: Cathay United Bank shuts some verification functions after a wave of foreign login attempts",
+      "outlet": "Liberty Times",
+      "title": "10月以來 金融資安重大偶發通報已達61件",
+      "title_en": "Major financial cybersecurity incident reports reach 61 since October",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5667067"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-20",
+      "lean": "blue",
+      "note": "Source for: Cathay United Bank shuts some verification functions after a wave of foreign login attempts",
+      "outlet": "Economic Daily News",
+      "title": "國泰世華銀遭外部攻擊！銀行啟動緊急應變 客戶自保方法一次看",
+      "title_en": "Cathay United Bank under outside attack: bank starts emergency response; how customers can protect themselves",
+      "url": "https://money.udn.com/money/story/5613/9951363"
+    },
+    {
+      "beat": "society",
+      "date": "2026-12-20",
+      "lean": "independent",
+      "note": "Source for: Migrant caregivers and the families who employ them hold rival rallies in Taipei over pay and days off",
+      "outlet": "Focus Taiwan (CNA)",
+      "title": "Migrant care workers, employers stage separate protests over pay, leave",
+      "title_en": "Migrant care workers, employers stage separate protests over pay, leave",
+      "url": "https://focustaiwan.tw/society/202612200008"
+    },
+    {
+      "beat": "society",
+      "date": "2026-12-20",
+      "lean": "independent",
+      "note": "Source for: Migrant caregivers and the families who employ them hold rival rallies in Taipei over pay and days off",
+      "outlet": "Public Television Service",
+      "title": "移工上街籲定期調薪、納勞基法 勞動部預計明年1月提修正案",
+      "title_en": "Migrant workers march for regular raises and labor law coverage; labor ministry to propose amendment in January",
+      "url": "https://news.pts.org.tw/article/840784"
+    },
+    {
+      "beat": "society",
+      "date": "2026-12-20",
+      "lean": "independent",
+      "note": "Source for: Migrant caregivers and the families who employ them hold rival rallies in Taipei over pay and days off",
+      "outlet": "Central News Agency",
+      "title": "勞動部回應雇主協會及外籍看護工會訴求　籲理性對話避免對立",
+      "title_en": "Labor ministry responds to employers' association and caregivers' union, urges rational dialogue",
+      "url": "https://www.cna.com.tw/news/ahel/202612200087.aspx"
+    },
+    {
+      "beat": "society",
+      "date": "2026-12-20",
+      "lean": "independent",
+      "note": "Source for: Migrant caregivers and the families who employ them hold rival rallies in Taipei over pay and days off",
+      "outlet": "Central News Agency",
+      "title": "培訓人力補外籍看護空窗　衛福部與勞動部明年1月提試辦",
+      "title_en": "Trained staff to fill caregiver gaps; health and labor ministries to propose trial in January",
+      "url": "https://www.cna.com.tw/news/ahel/202612200135.aspx"
+    },
+    {
+      "beat": "society",
+      "date": "2026-12-20",
+      "lean": "blue",
+      "note": "Source for: Migrant caregivers and the families who employ them hold rival rallies in Taipei over pay and days off",
+      "outlet": "United Daily News",
+      "title": "印尼看護工今上街爭加薪休假 SBIPT理事長：我們不是要對抗台灣人",
+      "title_en": "Indonesian caregivers march for raises and leave; SBIPT chair: we are not against Taiwanese people",
+      "url": "https://udn.com/news/story/125096/9950995"
+    },
+    {
+      "beat": "society",
+      "date": "2026-12-20",
+      "lean": "green",
+      "note": "Source for: Migrant caregivers and the families who employ them hold rival rallies in Taipei over pay and days off",
+      "outlet": "Liberty Times",
+      "title": "外籍移工並非台灣公民能上街抗議？移民署給答案",
+      "title_en": "Can foreign workers who are not citizens protest? The immigration agency answers",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5678670"
+    },
+    {
+      "beat": "society",
+      "date": "2026-12-14",
+      "lean": "green",
+      "note": "Source for: Migrant caregivers and the families who employ them hold rival rallies in Taipei over pay and days off",
+      "outlet": "Liberty Times",
+      "title": "移工爭勞權、雇主爭照顧權！20日北車拚場 洪申翰：1個月內提解方",
+      "title_en": "Migrant workers and employers to rally at Taipei Main Station on the 20th; Hung Sun-han promises solutions within a month",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5672653"
+    },
+    {
+      "beat": "society",
+      "date": "2026-06-14",
+      "lean": "blue",
+      "note": "Source for: Migrant caregivers and the families who employ them hold rival rallies in Taipei over pay and days off",
+      "outlet": "United Daily News",
+      "title": "家事移工納長照掀論戰 雇主團體：支持納入但不是為所有人一起加薪",
+      "title_en": "Debate over bringing domestic migrant workers into long-term care; employers' group: we support it, but not raises for everyone",
+      "url": "https://udn.com/news/story/7269/9565439"
+    },
+    {
+      "beat": "society",
+      "date": "2026-12-20",
+      "lean": "green",
+      "note": "Source for: Migrant caregivers and the families who employ them hold rival rallies in Taipei over pay and days off",
+      "outlet": "Liberty Times",
+      "title": "台灣移工議題吵翻！網批刻意製造對立 質疑「為引進中國移工鋪路？」",
+      "title_en": "Migrant worker debate heats up; online critics accuse some of stoking division",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5678594"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-20",
+      "lean": "independent",
+      "note": "Source for: TPP asks the Kuomintang for Taipei's deputy council speakership as Chiang names more TPP members to his team",
+      "outlet": "Central News Agency",
+      "title": "白提北市正副議長陳炳甫搭張志豪　若無共識將自推人選",
+      "title_en": "TPP proposes Chen Ping-fu and Chang Chih-hao for Taipei speaker and deputy; will field own candidates without agreement",
+      "url": "https://www.cna.com.tw/news/aipl/202612200107.aspx"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-20",
+      "lean": "independent",
+      "note": "Source for: TPP asks the Kuomintang for Taipei's deputy council speakership as Chiang names more TPP members to his team",
+      "outlet": "Focus Taiwan (CNA)",
+      "title": "Taipei Mayor Chiang announces 2nd-term city government appointments",
+      "title_en": "Taipei Mayor Chiang announces 2nd-term city government appointments",
+      "url": "https://focustaiwan.tw/politics/202612200010"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-20",
+      "lean": "green",
+      "note": "Source for: TPP asks the Kuomintang for Taipei's deputy council speakership as Chiang names more TPP members to his team",
+      "outlet": "Liberty Times",
+      "title": "北市府小內閣第二波人事 陳國君任副市長、殷瑋升副秘書長",
+      "title_en": "Taipei's second round of cabinet appointments: Chen Kuo-chun deputy mayor, Yin Wei deputy secretary-general",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5678640"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-20",
+      "lean": "blue",
+      "note": "Source for: TPP asks the Kuomintang for Taipei's deputy council speakership as Chiang names more TPP members to his team",
+      "outlet": "United Daily News",
+      "title": "蔣萬安二波小內閣 再延攬白營人士、盧媽、高虹安借將「Z9大神」掌資訊",
+      "title_en": "Chiang's second cabinet round brings in more TPP figures and officials lent by Lu and Kao Hung-an, with 'Z9' in charge of IT",
+      "url": "https://udn.com/news/story/125082/9951562"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-20",
+      "lean": "green",
+      "note": "Source for: TPP asks the Kuomintang for Taipei's deputy council speakership as Chiang names more TPP members to his team",
+      "outlet": "Liberty Times",
+      "title": "北市議長藍白合？民眾黨推張志豪當他副手 陳炳甫最新回應曝",
+      "title_en": "Blue-white cooperation on Taipei speaker? TPP proposes Chang Chih-hao as deputy; Chen Ping-fu responds",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5678672"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-20",
+      "lean": "green",
+      "note": "Source for: TPP asks the Kuomintang for Taipei's deputy council speakership as Chiang names more TPP members to his team",
+      "outlet": "SETN",
+      "title": "民眾黨要求讓北市副議長不然自推人選！陳炳甫：還是要由黨團決議",
+      "title_en": "TPP demands Taipei deputy speakership or will field own candidates; Chen Ping-fu: caucus must decide",
+      "url": "https://www.setn.com/news/1958811"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-20",
+      "lean": "green",
+      "note": "Source for: TPP asks the Kuomintang for Taipei's deputy council speakership as Chiang names more TPP members to his team",
+      "outlet": "Liberty Times",
+      "title": "民眾黨推張志豪選副議長 秦慧珠：蔣萬安闖禍卻恐犧牲葉林傳？",
+      "title_en": "TPP backs Chang Chih-hao for deputy speaker; Chin Hui-chu: Chiang caused the trouble, will Yeh Lin-chuan be sacrificed?",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5678736"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-20",
+      "lean": "independent",
+      "note": "Source for: TPP asks the Kuomintang for Taipei's deputy council speakership as Chiang names more TPP members to his team",
+      "outlet": "Central News Agency",
+      "title": "黨團盼儘早推出總統參選人　許宇甄：勿把善意建言視為挑戰",
+      "title_en": "KMT caucus hopes for early presidential nominee; Hsu Yu-chen: don't treat well-meant advice as a challenge",
+      "url": "https://www.cna.com.tw/news/aipl/202612200081.aspx"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-01",
+      "lean": "blue",
+      "note": "Source for: TPP asks the Kuomintang for Taipei's deputy council speakership as Chiang names more TPP members to his team",
+      "outlet": "United Daily News",
+      "title": "獨／北市議會關鍵少數！民眾黨拍版團進團出 不排除各方合作爭副議長",
+      "title_en": "Exclusive: TPP, the swing bloc on Taipei council, will vote as one and may cooperate with any side for deputy speaker",
+      "url": "https://money.udn.com/money/story/7307/9912973"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-19",
+      "lean": "independent",
+      "note": "Source for: TPP asks the Kuomintang for Taipei's deputy council speakership as Chiang names more TPP members to his team",
+      "outlet": "Focus Taiwan (CNA)",
+      "title": "KMT, TPP leaders explore cooperation in 2028 presidential, legislative elections",
+      "title_en": "KMT, TPP leaders explore cooperation in 2028 presidential, legislative elections",
+      "url": "https://focustaiwan.tw/politics/202612190012"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-19",
+      "lean": "independent",
+      "note": "Source for: TPP asks the Kuomintang for Taipei's deputy council speakership as Chiang names more TPP members to his team",
+      "outlet": "Focus Taiwan (CNA)",
+      "title": "New Taipei mayor-elect Lee names TPP secretary-general as deputy mayor",
+      "title_en": "New Taipei mayor-elect Lee names TPP secretary-general as deputy mayor",
+      "url": "https://focustaiwan.tw/politics/202612190009"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-20",
+      "lean": "independent",
+      "note": "Source for: TPP asks the Kuomintang for Taipei's deputy council speakership as Chiang names more TPP members to his team",
+      "outlet": "Public Television Service",
+      "title": "北市公布第二波小內閣人事 延攬白營人士、盧市府班底",
+      "title_en": "Taipei announces second round of cabinet appointments, bringing in TPP figures and Lu administration officials",
+      "url": "https://news.pts.org.tw/article/840793"
+    },
+    {
+      "beat": "society",
+      "date": "2026-12-20",
+      "lean": "independent",
+      "note": "The DPP secretary-general, interior minister at the time of the 2022 Tainan police killings, says the appeals court's reasoning on alcohol use disorder is legally wrong.",
+      "outlet": "Central News Agency",
+      "title": "林信吾殺警案改判無期　徐國勇籲檢察官應速提上訴",
+      "title_en": "Police killer's sentence cut to life; Hsu Kuo-yung urges prosecutors to appeal quickly",
+      "url": "https://www.cna.com.tw/news/asoc/202612200149.aspx"
+    },
+    {
+      "beat": "society",
+      "date": "2026-12-20",
+      "lean": "green",
+      "note": "Carries Mr. Hsu's full legal argument; the paper's caption says prosecutors will appeal.",
+      "outlet": "Liberty Times",
+      "title": "殺2警竟因「重度酒癮」逃死！徐國勇不滿：司法不能孤立於民意",
+      "title_en": "Spared death for killing two officers because of 'severe alcoholism'; Hsu Kuo-yung: the judiciary cannot isolate itself from public opinion",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5678580"
+    },
+    {
+      "beat": "society",
+      "date": "2026-12-20",
+      "lean": "blue",
+      "note": "A Kuomintang Taipei councilor says 34 people on death row remain unexecuted and urges President Lai to order executions.",
+      "outlet": "TVBS",
+      "title": "殺警案二審逃死！徐國勇喊撤銷判決 藍議員狠酸「假惺惺」",
+      "title_en": "Police killer escapes death on appeal; Hsu calls for ruling to be overturned, KMT councilor calls it hypocritical",
+      "url": "https://news.tvbs.com.tw/local/4068107"
+    },
+    {
+      "beat": "society",
+      "date": "2026-12-20",
+      "lean": "green",
+      "note": "KMT legislator Weng Hsiao-ling blames Presidents Lai and Tsai for de facto abolition of the death penalty.",
+      "outlet": "SETN",
+      "title": "林信吾逃死！翁曉玲怪罪賴清德「不讓司法重判」再喊：投共不是投降",
+      "title_en": "Killer escapes death; Weng Hsiao-ling blames Lai, and defends her stance on soldiers who defect to China",
+      "url": "https://www.setn.com/news/1958922"
+    },
+    {
+      "beat": "society",
+      "date": "2026-12-18",
+      "lean": "official",
+      "note": "The court's own summary of the Dec. 18 ruling commuting two death sentences to life, citing the defendant's mental disorder and international human rights norms.",
+      "outlet": "Taiwan High Court, Tainan Branch",
+      "title": "臺灣高等法院臺南分院112年度矚上重訴字第1號被告林信吾強盜殺人案件新聞稿",
+      "title_en": "Tainan branch of the High Court press release on the robbery-murder case",
+      "url": "https://www.judicial.gov.tw/tw/cp-1888-1671076-c1d57-1.html"
+    },
+    {
+      "beat": "society",
+      "date": "2026-12-18",
+      "lean": "green",
+      "note": "Details the ruling and the victims' families' reaction in court.",
+      "outlet": "SETN (as carried by Mirror Media)",
+      "title": "55刀砍死台南雙警！林信吾「逃死理由」曝",
+      "title_en": "Killer of two Tainan officers: the reasons he escaped death",
+      "url": "https://www.mirrormedia.mg/external/setn_1957788"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-20",
+      "lean": "independent",
+      "note": "The DPP's defeated New Taipei mayoral candidate holds a 500-person members' event and sidesteps questions about 2030.",
+      "outlet": "Central News Agency",
+      "title": "黨員見面會迅速額滿　蘇巧慧：擴大黨的基層實力",
+      "title_en": "Party members' meeting fills fast; Su Chiao-hui: expanding the party's grassroots",
+      "url": "https://www.cna.com.tw/news/aipl/202612200104.aspx"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-20",
+      "lean": "green",
+      "note": "The Kuomintang's closed-door review in Tainan; its candidate says the party won about 70,000 more votes than four years ago.",
+      "outlet": "Liberty Times",
+      "title": "國民黨檢討台南市長選舉 洋流效應外溢多10萬人返鄉投票是關鍵",
+      "title_en": "KMT reviews Tainan mayoral loss; 100,000 extra voters returning home seen as decisive",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5678667"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-20",
+      "lean": "green",
+      "note": "Lists local election winners held in detention, mostly over alleged vote buying or misuse of assistants' pay.",
+      "outlet": "Liberty Times",
+      "title": "這16名當選人就職日還被關在看守所！ 超過一半是國民黨籍......",
+      "title_en": "These 16 winners will still be in detention on inauguration day; more than half are KMT",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5678689"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-20",
+      "lean": "independent",
+      "note": "ASUS's chairman says the company paused some AI server shipments pending licenses and denies Nvidia stopped supplying it.",
+      "outlet": "Central News Agency",
+      "title": "施崇棠：華碩主動暫停出貨至美國出口管制東南亞D：1國家",
+      "title_en": "Jonney Shih: ASUS has voluntarily halted shipments to Southeast Asian countries in the U.S. D:1 export-control group",
+      "url": "https://www.cna.com.tw/news/afe/202612200140.aspx"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-20",
+      "lean": "green",
+      "note": "CBS reports that an AIT cable in June named one of the newly blacklisted Taiwanese firms as the core of a chip-smuggling network.",
+      "outlet": "Liberty Times",
+      "title": "美政府將台企長頴列黑名單 美媒：AIT數月前曾示警",
+      "title_en": "U.S. blacklists Taiwan firm; U.S. media say AIT warned months ago",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5678723"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-20",
+      "lean": "green",
+      "note": "The government says it will check the export records of companies on the U.S. Entity List and tighten rules.",
+      "outlet": "Taipei Times",
+      "title": "Taiwan vows to fight illegal chip transshipments",
+      "title_en": "Taiwan vows to fight illegal chip transshipments",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/20/2003869774"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-19",
+      "lean": "independent",
+      "note": "Analysts expect delays and compliance costs for second-tier server and component makers.",
+      "outlet": "Focus Taiwan (CNA)",
+      "title": "Taiwan suppliers face shipment delays, rising costs amid tighter U.S. scrutiny",
+      "title_en": "Taiwan suppliers face shipment delays, rising costs amid tighter U.S. scrutiny",
+      "url": "https://focustaiwan.tw/business/202612190011"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-20",
+      "lean": "independent",
+      "note": "Year review: the Taiex peaked at 49,968 in October and closed at 38,437 on Dec. 18.",
+      "outlet": "Central News Agency",
+      "title": "台股今年狂飆逼近5萬點大關後急殺　史上最大漲跌點紀錄接連改寫",
+      "title_en": "Taiwan stocks neared 50,000 this year before plunging, setting record daily swings",
+      "url": "https://www.cna.com.tw/news/afe/202612200070.aspx"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-20",
+      "lean": "independent",
+      "note": "A new 2027-2030 subsidy plan for electric scooters.",
+      "outlet": "Central News Agency",
+      "title": "電動機車銷售不如預期　經部擬提高汰舊換購補助",
+      "title_en": "Electric scooter sales disappoint; economy ministry plans bigger trade-in subsidies",
+      "url": "https://www.cna.com.tw/news/afe/202612200024.aspx"
+    },
+    {
+      "beat": "economy",
+      "date": "2026-12-20",
+      "lean": "independent",
+      "note": "A documentary director who served as a judge says the video contest was rigged in the defense ministry's favor.",
+      "outlet": "Central News Agency",
+      "title": "總統盃無人機競賽評選惹議　經部：將檢視評審紀錄",
+      "title_en": "Presidential Cup drone contest judging disputed; economy ministry to review records",
+      "url": "https://www.cna.com.tw/news/afe/202612200125.aspx"
+    },
+    {
+      "beat": "energy",
+      "date": "2026-12-20",
+      "lean": "independent",
+      "note": "Pump prices stay unchanged for a 14th straight week.",
+      "outlet": "Central News Agency",
+      "title": "台塑石化：21日起汽柴油不漲價",
+      "title_en": "Formosa Petrochemical: no change in fuel prices from the 21st",
+      "url": "https://www.cna.com.tw/news/afe/202612200079.aspx"
+    },
+    {
+      "beat": "world",
+      "date": "2026-12-20",
+      "lean": "independent",
+      "note": "An International Crisis Group analyst says Mr. Trump may simply have mixed up China and Taiwan.",
+      "outlet": "Central News Agency",
+      "title": "川普「中國製造晶片說」惹議　國際智庫學者：寧願認為是混淆",
+      "title_en": "Trump's 'chips made in China' remark draws criticism; think tank analyst prefers to see it as confusion",
+      "url": "https://www.cna.com.tw/news/aipl/202612200142.aspx"
+    },
+    {
+      "beat": "world",
+      "date": "2026-12-20",
+      "lean": "independent",
+      "note": "Summarizes a Nikkei Asia report on Taiwan's widening contacts with Britain and other countries.",
+      "outlet": "Central News Agency",
+      "title": "日經亞洲：台灣國際處境受限外交仍熱絡　非美國家紛表態合作",
+      "title_en": "Nikkei Asia: Taiwan's diplomacy busy despite constraints, as non-U.S. countries signal cooperation",
+      "url": "https://www.cna.com.tw/news/aipl/202612200147.aspx"
+    },
+    {
+      "beat": "world",
+      "date": "2026-12-20",
+      "lean": "green",
+      "note": "The foreign ministry thanks Congress for a NASA authorization bill that includes cooperation with Taiwan.",
+      "outlet": "Taipei Times",
+      "title": "Taiwan hails US space cooperation bill",
+      "title_en": "Taiwan hails US space cooperation bill",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/20/2003869773"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-20",
+      "lean": "independent",
+      "note": "The army's new Abrams tank brigade holds a brigade live-fire evaluation from Dec. 21 to 25.",
+      "outlet": "Central News Agency",
+      "title": "584旅M1A2T將旅級實彈測考　116年第2季拚全戰力",
+      "title_en": "584th Brigade's M1A2T tanks face brigade-level live-fire test; full capability targeted for Q2 2027",
+      "url": "https://www.cna.com.tw/news/aipl/202612200073.aspx"
+    },
+    {
+      "beat": "cross-strait",
+      "date": "2026-12-20",
+      "lean": "green",
+      "note": "President Lai orders an investigation after a petty officer died following a fire.",
+      "outlet": "Taipei Times",
+      "title": "Lai orders probe into navy officer death",
+      "title_en": "Lai orders probe into navy officer death",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/20/2003869786"
+    },
+    {
+      "beat": "society",
+      "date": "2026-12-20",
+      "lean": "independent",
+      "note": "Police have formed a task force after a fatal shooting in Kaohsiung.",
+      "outlet": "Central News Agency",
+      "title": "高雄苓雅疑傳槍響釀1死　警到場發現5枚彈殼",
+      "title_en": "Suspected shooting in Kaohsiung's Lingya leaves one dead; police find five shell casings",
+      "url": "https://www.cna.com.tw/news/asoc/202612200136.aspx"
+    },
+    {
+      "beat": "society",
+      "date": "2026-12-20",
+      "lean": "independent",
+      "note": "A third-alarm fire at a plastics recycling plant in Fangyuan.",
+      "outlet": "Central News Agency",
+      "title": "彰化芳苑工廠廢塑膠大火　環保局籲下風處二林、雲林縣居民關門窗",
+      "title_en": "Waste plastic fire at Changhua factory; residents downwind told to shut windows",
+      "url": "https://www.cna.com.tw/news/asoc/202612200126.aspx"
+    },
+    {
+      "beat": "society",
+      "date": "2026-12-20",
+      "lean": "green",
+      "note": "The CDC issues a Level 1 travel advisory for Xinjiang after a MERS death there.",
+      "outlet": "Taipei Times",
+      "title": "MERS puts Xinjiang on travel watch",
+      "title_en": "MERS puts Xinjiang on travel watch",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/20/2003869787"
+    },
+    {
+      "beat": "society",
+      "date": "2026-12-20",
+      "lean": "green",
+      "note": "Water cut in eight districts for pipeline relocation for the metro.",
+      "outlet": "Liberty Times",
+      "title": "快儲水！高雄12/21起停水、降壓32小時 10區18萬戶加水站看這裡",
+      "title_en": "Store water: Kaohsiung outage and low pressure for 32 hours from Dec. 21 affects 180,000 households",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5678710"
+    },
+    {
+      "beat": "society",
+      "date": "2026-12-20",
+      "lean": "independent",
+      "note": "The Central News Agency's editors rank the local elections first and the stock market surge second.",
+      "outlet": "Focus Taiwan (CNA)",
+      "title": "2026 in review: Taiwan's top 10 news stories",
+      "title_en": "2026 in review: Taiwan's top 10 news stories",
+      "url": "https://focustaiwan.tw/society/202612200012"
+    },
+    {
+      "beat": "culture",
+      "date": "2026-12-20",
+      "lean": "independent",
+      "note": "The singer closes six shows at Taipei Arena.",
+      "outlet": "Central News Agency",
+      "title": "田馥甄帶近7萬人音樂旅行　笑喊菜鳥領隊開團業績亮眼",
+      "title_en": "Hebe Tien takes nearly 70,000 fans on a 'musical journey'",
+      "url": "https://www.cna.com.tw/news/amov/202612200153.aspx"
+    },
+    {
+      "beat": "culture",
+      "date": "2026-12-20",
+      "lean": "independent",
+      "note": "About 28,000 runners took part despite cold rain.",
+      "outlet": "Focus Taiwan (CNA)",
+      "title": "Bahraini, Kenyan runners win 2026 Taipei Marathon",
+      "title_en": "Bahraini, Kenyan runners win 2026 Taipei Marathon",
+      "url": "https://focustaiwan.tw/sports/202612200002"
+    },
+    {
+      "beat": "politics",
+      "date": "2026-12-20",
+      "lean": "green",
+      "note": "The paper's editorial criticizes Mayor Chiang's handling of the Taipei-Shanghai forum.",
+      "outlet": "Taipei Times",
+      "title": "EDITORIAL: A tale of four cities",
+      "title_en": "EDITORIAL: A tale of four cities",
+      "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/20/2003869764"
+    }
+  ],
+  "summaries": {
+    "all": "The day's links cover a cyberattack on Cathay United Bank, rival rallies by migrant caregivers and their employers, and the Kuomintang-TPP bargaining over Taipei posts, plus reactions to an appeals court sparing a police killer from death and follow-ups on U.S. chip export controls.",
+    "cross-strait": "A live-fire test for the army's new Abrams tank brigade and an investigation into a navy officer's death.",
+    "culture": "Hebe Tien's Taipei Arena run and the Taipei Marathon.",
+    "economy": "The Cathay United Bank attack, ASUS pausing some AI server shipments under U.S. controls, a CBS report on an AIT warning, and a review of the stock market's record year.",
+    "energy": "Pump prices stay unchanged for a 14th week.",
+    "politics": "The TPP's bid for Taipei's deputy speakership, Mayor Chiang's new appointees, and party reviews after the local elections.",
+    "society": "Migrant caregivers' and employers' rallies, political reactions to the commuted death sentences in the Tainan police killings, a Kaohsiung shooting and a factory fire.",
+    "world": "Analysts on Mr. Trump's 'made in China' chip remark, a Nikkei Asia report on Taiwan's diplomacy and a U.S. space cooperation bill."
+  },
+  "week": "2026-12-14"
+}

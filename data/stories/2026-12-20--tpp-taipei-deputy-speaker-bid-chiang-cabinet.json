@@ -1,0 +1,321 @@
+{
+  "beat": "politics",
+  "chart": null,
+  "context": "The Kuomintang and the smaller Taiwan People's Party cooperated in the Nov. 28 local elections; new councils are sworn in and elect their speakers on Dec. 25.",
+  "date": "2026-12-20",
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times, SETN",
+      "text": "Highlighted friction inside the opposition camp, including a defeated Kuomintang councilor's complaint that Mr. Chiang had caused the trouble and left Mr. Chen to face it alone, and the TPP's reported grudge against the deputy speaker."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News",
+      "text": "Covered the appointments as a cross-city talent drive, carrying the city government's statement on hiring regardless of party, with less on the speakership dispute."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Focus Taiwan, Public Television Service",
+      "text": "Reported the TPP's statement and the full list of appointees, noting which came from the TPP and from Taichung."
+    }
+  ],
+  "headline": "TPP asks the Kuomintang for Taipei's deputy council speakership as Chiang names more TPP members to his team",
+  "headline_zh": "白提北市正副議長陳炳甫搭張志豪　若無共識將自推人選",
+  "id": "tpp-taipei-deputy-speaker-bid-chiang-cabinet",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "The 民眾黨 (Taiwan People's Party) on Sunday asked the 國民黨 (Kuomintang) to back one of its members for deputy speaker (副議長) of the 台北市議會 (Taipei City Council), and said it would run its own candidates for both top posts if the two parties could not agree, the Central News Agency reported. [1] On the same day Taipei's mayor, 蔣萬安 (Chiang Wan-an), named more TPP members to his second-term city cabinet (小內閣). [2][3]",
+        "Under the TPP's proposal, councilor 張志豪 (Chang Chih-hao) would run for deputy speaker alongside 陳炳甫 (Chen Ping-fu), the Kuomintang's candidate for speaker (議長). [1] The Kuomintang caucus had already chosen 葉林傳 (Yeh Lin-chuan), the current deputy speaker, as Mr. Chen's running mate. [5][6] Mr. Chen, who visited TPP chairman 黃國昌 (Huang Kuo-chang) on Sunday, thanked the party for backing him for speaker but said he could not speak for the caucus and would take the proposal to the party's city chairman. [5][6] SETN reported, without naming its sources, that the TPP had been reluctant to back the deputy speaker because Mr. Huang had earlier publicized a court case in which the deputy speaker was accused of favoring an amusement arcade. [6]",
+        "The TPP said its councilors across Taiwan would vote as a bloc (團進團出), and Mr. Huang said members who broke ranks would face discipline up to expulsion. [1] In Taichung, Mayor 盧秀燕 (Lu Shiow-yen) of the Kuomintang is to bring the city council's speaker and deputy speaker to TPP headquarters on Dec. 22, after which the two parties will announce how the TPP's three councilors there will vote. [1]",
+        "Mr. Chiang's second round of appointments, announced on Sunday, includes 徐文路 (Hsu Wen-lu), deputy head of the TPP's policy committee, to run the Feitsui Reservoir Administration; he had earlier named 劉瀛仁 (Liu Ying-jen), director of the TPP's Taipei council caucus, to lead the city's civil servant training department. [2][3] 吳達偉 (Wu Ta-wei), an internet personality known as \"Z9\" who now heads Hsinchu City's labor and youth department, will become information technology commissioner. [2][4] The health and public works chiefs come from Ms. Lu's Taichung administration. [2][3][12] 王玉芬 (Wang Yu-fen), the city's secretary-general, and 陳國君 (Chen Kuo-chun), a former president of EasyCard Corp., will become deputy mayors, and 林奕華 (Lin Yi-hua) stays on as deputy mayor. [2][3] The city government said it hired \"regardless of party or region\" (translated). [3][4]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "After the Nov. 28 elections the Kuomintang holds 28 seats on the Taipei council, the Democratic Progressive Party 23 and the TPP six, with the rest split among small parties and independents, so no caucus has a majority on its own, the United Daily News reported. [9] Mr. Chiang won re-election by about 8 percentage points over the Democratic Progressive Party's 沈伯洋 (Puma Shen). [2] New Taipei's incoming Kuomintang mayor has also named the TPP's secretary-general as one of his deputy mayors. [11]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "秦慧珠 (Chin Hui-chu), a Kuomintang councilor who was not re-elected, told the Liberty Times that when one party gives administrative or legislative posts to another, its own share shrinks, \"a math problem even a primary school pupil can work out\" (translated), and asked whether the deputy speaker would be sacrificed. [7] The talks feed into the larger question of a joint 2028 ticket: 許宇甄 (Hsu Yu-chen), the Kuomintang caucus secretary-general, said on Sunday the caucus wanted the party to name its presidential candidate early, having called for a nomination by mid-March. [8] Focus Taiwan reported that leaders of both parties had signaled willingness to cooperate in the 2028 presidential and legislative elections. [10]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The Kuomintang caucus had not answered the TPP's proposal by Sunday evening, and the party's incoming Taipei chairman did not answer reporters' calls, the Liberty Times reported. [5] The allegation behind the TPP's reluctance to back the deputy speaker was reported without named sources. [6]"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "date": "2026-12-20",
+      "lean": "independent",
+      "n": 1,
+      "outlet": "Central News Agency",
+      "title": "白提北市正副議長陳炳甫搭張志豪　若無共識將自推人選",
+      "title_en": "TPP proposes Chen Ping-fu and Chang Chih-hao for Taipei speaker and deputy; will field own candidates without agreement",
+      "url": "https://www.cna.com.tw/news/aipl/202612200107.aspx"
+    },
+    {
+      "date": "2026-12-20",
+      "lean": "independent",
+      "n": 2,
+      "outlet": "Focus Taiwan (CNA)",
+      "title": "Taipei Mayor Chiang announces 2nd-term city government appointments",
+      "title_en": "Taipei Mayor Chiang announces 2nd-term city government appointments",
+      "url": "https://focustaiwan.tw/politics/202612200010"
+    },
+    {
+      "date": "2026-12-20",
+      "lean": "green",
+      "n": 3,
+      "outlet": "Liberty Times",
+      "title": "北市府小內閣第二波人事 陳國君任副市長、殷瑋升副秘書長",
+      "title_en": "Taipei's second round of cabinet appointments: Chen Kuo-chun deputy mayor, Yin Wei deputy secretary-general",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5678640"
+    },
+    {
+      "date": "2026-12-20",
+      "lean": "blue",
+      "n": 4,
+      "outlet": "United Daily News",
+      "title": "蔣萬安二波小內閣 再延攬白營人士、盧媽、高虹安借將「Z9大神」掌資訊",
+      "title_en": "Chiang's second cabinet round brings in more TPP figures and officials lent by Lu and Kao Hung-an, with 'Z9' in charge of IT",
+      "url": "https://udn.com/news/story/125082/9951562"
+    },
+    {
+      "date": "2026-12-20",
+      "lean": "green",
+      "n": 5,
+      "outlet": "Liberty Times",
+      "title": "北市議長藍白合？民眾黨推張志豪當他副手 陳炳甫最新回應曝",
+      "title_en": "Blue-white cooperation on Taipei speaker? TPP proposes Chang Chih-hao as deputy; Chen Ping-fu responds",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5678672"
+    },
+    {
+      "date": "2026-12-20",
+      "lean": "green",
+      "n": 6,
+      "outlet": "SETN",
+      "title": "民眾黨要求讓北市副議長不然自推人選！陳炳甫：還是要由黨團決議",
+      "title_en": "TPP demands Taipei deputy speakership or will field own candidates; Chen Ping-fu: caucus must decide",
+      "url": "https://www.setn.com/news/1958811"
+    },
+    {
+      "date": "2026-12-20",
+      "lean": "green",
+      "n": 7,
+      "outlet": "Liberty Times",
+      "title": "民眾黨推張志豪選副議長 秦慧珠：蔣萬安闖禍卻恐犧牲葉林傳？",
+      "title_en": "TPP backs Chang Chih-hao for deputy speaker; Chin Hui-chu: Chiang caused the trouble, will Yeh Lin-chuan be sacrificed?",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5678736"
+    },
+    {
+      "date": "2026-12-20",
+      "lean": "independent",
+      "n": 8,
+      "outlet": "Central News Agency",
+      "title": "黨團盼儘早推出總統參選人　許宇甄：勿把善意建言視為挑戰",
+      "title_en": "KMT caucus hopes for early presidential nominee; Hsu Yu-chen: don't treat well-meant advice as a challenge",
+      "url": "https://www.cna.com.tw/news/aipl/202612200081.aspx"
+    },
+    {
+      "date": "2026-12-01",
+      "lean": "blue",
+      "n": 9,
+      "outlet": "United Daily News",
+      "title": "獨／北市議會關鍵少數！民眾黨拍版團進團出 不排除各方合作爭副議長",
+      "title_en": "Exclusive: TPP, the swing bloc on Taipei council, will vote as one and may cooperate with any side for deputy speaker",
+      "url": "https://money.udn.com/money/story/7307/9912973"
+    },
+    {
+      "date": "2026-12-19",
+      "lean": "independent",
+      "n": 10,
+      "outlet": "Focus Taiwan (CNA)",
+      "title": "KMT, TPP leaders explore cooperation in 2028 presidential, legislative elections",
+      "title_en": "KMT, TPP leaders explore cooperation in 2028 presidential, legislative elections",
+      "url": "https://focustaiwan.tw/politics/202612190012"
+    },
+    {
+      "date": "2026-12-19",
+      "lean": "independent",
+      "n": 11,
+      "outlet": "Focus Taiwan (CNA)",
+      "title": "New Taipei mayor-elect Lee names TPP secretary-general as deputy mayor",
+      "title_en": "New Taipei mayor-elect Lee names TPP secretary-general as deputy mayor",
+      "url": "https://focustaiwan.tw/politics/202612190009"
+    },
+    {
+      "date": "2026-12-20",
+      "lean": "independent",
+      "n": 12,
+      "outlet": "Public Television Service",
+      "title": "北市公布第二波小內閣人事 延攬白營人士、盧市府班底",
+      "title_en": "Taipei announces second round of cabinet appointments, bringing in TPP figures and Lu administration officials",
+      "url": "https://news.pts.org.tw/article/840793"
+    }
+  ],
+  "terms": [
+    {
+      "en": "Taiwan People's Party",
+      "note": "Taiwan People's Party (TPP), the smaller opposition party (white camp).",
+      "pinyin": "mín zhòng dǎng",
+      "zh": "民眾黨",
+      "zhuyin": "ㄇㄧㄣˊ ㄓㄨㄥˋ ㄉㄤˇ"
+    },
+    {
+      "en": "Kuomintang",
+      "note": "Kuomintang (KMT), the main opposition party (blue camp).",
+      "pinyin": "guó mín dǎng",
+      "zh": "國民黨",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ"
+    },
+    {
+      "en": "deputy speaker",
+      "note": "The second-ranking officer of a council or legislature.",
+      "pinyin": "fù yì zhǎng",
+      "zh": "副議長",
+      "zhuyin": "ㄈㄨˋ ㄧˋ ㄓㄤˇ"
+    },
+    {
+      "en": "Taipei City Council",
+      "note": "Taipei's elected city legislature.",
+      "pinyin": "tái běi shì yì huì",
+      "zh": "台北市議會",
+      "zhuyin": "ㄊㄞˊ ㄅㄟˇ ㄕˋ ㄧˋ ㄏㄨㄟˋ"
+    },
+    {
+      "en": "Chiang Wan-an",
+      "note": "Mayor of Taipei, Kuomintang.",
+      "pinyin": "jiǎng wàn ān",
+      "zh": "蔣萬安",
+      "zhuyin": "ㄐㄧㄤˇ ㄨㄢˋ ㄢ"
+    },
+    {
+      "en": "city cabinet",
+      "note": "Literally 'small cabinet': the department heads a mayor or county chief appoints.",
+      "pinyin": "xiǎo nèi gé",
+      "zh": "小內閣",
+      "zhuyin": "ㄒㄧㄠˇ ㄋㄟˋ ㄍㄜˊ"
+    },
+    {
+      "en": "Chang Chih-hao",
+      "note": "Taipei city councilor, Taiwan People's Party.",
+      "pinyin": "zhāng zhì háo",
+      "zh": "張志豪",
+      "zhuyin": "ㄓㄤ ㄓˋ ㄏㄠˊ"
+    },
+    {
+      "en": "Chen Ping-fu",
+      "note": "Taipei city councilor and the Kuomintang's candidate for council speaker.",
+      "pinyin": "chén bǐng fǔ",
+      "zh": "陳炳甫",
+      "zhuyin": "ㄔㄣˊ ㄅㄧㄥˇ ㄈㄨˇ"
+    },
+    {
+      "en": "council speaker",
+      "note": "The presiding officer of a city or county council.",
+      "pinyin": "yì zhǎng",
+      "zh": "議長",
+      "zhuyin": "ㄧˋ ㄓㄤˇ"
+    },
+    {
+      "en": "Yeh Lin-chuan",
+      "note": "Deputy speaker of the Taipei City Council, Kuomintang.",
+      "pinyin": "yè lín chuán",
+      "zh": "葉林傳",
+      "zhuyin": "ㄧㄝˋ ㄌㄧㄣˊ ㄔㄨㄢˊ"
+    },
+    {
+      "en": "Huang Kuo-chang",
+      "note": "Chairman of the Taiwan People's Party.",
+      "pinyin": "huáng guó chāng",
+      "zh": "黃國昌",
+      "zhuyin": "ㄏㄨㄤˊ ㄍㄨㄛˊ ㄔㄤ"
+    },
+    {
+      "en": "vote as a bloc",
+      "note": "Literally 'enter and leave as a group': a caucus votes together on a party decision.",
+      "pinyin": "tuán jìn tuán chū",
+      "zh": "團進團出",
+      "zhuyin": "ㄊㄨㄢˊ ㄐㄧㄣˋ ㄊㄨㄢˊ ㄔㄨ"
+    },
+    {
+      "en": "Lu Shiow-yen",
+      "note": "Mayor of Taichung, Kuomintang.",
+      "pinyin": "lú xiù yàn",
+      "zh": "盧秀燕",
+      "zhuyin": "ㄌㄨˊ ㄒㄧㄡˋ ㄧㄢˋ"
+    },
+    {
+      "en": "Hsu Wen-lu",
+      "note": "Deputy head of the Taiwan People's Party policy committee, named to run the Feitsui Reservoir Administration.",
+      "pinyin": "xú wén lù",
+      "zh": "徐文路",
+      "zhuyin": "ㄒㄩˊ ㄨㄣˊ ㄌㄨˋ"
+    },
+    {
+      "en": "Liu Ying-jen",
+      "note": "Director of the Taiwan People's Party caucus in the Taipei City Council, named to head the city's civil servant training department.",
+      "pinyin": "liú yíng rén",
+      "zh": "劉瀛仁",
+      "zhuyin": "ㄌㄧㄡˊ ㄧㄥˊ ㄖㄣˊ"
+    },
+    {
+      "en": "Wu Ta-wei",
+      "note": "Hsinchu City labor and youth official known online as 'Z9', named Taipei's information technology commissioner.",
+      "pinyin": "wú dá wěi",
+      "zh": "吳達偉",
+      "zhuyin": "ㄨˊ ㄉㄚˊ ㄨㄟˇ"
+    },
+    {
+      "en": "Wang Yu-fen",
+      "note": "Taipei city secretary-general, named deputy mayor.",
+      "pinyin": "wáng yù fēn",
+      "zh": "王玉芬",
+      "zhuyin": "ㄨㄤˊ ㄩˋ ㄈㄣ"
+    },
+    {
+      "en": "Chen Kuo-chun",
+      "note": "Former president of EasyCard Corp., named deputy mayor of Taipei.",
+      "pinyin": "chén guó jūn",
+      "zh": "陳國君",
+      "zhuyin": "ㄔㄣˊ ㄍㄨㄛˊ ㄐㄩㄣ"
+    },
+    {
+      "en": "Lin Yi-hua",
+      "note": "Deputy mayor of Taipei.",
+      "pinyin": "lín yì huá",
+      "zh": "林奕華",
+      "zhuyin": "ㄌㄧㄣˊ ㄧˋ ㄏㄨㄚˊ"
+    },
+    {
+      "en": "Puma Shen",
+      "note": "Democratic Progressive Party legislator and the party's 2026 candidate for mayor of Taipei.",
+      "pinyin": "shěn bó yáng",
+      "zh": "沈伯洋",
+      "zhuyin": "ㄕㄣˇ ㄅㄛˊ ㄧㄤˊ"
+    },
+    {
+      "en": "Chin Hui-chu",
+      "note": "Kuomintang Taipei city councillor who lost her seat in 2026.",
+      "pinyin": "qín huì zhū",
+      "zh": "秦慧珠",
+      "zhuyin": "ㄑㄧㄣˊ ㄏㄨㄟˋ ㄓㄨ"
+    },
+    {
+      "en": "Hsu Yu-chen",
+      "note": "Kuomintang legislator and secretary-general of the party's legislative caucus.",
+      "pinyin": "Xǔ Yǔzhēn",
+      "zh": "許宇甄",
+      "zhuyin": "ㄒㄩˇ ㄩˇ ㄓㄣ"
+    }
+  ]
+}

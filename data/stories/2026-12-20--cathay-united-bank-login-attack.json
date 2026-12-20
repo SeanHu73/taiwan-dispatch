@@ -1,0 +1,204 @@
+{
+  "beat": "economy",
+  "chart": null,
+  "context": "Taiwan's financial regulator has logged dozens of serious cybersecurity incidents at banks, brokers and insurers since October, including a data breach at a life insurer.",
+  "date": "2026-12-20",
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Led with customers' complaints on Threads, the spread of foreign IP addresses and jammed phone lines, and pointed out that the bank's website notice gave no reason for the outage."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, Economic Daily News, China Times",
+      "text": "Also stressed customers' alarm, including people moving deposits, and carried the bank's advice on how to check accounts; the facts reported were similar to other outlets'."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Public Television Service",
+      "text": "Carried both bank statements in full and, in the broadcaster's case, experts' theories and the wider wave of AI-assisted attacks."
+    }
+  ],
+  "headline": "Cathay United Bank shuts some verification functions after a wave of foreign login attempts",
+  "headline_zh": "國泰世華證實網銀遭異常登入　部分身分驗證功能暫時關閉",
+  "id": "cathay-united-bank-login-attack",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "國泰世華銀行 (Cathay United Bank) said on Sunday that it had detected outside attempts to get into its online banking (網路銀行) service and its chatbot assistant, and that it had temporarily shut some identity verification (身分驗證) functions to block them. [1][2]",
+        "The trouble surfaced on Sunday morning, when customers posted on the social platforms Threads and PTT that they had received one-time password verification texts (驗證簡訊) they had not requested, the Central News Agency reported. [1] Some who checked their login records in the bank's app found failed attempts from IP addresses in Japan, Thailand, China and the United States, the agency said; the United Daily News also listed India and New Zealand, and the Liberty Times South Korea, Indonesia and Vietnam. [1][3][4] One customer received six texts in less than an hour, the Economic Daily News reported. [9]",
+        "Customer service lines were hard to reach, and some customers changed their passwords, locked their cards or moved deposits to other banks, the United Daily News reported. [4] The Liberty Times noted that a maintenance notice the bank posted on its website suspended the chatbot without giving a reason or a time for its return. [3]",
+        "In a first statement, the bank said the attempts had caused some customers' user IDs or passwords to be locked by its systems. [1] In a second statement on Sunday evening, it said it had blocked the source of the attack, that customer accounts and data were safe and that its systems had not been damaged. [2][5] It said services would resume once they were confirmed to be safe to run, and that customers whose credentials were locked could reset them at its ATMs, in its CUBE app or at a branch. [2] \"Recently, all sectors have seen such attacks; this is not an isolated case in a single industry or company,\" the bank said (translated). [2][5]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The 金管會 (Financial Supervisory Commission) said on Dec. 9 that it had received 61 reports of major cybersecurity (資安) incidents at financial institutions since October, 14 of them at banks, the Liberty Times reported. [8] The commission said hackers had planted a backdoor in a system at 台灣人壽 (Taiwan Life Insurance), exposing 545,329 records of personal data (個資) by an initial count, and that under Taiwan's personal data law customers can claim NT$500 to NT$20,000 in damages when a financial institution leaks their data. [8]",
+        "The digital ministry's 資安署 (Administration for Cyber Security) said that hackers abroad had been using AI agent tools to launch attacks since July, and that more than 10 companies in Taiwan had been hit, the Public Television Service reported. [7]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "The Public Television Service reported that experts suspected the attackers already held a quantity of customer data and were sending verification requests to test the bank's defenses. [6] The chairman of a digital security association told the broadcaster that the attackers might have used the application programming interfaces that connect the bank's app and other online services to make large numbers of automated login attempts. [6] An official at the cyber security agency said banks should strengthen their detection of abnormal logins and transactions. [6]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The bank did not say how many customers were affected, where the attack came from or whether any customer data had been obtained before it was blocked. [2] The reports read for this article carried no comment from the Financial Supervisory Commission on the incident. Two Public Television Service reports gave different figures for the wider wave of attacks: one said more than one million personal records had been affected, the other about eight million. [6][7]"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "date": "2026-12-20",
+      "lean": "independent",
+      "n": 1,
+      "outlet": "Central News Agency",
+      "title": "國泰世華證實網銀遭異常登入　部分身分驗證功能暫時關閉",
+      "title_en": "Cathay United Bank confirms abnormal online banking logins, temporarily shuts some identity verification functions",
+      "url": "https://www.cna.com.tw/news/afe/202612200061.aspx"
+    },
+    {
+      "date": "2026-12-20",
+      "lean": "independent",
+      "n": 2,
+      "outlet": "Central News Agency",
+      "title": "國泰世華：成功阻擋攻擊來源侵入　客戶帳戶資料安全無虞",
+      "title_en": "Cathay United Bank: attack source blocked, customer accounts and data safe",
+      "url": "https://www.cna.com.tw/news/afe/202612200152.aspx"
+    },
+    {
+      "date": "2026-12-20",
+      "lean": "green",
+      "n": 3,
+      "outlet": "Liberty Times",
+      "title": "國泰世華爆境外IP登入！一票用戶沒操作卻收「驗證碼」 銀行回應了",
+      "title_en": "Foreign IP logins at Cathay United Bank: many users get verification codes without doing anything; the bank responds",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5678427"
+    },
+    {
+      "date": "2026-12-20",
+      "lean": "blue",
+      "n": 4,
+      "outlet": "United Daily News",
+      "title": "國泰世華銀遭外部攻擊 宣布啟動安全應變機制",
+      "title_en": "Cathay United Bank hit by outside attack, activates security response",
+      "url": "https://udn.com/news/story/7239/9951305"
+    },
+    {
+      "date": "2026-12-20",
+      "lean": "blue",
+      "n": 5,
+      "outlet": "China Times",
+      "title": "國泰世華網銀、智能助理遭駭 最新聲明：客戶帳戶資料安全無虞",
+      "title_en": "Cathay United Bank online banking and chatbot hacked; latest statement says customer accounts and data are safe",
+      "url": "https://www.chinatimes.com/realtimenews/20261220002722-260410"
+    },
+    {
+      "date": "2026-12-20",
+      "lean": "independent",
+      "n": 6,
+      "outlet": "Public Television Service",
+      "title": "國泰世華證實遭外部攻擊 暫時關閉部分身分驗證功能",
+      "title_en": "Cathay United Bank confirms outside attack, temporarily shuts some identity verification functions",
+      "url": "https://news.pts.org.tw/article/840792"
+    },
+    {
+      "date": "2026-12-20",
+      "lean": "independent",
+      "n": 7,
+      "outlet": "Public Television Service",
+      "title": "AI工具發展助長網路攻擊 政府網路服務網單月遭駭破億次",
+      "title_en": "AI tools fuel cyberattacks; government network hit more than 100 million times in one month",
+      "url": "https://news.pts.org.tw/article/840779"
+    },
+    {
+      "date": "2026-12-09",
+      "lean": "green",
+      "n": 8,
+      "outlet": "Liberty Times",
+      "title": "10月以來 金融資安重大偶發通報已達61件",
+      "title_en": "Major financial cybersecurity incident reports reach 61 since October",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5667067"
+    },
+    {
+      "date": "2026-12-20",
+      "lean": "blue",
+      "n": 9,
+      "outlet": "Economic Daily News",
+      "title": "國泰世華銀遭外部攻擊！銀行啟動緊急應變 客戶自保方法一次看",
+      "title_en": "Cathay United Bank under outside attack: bank starts emergency response; how customers can protect themselves",
+      "url": "https://money.udn.com/money/story/5613/9951363"
+    }
+  ],
+  "terms": [
+    {
+      "en": "Cathay United Bank",
+      "note": "A large commercial bank owned by Cathay Financial Holdings.",
+      "pinyin": "guó tài shì huá yín háng",
+      "zh": "國泰世華銀行",
+      "zhuyin": "ㄍㄨㄛˊ ㄊㄞˋ ㄕˋ ㄏㄨㄚˊ ㄧㄣˊ ㄏㄤˊ"
+    },
+    {
+      "en": "online banking",
+      "note": "Banking done over the internet; often shortened to 網銀 in headlines.",
+      "pinyin": "wǎng lù yín háng",
+      "zh": "網路銀行",
+      "zhuyin": "ㄨㄤˇ ㄌㄨˋ ㄧㄣˊ ㄏㄤˊ"
+    },
+    {
+      "en": "identity verification",
+      "note": "Checks such as passwords and one-time codes that confirm who is logging in.",
+      "pinyin": "shēn fèn yàn zhèng",
+      "zh": "身分驗證",
+      "zhuyin": "ㄕㄣ ㄈㄣˋ ㄧㄢˋ ㄓㄥˋ"
+    },
+    {
+      "en": "verification text message",
+      "note": "A text message carrying a one-time code to confirm a login or payment.",
+      "pinyin": "yàn zhèng jiǎn xùn",
+      "zh": "驗證簡訊",
+      "zhuyin": "ㄧㄢˋ ㄓㄥˋ ㄐㄧㄢˇ ㄒㄩㄣˋ"
+    },
+    {
+      "en": "Financial Supervisory Commission",
+      "note": "Taiwan's financial regulator.",
+      "pinyin": "jīn guǎn huì",
+      "zh": "金管會",
+      "zhuyin": "ㄐㄧㄣ ㄍㄨㄢˇ ㄏㄨㄟˋ"
+    },
+    {
+      "en": "cybersecurity",
+      "note": "Short for 資訊安全, information security; a constant headline word for hacking and data leaks.",
+      "pinyin": "zī ān",
+      "zh": "資安",
+      "zhuyin": "ㄗ ㄢ"
+    },
+    {
+      "en": "Taiwan Life Insurance",
+      "note": "Life insurer whose systems the financial regulator said were breached by hackers in late 2026.",
+      "pinyin": "tái wān rén shòu",
+      "zh": "台灣人壽",
+      "zhuyin": "ㄊㄞˊ ㄨㄢ ㄖㄣˊ ㄕㄡˋ"
+    },
+    {
+      "en": "personal data",
+      "note": "Short for 個人資料; 個資外洩 means a personal data leak.",
+      "pinyin": "gè zī",
+      "zh": "個資",
+      "zhuyin": "ㄍㄜˋ ㄗ"
+    },
+    {
+      "en": "Administration for Cyber Security",
+      "note": "Agency under the Ministry of Digital Affairs that handles national cybersecurity.",
+      "pinyin": "zī ān shǔ",
+      "zh": "資安署",
+      "zhuyin": "ㄗ ㄢ ㄕㄨˇ"
+    }
+  ]
+}

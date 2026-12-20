@@ -1,5 +1,6 @@
 {
   "editions": [
+    "2026-12-20",
     "2026-12-19",
     "2026-12-18",
     "2026-12-17",
@@ -25,6 +26,7 @@
     "2026-11-27"
   ],
   "linkdays": [
+    "2026-12-20",
     "2026-12-19",
     "2026-12-18",
     "2026-12-17",
@@ -50,6 +52,7 @@
     "2026-11-27"
   ],
   "weekly": [
+    "2026-12-14",
     "2026-12-07",
     "2026-11-30",
     "2026-11-23"
@@ -195,6 +198,11 @@
       "tpp-secretary-general-new-taipei-deputy-mayor",
       "trump-calls-taiwan-chips-made-in-china",
       "taichung-first-local-zika-case-mosquito-hunt"
+    ],
+    "2026-12-20": [
+      "cathay-united-bank-login-attack",
+      "migrant-caregivers-employers-rival-rallies",
+      "tpp-taipei-deputy-speaker-bid-chiang-cabinet"
     ]
   },
   "context": [

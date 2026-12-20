@@ -1,0 +1,255 @@
+{
+  "beat": "society",
+  "chart": {
+    "rows": [
+      {
+        "label": "Caregivers' standard pay (since Aug. 2022)",
+        "party": null,
+        "value": 20000
+      },
+      {
+        "label": "Minimum wage, 2026",
+        "party": null,
+        "value": 29500
+      },
+      {
+        "label": "Minimum wage from Jan. 1, 2027",
+        "party": null,
+        "value": 30900
+      }
+    ],
+    "source": "Focus Taiwan, citing labor ministry figures",
+    "source_url": "https://focustaiwan.tw/society/202612200008",
+    "subtitle": "Monthly pay, New Taiwan dollars",
+    "title": "Live-in caregivers' pay is about two-thirds of Taiwan's minimum wage",
+    "type": "bar"
+  },
+  "context": "About 225,000 migrant workers, most of them Indonesian, live in Taiwanese homes caring for elderly and disabled people, outside the labor law that sets minimum wages and working hours.",
+  "date": "2026-12-20",
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Focused on whether foreign workers may legally protest and reported social media posts that called attacks on migrant workers a Chinese influence campaign."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News",
+      "text": "Ran a long, sympathetic interview with the union's chairwoman and, earlier, set out the employers' case for targeted rather than general raises."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Focus Taiwan, Public Television Service",
+      "text": "Reported both rallies side by side with official figures and the two ministries' responses."
+    }
+  ],
+  "headline": "Migrant caregivers and the families who employ them hold rival rallies in Taipei over pay and days off",
+  "headline_zh": "移工上街籲定期調薪、納勞基法 勞動部預計明年1月提修正案",
+  "id": "migrant-caregivers-employers-rival-rallies",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Indonesian live-in caregivers and their supporters marched around 台北車站 (Taipei Main Station) on Sunday to demand higher pay and guaranteed days off, while families who employ them rallied across the road against raises they say they cannot afford. [1][2] Each demonstration drew 100 to 200 people, and police kept the two groups apart, the Central News Agency's English service reported. [1]",
+        "The march was organized by the 台灣照顧勞動產業工會 (SBIPT), a union (工會) of Indonesian caregivers. [1][2] It asked that caregivers and domestic helpers be brought under the 勞基法 (Labor Standards Act), with its minimum wage (最低工資) and limits on working hours; that a mechanism be set up to review their pay regularly; and that the law guarantee rest days of a full 24 consecutive hours and punish employers who deny them. [1][2] The union also called for caregivers to be brought into the long-term care (長照) system. [1]",
+        "Caregivers' standard monthly pay has stayed at NT$20,000 since August 2022, about two-thirds of the general minimum wage of NT$29,500, which rises to NT$30,900 on Jan. 1, the agency reported. [1] Fajar, the union's chairwoman, told the United Daily News that after broker and recruitment fees, Indonesian caregivers take home a little over NT$15,000 a month on average in their first three years. [5]",
+        "The employers' rally was organized by the 台灣失能者家庭暨看護雇主國際協會 (International Association of Family and Employers with Disabilities) under the slogan \"Employers Are Not ATMs!\" [1] \"We're not businesses. We don't have human resources departments,\" its chairperson, 張姮燕 (Heidi Chang), told the crowd, and she led chants calling for the labor minister, 洪申翰 (Hung Sun-han), to resign. [1] The association said a raise of NT$3,000 or NT$5,000 a month would cost a family NT$36,000 or NT$60,000 a year. [1] Both sides urged the government to supply substitute caregivers when workers take time off. [1][2]",
+        "The 勞動部 (Ministry of Labor) said the rights of workers and the needs of employing families were not \"a single-choice question\" (translated) and that it would within a month propose an amendment to drop the 30-day statutory gap (空窗期) families must wait when they change caregivers. [3] The 衛福部 (Ministry of Health and Welfare) said it would announce a trial with the labor ministry in January in which care institutions train staff to cover those gaps, with priority for the most severely disabled. [4]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "At the end of October Taiwan had 216,193 live-in migrant caregivers and 8,717 migrant domestic helpers, nearly 87 percent of them Indonesian, according to labor ministry figures cited by the agency. [1] The union was founded in September 2024 and has about 250 members, the United Daily News reported. [5] The 移民署 (National Immigration Agency) said in response to questions online that migrant workers with legal residence may take part in lawful demonstrations but may not organize them, the Liberty Times reported. [6] Mr. Hung had promised on Dec. 14 to present measures for employing families within a month. [7] The Liberty Times also reported online comments that saw Chinese \"cognitive warfare\" behind the recent criticism of migrant workers. [9]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "The ministry's next step is the draft amendment on the 30-day gap, which the Public Television Service reported would come in mid-January. [2] The ministry did not commit to a raise, saying wages are set by agreement between employers and workers. [3] Ms. Chang told the United Daily News in June that her association supported bringing caregivers into long-term care, but \"not so that everyone gets a raise together\" (translated), and that public money should go first to families caring for the most severely disabled. [8] Fajar told the paper that the union's real counterpart was the government and that hiring caregivers through institutions would give them labor law protection and ease families' worries about care gaps. [5]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The take-home pay figure is the union's estimate. [5] Whether the government will set up the pay review mechanism the union seeks, or fund any raise, is open. [3]"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "date": "2026-12-20",
+      "lean": "independent",
+      "n": 1,
+      "outlet": "Focus Taiwan (CNA)",
+      "title": "Migrant care workers, employers stage separate protests over pay, leave",
+      "title_en": "Migrant care workers, employers stage separate protests over pay, leave",
+      "url": "https://focustaiwan.tw/society/202612200008"
+    },
+    {
+      "date": "2026-12-20",
+      "lean": "independent",
+      "n": 2,
+      "outlet": "Public Television Service",
+      "title": "移工上街籲定期調薪、納勞基法 勞動部預計明年1月提修正案",
+      "title_en": "Migrant workers march for regular raises and labor law coverage; labor ministry to propose amendment in January",
+      "url": "https://news.pts.org.tw/article/840784"
+    },
+    {
+      "date": "2026-12-20",
+      "lean": "independent",
+      "n": 3,
+      "outlet": "Central News Agency",
+      "title": "勞動部回應雇主協會及外籍看護工會訴求　籲理性對話避免對立",
+      "title_en": "Labor ministry responds to employers' association and caregivers' union, urges rational dialogue",
+      "url": "https://www.cna.com.tw/news/ahel/202612200087.aspx"
+    },
+    {
+      "date": "2026-12-20",
+      "lean": "independent",
+      "n": 4,
+      "outlet": "Central News Agency",
+      "title": "培訓人力補外籍看護空窗　衛福部與勞動部明年1月提試辦",
+      "title_en": "Trained staff to fill caregiver gaps; health and labor ministries to propose trial in January",
+      "url": "https://www.cna.com.tw/news/ahel/202612200135.aspx"
+    },
+    {
+      "date": "2026-12-20",
+      "lean": "blue",
+      "n": 5,
+      "outlet": "United Daily News",
+      "title": "印尼看護工今上街爭加薪休假 SBIPT理事長：我們不是要對抗台灣人",
+      "title_en": "Indonesian caregivers march for raises and leave; SBIPT chair: we are not against Taiwanese people",
+      "url": "https://udn.com/news/story/125096/9950995"
+    },
+    {
+      "date": "2026-12-20",
+      "lean": "green",
+      "n": 6,
+      "outlet": "Liberty Times",
+      "title": "外籍移工並非台灣公民能上街抗議？移民署給答案",
+      "title_en": "Can foreign workers who are not citizens protest? The immigration agency answers",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5678670"
+    },
+    {
+      "date": "2026-12-14",
+      "lean": "green",
+      "n": 7,
+      "outlet": "Liberty Times",
+      "title": "移工爭勞權、雇主爭照顧權！20日北車拚場 洪申翰：1個月內提解方",
+      "title_en": "Migrant workers and employers to rally at Taipei Main Station on the 20th; Hung Sun-han promises solutions within a month",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5672653"
+    },
+    {
+      "date": "2026-06-14",
+      "lean": "blue",
+      "n": 8,
+      "outlet": "United Daily News",
+      "title": "家事移工納長照掀論戰 雇主團體：支持納入但不是為所有人一起加薪",
+      "title_en": "Debate over bringing domestic migrant workers into long-term care; employers' group: we support it, but not raises for everyone",
+      "url": "https://udn.com/news/story/7269/9565439"
+    },
+    {
+      "date": "2026-12-20",
+      "lean": "green",
+      "n": 9,
+      "outlet": "Liberty Times",
+      "title": "台灣移工議題吵翻！網批刻意製造對立 質疑「為引進中國移工鋪路？」",
+      "title_en": "Migrant worker debate heats up; online critics accuse some of stoking division",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5678594"
+    }
+  ],
+  "terms": [
+    {
+      "en": "Taipei Main Station",
+      "note": "Taipei's main railway station.",
+      "pinyin": "tái běi chē zhàn",
+      "zh": "台北車站",
+      "zhuyin": "ㄊㄞˊ ㄅㄟˇ ㄔㄜ ㄓㄢˋ"
+    },
+    {
+      "en": "SBIPT",
+      "note": "Union of Indonesian migrant caregivers in Taiwan, founded in 2024.",
+      "pinyin": "tái wān zhào gù láo dòng chǎn yè gōng huì",
+      "zh": "台灣照顧勞動產業工會",
+      "zhuyin": "ㄊㄞˊ ㄨㄢ ㄓㄠˋ ㄍㄨˋ ㄌㄠˊ ㄉㄨㄥˋ ㄔㄢˇ ㄧㄝˋ ㄍㄨㄥ ㄏㄨㄟˋ"
+    },
+    {
+      "en": "union",
+      "note": "A labor union; Taiwan requires 30 members to form one.",
+      "pinyin": "gōng huì",
+      "zh": "工會",
+      "zhuyin": "ㄍㄨㄥ ㄏㄨㄟˋ"
+    },
+    {
+      "en": "Labor Standards Act",
+      "note": "Short for 勞動基準法, the law on wages, hours and leave; live-in caregivers are not covered.",
+      "pinyin": "láo jī fǎ",
+      "zh": "勞基法",
+      "zhuyin": "ㄌㄠˊ ㄐㄧ ㄈㄚˇ"
+    },
+    {
+      "en": "minimum wage",
+      "note": "The legal wage floor; NT$29,500 a month in 2026.",
+      "pinyin": "zuì dī gōng zī",
+      "zh": "最低工資",
+      "zhuyin": "ㄗㄨㄟˋ ㄉㄧ ㄍㄨㄥ ㄗ"
+    },
+    {
+      "en": "long-term care",
+      "note": "Short for 長期照顧, the long-term care system for elderly and disabled people.",
+      "pinyin": "cháng zhào",
+      "zh": "長照",
+      "zhuyin": "ㄔㄤˊ ㄓㄠˋ"
+    },
+    {
+      "en": "International Association of Family and Employers with Disabilities",
+      "note": "Group representing families that employ migrant caregivers.",
+      "pinyin": "tái wān shī néng zhě jiā tíng jì kàn hù gù zhǔ guó jì xié huì",
+      "zh": "台灣失能者家庭暨看護雇主國際協會",
+      "zhuyin": "ㄊㄞˊ ㄨㄢ ㄕ ㄋㄥˊ ㄓㄜˇ ㄐㄧㄚ ㄊㄧㄥˊ ㄐㄧˋ ㄎㄢˋ ㄏㄨˋ ㄍㄨˋ ㄓㄨˇ ㄍㄨㄛˊ ㄐㄧˋ ㄒㄧㄝˊ ㄏㄨㄟˋ"
+    },
+    {
+      "en": "Heidi Chang",
+      "note": "Chairperson of the caregivers' employers' association.",
+      "pinyin": "zhāng héng yàn",
+      "zh": "張姮燕",
+      "zhuyin": "ㄓㄤ ㄏㄥˊ ㄧㄢˋ"
+    },
+    {
+      "en": "Hung Sun-han",
+      "note": "Minister of Labor.",
+      "pinyin": "hóng shēn hàn",
+      "zh": "洪申翰",
+      "zhuyin": "ㄏㄨㄥˊ ㄕㄣ ㄏㄢˋ"
+    },
+    {
+      "en": "Ministry of Labor",
+      "note": "Cabinet ministry in charge of labor law and migrant worker policy.",
+      "pinyin": "láo dòng bù",
+      "zh": "勞動部",
+      "zhuyin": "ㄌㄠˊ ㄉㄨㄥˋ ㄅㄨˋ"
+    },
+    {
+      "en": "gap period",
+      "note": "A period with no cover; here the 30 days a family waits when changing migrant caregivers.",
+      "pinyin": "kōng chuāng qī",
+      "zh": "空窗期",
+      "zhuyin": "ㄎㄨㄥ ㄔㄨㄤ ㄑㄧ"
+    },
+    {
+      "en": "Ministry of Health and Welfare",
+      "note": "Ministry of Health and Welfare.",
+      "pinyin": "wèi fú bù",
+      "zh": "衛福部",
+      "zhuyin": "ㄨㄟˋ ㄈㄨˊ ㄅㄨˋ"
+    },
+    {
+      "en": "National Immigration Agency",
+      "note": "Agency that handles foreigners' residence and deportation.",
+      "pinyin": "yí mín shǔ",
+      "zh": "移民署",
+      "zhuyin": "ㄧˊ ㄇㄧㄣˊ ㄕㄨˇ"
+    }
+  ]
+}

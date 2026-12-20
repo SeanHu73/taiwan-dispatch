@@ -6,11 +6,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "economy",
-      "latest": "The U.S. put 10 Taiwanese companies and two individuals on its Entity List over AI chip diversion; Accton said its English name was wrongly listed as an alias of a logistics firm.",
+      "latest": "ASUS's chairman said it paused some AI server shipments to Southeast Asian countries in the U.S. D:1 group pending licenses; CBS reported an AIT cable flagged one blacklisted Taiwanese firm in June.",
       "name": "AI supply chain and U.S. export controls",
       "priority": false,
       "status": "heating",
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "why": "AI server and chip exports are driving double-digit growth, and the statistics agency names new U.S. licensing rules as the main risk to its 2027 forecast."
     },
     {
@@ -84,11 +84,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "politics",
-      "latest": "New Taipei mayor-elect Lee Shu-chuan named TPP secretary-general Chou Yu-hsiu a deputy mayor, and Huang Kuo-chang was re-elected TPP chair unopposed with 6,141 votes.",
+      "latest": "The TPP asked the KMT to back its councilor Chang Chih-hao for Taipei deputy speaker or face rival candidates, as Chiang Wan-an named more TPP members to his second-term team.",
       "name": "Local election results and party fallout",
       "priority": false,
       "status": "heating",
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "why": "Counting begins at 4 p.m. on Nov. 28, and the outcomes in Taipei, New Taipei, Taichung and Kaohsiung will shape leadership questions in both major parties ahead of 2028."
     },
     {
@@ -253,11 +253,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "politics",
-      "latest": "TPP chairman Huang Kuo-chang said the TPP plans to name its 2028 candidate by March and denied coordinating the timing with the KMT.",
+      "latest": "KMT caucus secretary-general Hsu Yu-chen said the caucus wants an early presidential nomination and that its advice should not be seen as a challenge to party headquarters.",
       "name": "Kuomintang 2028 presidential nomination",
       "priority": false,
       "status": "steady",
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "why": "The Kuomintang caucus wants a nominee by mid-March 2027, and the choice will shape talks with the Taiwan People's Party before the 2028 election."
     },
     {
@@ -272,6 +272,32 @@
       "status": "new",
       "updated": "2026-12-19",
       "why": "Health officials are testing mosquitoes and screening hikers in Taichung to learn whether the virus has been spreading unnoticed."
+    },
+    {
+      "id": "financial-sector-cyberattacks",
+      "active": true,
+      "added_by": "claude",
+      "ask": false,
+      "beat": "economy",
+      "latest": "Cathay United Bank shut some identity verification functions after foreign login attempts and said customer accounts and data were safe.",
+      "name": "Cyberattacks on banks and insurers",
+      "priority": false,
+      "status": "new",
+      "updated": "2026-12-20",
+      "why": "The financial regulator has logged dozens of serious cybersecurity incidents since October, and a major bank was hit on Dec. 20."
+    },
+    {
+      "id": "migrant-caregiver-pay-and-leave",
+      "active": true,
+      "added_by": "claude",
+      "ask": false,
+      "beat": "society",
+      "latest": "Caregivers demanded labor law coverage and guaranteed rest days while employers opposed general raises; the ministry will drop the 30-day gap for families changing caregivers.",
+      "name": "Migrant caregivers' pay and days off",
+      "priority": false,
+      "status": "new",
+      "updated": "2026-12-20",
+      "why": "Caregivers and employing families staged rival rallies, and the labor ministry has promised a draft change on care gaps by mid-January."
     }
   ]
 }

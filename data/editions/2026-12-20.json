@@ -1,0 +1,56 @@
+{
+  "audit": {
+    "checked": 168,
+    "corrected": 7,
+    "removed": 8
+  },
+  "blocked": [
+    "FTV (ftvnews.com.tw/realtime) - HTTP 404",
+    "Reuters, AP, AFP, BBC, The Guardian, NHK, Bloomberg and The Diplomat Taiwan pages were not opened; no international coverage of the day's three stories was found, and Nikkei Asia and Bloomberg were read only as summarized by the Central News Agency",
+    "Web search returned no Dec. 20 reports on the Cathay United Bank incident from the Financial Supervisory Commission; outlets were read directly",
+    "Mirror Media's own investigative piece on KMT-TPP talks was read but not cited, as the outlet is outside the source list"
+  ],
+  "date": "2026-12-20",
+  "sentence": "Cathay United Bank fends off a wave of foreign login attempts, migrant caregivers and their employers rally separately in Taipei, and the TPP bids for Taipei's deputy council speakership.",
+  "source_count": 62,
+  "stories": [
+    {
+      "beat": "economy",
+      "camps": [
+        "independent",
+        "green",
+        "blue"
+      ],
+      "context": "Taiwan's financial regulator has logged dozens of serious cybersecurity incidents at banks, brokers and insurers since October, including a data breach at a life insurer.",
+      "headline": "Cathay United Bank shuts some verification functions after a wave of foreign login attempts",
+      "headline_zh": "國泰世華證實網銀遭異常登入　部分身分驗證功能暫時關閉",
+      "id": "cathay-united-bank-login-attack"
+    },
+    {
+      "beat": "society",
+      "camps": [
+        "independent",
+        "blue",
+        "green"
+      ],
+      "context": "About 225,000 migrant workers, most of them Indonesian, live in Taiwanese homes caring for elderly and disabled people, outside the labor law that sets minimum wages and working hours.",
+      "headline": "Migrant caregivers and the families who employ them hold rival rallies in Taipei over pay and days off",
+      "headline_zh": "移工上街籲定期調薪、納勞基法 勞動部預計明年1月提修正案",
+      "id": "migrant-caregivers-employers-rival-rallies"
+    },
+    {
+      "beat": "politics",
+      "camps": [
+        "independent",
+        "green",
+        "blue"
+      ],
+      "context": "The Kuomintang and the smaller Taiwan People's Party cooperated in the Nov. 28 local elections; new councils are sworn in and elect their speakers on Dec. 25.",
+      "headline": "TPP asks the Kuomintang for Taipei's deputy council speakership as Chiang names more TPP members to his team",
+      "headline_zh": "白提北市正副議長陳炳甫搭張志豪　若無共識將自推人選",
+      "id": "tpp-taipei-deputy-speaker-bid-chiang-cabinet"
+    }
+  ],
+  "week": "2026-12-14",
+  "written_hour": 22
+}
