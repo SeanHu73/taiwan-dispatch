@@ -1,0 +1,386 @@
+{
+  "beat": "politics",
+  "chart": null,
+  "context": "An appeals court on Dec. 18 spared a man who stabbed two Tainan police officers to death in 2022, replacing his two death sentences with life imprisonment.",
+  "date": "2026-12-21",
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times, SETN, Taipei Times",
+      "text": "Led with Mr. Pan's pledge to recommend executions, the Presidential Office's rebuke of Mr. Lo and the count of 34 inmates awaiting execution, and gave space to Ms. Cheng's charge of ideological sentencing."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, China Times",
+      "text": "Stressed public anger, the prosecutors' arguments and the Kuomintang-TPP vigil, and carried doctors' warnings that the ruling could stigmatize mental illness."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency",
+      "text": "Reported each side's statements, including the DPP caucus's call for changes to psychiatric evaluations and the appeals court president's defense of the judges."
+    }
+  ],
+  "headline": "Prosecutors appeal a life sentence in the Tainan police killings as the parties argue over executions",
+  "headline_zh": "殺警案檢方提第三審上訴　卓榮泰：尊重司法獨立、完全支持法務部",
+  "id": "prosecutors-appeal-tainan-police-killer-life-term",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "The 台南高分檢 (Tainan Branch of the Taiwan High Prosecutors Office) on Dec. 21 asked the 最高法院 (Supreme Court) to restore the death penalty (死刑) for a man who killed two police officers in Tainan in 2022, three days after an appeals court reduced his sentence to life imprisonment (無期徒刑). [1][3] The appeal (上訴) drew in all three main parties and widened into a dispute over executions. [4][6][9]",
+        "Prosecutors said the ruling erred in its findings of fact and its application of the law, and that they would add to their reasons once they received the written judgment. [1][2] They said the defendant's \"potential for rehabilitation\" (教化可能性), which the appeals court had asked experts to assess, cannot be measured scientifically and should not be the deciding standard for a death sentence. [2][3]",
+        "卓榮泰 (Cho Jung-tai), the premier, said the 行政院 (cabinet) fully respected judicial independence, believed the appeal could deliver justice and fully supported the 法務部 (Justice Ministry). [1] The 警政署 (National Police Agency) said it would pay the officers' families' legal costs. [10]",
+        "At a legislative hearing, 賴士葆 (Lai Shyh-bao), a 國民黨 (Kuomintang) legislator, called the ruling \"a political judgment\" by judges seeking to please the government (translated). 潘孟安 (Pan Men-an), the secretary-general of the 總統府 (Presidential Office), called that labeling and nonsense, but said he personally could not accept the ruling and that the 民進黨 (Democratic Progressive Party) charter does not call for abolishing the death penalty. He said he would advise President 賴清德 (Lai Ching-te) to carry out another execution, though many cases were still under extraordinary appeal (非常上訴). [4]",
+        "羅智強 (Lo Chih-chiang), another Kuomintang legislator, wrote on Facebook that he had \"received word\" that Mr. Lai would execute death-row inmates \"in the shortest time\" to vent public anger (translated). 郭雅慧 (Karen Kuo), a Presidential Office spokeswoman, said executions follow the Justice Ministry's legal procedures and accused him of using the issue for political attention. [6] The ministry said Taiwan has not abolished capital punishment and carries out a sentence once it confirms there is no legal bar. [7]",
+        "The Kuomintang caucus called a vigil for 7 p.m. on Dec. 23 near the Justice Ministry and the 司法院 (Judicial Yuan) in Taipei, and the 民眾黨 (Taiwan People's Party) caucus said it would join. [9][14] The Kuomintang chairwoman, 鄭麗文 (Cheng Li-wun), said the sentence reflected party ideology. [12] The appeals court's president said he would shield judges from \"irrational attacks\" (translated). [11]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The man, a fugitive from a minimum-security prison, stabbed the officers on Aug. 22, 2022, and was sentenced to death in November 2023. [1][3][10] The appeals court found that the crimes met the threshold for capital punishment but cited his severe alcohol use disorder (酒精使用障礙症) and said his rehabilitation could not be ruled out. [3][10] A 2024 ruling by the 憲法法庭 (Constitutional Court) limits the death penalty to the most serious intentional killings and requires every judge at each level to agree. [5] Thirty-four inmates await execution; the last was carried out on Jan. 16, 2025, the first under Mr. Lai. [5][7]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Lawyers quoted by United Daily News after the Dec. 18 ruling said a reversal would be very hard because a single dissenting judge blocks a death sentence; one said the Supreme Court's central question would be whether severe alcohol use disorder counts as a mental disability that bars execution under international human rights norms. [13]",
+        "莊瑞雄 (Chuang Jui-hsiung), a Democratic Progressive Party legislator, said his party was open to a second psychiatric evaluation (精神鑑定) in major cases and to amending criminal law. [8] The TPP caucus said it would push a bill barring parole (假釋) for life sentences. [9] A psychiatrist on the boards of two professional societies told United Daily News that unexplained rulings could deepen the stigma of mental illness. [15]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The Justice Ministry gave no date for any execution; the Liberty Times reported that the top prosecutors' office has filed extraordinary appeals for five inmates in four cases. [5][7] Mr. Lai Shyh-bao said the Democratic Progressive Party's charter calls for abolishing the death penalty; Mr. Pan said it does not. [4] A lawyer told United Daily News that at least one of the six judges in the two trials had voted against death. [13]"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "date": "2026-12-21",
+      "lean": "independent",
+      "n": 1,
+      "outlet": "Central News Agency",
+      "title": "殺警案檢方提第三審上訴　卓榮泰：尊重司法獨立、完全支持法務部",
+      "title_en": "Prosecutors file third-instance appeal in police killing case; Cho: respect judicial independence, fully support Justice Ministry",
+      "url": "https://www.cna.com.tw/news/aipl/202612210275.aspx"
+    },
+    {
+      "date": "2026-12-21",
+      "lean": "blue",
+      "n": 2,
+      "outlet": "China Times",
+      "title": "不服林信吾狠弒2勇警逃死 高分檢上訴：教化可能性無科學依據",
+      "title_en": "Rejecting ruling that spared killer of two officers, prosecutors appeal: rehabilitation potential has no scientific basis",
+      "url": "https://www.chinatimes.com/realtimenews/20261221001792-260402"
+    },
+    {
+      "date": "2026-12-21",
+      "lean": "green",
+      "n": 3,
+      "outlet": "Taipei Times",
+      "title": "Prosecutors appeal life imprisonment ruling for police double murder",
+      "title_en": "Prosecutors appeal life imprisonment ruling for police double murder",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/21/2003869860"
+    },
+    {
+      "date": "2026-12-21",
+      "lean": "independent",
+      "n": 4,
+      "outlet": "Central News Agency",
+      "title": "林信吾殺警案改判無期　潘孟安：沒辦法接受",
+      "title_en": "Police killer's sentence cut to life; Pan Men-an: I cannot accept it",
+      "url": "https://www.cna.com.tw/news/aipl/202612210060.aspx"
+    },
+    {
+      "date": "2026-12-21",
+      "lean": "green",
+      "n": 5,
+      "outlet": "Liberty Times",
+      "title": "潘孟安籲執行死刑！全台34名死囚待槍決  5人獲檢察總長提非常上訴",
+      "title_en": "Pan Men-an urges executions; 34 death-row inmates await execution, five granted extraordinary appeals by the prosecutor-general",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5679662"
+    },
+    {
+      "date": "2026-12-21",
+      "lean": "blue",
+      "n": 6,
+      "outlet": "United Daily News",
+      "title": "殺2警判免死引爆民怨 總統府：司法應回應社會對公平正義的期待",
+      "title_en": "Ruling sparing killer of two officers stirs anger; Presidential Office: judiciary should respond to society's expectations of justice",
+      "url": "https://udn.com/news/story/6656/9954062"
+    },
+    {
+      "date": "2026-12-21",
+      "lean": "blue",
+      "n": 7,
+      "outlet": "United Daily News",
+      "title": "殺2警判免死羅智強預言將槍決死刑犯宣洩民怨 法務部說話了",
+      "title_en": "Lo Chih-chiang predicts executions to vent anger over ruling; Justice Ministry responds",
+      "url": "https://udn.com/news/story/7315/9953354"
+    },
+    {
+      "date": "2026-12-21",
+      "lean": "independent",
+      "n": 8,
+      "outlet": "Central News Agency",
+      "title": "殺警案改判無期　綠：尊重司法審判但不代表不能檢討",
+      "title_en": "DPP on police killing ruling: respecting the courts does not mean it cannot be reviewed",
+      "url": "https://www.cna.com.tw/news/aipl/202612210136.aspx"
+    },
+    {
+      "date": "2026-12-21",
+      "lean": "blue",
+      "n": 9,
+      "outlet": "China Times",
+      "title": "藍黨團發起23日「正義守夜」行動　民眾黨團也跟上了！號召小草街頭相見",
+      "title_en": "KMT caucus calls Dec. 23 'justice vigil'; TPP caucus joins and calls supporters to the streets",
+      "url": "https://www.chinatimes.com/realtimenews/20261221003983-260407"
+    },
+    {
+      "date": "2026-12-21",
+      "lean": "independent",
+      "n": 10,
+      "outlet": "Central News Agency",
+      "title": "林信吾殺2警改判無期　警政署長會晤家屬力助上訴",
+      "title_en": "Police chief meets families of slain officers, backs appeal",
+      "url": "https://www.cna.com.tw/news/asoc/202612210087.aspx"
+    },
+    {
+      "date": "2026-12-21",
+      "lean": "independent",
+      "n": 11,
+      "outlet": "Central News Agency",
+      "title": "林信吾殺警案一二審不同調　台南高分院：交最高院審判",
+      "title_en": "First and second trials differ in police killing case; Tainan appeals court: leave it to the Supreme Court",
+      "url": "https://www.cna.com.tw/news/asoc/202612210139.aspx"
+    },
+    {
+      "date": "2026-12-21",
+      "lean": "green",
+      "n": 12,
+      "outlet": "SETN",
+      "title": "林信吾逃死！鄭麗文稱量刑「帶有政黨意識」　預告國民黨將提修法",
+      "title_en": "Cheng Li-wun says sentence 'carries party ideology', says KMT will propose amendments",
+      "url": "https://www.setn.com/news/1959416"
+    },
+    {
+      "date": "2026-12-18",
+      "lean": "blue",
+      "n": 13,
+      "outlet": "United Daily News",
+      "title": "台南殺警案大逆轉！一審判兩死刑、二審變無期 律師嘆：想翻案非常困難",
+      "title_en": "Tainan police killing case reversed from two death sentences to life; lawyers say overturning it will be very hard",
+      "url": "https://udn.com/news/story/7321/9949352"
+    },
+    {
+      "date": "2026-12-21",
+      "lean": "blue",
+      "n": 14,
+      "outlet": "United Daily News",
+      "title": "殺警案改判無期徒刑 國民黨團號召23日上街：捍衛司法正義",
+      "title_en": "KMT caucus calls rally on Dec. 23 over police killing ruling",
+      "url": "https://udn.com/news/story/7321/9952208"
+    },
+    {
+      "date": "2026-12-21",
+      "lean": "blue",
+      "n": 15,
+      "outlet": "United Daily News",
+      "title": "酒癮免死爭議…醫憂司法判決撕裂社會、汙名精神疾病 籲司法院說清楚",
+      "title_en": "Doctors fear ruling sparing alcoholic from death penalty divides society and stigmatizes mental illness, urge Judicial Yuan to explain",
+      "url": "https://udn.com/news/story/7314/9954039"
+    }
+  ],
+  "terms": [
+    {
+      "en": "Tainan Branch of the Taiwan High Prosecutors Office",
+      "note": "The appeals-level prosecutors' office for Tainan and nearby counties.",
+      "pinyin": "tái nán gāo fēn jiǎn",
+      "zh": "台南高分檢",
+      "zhuyin": "ㄊㄞˊ ㄋㄢˊ ㄍㄠ ㄈㄣ ㄐㄧㄢˇ"
+    },
+    {
+      "en": "Supreme Court",
+      "note": "Taiwan's top court for civil and criminal appeals; it reviews only questions of law.",
+      "pinyin": "Zuì gāo Fǎ yuàn",
+      "zh": "最高法院",
+      "zhuyin": "ㄗㄨㄟˋ ㄍㄠ ㄈㄚˇ ㄩㄢˋ"
+    },
+    {
+      "en": "Cho Jung-tai",
+      "note": "Premier, Democratic Progressive Party.",
+      "pinyin": "zhuó róng tài",
+      "zh": "卓榮泰",
+      "zhuyin": "ㄓㄨㄛˊ ㄖㄨㄥˊ ㄊㄞˋ"
+    },
+    {
+      "en": "cabinet",
+      "note": "Executive Yuan, Taiwan's cabinet, headed by the premier.",
+      "pinyin": "xíng zhèng yuàn",
+      "zh": "行政院",
+      "zhuyin": "ㄒㄧㄥˊ ㄓㄥˋ ㄩㄢˋ"
+    },
+    {
+      "en": "Justice Ministry",
+      "note": "The ministry that oversees prosecutors and prisons and signs execution orders.",
+      "pinyin": "fǎ wù bù",
+      "zh": "法務部",
+      "zhuyin": "ㄈㄚˇ ㄨˋ ㄅㄨˋ"
+    },
+    {
+      "en": "National Police Agency",
+      "note": "Taiwan's national police headquarters, under the Ministry of the Interior.",
+      "pinyin": "Jǐngzhèngshǔ",
+      "zh": "警政署",
+      "zhuyin": "ㄐㄧㄥˇ ㄓㄥˋ ㄕㄨˇ"
+    },
+    {
+      "en": "Lai Shyh-bao",
+      "note": "Kuomintang legislator.",
+      "pinyin": "Lài Shìbǎo",
+      "zh": "賴士葆",
+      "zhuyin": "ㄌㄞˋ ㄕˋ ㄅㄠˇ"
+    },
+    {
+      "en": "Kuomintang",
+      "note": "The Chinese Nationalist Party, Taiwan's main opposition party.",
+      "pinyin": "guó mín dǎng",
+      "zh": "國民黨",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ"
+    },
+    {
+      "en": "Pan Men-an",
+      "note": "Secretary-general of the Presidential Office, Democratic Progressive Party.",
+      "pinyin": "pān mèng ān",
+      "zh": "潘孟安",
+      "zhuyin": "ㄆㄢ ㄇㄥˋ ㄢ"
+    },
+    {
+      "en": "Presidential Office",
+      "note": "The office of Taiwan's president.",
+      "pinyin": "zǒng tǒng fǔ",
+      "zh": "總統府",
+      "zhuyin": "ㄗㄨㄥˇ ㄊㄨㄥˇ ㄈㄨˇ"
+    },
+    {
+      "en": "Democratic Progressive Party",
+      "note": "Taiwan's governing party.",
+      "pinyin": "mín jìn dǎng",
+      "zh": "民進黨",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ"
+    },
+    {
+      "en": "Lai Ching-te",
+      "note": "President of Taiwan, Democratic Progressive Party.",
+      "pinyin": "lài qīng dé",
+      "zh": "賴清德",
+      "zhuyin": "ㄌㄞˋ ㄑㄧㄥ ㄉㄜˊ"
+    },
+    {
+      "en": "Lo Chih-chiang",
+      "note": "Kuomintang legislator.",
+      "pinyin": "luó zhì qiáng",
+      "zh": "羅智強",
+      "zhuyin": "ㄌㄨㄛˊ ㄓˋ ㄑㄧㄤˊ"
+    },
+    {
+      "en": "Karen Kuo",
+      "note": "Spokeswoman for the Presidential Office.",
+      "pinyin": "guō yǎ huì",
+      "zh": "郭雅慧",
+      "zhuyin": "ㄍㄨㄛ ㄧㄚˇ ㄏㄨㄟˋ"
+    },
+    {
+      "en": "Judicial Yuan",
+      "note": "The branch of government that runs Taiwan's courts.",
+      "pinyin": "Sī fǎ Yuàn",
+      "zh": "司法院",
+      "zhuyin": "ㄙ ㄈㄚˇ ㄩㄢˋ"
+    },
+    {
+      "en": "Taiwan People's Party",
+      "note": "Third-largest party, allied with the Kuomintang in the legislature.",
+      "pinyin": "mín zhòng dǎng",
+      "zh": "民眾黨",
+      "zhuyin": "ㄇㄧㄣˊ ㄓㄨㄥˋ ㄉㄤˇ"
+    },
+    {
+      "en": "Cheng Li-wun",
+      "note": "Chairwoman of the Kuomintang.",
+      "pinyin": "zhèng lì wén",
+      "zh": "鄭麗文",
+      "zhuyin": "ㄓㄥˋ ㄌㄧˋ ㄨㄣˊ"
+    },
+    {
+      "en": "Constitutional Court",
+      "note": "The panel of grand justices that rules on constitutional questions.",
+      "pinyin": "Xiànfǎ Fǎtíng",
+      "zh": "憲法法庭",
+      "zhuyin": "ㄒㄧㄢˋ ㄈㄚˇ ㄈㄚˇ ㄊㄧㄥˊ"
+    },
+    {
+      "en": "Chuang Jui-hsiung",
+      "note": "Democratic Progressive Party legislator and caucus leader.",
+      "pinyin": "zhuāng ruì xióng",
+      "zh": "莊瑞雄",
+      "zhuyin": "ㄓㄨㄤ ㄖㄨㄟˋ ㄒㄩㄥˊ"
+    },
+    {
+      "en": "death penalty",
+      "note": "Capital punishment, still legal in Taiwan and carried out by shooting.",
+      "pinyin": "sǐ xíng",
+      "zh": "死刑",
+      "zhuyin": "ㄙˇ ㄒㄧㄥˊ"
+    },
+    {
+      "en": "life imprisonment",
+      "note": "A life sentence; in Taiwan it can carry the possibility of parole.",
+      "pinyin": "wú qí tú xíng",
+      "zh": "無期徒刑",
+      "zhuyin": "ㄨˊ ㄑㄧˊ ㄊㄨˊ ㄒㄧㄥˊ"
+    },
+    {
+      "en": "appeal",
+      "note": "Asking a higher court to review a ruling.",
+      "pinyin": "shàng sù",
+      "zh": "上訴",
+      "zhuyin": "ㄕㄤˋ ㄙㄨˋ"
+    },
+    {
+      "en": "potential for rehabilitation",
+      "note": "Whether an offender can be reformed, a factor courts weigh before imposing death.",
+      "pinyin": "jiào huà kě néng xìng",
+      "zh": "教化可能性",
+      "zhuyin": "ㄐㄧㄠˋ ㄏㄨㄚˋ ㄎㄜˇ ㄋㄥˊ ㄒㄧㄥˋ"
+    },
+    {
+      "en": "extraordinary appeal",
+      "note": "A challenge by the prosecutor-general to a final verdict that is said to violate the law.",
+      "pinyin": "fēi cháng shàng sù",
+      "zh": "非常上訴",
+      "zhuyin": "ㄈㄟ ㄔㄤˊ ㄕㄤˋ ㄙㄨˋ"
+    },
+    {
+      "en": "alcohol use disorder",
+      "note": "The medical diagnosis for alcohol addiction.",
+      "pinyin": "jiǔ jīng shǐ yòng zhàng ài zhèng",
+      "zh": "酒精使用障礙症",
+      "zhuyin": "ㄐㄧㄡˇ ㄐㄧㄥ ㄕˇ ㄩㄥˋ ㄓㄤˋ ㄞˋ ㄓㄥˋ"
+    },
+    {
+      "en": "psychiatric evaluation",
+      "note": "A court-ordered assessment of a defendant's mental state.",
+      "pinyin": "jīng shén jiàn dìng",
+      "zh": "精神鑑定",
+      "zhuyin": "ㄐㄧㄥ ㄕㄣˊ ㄐㄧㄢˋ ㄉㄧㄥˋ"
+    },
+    {
+      "en": "parole",
+      "note": "Early conditional release from prison.",
+      "pinyin": "jiǎ shì",
+      "zh": "假釋",
+      "zhuyin": "ㄐㄧㄚˇ ㄕˋ"
+    }
+  ]
+}

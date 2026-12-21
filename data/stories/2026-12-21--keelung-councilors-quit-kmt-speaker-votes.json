@@ -1,0 +1,403 @@
+{
+  "beat": "politics",
+  "chart": {
+    "rows": [
+      {
+        "label": "Kuomintang",
+        "party": "kmt",
+        "value": 11
+      },
+      {
+        "label": "Democratic Progressive Party",
+        "party": "dpp",
+        "value": 11
+      },
+      {
+        "label": "Independents",
+        "party": "ind",
+        "value": 7
+      },
+      {
+        "label": "Taiwan People's Party",
+        "party": "tpp",
+        "value": 2
+      },
+      {
+        "label": "People First Party",
+        "party": null,
+        "value": 1
+      }
+    ],
+    "source": "Central News Agency",
+    "source_url": "https://www.cna.com.tw/news/aloc/202612210269.aspx",
+    "subtitle": "Keelung City Council seats by party after Dec. 21, 2026 (number of seats)",
+    "title": "After two defections, the Kuomintang and the DPP each hold 11 of Keelung's 32 council seats",
+    "type": "bar"
+  },
+  "context": "Taiwan's newly elected city and county councils take office on Dec. 25 and elect their speakers the same day, a contest decided by deals between the parties.",
+  "date": "2026-12-21",
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times, SETN, Taipei Times",
+      "text": "Stressed the Kuomintang's expulsion threat and fear of more defections, Mr. Hsieh's view that the speaker race drove them, and the court ruling against the detained Changhua speaker."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, China Times",
+      "text": "Gave more space to Mr. Lan's criticism of Ms. Cheng and of the alliance with the TPP, to the TPP's demands in Taipei and to the Changhua faction fight."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency",
+      "text": "Set out the seat counts in each council and the statements of all three parties, including the DPP's plan to field candidates in Keelung."
+    }
+  ],
+  "headline": "Two Keelung councilors quit the Kuomintang days before speaker votes, and the party threatens to expel defectors",
+  "headline_zh": "藍敏煌、蔡旺璉退黨　國民黨：違黨團決議就開除黨籍",
+  "id": "keelung-councilors-quit-kmt-speaker-votes",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Two Kuomintang members of the 基隆市議會 (Keelung City Council), 藍敏煌 (Lan Min-huang) and 蔡旺璉 (Tsai Wang-lien), quit the party (退黨) on Dec. 21, four days before councils across Taiwan elect their speakers (議長) and deputy speakers (副議長). Their departure left the Kuomintang tied with the Democratic Progressive Party at 11 of the council's 32 seats, the Central News Agency reported. [1]",
+        "Mr. Lan wrote on Facebook that the party chairwoman, 鄭麗文 (Cheng Li-wun), had not resigned after the Kuomintang lost six counties and cities it had governed and 23 council seats nationwide in the local elections. He said cooperation with the 民眾黨 (Taiwan People's Party) had strengthened that party rather than his own, and faulted the Kuomintang for not seeking a no-confidence vote after the premier refused 11 times to countersign laws. [2] Mr. Tsai, a former council speaker, said he left for reasons of political conviction and core values. [1][4]",
+        "李哲華 (Lee Che-hua), who heads the Kuomintang's organizational development committee and attended a Keelung caucus (黨團) meeting in place of Ms. Cheng, said any party councilor who defied a caucus decision approved by headquarters would be expelled (開除黨籍), a rule that applies nationwide. [1][3] Keelung's mayor, 謝國樑 (George Hsieh), said the departures were probably tied more to the speaker election than to Ms. Cheng's leadership. [5] The Kuomintang has nominated 連恩典 (Lien En-tien) and 呂美玲 (Lu Mei-ling) for the two posts; the Democratic Progressive Party caucus decided that evening to field its own pair. [1][6]",
+        "In Taipei, the Kuomintang has nominated 陳炳甫 (Chen Ping-fu) for speaker with the incumbent deputy speaker as his running mate, but the TPP wants the deputy post for its councilor 張志豪 (Chang Chih-hao). [15] Mr. Chang said his party was waiting for a Kuomintang answer, did not rule out fielding its own candidates and thought Mayor 蔣萬安 (Chiang Wan-an) might help if he spoke up. [7] In Hsinchu City, the TPP chairman, 黃國昌 (Huang Kuo-chang), called the city a \"model zone\" for the alliance; the two parties hold 17 of 35 seats there, one short of a majority. [8]",
+        "In Changhua, the 台中高分院 (Taichung Branch of the High Court) issued a final ruling rejecting a request by the council's detained Kuomintang speaker, 謝典霖 (Hsieh Dien-lin), to be escorted to his swearing-in, citing a risk of collusion with accomplices and witnesses. [9][10] The 內政部 (Ministry of the Interior) said elected officials held in detention incommunicado (羈押禁見) cannot take the oath of office (宣誓就職) because the law requires it to be public, and can be sworn in later. [11]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "Mr. Lo Chih-chiang, a Kuomintang legislator, said 16 elected officials remained in detention, nine from the Kuomintang, seven independents and none from the Democratic Progressive Party, and accused prosecutors of serving the governing party, SETN reported. [12] The 法務部 (Justice Ministry) said detention requests are made case by case and decided by independent courts, regardless of party. [12][13] The governing party has its own speaker fights: in Tainan, mayor-elect 陳亭妃 (Chen Ting-fei) said party officials sent to settle a split in the Democratic Progressive Party caucus had handled it badly. [14]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "United Daily News said the Keelung departures could upset the Kuomintang's speaker bid there, and a Liberty Times headline spoke of fears of a domino effect. [2][3] In Changhua, China Times reported that local observers expect the Kuomintang's two rival factions to hold about 18 votes each, which could force a second round decided by plurality and make the Democratic Progressive Party's 16 seats, 10 independents and three TPP councilors the swing votes; the TPP said its members would vote as a bloc. [10] Mr. Chang presented the Taipei talks as part of building an alliance that could win back power in 2028. [7]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The Kuomintang had not answered the TPP's request in Taipei. [7] In Changhua, the county party chief said the caucus would meet on Dec. 22 to choose a nominee by negotiation or a trial vote, and might let members run freely if talks fail. [10] Mr. Lan blamed the party's leadership and its alliance with the TPP; Mr. Hsieh pointed to the speaker race. [2][5]"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "date": "2026-12-21",
+      "lean": "independent",
+      "n": 1,
+      "outlet": "Central News Agency",
+      "title": "藍敏煌、蔡旺璉退黨　國民黨：違黨團決議就開除黨籍",
+      "title_en": "Lan Min-huang and Tsai Wang-lien quit; KMT: defying caucus decisions means expulsion",
+      "url": "https://www.cna.com.tw/news/aloc/202612210254.aspx"
+    },
+    {
+      "date": "2026-12-21",
+      "lean": "blue",
+      "n": 2,
+      "outlet": "United Daily News",
+      "title": "開第一槍！國民黨基隆議員藍敏煌退黨 不滿6縣市敗選鄭麗文卻未辭主席",
+      "title_en": "First shot: Keelung KMT councilor Lan Min-huang quits, angry that Cheng did not resign after losing six counties",
+      "url": "https://udn.com/news/story/125082/9952446"
+    },
+    {
+      "date": "2026-12-21",
+      "lean": "green",
+      "n": 3,
+      "outlet": "Liberty Times",
+      "title": "正副議長選舉憂掀骨牌效應 國民黨中央：違反黨團決議者開除黨籍",
+      "title_en": "Fearing domino effect in speaker votes, KMT headquarters: those who defy caucus decisions will be expelled",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5679652"
+    },
+    {
+      "date": "2026-12-21",
+      "lean": "blue",
+      "n": 4,
+      "outlet": "China Times",
+      "title": "國民黨退黨潮再起？2基隆議員接連退黨 詹江村點出背後原因",
+      "title_en": "New wave of KMT departures? Two Keelung councilors quit in succession",
+      "url": "https://www.chinatimes.com/realtimenews/20261221002929-260407"
+    },
+    {
+      "date": "2026-12-21",
+      "lean": "green",
+      "n": 5,
+      "outlet": "SETN",
+      "title": "國民黨2資深議員退黨！謝國樑嘆：恐與「1事」有關",
+      "title_en": "Two senior KMT councilors quit; George Hsieh says it may be tied to one thing",
+      "url": "https://www.setn.com/news/1959297"
+    },
+    {
+      "date": "2026-12-21",
+      "lean": "independent",
+      "n": 6,
+      "outlet": "Central News Agency",
+      "title": "基隆正副議長選舉  民進黨確定自推人選",
+      "title_en": "DPP to field its own candidates for Keelung speaker and deputy speaker",
+      "url": "https://www.cna.com.tw/news/aloc/202612210269.aspx"
+    },
+    {
+      "date": "2026-12-21",
+      "lean": "blue",
+      "n": 7,
+      "outlet": "China Times",
+      "title": "北市議長選舉三黨不過半 張志豪喊： 盼蔣萬安說幾句話",
+      "title_en": "No party has a majority in Taipei speaker race; Chang Chih-hao hopes Chiang Wan-an will speak up",
+      "url": "https://www.chinatimes.com/realtimenews/20261221002994-260407"
+    },
+    {
+      "date": "2026-12-21",
+      "lean": "independent",
+      "n": 8,
+      "outlet": "Central News Agency",
+      "title": "竹市議會議長、副議長選舉　民眾黨：藍白合作有共識",
+      "title_en": "Hsinchu City speaker vote: TPP says blue-white cooperation is agreed",
+      "url": "https://www.cna.com.tw/news/aloc/202612210240.aspx"
+    },
+    {
+      "date": "2026-12-21",
+      "lean": "green",
+      "n": 9,
+      "outlet": "Taipei Times",
+      "title": "Court rejects detained Changhua speaker's swearing-in request",
+      "title_en": "Court rejects detained Changhua speaker's swearing-in request",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/21/2003869861"
+    },
+    {
+      "date": "2026-12-21",
+      "lean": "blue",
+      "n": 10,
+      "outlet": "China Times",
+      "title": "謝典霖連任議長之路受阻 國民黨彰縣黨部明討論提名",
+      "title_en": "Hsieh Dien-lin's path to re-election as speaker blocked; Changhua KMT to discuss nomination tomorrow",
+      "url": "https://www.chinatimes.com/realtimenews/20261221003144-260407"
+    },
+    {
+      "date": "2026-12-21",
+      "lean": "independent",
+      "n": 11,
+      "outlet": "Central News Agency",
+      "title": "內政部：宣誓應公開　當選人遭羈押禁見無法就職",
+      "title_en": "Interior Ministry: oath must be public, so detained electees held incommunicado cannot take office",
+      "url": "https://www.cna.com.tw/news/aipl/202612210262.aspx"
+    },
+    {
+      "date": "2026-12-21",
+      "lean": "green",
+      "n": 12,
+      "outlet": "SETN",
+      "title": "16名當選人在押、民進黨掛零！羅智強控司法淪政治工具　法務部嚴正駁斥",
+      "title_en": "16 electees detained, none from DPP; Lo Chih-chiang says judiciary is a political tool, Justice Ministry rebuts",
+      "url": "https://www.setn.com/news/1959427"
+    },
+    {
+      "date": "2026-12-21",
+      "lean": "blue",
+      "n": 13,
+      "outlet": "United Daily News",
+      "title": "司法成為執政黨政治工具？ 法務部駁：聲押與政黨屬性無涉",
+      "title_en": "Judiciary a tool of the governing party? Justice Ministry: detention requests unrelated to party",
+      "url": "https://udn.com/news/story/6656/9953870"
+    },
+    {
+      "date": "2026-12-21",
+      "lean": "green",
+      "n": 14,
+      "outlet": "Liberty Times",
+      "title": "台南議長選舉假投票掀波 陳亭妃：協調的人問題沒有處理好",
+      "title_en": "Tainan speaker trial vote stirs dispute; Chen Ting-fei: mediators did not handle problems well",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5679742"
+    },
+    {
+      "date": "2026-12-21",
+      "lean": "green",
+      "n": 15,
+      "outlet": "SETN",
+      "title": "藍白議長喬不攏盼蔣萬安表態？陳永德喊「我不敢…」　陳炳甫：都會盡力",
+      "title_en": "KMT and TPP fail to agree on Taipei speaker posts; Chen Ping-fu: everyone will do their best",
+      "url": "https://www.setn.com/news/1959299"
+    }
+  ],
+  "terms": [
+    {
+      "en": "Keelung City Council",
+      "note": "The elected council of the northern port city of Keelung.",
+      "pinyin": "jī lóng shì yì huì",
+      "zh": "基隆市議會",
+      "zhuyin": "ㄐㄧ ㄌㄨㄥˊ ㄕˋ ㄧˋ ㄏㄨㄟˋ"
+    },
+    {
+      "en": "Lan Min-huang",
+      "note": "Keelung city councilor who left the Kuomintang on Dec. 21, 2026.",
+      "pinyin": "lán mǐn huáng",
+      "zh": "藍敏煌",
+      "zhuyin": "ㄌㄢˊ ㄇㄧㄣˇ ㄏㄨㄤˊ"
+    },
+    {
+      "en": "Tsai Wang-lien",
+      "note": "Keelung city councilor and former council speaker who left the Kuomintang on Dec. 21, 2026.",
+      "pinyin": "cài wàng liǎn",
+      "zh": "蔡旺璉",
+      "zhuyin": "ㄘㄞˋ ㄨㄤˋ ㄌㄧㄢˇ"
+    },
+    {
+      "en": "Cheng Li-wun",
+      "note": "Chairwoman of the Kuomintang.",
+      "pinyin": "zhèng lì wén",
+      "zh": "鄭麗文",
+      "zhuyin": "ㄓㄥˋ ㄌㄧˋ ㄨㄣˊ"
+    },
+    {
+      "en": "Taiwan People's Party",
+      "note": "Third-largest party, allied with the Kuomintang in the legislature.",
+      "pinyin": "mín zhòng dǎng",
+      "zh": "民眾黨",
+      "zhuyin": "ㄇㄧㄣˊ ㄓㄨㄥˋ ㄉㄤˇ"
+    },
+    {
+      "en": "Lee Che-hua",
+      "note": "Kuomintang deputy secretary-general and head of its Organizational Development Committee.",
+      "pinyin": "Lǐ Zhéhuá",
+      "zh": "李哲華",
+      "zhuyin": "ㄌㄧˇ ㄓㄜˊ ㄏㄨㄚˊ"
+    },
+    {
+      "en": "George Hsieh",
+      "note": "Mayor of Keelung, Kuomintang.",
+      "pinyin": "xiè guó liáng",
+      "zh": "謝國樑",
+      "zhuyin": "ㄒㄧㄝˋ ㄍㄨㄛˊ ㄌㄧㄤˊ"
+    },
+    {
+      "en": "Lien En-tien",
+      "note": "Keelung city councilor, the Kuomintang's nominee for speaker.",
+      "pinyin": "lián ēn diǎn",
+      "zh": "連恩典",
+      "zhuyin": "ㄌㄧㄢˊ ㄣ ㄉㄧㄢˇ"
+    },
+    {
+      "en": "Lu Mei-ling",
+      "note": "Keelung city councilor, the Kuomintang's nominee for deputy speaker.",
+      "pinyin": "lǚ měi líng",
+      "zh": "呂美玲",
+      "zhuyin": "ㄌㄩˇ ㄇㄟˇ ㄌㄧㄥˊ"
+    },
+    {
+      "en": "Chang Chih-hao",
+      "note": "Taipei city councilor, Taiwan People's Party.",
+      "pinyin": "zhāng zhì háo",
+      "zh": "張志豪",
+      "zhuyin": "ㄓㄤ ㄓˋ ㄏㄠˊ"
+    },
+    {
+      "en": "Chen Ping-fu",
+      "note": "Taipei city councilor and the Kuomintang's candidate for council speaker.",
+      "pinyin": "chén bǐng fǔ",
+      "zh": "陳炳甫",
+      "zhuyin": "ㄔㄣˊ ㄅㄧㄥˇ ㄈㄨˇ"
+    },
+    {
+      "en": "Chiang Wan-an",
+      "note": "Mayor of Taipei, Kuomintang.",
+      "pinyin": "jiǎng wàn ān",
+      "zh": "蔣萬安",
+      "zhuyin": "ㄐㄧㄤˇ ㄨㄢˋ ㄢ"
+    },
+    {
+      "en": "Huang Kuo-chang",
+      "note": "Chairman of the Taiwan People's Party.",
+      "pinyin": "huáng guó chāng",
+      "zh": "黃國昌",
+      "zhuyin": "ㄏㄨㄤˊ ㄍㄨㄛˊ ㄔㄤ"
+    },
+    {
+      "en": "Taichung Branch of the High Court",
+      "note": "The appeals court for Taichung, Changhua and Nantou.",
+      "pinyin": "tái zhōng gāo fēn yuàn",
+      "zh": "台中高分院",
+      "zhuyin": "ㄊㄞˊ ㄓㄨㄥ ㄍㄠ ㄈㄣ ㄩㄢˋ"
+    },
+    {
+      "en": "Hsieh Dien-lin",
+      "note": "Speaker of the Changhua County Council, Kuomintang, detained in a corruption investigation.",
+      "pinyin": "xiè diǎn lín",
+      "zh": "謝典霖",
+      "zhuyin": "ㄒㄧㄝˋ ㄉㄧㄢˇ ㄌㄧㄣˊ"
+    },
+    {
+      "en": "Ministry of the Interior",
+      "note": "The ministry that runs police, elections administration and local government affairs.",
+      "pinyin": "nèizhèngbù",
+      "zh": "內政部",
+      "zhuyin": "ㄋㄟˋ ㄓㄥˋ ㄅㄨˋ"
+    },
+    {
+      "en": "Justice Ministry",
+      "note": "The ministry that oversees prosecutors and prisons.",
+      "pinyin": "fǎ wù bù",
+      "zh": "法務部",
+      "zhuyin": "ㄈㄚˇ ㄨˋ ㄅㄨˋ"
+    },
+    {
+      "en": "Chen Ting-fei",
+      "note": "Democratic Progressive Party politician elected mayor of Tainan in 2026.",
+      "pinyin": "chén tíng fēi",
+      "zh": "陳亭妃",
+      "zhuyin": "ㄔㄣˊ ㄊㄧㄥˊ ㄈㄟ"
+    },
+    {
+      "en": "quit the party",
+      "note": "To give up party membership, often to run or vote as an independent.",
+      "pinyin": "tuì dǎng",
+      "zh": "退黨",
+      "zhuyin": "ㄊㄨㄟˋ ㄉㄤˇ"
+    },
+    {
+      "en": "council speaker",
+      "note": "The presiding officer of a city or county council, elected by its members.",
+      "pinyin": "yì zhǎng",
+      "zh": "議長",
+      "zhuyin": "ㄧˋ ㄓㄤˇ"
+    },
+    {
+      "en": "deputy speaker",
+      "note": "The second-ranking officer of a city or county council.",
+      "pinyin": "fù yì zhǎng",
+      "zh": "副議長",
+      "zhuyin": "ㄈㄨˋ ㄧˋ ㄓㄤˇ"
+    },
+    {
+      "en": "caucus",
+      "note": "A party's organized group in a legislature or council.",
+      "pinyin": "dǎng tuán",
+      "zh": "黨團",
+      "zhuyin": "ㄉㄤˇ ㄊㄨㄢˊ"
+    },
+    {
+      "en": "expel from the party",
+      "note": "The heaviest party discipline, often threatened against councilors who break ranks in speaker votes.",
+      "pinyin": "kāi chú dǎng jí",
+      "zh": "開除黨籍",
+      "zhuyin": "ㄎㄞ ㄔㄨˊ ㄉㄤˇ ㄐㄧˊ"
+    },
+    {
+      "en": "detention incommunicado",
+      "note": "Pretrial detention with visits and contact barred.",
+      "pinyin": "jīyā jìnjiàn",
+      "zh": "羈押禁見",
+      "zhuyin": "ㄐㄧ ㄧㄚ ㄐㄧㄣˋ ㄐㄧㄢˋ"
+    },
+    {
+      "en": "take the oath of office",
+      "note": "The public swearing-in that elected officials must complete before taking office.",
+      "pinyin": "xuān shì jiù zhí",
+      "zh": "宣誓就職",
+      "zhuyin": "ㄒㄩㄢ ㄕˋ ㄐㄧㄡˋ ㄓˊ"
+    }
+  ]
+}

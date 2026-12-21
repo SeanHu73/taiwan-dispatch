@@ -1,0 +1,57 @@
+{
+  "audit": {
+    "checked": 148,
+    "corrected": 8,
+    "removed": 3
+  },
+  "blocked": [
+    "Focus Taiwan (focustaiwan.tw) - HTTP 403 to direct requests; its politics list was read through a fetch tool, but no articles were opened",
+    "FTV (ftvnews.com.tw/realtime) - HTTP 404",
+    "Reuters (reuters.com) - HTTP 401; The Guardian Taiwan page and The Diplomat - HTTP 403",
+    "BBC, Nikkei Asia and NHK World pages opened but carried no Taiwan coverage of the day's three stories; no international outlet is cited",
+    "Web search returned no fresh results for the day's stories; outlets were read directly"
+  ],
+  "date": "2026-12-21",
+  "sentence": "Prosecutors appeal a life sentence for a Tainan police killer as parties fight over executions, two Keelung councilors quit the Kuomintang before speaker votes, and police bust a NT$18 billion laundering ring.",
+  "source_count": 69,
+  "stories": [
+    {
+      "beat": "politics",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ],
+      "context": "An appeals court on Dec. 18 spared a man who stabbed two Tainan police officers to death in 2022, replacing his two death sentences with life imprisonment.",
+      "headline": "Prosecutors appeal a life sentence in the Tainan police killings as the parties argue over executions",
+      "headline_zh": "殺警案檢方提第三審上訴　卓榮泰：尊重司法獨立、完全支持法務部",
+      "id": "prosecutors-appeal-tainan-police-killer-life-term"
+    },
+    {
+      "beat": "politics",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ],
+      "context": "Taiwan's newly elected city and county councils take office on Dec. 25 and elect their speakers the same day, a contest decided by deals between the parties.",
+      "headline": "Two Keelung councilors quit the Kuomintang days before speaker votes, and the party threatens to expel defectors",
+      "headline_zh": "藍敏煌、蔡旺璉退黨　國民黨：違黨團決議就開除黨籍",
+      "id": "keelung-councilors-quit-kmt-speaker-votes"
+    },
+    {
+      "beat": "society",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ],
+      "context": "Taiwanese prosecutors indicted the Cambodian conglomerate's founder and dozens of others in March over money laundering and gambling run partly from offices in Taipei.",
+      "headline": "Police say a Taipei office laundered about NT$18 billion for a Cambodian gambling site tied to the Prince Group",
+      "headline_zh": "柬埔寨跨境博弈集團洗錢近180億　刑事局逮在台15嫌",
+      "id": "police-bust-prince-group-linked-laundering-ring"
+    }
+  ],
+  "week": "2026-12-21",
+  "written_hour": 22
+}

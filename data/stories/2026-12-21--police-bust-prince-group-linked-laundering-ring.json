@@ -1,0 +1,160 @@
+{
+  "beat": "society",
+  "chart": null,
+  "context": "Taiwanese prosecutors indicted the Cambodian conglomerate's founder and dozens of others in March over money laundering and gambling run partly from offices in Taipei.",
+  "date": "2026-12-21",
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Presented the case as a Taiwan branch of the Prince Group and gave the most detail on the wanted Chinese national at the top of the operation."
+    },
+    {
+      "camp": "blue",
+      "outlets": "China Times",
+      "text": "Drew on the indictment, detailing the Taipei office, the games offered and the confiscation request. Coverage was otherwise similar across camps."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency",
+      "text": "Reported the bureau's account and described the Prince Group link as a suspicion backed by evidence."
+    }
+  ],
+  "headline": "Police say a Taipei office laundered about NT$18 billion for a Cambodian gambling site tied to the Prince Group",
+  "headline_zh": "柬埔寨跨境博弈集團洗錢近180億　刑事局逮在台15嫌",
+  "id": "police-bust-prince-group-linked-laundering-ring",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Taiwan's 刑事局 (Criminal Investigation Bureau) said on Dec. 21 that a group operating from an office in Taipei had laundered (洗錢) close to NT$18 billion over four years for a Cambodian online gambling (博弈) site, and that it had found evidence linking the site to the 太子集團 (Prince Group), the Central News Agency reported. [1] The Liberty Times, citing police, described the site as a gambling business and laundering branch that the Prince Group had set up in Cambodia. [2]",
+        "Police detained 15 suspects in raids that began in early July, and prosecutors indicted five of them, including the two men accused of leading the Taiwan operation, in November. [1][2] The bureau said the operation ran from 2022 to 2025. [1]",
+        "The investigation began when analysts of reports to the 165 anti-fraud hotline found that money from victims of a fake investment (假投資) website had ended up in cryptocurrency wallets used by the gambling site. The Central News Agency put the number of victims at more than 10; the Liberty Times and China Times said 12. [1][2][3]",
+        "According to the police and the indictment as reported, gamblers paid in Tether (泰達幣), a dollar-pegged cryptocurrency (虛擬貨幣), and the group moved the money through layers of non-custodial wallets to hide its origin, while also converting proceeds for overseas fraud rings. [1][2][3] China Times reported that prosecutors traced more than 552 million Tether through the group. [3] Police seized more than NT$27.2 million in cash, about 143,000 Tether, a modified handgun and luxury watches. [1][3]",
+        "The Liberty Times reported that the man police describe as the core figure overseas, a Chinese national in his 40s, had often visited Taiwan two or three years ago but has not returned since the Prince Group case came to light last year, and is wanted by the 台北地檢署 (Taipei District Prosecutors Office). [2] Prosecutors charged the defendants under the money laundering, organized crime and gambling laws and asked the court to confiscate (沒收) the nearly NT$18 billion, China Times reported. [3]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "In March, Taipei prosecutors indicted the Prince Group's founder, 陳志 (Chen Zhi), 61 other people and 13 companies, saying the group had laundered NT$10.7 billion through Taiwan, and seized assets worth more than NT$5.5 billion; they sought 13 years in prison for Mr. Chen. United Daily News reported that the group had already been indicted and sanctioned in the United States. [4]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The Central News Agency said investigators suspected and had found traces of a link to the Prince Group, while the Liberty Times reported the link as established by police; no court has ruled on it. [1][2] The Liberty Times headline put the sum at more than NT$18 billion, while its text and the other reports said nearly NT$18 billion. [1][2][3] The five indicted defendants' responses were not reported."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "date": "2026-12-21",
+      "lean": "independent",
+      "n": 1,
+      "outlet": "Central News Agency",
+      "title": "柬埔寨跨境博弈集團洗錢近180億　刑事局逮在台15嫌",
+      "title_en": "Cambodian cross-border gambling group laundered nearly NT$18 billion; CIB arrests 15 suspects in Taiwan",
+      "url": "https://www.cna.com.tw/news/asoc/202612210274.aspx"
+    },
+    {
+      "date": "2026-12-21",
+      "lean": "green",
+      "n": 2,
+      "outlet": "Liberty Times",
+      "title": "疑太子集團分支「優塔娛樂城」洗錢逾180億 刑事局逮15嫌扣近3千萬",
+      "title_en": "Suspected Prince Group branch laundered over NT$18 billion; CIB arrests 15, seizes nearly NT$30 million",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5679518"
+    },
+    {
+      "date": "2026-12-21",
+      "lean": "blue",
+      "n": 3,
+      "outlet": "China Times",
+      "title": "180億水房藏林森北路 太子集團洗錢分支曝光",
+      "title_en": "NT$18 billion laundering office hidden on Linsen North Road; Prince Group branch exposed",
+      "url": "https://www.chinatimes.com/realtimenews/20261221004107-260402"
+    },
+    {
+      "date": "2026-03-04",
+      "lean": "blue",
+      "n": 4,
+      "outlet": "United Daily News",
+      "title": "太子集團非法洗錢107億 首腦陳志62人、13家公司起訴 在押9人移審法院",
+      "title_en": "Prince Group laundered NT$10.7 billion; leader Chen Zhi among 62 people and 13 companies indicted",
+      "url": "https://udn.com/news/story/7321/9358009"
+    }
+  ],
+  "terms": [
+    {
+      "en": "Criminal Investigation Bureau",
+      "note": "Short name of the national police's criminal investigation arm.",
+      "pinyin": "xíng shì jú",
+      "zh": "刑事局",
+      "zhuyin": "ㄒㄧㄥˊ ㄕˋ ㄐㄩˊ"
+    },
+    {
+      "en": "Prince Group",
+      "note": "Cambodian conglomerate whose founder Taiwan prosecutors charged with money laundering and gambling crimes.",
+      "pinyin": "tài zǐ jí tuán",
+      "zh": "太子集團",
+      "zhuyin": "ㄊㄞˋ ㄗˇ ㄐㄧˊ ㄊㄨㄢˊ"
+    },
+    {
+      "en": "Taipei District Prosecutors Office",
+      "note": "The prosecutors' office attached to the Taipei District Court.",
+      "pinyin": "Táiběi Dìjiǎnshǔ",
+      "zh": "台北地檢署",
+      "zhuyin": "ㄊㄞˊ ㄅㄟˇ ㄉㄧˋ ㄐㄧㄢˇ ㄕㄨˇ"
+    },
+    {
+      "en": "Chen Zhi",
+      "note": "Founder of the Prince Group, indicted in Taiwan in March 2026.",
+      "pinyin": "chén zhì",
+      "zh": "陳志",
+      "zhuyin": "ㄔㄣˊ ㄓˋ"
+    },
+    {
+      "en": "money laundering",
+      "note": "Disguising the criminal origin of money, a frequent charge in fraud and gambling cases.",
+      "pinyin": "xǐ qián",
+      "zh": "洗錢",
+      "zhuyin": "ㄒㄧˇ ㄑㄧㄢˊ"
+    },
+    {
+      "en": "gambling",
+      "note": "Formal word for gambling, used for casinos and online betting sites.",
+      "pinyin": "bó yì",
+      "zh": "博弈",
+      "zhuyin": "ㄅㄛˊ ㄧˋ"
+    },
+    {
+      "en": "fake investment",
+      "note": "The most common scam type in Taiwan, luring victims with promised returns.",
+      "pinyin": "jiǎ tóu zī",
+      "zh": "假投資",
+      "zhuyin": "ㄐㄧㄚˇ ㄊㄡˊ ㄗ"
+    },
+    {
+      "en": "Tether",
+      "note": "A cryptocurrency pegged to the U.S. dollar, often used to move scam and gambling money.",
+      "pinyin": "tài dá bì",
+      "zh": "泰達幣",
+      "zhuyin": "ㄊㄞˋ ㄉㄚˊ ㄅㄧˋ"
+    },
+    {
+      "en": "cryptocurrency",
+      "note": "Digital currency; officials also use the term virtual assets.",
+      "pinyin": "xū nǐ huò bì",
+      "zh": "虛擬貨幣",
+      "zhuyin": "ㄒㄩ ㄋㄧˇ ㄏㄨㄛˋ ㄅㄧˋ"
+    },
+    {
+      "en": "confiscate",
+      "note": "Seizure of criminal proceeds ordered by a court.",
+      "pinyin": "mò shōu",
+      "zh": "沒收",
+      "zhuyin": "ㄇㄛˋ ㄕㄡ"
+    }
+  ]
+}
