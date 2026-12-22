@@ -1,0 +1,635 @@
+{
+  "date": "2026-12-22",
+  "week": "2026-12-21",
+  "summaries": {
+    "all": "The day's links cover the U.S. chip export bill and its hit to Taiwan's market alongside record export orders, the parole and death penalty fight after the Tainan police killings ruling, and the military loyalty amendment, plus council speaker deals, a generals' reshuffle and new health and labor measures.",
+    "politics": "The death penalty and parole debate, council speaker deals before the Dec. 25 votes, and a Kinmen vote-buying case.",
+    "cross-strait": "The military loyalty amendment, a generals' reshuffle, warnings about disinformation and a proposed Kinmen-Xiamen bridge, and a Chinese rocket crossing the air defense zone.",
+    "world": "Taiwan's protests over a China-Central Asia statement and its call on Lithuania to revive a tax agreement.",
+    "economy": "The U.S. chip bill and market fall, record export orders, the central bank's rebuttal and growth forecasts, and the lowest November unemployment in 26 years.",
+    "society": "Advance medical decision amendments, caregiver policy and a coming cold wave.",
+    "culture": "A Gaudí exhibition in Taipei and a new play by Chi Wei-jan."
+  },
+  "links": [
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "美國會通過最嚴晶片管制法案　後續發展及影響重點一次看",
+      "title_en": "U.S. Congress passes strictest chip control bill: what comes next and its effects",
+      "url": "https://www.cna.com.tw/news/aopl/202612220084.aspx",
+      "date": "2026-12-22",
+      "note": "Source for: Taiwan stocks fall as the U.S. Congress passes a chip export bill, even as export orders hit a record"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Economic Daily News (udn.com)",
+      "lean": "blue",
+      "title": "美國會通過晶片管制法案！輝達銷陸設限、連台積電產能怎麼用也要管",
+      "title_en": "U.S. Congress passes chip control bill: limits on Nvidia's China sales, and even on how TSMC capacity is used",
+      "url": "https://udn.com/news/story/6811/9954482",
+      "date": "2026-12-22",
+      "note": "Source for: Taiwan stocks fall as the U.S. Congress passes a chip export bill, even as export orders hit a record"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Taiex ends down as U.S. House passes chip export control bill",
+      "title_en": "Taiex ends down as U.S. House passes chip export control bill",
+      "url": "https://focustaiwan.tw/business/202612220015",
+      "date": "2026-12-22",
+      "note": "Source for: Taiwan stocks fall as the U.S. Congress passes a chip export bill, even as export orders hit a record"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Taiwan firms to comply with new U.S. chip export rules: Ministry",
+      "title_en": "Taiwan firms to comply with new U.S. chip export rules: Ministry",
+      "url": "https://focustaiwan.tw/business/202612220017",
+      "date": "2026-12-22",
+      "note": "Source for: Taiwan stocks fall as the U.S. Congress passes a chip export bill, even as export orders hit a record"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "Taiwan firms to comply with new US chip export rules, ministry says",
+      "title_en": "Taiwan firms to comply with new US chip export rules, ministry says",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/22/2003869924",
+      "date": "2026-12-22",
+      "note": "Source for: Taiwan stocks fall as the U.S. Congress passes a chip export bill, even as export orders hit a record"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "經部：今年全年外銷訂單有望首破1.2兆美元　年增逾6成",
+      "title_en": "Economics ministry: full-year export orders may top US$1.2 trillion for the first time, up over 60%",
+      "url": "https://www.cna.com.tw/news/afe/202612220248.aspx",
+      "date": "2026-12-22",
+      "note": "Source for: Taiwan stocks fall as the U.S. Congress passes a chip export bill, even as export orders hit a record"
+    },
+    {
+      "beat": "economy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "美國祭晶片及伺服器出口管制 經部估：短期庫存增加AI訂單不受影響",
+      "title_en": "U.S. imposes chip and server export controls; ministry expects short-term inventory rise but no effect on AI orders",
+      "url": "https://udn.com/news/story/7240/9956166",
+      "date": "2026-12-22",
+      "note": "Source for: Taiwan stocks fall as the U.S. Congress passes a chip export bill, even as export orders hit a record"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "外銷訂單近半年月月創歷史新高！11月1309.8億美元再創高",
+      "title_en": "Export orders set a record every month for half a year; November hits new high of US$130.98 billion",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5680768",
+      "date": "2026-12-22",
+      "note": "Source for: Taiwan stocks fall as the U.S. Congress passes a chip export bill, even as export orders hit a record"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "台股挫咧等 晶片管制法案恐慌 那指期貨重挫 台指期狂瀉逾800點",
+      "title_en": "Taiwan stocks brace for losses as chip bill panic hits Nasdaq futures; Taiwan futures plunge over 800 points",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5680777",
+      "date": "2026-12-22",
+      "note": "Source for: Taiwan stocks fall as the U.S. Congress passes a chip export bill, even as export orders hit a record"
+    },
+    {
+      "beat": "economy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "美通過最嚴格晶片管制法案 台指期夜盤重挫逾700點",
+      "title_en": "U.S. passes strictest chip control bill; Taiwan futures night session falls over 700 points",
+      "url": "https://udn.com/news/story/7255/9956349",
+      "date": "2026-12-22",
+      "note": "Source for: Taiwan stocks fall as the U.S. Congress passes a chip export bill, even as export orders hit a record"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "美國會通過AI晶片出口管制法案　中國商務部：將採取反制措施",
+      "title_en": "U.S. Congress passes AI chip export bill; China's Commerce Ministry vows countermeasures",
+      "url": "https://www.cna.com.tw/news/acn/202612220134.aspx",
+      "date": "2026-12-22",
+      "note": "Source for: Taiwan stocks fall as the U.S. Congress passes a chip export bill, even as export orders hit a record"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Economic Daily News (udn.com)",
+      "lean": "blue",
+      "title": "互為寇讎的中日罕見站在同一陣線 美國怎麼做到的？",
+      "title_en": "Rivals China and Japan stand on the same side for once: how did the U.S. manage it?",
+      "url": "https://money.udn.com/money/story/5599/9956351",
+      "date": "2026-12-22",
+      "note": "Source for: Taiwan stocks fall as the U.S. Congress passes a chip export bill, even as export orders hit a record"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Reuters (as carried by the Liberty Times)",
+      "lean": "international",
+      "title": "ASML示警美出口管制法案恐擾亂供應鏈　明年仍擬擴產",
+      "title_en": "ASML warns U.S. export bill could disrupt supply chains, still plans to expand capacity next year",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5680719",
+      "date": "2026-12-22",
+      "note": "Source for: Taiwan stocks fall as the U.S. Congress passes a chip export bill, even as export orders hit a record"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "美晶片出口管制添AI疑慮　股匯齊挫新台幣終止連2升",
+      "title_en": "U.S. chip export controls add to AI doubts; stocks and currency fall, ending the NT dollar's two-day rise",
+      "url": "https://www.cna.com.tw/news/afe/202612220249.aspx",
+      "date": "2026-12-22",
+      "note": "Source for: Taiwan stocks fall as the U.S. Congress passes a chip export bill, even as export orders hit a record"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "殺警案改判無期　黃國昌：續推無期徒刑不得假釋修法",
+      "title_en": "Police killings ruling reduced to life; Huang Kuo-chang: party will keep pushing to bar parole for life sentences",
+      "url": "https://www.cna.com.tw/news/aipl/202612220067.aspx",
+      "date": "2026-12-22",
+      "note": "Source for: Opposition pushes to bar parole for life sentences after the Tainan police killings ruling"
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "民眾黨推動「無期徒刑不得假釋」修法 民進黨團態度曝光",
+      "title_en": "TPP pushes 'no parole for life sentences' bill; DPP caucus states its position",
+      "url": "https://www.chinatimes.com/realtimenews/20261222002287-260407",
+      "date": "2026-12-22",
+      "note": "Source for: Opposition pushes to bar parole for life sentences after the Tainan police killings ruling"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "終身監禁不得假釋反促廢死？前大法官揭民眾黨修法恐適得其反",
+      "title_en": "Could life without parole speed abolition? Former justice says TPP bill may backfire",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5680691",
+      "date": "2026-12-22",
+      "note": "Source for: Opposition pushes to bar parole for life sentences after the Tainan police killings ruling"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "白營擬修法反制憲判8 前台南高分院院長：立法有空間但考驗立法者能耐",
+      "title_en": "TPP plans law to counter Constitutional Judgment No. 8; former Tainan appeals court president: room to legislate, but a test for lawmakers",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5680717",
+      "date": "2026-12-22",
+      "note": "Source for: Opposition pushes to bar parole for life sentences after the Tainan police killings ruling"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "卓榮泰盼透過大法官運作　對死刑執行有新一代社會認知",
+      "title_en": "Cho Jung-tai hopes a working Constitutional Court brings a new social understanding of executions",
+      "url": "https://www.cna.com.tw/news/aipl/202612220151.aspx",
+      "date": "2026-12-22",
+      "note": "Source for: Opposition pushes to bar parole for life sentences after the Tainan police killings ruling"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "總統府：台灣未廢死 司法議題當政治操作有辱立委形象",
+      "title_en": "Presidential Office: Taiwan has not abolished the death penalty; politicizing judicial issues demeans legislators",
+      "url": "https://udn.com/news/story/6656/9956024",
+      "date": "2026-12-22",
+      "note": "Source for: Opposition pushes to bar parole for life sentences after the Tainan police killings ruling"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "藍辦「正義守夜」喊反廢死   綠翻紀錄點名馬英九、羅智強打臉",
+      "title_en": "KMT holds 'justice vigil' against abolition; DPP cites records of Ma Ying-jeou and Lo Chih-chiang",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5680628",
+      "date": "2026-12-22",
+      "note": "Source for: Opposition pushes to bar parole for life sentences after the Tainan police killings ruling"
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "近10年台南3殺警案皆未判死 藍營號召千人「路過」高分院",
+      "title_en": "None of three Tainan police killings in 10 years ended in death sentences; KMT calls 1,000 people to 'pass by' the appeals court",
+      "url": "https://www.chinatimes.com/realtimenews/20261222003275-260407",
+      "date": "2026-12-22",
+      "note": "Source for: Opposition pushes to bar parole for life sentences after the Tainan police killings ruling"
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "林信吾殺警改判免死惹議 法務部：全國在監殺人犯無期徒刑474人",
+      "title_en": "Reduced sentence in police killings stirs debate; Justice Ministry: 474 murder convicts serving life terms",
+      "url": "https://www.chinatimes.com/realtimenews/20261222002246-260402",
+      "date": "2026-12-22",
+      "note": "Source for: Opposition pushes to bar parole for life sentences after the Tainan police killings ruling"
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "林信吾判無期！藍轟綠營廢死　王定宇反批：不如提案「殺軍警唯一死刑」",
+      "title_en": "Life sentence in police killings; Wang Ting-yu tells KMT to propose a mandatory death penalty for killing soldiers or police",
+      "url": "https://www.setn.com/news/1959896",
+      "date": "2026-12-22",
+      "note": "Source for: Opposition pushes to bar parole for life sentences after the Tainan police killings ruling"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Premier, major parties question ruling overturning police killer's sentence",
+      "title_en": "Premier, major parties question ruling overturning police killer's sentence",
+      "url": "https://focustaiwan.tw/politics/202612220013",
+      "date": "2026-12-22",
+      "note": "Source for: Opposition pushes to bar parole for life sentences after the Tainan police killings ruling"
+    },
+    {
+      "beat": "politics",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "黃國昌喊立法推翻死刑門檻憲判 綠：無期徒刑不假釋可討論",
+      "title_en": "Huang Kuo-chang calls for law to overturn death penalty ruling; DPP: life without parole can be discussed",
+      "url": "https://news.pts.org.tw/article/841053",
+      "date": "2026-12-22",
+      "note": "Source for: Opposition pushes to bar parole for life sentences after the Tainan police killings ruling"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "陸海空軍刑法修正條文協商　對敵效忠致軍事不利益最重關7年",
+      "title_en": "Armed forces criminal code negotiated: up to 7 years for pledging loyalty to the enemy in ways harmful to the military",
+      "url": "https://www.cna.com.tw/news/aipl/202612220294.aspx",
+      "date": "2026-12-22",
+      "note": "Source for: Lawmakers agree to jail service members who pledge loyalty to the enemy for up to seven years"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "陸海空軍刑法修法協商通過 對敵人表示效忠、且生軍事不利者最重關7年",
+      "title_en": "Armed forces criminal code amendment passes negotiation: up to 7 years for pledging loyalty to the enemy that harms the military",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5680706",
+      "date": "2026-12-22",
+      "note": "Source for: Lawmakers agree to jail service members who pledge loyalty to the enemy for up to seven years"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "陸海空軍刑法修法獲共識 軍人以文字對敵人效忠最重判7年",
+      "title_en": "Consensus on armed forces criminal code: soldiers who pledge loyalty to the enemy in writing face up to 7 years",
+      "url": "https://www.chinatimes.com/realtimenews/20261222003613-260407",
+      "date": "2026-12-22",
+      "note": "Source for: Lawmakers agree to jail service members who pledge loyalty to the enemy for up to seven years"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "今審《陸海空軍刑法》修法 軍人對敵人表達效忠可關7年",
+      "title_en": "Armed forces criminal code amendment reviewed today: soldiers expressing loyalty to the enemy could get 7 years",
+      "url": "https://news.pts.org.tw/article/789666",
+      "date": "2026-01-08",
+      "note": "Source for: Lawmakers agree to jail service members who pledge loyalty to the enemy for up to seven years"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "「投共不是投降」被罵翻！翁曉玲再吐金句：投資中共算不算投共？",
+      "title_en": "Criticized for 'defecting is not surrender,' Weng Hsiao-ling asks whether investing in China counts as defecting",
+      "url": "https://www.setn.com/news/1959900",
+      "date": "2026-12-22",
+      "note": "Source for: Lawmakers agree to jail service members who pledge loyalty to the enemy for up to seven years"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "翁曉玲喊「投共不是投降」引譁然！民進黨酸爆：「他」會同意嗎",
+      "title_en": "Weng Hsiao-ling's 'defecting is not surrender' causes uproar; DPP mocks: would 'he' agree?",
+      "url": "https://www.setn.com/news/1959941",
+      "date": "2026-12-22",
+      "note": "Source for: Lawmakers agree to jail service members who pledge loyalty to the enemy for up to seven years"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "盧秀燕拜會民眾黨　黃國昌：支持現任台中正副議長連任",
+      "title_en": "Lu Shiow-yen visits the TPP; Huang Kuo-chang: party backs Taichung's incumbent speaker and deputy",
+      "url": "https://www.cna.com.tw/news/aipl/202612220204.aspx",
+      "date": "2026-12-22",
+      "note": "Taichung's mayor met the TPP chairman, who said his party would back the council's incumbent speaker and deputy speaker in the Dec. 25 vote."
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "震撼彈！湧言會改挺康裕成連任高市議長、李雨庭選副議長",
+      "title_en": "Surprise: DPP faction now backs Kang Yu-cheng for Kaohsiung speaker and its own councilor for deputy",
+      "url": "https://www.chinatimes.com/realtimenews/20261222002850-260407",
+      "date": "2026-12-22",
+      "note": "A DPP faction dropped its bid for the Kaohsiung council speakership and backed the incumbent, easing an intra-party fight before Dec. 25."
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "台灣產業形象計畫10年70億元 經濟部：奧美只拿到2.64億元",
+      "title_en": "NT$7 billion over 10 years for Taiwan's industry image plan; ministry: Ogilvy got only NT$264 million",
+      "url": "https://udn.com/news/story/6656/9956311",
+      "date": "2026-12-22",
+      "note": "The economics ministry said the NT$7 billion went to the trade promotion body, not to the advertising firm Ogilvy, which received NT$264 million."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "還剩三天就職  金門兩位準代表涉買票、幽靈人口收押禁見",
+      "title_en": "Three days before taking office, two Kinmen representatives-elect detained over vote-buying and phantom residents",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5680673",
+      "date": "2026-12-22",
+      "note": "Two township representatives-elect in Kinmen were detained over alleged vote-buying and false household registrations."
+    },
+    {
+      "beat": "politics",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "在野黨批憲判8提高死刑門檻 府方：法務部執行程序嚴謹",
+      "title_en": "Opposition says ruling raised the bar for executions; Presidential Office: ministry's procedures are rigorous",
+      "url": "https://news.pts.org.tw/article/841166",
+      "date": "2026-12-22",
+      "note": "Broadcast report on the Presidential Office's response to opposition criticism of the 2024 death penalty ruling."
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "幕後》潘孟安發言讓綠黨團傻眼急發聲明：僅針對台南殺警案",
+      "title_en": "Behind the scenes: Pan Men-an's remark stuns DPP caucus, which rushes out a statement limited to the Tainan case",
+      "url": "https://www.chinatimes.com/realtimenews/20261222003532-260407",
+      "date": "2026-12-22",
+      "note": "Account of unease in the governing party over the Presidential Office secretary-general's remark on executions."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台南殺警案　民進黨團聲明：對改判感痛心、支持檢提上訴",
+      "title_en": "Tainan police killings: DPP caucus grieves over reduced sentence, backs appeal",
+      "url": "https://www.cna.com.tw/news/aipl/202612220054.aspx",
+      "date": "2026-12-22",
+      "note": "The DPP caucus said it respected judicial independence but backed the prosecutors' appeal."
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "國民黨喊「反廢死」辦正義守夜　民進黨揭歷史反擊：曾把廢死當長遠目標",
+      "title_en": "KMT holds anti-abolition vigil; DPP cites history: party once made abolition a long-term goal",
+      "url": "https://www.setn.com/news/1959920",
+      "date": "2026-12-22",
+      "note": "The DPP cited Ma-era statements on reducing executions in answer to the Kuomintang's vigil."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "NSC preparing for 2028 election disinformation",
+      "title_en": "NSC preparing for 2028 election disinformation",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/22/2003869886",
+      "date": "2026-12-22",
+      "note": "Security officials said Chinese cognitive warfare continued after the Nov. 28 elections and agencies are shifting to 'prebunking'."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "國軍上將人事異動擴大 李天龍接陸軍司令、李慶然可望升副總長執行官",
+      "title_en": "Generals' reshuffle widens: new army commander and deputy chief of the general staff",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5680857",
+      "date": "2026-12-22",
+      "note": "Reported reshuffle of the military's four-star posts, including a new army commander."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "國軍上將人事傳底定 李慶然任副總長執行官、李天龍任陸軍司令",
+      "title_en": "Generals' reshuffle reportedly settled",
+      "url": "https://udn.com/news/story/10930/9956248",
+      "date": "2026-12-22",
+      "note": "Reported line-up of new army and air force commanders; Deputy Defense Minister Chung Shu-ming is to become a presidential strategic adviser."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "Xiamen bridge a tool for invasion: security official",
+      "title_en": "Xiamen bridge a tool for invasion: security official",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/22/2003869895",
+      "date": "2026-12-22",
+      "note": "A security official said a proposed Kinmen-Xiamen bridge is meant to facilitate an invasion of Kinmen."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Chinese rocket carrying satellite passes through Taiwan's ADIZ: MND",
+      "title_en": "Chinese rocket carrying satellite passes through Taiwan's ADIZ: MND",
+      "url": "https://focustaiwan.tw/politics/202612220006",
+      "date": "2026-12-22",
+      "note": "The defense ministry said a Chinese satellite launch crossed the southwest of Taiwan's air defense zone but posed no threat."
+    },
+    {
+      "beat": "world",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "外交部：中國中亞聯合聲明混淆國際視聽　損害台灣主權",
+      "title_en": "Foreign ministry: China-Central Asia joint statement misleads the world and harms Taiwan's sovereignty",
+      "url": "https://www.cna.com.tw/news/aipl/202612220286.aspx",
+      "date": "2026-12-22",
+      "note": "The foreign ministry rejected a China-Central Asia statement restating the one-China principle and Resolution 2758."
+    },
+    {
+      "beat": "world",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Taiwan calls on Lithuania to revive double taxation legislation",
+      "title_en": "Taiwan calls on Lithuania to revive double taxation legislation",
+      "url": "https://focustaiwan.tw/politics/202612220011",
+      "date": "2026-12-22",
+      "note": "Taiwan again urged Lithuania to revive a double taxation agreement to attract Taiwanese investment."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "遭質疑壓抑匯率、不贊同主權基金　央行駁：與事實不符",
+      "title_en": "Accused of holding down the currency and opposing a sovereign fund, central bank says claims are untrue",
+      "url": "https://www.cna.com.tw/news/afe/202612220276.aspx",
+      "date": "2026-12-22",
+      "note": "The central bank rejected scholars' claims that it suppresses the NT dollar and blocks a sovereign wealth fund."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "遭指壓低匯率、阻擋主權基金  央行駁斥：與事實不符",
+      "title_en": "Central bank rejects claims it depresses the currency and blocks a sovereign fund",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5680827",
+      "date": "2026-12-22",
+      "note": "The bank said it has nearly fully sterilized its currency intervention for about 20 years and supports a sovereign fund set up under its own law."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "Central bank warns of growing AI headwinds",
+      "title_en": "Central bank warns of growing AI headwinds",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/22/2003869870",
+      "date": "2026-12-22",
+      "note": "The central bank raised its 2026 growth forecast to 13.5 percent and forecast 7.08 percent for 2027, while warning of AI-related risks."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Taiwan's November unemployment rate lowest in 26 years",
+      "title_en": "Taiwan's November unemployment rate lowest in 26 years",
+      "url": "https://focustaiwan.tw/business/202612220022",
+      "date": "2026-12-22",
+      "note": "Unemployment fell to 3.31 percent in November, the lowest for the month in 26 years, the statistics agency said."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Legislature extends bond, bond ETF tax exemption for 10 years",
+      "title_en": "Legislature extends bond, bond ETF tax exemption for 10 years",
+      "url": "https://focustaiwan.tw/business/202612220008",
+      "date": "2026-12-22",
+      "note": "Corporate and financial bonds and passive bond ETFs stay exempt from securities transaction tax through 2036."
+    },
+    {
+      "beat": "economy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "AI動能消風？經部：AI不會倒退…今年訂單挑戰1.2兆美元 明年繼續成長",
+      "title_en": "AI momentum fading? Ministry: AI won't retreat; orders may reach US$1.2 trillion this year and grow next year",
+      "url": "https://udn.com/news/story/7240/9956169",
+      "date": "2026-12-22",
+      "note": "The ministry's statistics chief said monthly orders above US$100 billion may become normal."
+    },
+    {
+      "beat": "economy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "太狂了！美國訂單月月刷新高 11月達560億美元、年增96.9% 雙創新高",
+      "title_en": "Orders from the U.S. set a record every month; November reaches US$56 billion, up 96.9%",
+      "url": "https://udn.com/news/story/7238/9956158",
+      "date": "2026-12-22",
+      "note": "Breakdown of November export orders by region."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "美晶片出口管制延伸海外 中企衝擊一次看",
+      "title_en": "U.S. chip controls extend overseas: effects on Chinese companies",
+      "url": "https://www.cna.com.tw/news/aopl/202612220198.aspx",
+      "date": "2026-12-22",
+      "note": "Explainer on how the U.S. bill would affect Chinese companies."
+    },
+    {
+      "beat": "society",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Taiwan requires doctors to honor patients' advance medical decisions",
+      "title_en": "Taiwan requires doctors to honor patients' advance medical decisions",
+      "url": "https://focustaiwan.tw/politics/202612220007",
+      "date": "2026-12-22",
+      "note": "Amendments bar family members from withdrawing or changing a patient's advance medical decision."
+    },
+    {
+      "beat": "society",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "《病主法》修正案三讀通過 不插管、急救由自己決定",
+      "title_en": "Patient Right to Autonomy Act amendments pass: patients decide on intubation and resuscitation",
+      "url": "https://news.pts.org.tw/article/841159",
+      "date": "2026-12-22",
+      "note": "Broadcast report on the amendments to the Patient Right to Autonomy Act."
+    },
+    {
+      "beat": "society",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "勞動部擬明年1月提就服法修正 免除家庭雇主1個月照護空窗期",
+      "title_en": "Labor ministry to propose employment law amendment in January to end families' one-month care gap",
+      "url": "https://news.pts.org.tw/article/841158",
+      "date": "2026-12-22",
+      "note": "The labor minister said a bill will remove the one-month gap families face when changing caregivers; the premier promised a plan within a month."
+    },
+    {
+      "beat": "society",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "談移工來源國政策 陳時中：東南亞仍是首選不變",
+      "title_en": "On migrant worker sources, Chen Shih-chung: Southeast Asia remains the first choice",
+      "url": "https://udn.com/news/story/125096/9956377",
+      "date": "2026-12-22",
+      "note": "A cabinet minister rejected suggestions that disputes over caregivers were paving the way for Chinese migrant workers."
+    },
+    {
+      "beat": "society",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "把握好天氣！週四前回溫偏暖  首波寒流耶誕連假報到",
+      "title_en": "Warm until Thursday; first cold wave arrives over the Christmas weekend",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5680750",
+      "date": "2026-12-22",
+      "note": "Forecasters expect the season's first cold wave from Dec. 25."
+    },
+    {
+      "beat": "culture",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Exhibition marking Gaudí's death centenary to open in Taipei",
+      "title_en": "Exhibition marking Gaudí's death centenary to open in Taipei",
+      "url": "https://focustaiwan.tw/culture/202612220018",
+      "date": "2026-12-22",
+      "note": "An exhibition on Antoni Gaudí opens at the National Taiwan Science Education Center on Dec. 23."
+    },
+    {
+      "beat": "culture",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "紀蔚然編劇符宏征執導 「走入那良夜」描繪中年困境",
+      "title_en": "New play written by Chi Wei-jan depicts midlife struggles",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5680822",
+      "date": "2026-12-22",
+      "note": "A new stage play on middle-age struggles will open in 2027."
+    }
+  ]
+}

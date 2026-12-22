@@ -1,0 +1,345 @@
+{
+  "id": "parties-weigh-life-without-parole-after-police-killings-ruling",
+  "date": "2026-12-22",
+  "beat": "politics",
+  "headline": "Opposition pushes to bar parole for life sentences after the Tainan police killings ruling",
+  "headline_zh": "殺警案改判無期　黃國昌：續推無期徒刑不得假釋修法",
+  "context": "An appeals court on Dec. 18 replaced the death sentences of a man who stabbed two Tainan police officers in 2022 with life terms; prosecutors appealed on Dec. 21.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "The 民眾黨 (Taiwan People's Party) said on Dec. 22 that it would speed up a bill letting courts deny parole (假釋) to people sentenced to life imprisonment (無期徒刑), and would try to overturn by legislation a 2024 ruling of the 憲法法庭 (Constitutional Court) that narrowed the use of the death penalty (死刑). [1][12] The moves came four days after an appeals court spared a man who killed two police officers in Tainan. [11]",
+        "黃國昌 (Huang Kuo-chang), the party's chairman, said the 2024 ruling had let the justices act as lawmakers by adding requirements for capital punishment, including a unanimous decision (一致決) of the judges at every level, and that the appeals court had listed it first among its reasons. [1] He said his party would push from the next legislative session to overturn the ruling unless the government of President 賴清德 (Lai Ching-te) committed to correcting the problem. [1][3] 陳昭姿 (Chen Chao-tzu), a party legislator who convenes the 司法及法制委員會 (Judiciary and Organic Laws and Statutes Committee), said the bill would let a court order that a life sentence carry no parole and not be reduced by commutation (減刑) or amnesty (大赦). The committee will review criminal code amendments on Dec. 30. [1]",
+        "莊瑞雄 (Chuang Jui-hsiung), the 民進黨 (Democratic Progressive Party) caucus whip, said life prisoners can now seek parole after 25 years, subject to a court's review, and that his party was open to discussing a ban, including whether it should cover only crimes such as murder. He warned that legislating in a moment of public anger carried risks. [2]",
+        "卓榮泰 (Cho Jung-tai), the premier, tied the case to the legislature's rejection of the government's nominees for 大法官 (grand justices), saying a functioning court could bring \"a newer generation of social understanding\" of executions (translated). [5]",
+        "郭雅慧 (Karen Kuo), a spokeswoman for the 總統府 (Presidential Office), said Taiwan had not abolished capital punishment, citing an execution on Jan. 16, 2025, and that executions follow strict procedures at the 法務部 (Justice Ministry). [6]",
+        "The 國民黨 (Kuomintang) and the Taiwan People's Party called a vigil for 7 p.m. on Dec. 23 in Taipei. [1] Kuomintang councilors in Tainan said all three killings of police officers in Taiwan in the past decade were tried in that appeals court's jurisdiction and none ended in a death sentence. [8] Democratic Progressive Party figures, including spokeswoman 林楚茵 (Lin Chu-yin) and legislator 王定宇 (Wang Ting-yu), cited past Kuomintang proposals to commute death sentences and accused the party of exploiting the officers' deaths. [7][10]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The Constitutional Court ruled in 2024 that the death penalty may be imposed only for the most serious crimes and only with the unanimous agreement of the professional judges at each level. [11] The appeals court cited the defendant's severe alcohol use disorder. [11] Thirty-four people are on death row, no death sentence has become final since 2020, and 474 people were serving life terms for murder at the end of October, China Times reported, citing the Justice Ministry. [9]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "黃虹霞 (Huang Hung-hsia), a former grand justice nominated by President 馬英九 (Ma Ying-jeou), told the Liberty Times that life without parole is the usual substitute when countries abolish the death penalty (廢死), and that judges given that option would be less inclined to impose death, so the Taiwan People's Party proposal could hasten abolition in practice. [3]",
+        "A retired president of the Tainan appeals court told the same paper that lawmakers have room to act, for example by defining \"the most serious crimes\" and standards for mental disorders in law, but that overturning a constitutional ruling outright is a different matter that would test their skill. [4]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Mr. Huang asked whether the Justice Ministry could still find the deliberation records for about 30 of the inmates on death row, which could matter if unanimity must be proved; no ministry answer was reported. [1] Mr. Chuang said the scope of any parole ban was still open. [2]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times, SETN",
+      "text": "Gave space to the Democratic Progressive Party's attack on the Kuomintang's past record on executions and to legal experts who said the opposition's parole bill could lead to abolition in practice."
+    },
+    {
+      "camp": "blue",
+      "outlets": "China Times, United Daily News",
+      "text": "Stressed the vigils and the Presidential Office's rebuttal of claims that the death penalty had been abolished, and the Justice Ministry's count of murderers serving life terms."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Focus Taiwan, PTS",
+      "text": "Set out the Taiwan People's Party bill, the committee's Dec. 30 review and each party's statements."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "殺警案改判無期　黃國昌：續推無期徒刑不得假釋修法",
+      "title_en": "Police killings ruling reduced to life; Huang Kuo-chang: party will keep pushing to bar parole for life sentences",
+      "url": "https://www.cna.com.tw/news/aipl/202612220067.aspx",
+      "date": "2026-12-22"
+    },
+    {
+      "n": 2,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "民眾黨推動「無期徒刑不得假釋」修法 民進黨團態度曝光",
+      "title_en": "TPP pushes 'no parole for life sentences' bill; DPP caucus states its position",
+      "url": "https://www.chinatimes.com/realtimenews/20261222002287-260407",
+      "date": "2026-12-22"
+    },
+    {
+      "n": 3,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "終身監禁不得假釋反促廢死？前大法官揭民眾黨修法恐適得其反",
+      "title_en": "Could life without parole speed abolition? Former justice says TPP bill may backfire",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5680691",
+      "date": "2026-12-22"
+    },
+    {
+      "n": 4,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "白營擬修法反制憲判8 前台南高分院院長：立法有空間但考驗立法者能耐",
+      "title_en": "TPP plans law to counter Constitutional Judgment No. 8; former Tainan appeals court president: room to legislate, but a test for lawmakers",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5680717",
+      "date": "2026-12-22"
+    },
+    {
+      "n": 5,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "卓榮泰盼透過大法官運作　對死刑執行有新一代社會認知",
+      "title_en": "Cho Jung-tai hopes a working Constitutional Court brings a new social understanding of executions",
+      "url": "https://www.cna.com.tw/news/aipl/202612220151.aspx",
+      "date": "2026-12-22"
+    },
+    {
+      "n": 6,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "總統府：台灣未廢死 司法議題當政治操作有辱立委形象",
+      "title_en": "Presidential Office: Taiwan has not abolished the death penalty; politicizing judicial issues demeans legislators",
+      "url": "https://udn.com/news/story/6656/9956024",
+      "date": "2026-12-22"
+    },
+    {
+      "n": 7,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "藍辦「正義守夜」喊反廢死   綠翻紀錄點名馬英九、羅智強打臉",
+      "title_en": "KMT holds 'justice vigil' against abolition; DPP cites records of Ma Ying-jeou and Lo Chih-chiang",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5680628",
+      "date": "2026-12-22"
+    },
+    {
+      "n": 8,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "近10年台南3殺警案皆未判死 藍營號召千人「路過」高分院",
+      "title_en": "None of three Tainan police killings in 10 years ended in death sentences; KMT calls 1,000 people to 'pass by' the appeals court",
+      "url": "https://www.chinatimes.com/realtimenews/20261222003275-260407",
+      "date": "2026-12-22"
+    },
+    {
+      "n": 9,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "林信吾殺警改判免死惹議 法務部：全國在監殺人犯無期徒刑474人",
+      "title_en": "Reduced sentence in police killings stirs debate; Justice Ministry: 474 murder convicts serving life terms",
+      "url": "https://www.chinatimes.com/realtimenews/20261222002246-260402",
+      "date": "2026-12-22"
+    },
+    {
+      "n": 10,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "林信吾判無期！藍轟綠營廢死　王定宇反批：不如提案「殺軍警唯一死刑」",
+      "title_en": "Life sentence in police killings; Wang Ting-yu tells KMT to propose a mandatory death penalty for killing soldiers or police",
+      "url": "https://www.setn.com/news/1959896",
+      "date": "2026-12-22"
+    },
+    {
+      "n": 11,
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Premier, major parties question ruling overturning police killer's sentence",
+      "title_en": "Premier, major parties question ruling overturning police killer's sentence",
+      "url": "https://focustaiwan.tw/politics/202612220013",
+      "date": "2026-12-22"
+    },
+    {
+      "n": 12,
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "黃國昌喊立法推翻死刑門檻憲判 綠：無期徒刑不假釋可討論",
+      "title_en": "Huang Kuo-chang calls for law to overturn death penalty ruling; DPP: life without parole can be discussed",
+      "url": "https://news.pts.org.tw/article/841053",
+      "date": "2026-12-22"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "民眾黨",
+      "pinyin": "mín zhòng dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄓㄨㄥˋ ㄉㄤˇ",
+      "en": "Taiwan People's Party",
+      "note": "Opposition party led by Huang Kuo-chang."
+    },
+    {
+      "zh": "假釋",
+      "pinyin": "jiǎ shì",
+      "zhuyin": "ㄐㄧㄚˇ ㄕˋ",
+      "en": "parole",
+      "note": "Early release from prison under supervision."
+    },
+    {
+      "zh": "無期徒刑",
+      "pinyin": "wú qí tú xíng",
+      "zhuyin": "ㄨˊ ㄑㄧˊ ㄊㄨˊ ㄒㄧㄥˊ",
+      "en": "life imprisonment",
+      "note": "A life sentence; in Taiwan the prisoner can now seek parole after 25 years."
+    },
+    {
+      "zh": "憲法法庭",
+      "pinyin": "xiàn fǎ fǎ tíng",
+      "zhuyin": "ㄒㄧㄢˋ ㄈㄚˇ ㄈㄚˇ ㄊㄧㄥˊ",
+      "en": "Constitutional Court",
+      "note": "The panel of grand justices that rules on whether laws are constitutional."
+    },
+    {
+      "zh": "死刑",
+      "pinyin": "sǐ xíng",
+      "zhuyin": "ㄙˇ ㄒㄧㄥˊ",
+      "en": "death penalty",
+      "note": "Capital punishment, still legal in Taiwan and carried out by the Justice Ministry."
+    },
+    {
+      "zh": "黃國昌",
+      "pinyin": "huáng guó chāng",
+      "zhuyin": "ㄏㄨㄤˊ ㄍㄨㄛˊ ㄔㄤ",
+      "en": "Huang Kuo-chang",
+      "note": "Chairman of the Taiwan People's Party."
+    },
+    {
+      "zh": "一致決",
+      "pinyin": "yí zhì jué",
+      "zhuyin": "ㄧˊ ㄓˋ ㄐㄩㄝˊ",
+      "en": "unanimous decision",
+      "note": "Agreement of every judge on a panel, required for a death sentence since the 2024 ruling."
+    },
+    {
+      "zh": "賴清德",
+      "pinyin": "lài qīng dé",
+      "zhuyin": "ㄌㄞˋ ㄑㄧㄥ ㄉㄜˊ",
+      "en": "Lai Ching-te",
+      "note": "President of Taiwan, Democratic Progressive Party."
+    },
+    {
+      "zh": "陳昭姿",
+      "pinyin": "chén zhāo zī",
+      "zhuyin": "ㄔㄣˊ ㄓㄠ ㄗ",
+      "en": "Chen Chao-tzu",
+      "note": "Taiwan People's Party legislator and convener of the judiciary committee."
+    },
+    {
+      "zh": "司法及法制委員會",
+      "pinyin": "sī fǎ jí fǎ zhì wěi yuán huì",
+      "zhuyin": "ㄙ ㄈㄚˇ ㄐㄧˊ ㄈㄚˇ ㄓˋ ㄨㄟˇ ㄩㄢˊ ㄏㄨㄟˋ",
+      "en": "Judiciary and Organic Laws and Statutes Committee",
+      "note": "The legislative committee that reviews criminal law and court bills."
+    },
+    {
+      "zh": "減刑",
+      "pinyin": "jiǎn xíng",
+      "zhuyin": "ㄐㄧㄢˇ ㄒㄧㄥˊ",
+      "en": "commutation",
+      "note": "Reduction of a sentence, for example by a special act."
+    },
+    {
+      "zh": "大赦",
+      "pinyin": "dà shè",
+      "zhuyin": "ㄉㄚˋ ㄕㄜˋ",
+      "en": "amnesty",
+      "note": "A general pardon declared for a class of crimes."
+    },
+    {
+      "zh": "莊瑞雄",
+      "pinyin": "zhuāng ruì xióng",
+      "zhuyin": "ㄓㄨㄤ ㄖㄨㄟˋ ㄒㄩㄥˊ",
+      "en": "Chuang Jui-hsiung",
+      "note": "Democratic Progressive Party legislator and caucus whip."
+    },
+    {
+      "zh": "民進黨",
+      "pinyin": "mín jìn dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ",
+      "en": "Democratic Progressive Party",
+      "note": "Taiwan's governing party."
+    },
+    {
+      "zh": "卓榮泰",
+      "pinyin": "zhuó róng tài",
+      "zhuyin": "ㄓㄨㄛˊ ㄖㄨㄥˊ ㄊㄞˋ",
+      "en": "Cho Jung-tai",
+      "note": "Premier of Taiwan, Democratic Progressive Party."
+    },
+    {
+      "zh": "大法官",
+      "pinyin": "dà fǎ guān",
+      "zhuyin": "ㄉㄚˋ ㄈㄚˇ ㄍㄨㄢ",
+      "en": "grand justices",
+      "note": "The justices of the Constitutional Court."
+    },
+    {
+      "zh": "郭雅慧",
+      "pinyin": "guō yǎ huì",
+      "zhuyin": "ㄍㄨㄛ ㄧㄚˇ ㄏㄨㄟˋ",
+      "en": "Karen Kuo",
+      "note": "Spokeswoman for the Presidential Office."
+    },
+    {
+      "zh": "總統府",
+      "pinyin": "zǒng tǒng fǔ",
+      "zhuyin": "ㄗㄨㄥˇ ㄊㄨㄥˇ ㄈㄨˇ",
+      "en": "Presidential Office",
+      "note": "The office of Taiwan's president."
+    },
+    {
+      "zh": "法務部",
+      "pinyin": "fǎ wù bù",
+      "zhuyin": "ㄈㄚˇ ㄨˋ ㄅㄨˋ",
+      "en": "Justice Ministry",
+      "note": "The ministry that oversees prosecutors and prisons and orders executions."
+    },
+    {
+      "zh": "國民黨",
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "Taiwan's main opposition party."
+    },
+    {
+      "zh": "林楚茵",
+      "pinyin": "lín chǔ yīn",
+      "zhuyin": "ㄌㄧㄣˊ ㄔㄨˇ ㄧㄣ",
+      "en": "Lin Chu-yin",
+      "note": "Democratic Progressive Party spokeswoman."
+    },
+    {
+      "zh": "王定宇",
+      "pinyin": "wáng dìng yǔ",
+      "zhuyin": "ㄨㄤˊ ㄉㄧㄥˋ ㄩˇ",
+      "en": "Wang Ting-yu",
+      "note": "Democratic Progressive Party legislator."
+    },
+    {
+      "zh": "黃虹霞",
+      "pinyin": "huáng hóng xiá",
+      "zhuyin": "ㄏㄨㄤˊ ㄏㄨㄥˊ ㄒㄧㄚˊ",
+      "en": "Huang Hung-hsia",
+      "note": "Former grand justice, nominated by President Ma Ying-jeou."
+    },
+    {
+      "zh": "馬英九",
+      "pinyin": "mǎ yīng jiǔ",
+      "zhuyin": "ㄇㄚˇ ㄧㄥ ㄐㄧㄡˇ",
+      "en": "Ma Ying-jeou",
+      "note": "Former president of Taiwan, Kuomintang."
+    },
+    {
+      "zh": "廢死",
+      "pinyin": "fèi sǐ",
+      "zhuyin": "ㄈㄟˋ ㄙˇ",
+      "en": "abolition of the death penalty",
+      "note": "Short for 廢除死刑, the recurring label in Taiwan's debate over capital punishment."
+    }
+  ],
+  "chart": null
+}

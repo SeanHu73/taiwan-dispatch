@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-22",
+  "week": "2026-12-21",
+  "written_hour": 22,
+  "sentence": "Taiwan stocks fall as Congress passes a U.S. chip export bill despite record orders, the opposition pushes to end parole for life terms, and lawmakers agree to punish troops pledging loyalty to the enemy.",
+  "source_count": 79,
+  "blocked": [
+    "Reuters (reuters.com) - HTTP 401",
+    "FTV (ftvnews.com.tw/realtime) - HTTP 403 bot check page",
+    "NHK World news page - returned a redirect stub with no content",
+    "The Reporter (twreporter.org) - home page loaded but no article links could be read (rendered by script)",
+    "Liberty Times business list (ec.ltn.com.tw/list) - rendered by script; read through its list feed instead",
+    "BBC topic page tried returned an unrelated topic; Nikkei Asia, The Guardian and The Diplomat Taiwan pages opened but carried nothing on the day's three stories",
+    "United Daily News article udn.com/news/story/10930/9210313 - HTTP 404"
+  ],
+  "audit": {
+    "checked": 132,
+    "corrected": 12,
+    "removed": 8
+  },
+  "stories": [
+    {
+      "id": "us-chip-export-bill-hits-taiwan-stocks",
+      "beat": "economy",
+      "headline": "Taiwan stocks fall as the U.S. Congress passes a chip export bill, even as export orders hit a record",
+      "headline_zh": "美晶片出口管制添AI疑慮　股匯齊挫新台幣終止連2升",
+      "context": "Taiwanese companies make advanced AI chips and servers to foreign customers' designs, so U.S. rules on where that hardware may go reach into Taiwan's export economy.",
+      "camps": [
+        "blue",
+        "green",
+        "independent",
+        "international"
+      ]
+    },
+    {
+      "id": "parties-weigh-life-without-parole-after-police-killings-ruling",
+      "beat": "politics",
+      "headline": "Opposition pushes to bar parole for life sentences after the Tainan police killings ruling",
+      "headline_zh": "殺警案改判無期　黃國昌：續推無期徒刑不得假釋修法",
+      "context": "An appeals court on Dec. 18 replaced the death sentences of a man who stabbed two Tainan police officers in 2022 with life terms; prosecutors appealed on Dec. 21.",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ]
+    },
+    {
+      "id": "lawmakers-agree-penalty-for-troops-pledging-loyalty-to-enemy",
+      "beat": "cross-strait",
+      "headline": "Lawmakers agree to jail service members who pledge loyalty to the enemy for up to seven years",
+      "headline_zh": "陸海空軍刑法修正條文協商　對敵效忠致軍事不利益最重關7年",
+      "context": "Taiwan's military criminal code could not be applied to a former army colonel who signed a pledge to surrender to China; he was convicted of taking bribes instead.",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ]
+    }
+  ]
+}

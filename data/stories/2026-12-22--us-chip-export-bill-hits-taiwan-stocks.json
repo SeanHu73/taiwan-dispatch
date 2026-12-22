@@ -1,0 +1,310 @@
+{
+  "id": "us-chip-export-bill-hits-taiwan-stocks",
+  "date": "2026-12-22",
+  "beat": "economy",
+  "headline": "Taiwan stocks fall as the U.S. Congress passes a chip export bill, even as export orders hit a record",
+  "headline_zh": "美晶片出口管制添AI疑慮　股匯齊挫新台幣終止連2升",
+  "context": "Taiwanese companies make advanced AI chips and servers to foreign customers' designs, so U.S. rules on where that hardware may go reach into Taiwan's export economy.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Taiwan's main stock index fell 2.16 percent on Dec. 22 after the U.S. House of Representatives passed a bill that would write limits on sales of advanced artificial intelligence chips to China into law, on the same day the 經濟部 (Ministry of Economic Affairs) reported record export orders (外銷訂單) for November. [3][6]",
+        "The Taiex (加權指數) closed down 853.20 points at 38,667.49, and 台積電 (Taiwan Semiconductor Manufacturing Co.) fell 2.28 percent, accounting for about 400 points of the drop, Focus Taiwan reported. [3] Foreign investors (外資) were net sellers of NT$15.81 billion, and the New Taiwan dollar weakened to 33.12 to the U.S. dollar, the Central News Agency reported. [14]",
+        "The House voted 331 to 0 on Dec. 21, Washington time, for the Export Controls Modernization Act, a day after the Senate approved it without objection, and sent it to President Donald Trump. [2] It would restrict sales of the most advanced U.S. chips to China, Russia, Iran and North Korea for at least 18 months, require chips to carry location-tracking features, and ban sales of advanced chipmaking equipment to companies in those countries while pressing U.S. allies to do the same, the Central News Agency reported. [1] Companies seeking licenses to sell chips to China would have to show that the sales would not use contract chipmaking capacity (晶圓代工) meant for American customers, the Economic Daily News reported. [2]",
+        "The ministry said Taiwanese companies mainly make chips to customers' designs and do not sell the finished products, and would work with customers to comply with export controls (出口管制). [4][5] 黃偉傑 (Huang Wei-jie), head of its statistics department, said earlier U.S. curbs on AI chip shipments to Southeast Asian countries had cut November orders at server makers in 東協 (ASEAN) countries because products had to wait for export licenses. That would raise inventories (庫存) in the short term, he said, but AI orders \"will not disappear\" (translated). [6][7]",
+        "November export orders rose 79.4 percent from a year earlier to a record US$130.98 billion, and orders from the United States rose 96.9 percent to US$56.01 billion, the ministry said. [6][8] It forecast full-year orders of US$1.1971 trillion to US$1.201 trillion, up about 61 percent. [6]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "Focus Taiwan said the legislation, aimed at stopping the unauthorized diversion of advanced chips to China, followed a recent controversy involving Nvidia. [4] China's 商務部 (Commerce Ministry) said the bill stretched the idea of national security and that China would take countermeasures if Washington pressed ahead. [11] Japan's trade minister and the European Commission president also objected, the Economic Daily News reported, and the Dutch equipment maker ASML said the bill could disrupt global chip supply chains, according to Reuters as carried by the Liberty Times. [12][13]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Kevin Su, an analyst at Hua Nan Securities, said investors feared shipment delays and higher costs from customer background checks, and that Taiwanese AI manufacturers could lose orders under tighter enforcement, Focus Taiwan reported. [3] Mr. Huang of the economics ministry said the effect would be short-term because U.S. cloud companies plan to spend more on AI next year than this year. [6]",
+        "Emily Kilcrease of the Center for a New American Security said Congress wanted to make sure the controls are enforced and not lifted, but that stopping chip smuggling entirely would remain hard, the Central News Agency reported. [1] An analyst quoted by the Economic Daily News, Henrietta Treyz of Veda Partners, warned that the U.S.-China trade truce agreed in Busan expires on Jan. 10. [2]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "It is not clear whether Mr. Trump will sign. The Central News Agency said he has opposed such limits before and might veto the bill, though both chambers passed it by margins large enough to override, and that some analysts think a pocket veto is possible because the signing period runs into the change of Congress on Jan. 3. [1]",
+        "Reports of the fall in Taiwan index futures (台指期) in night trading differed: United Daily News put it at 783 points at about 9 p.m., the Liberty Times at 827 points. [10][9]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times, Taipei Times",
+      "text": "Stressed the sixth straight month of record export orders and the ministry's pledge to comply, and carried ASML's warnings through Reuters; its market report led with the futures sell-off."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, Economic Daily News",
+      "text": "Focused on how far the law would reach into Taiwan's industry, including how Nvidia may use TSMC capacity, and on the rare alignment of China, Japan and Europe against it."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Focus Taiwan",
+      "text": "Explained the bill's provisions and the veto question, quoted analysts on both its effect and its limits, and reported China's threat of countermeasures."
+    },
+    {
+      "camp": "international",
+      "outlets": "Reuters (as carried by the Liberty Times)",
+      "text": "Centered on ASML's statement that the vote would not change its operations immediately but could disrupt supply chains."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "美國會通過最嚴晶片管制法案　後續發展及影響重點一次看",
+      "title_en": "U.S. Congress passes strictest chip control bill: what comes next and its effects",
+      "url": "https://www.cna.com.tw/news/aopl/202612220084.aspx",
+      "date": "2026-12-22"
+    },
+    {
+      "n": 2,
+      "outlet": "Economic Daily News (udn.com)",
+      "lean": "blue",
+      "title": "美國會通過晶片管制法案！輝達銷陸設限、連台積電產能怎麼用也要管",
+      "title_en": "U.S. Congress passes chip control bill: limits on Nvidia's China sales, and even on how TSMC capacity is used",
+      "url": "https://udn.com/news/story/6811/9954482",
+      "date": "2026-12-22"
+    },
+    {
+      "n": 3,
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Taiex ends down as U.S. House passes chip export control bill",
+      "title_en": "Taiex ends down as U.S. House passes chip export control bill",
+      "url": "https://focustaiwan.tw/business/202612220015",
+      "date": "2026-12-22"
+    },
+    {
+      "n": 4,
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Taiwan firms to comply with new U.S. chip export rules: Ministry",
+      "title_en": "Taiwan firms to comply with new U.S. chip export rules: Ministry",
+      "url": "https://focustaiwan.tw/business/202612220017",
+      "date": "2026-12-22"
+    },
+    {
+      "n": 5,
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "Taiwan firms to comply with new US chip export rules, ministry says",
+      "title_en": "Taiwan firms to comply with new US chip export rules, ministry says",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/22/2003869924",
+      "date": "2026-12-22"
+    },
+    {
+      "n": 6,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "經部：今年全年外銷訂單有望首破1.2兆美元　年增逾6成",
+      "title_en": "Economics ministry: full-year export orders may top US$1.2 trillion for the first time, up over 60%",
+      "url": "https://www.cna.com.tw/news/afe/202612220248.aspx",
+      "date": "2026-12-22"
+    },
+    {
+      "n": 7,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "美國祭晶片及伺服器出口管制 經部估：短期庫存增加AI訂單不受影響",
+      "title_en": "U.S. imposes chip and server export controls; ministry expects short-term inventory rise but no effect on AI orders",
+      "url": "https://udn.com/news/story/7240/9956166",
+      "date": "2026-12-22"
+    },
+    {
+      "n": 8,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "外銷訂單近半年月月創歷史新高！11月1309.8億美元再創高",
+      "title_en": "Export orders set a record every month for half a year; November hits new high of US$130.98 billion",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5680768",
+      "date": "2026-12-22"
+    },
+    {
+      "n": 9,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "台股挫咧等 晶片管制法案恐慌 那指期貨重挫 台指期狂瀉逾800點",
+      "title_en": "Taiwan stocks brace for losses as chip bill panic hits Nasdaq futures; Taiwan futures plunge over 800 points",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5680777",
+      "date": "2026-12-22"
+    },
+    {
+      "n": 10,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "美通過最嚴格晶片管制法案 台指期夜盤重挫逾700點",
+      "title_en": "U.S. passes strictest chip control bill; Taiwan futures night session falls over 700 points",
+      "url": "https://udn.com/news/story/7255/9956349",
+      "date": "2026-12-22"
+    },
+    {
+      "n": 11,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "美國會通過AI晶片出口管制法案　中國商務部：將採取反制措施",
+      "title_en": "U.S. Congress passes AI chip export bill; China's Commerce Ministry vows countermeasures",
+      "url": "https://www.cna.com.tw/news/acn/202612220134.aspx",
+      "date": "2026-12-22"
+    },
+    {
+      "n": 12,
+      "outlet": "Economic Daily News (udn.com)",
+      "lean": "blue",
+      "title": "互為寇讎的中日罕見站在同一陣線 美國怎麼做到的？",
+      "title_en": "Rivals China and Japan stand on the same side for once: how did the U.S. manage it?",
+      "url": "https://money.udn.com/money/story/5599/9956351",
+      "date": "2026-12-22"
+    },
+    {
+      "n": 13,
+      "outlet": "Reuters (as carried by the Liberty Times)",
+      "lean": "international",
+      "title": "ASML示警美出口管制法案恐擾亂供應鏈　明年仍擬擴產",
+      "title_en": "ASML warns U.S. export bill could disrupt supply chains, still plans to expand capacity next year",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5680719",
+      "date": "2026-12-22"
+    },
+    {
+      "n": 14,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "美晶片出口管制添AI疑慮　股匯齊挫新台幣終止連2升",
+      "title_en": "U.S. chip export controls add to AI doubts; stocks and currency fall, ending the NT dollar's two-day rise",
+      "url": "https://www.cna.com.tw/news/afe/202612220249.aspx",
+      "date": "2026-12-22"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "經濟部",
+      "pinyin": "jīng jì bù",
+      "zhuyin": "ㄐㄧㄥ ㄐㄧˋ ㄅㄨˋ",
+      "en": "Ministry of Economic Affairs",
+      "note": "Taiwan's economics ministry, which also publishes the monthly export orders figures."
+    },
+    {
+      "zh": "外銷訂單",
+      "pinyin": "wài xiāo dìng dān",
+      "zhuyin": "ㄨㄞˋ ㄒㄧㄠ ㄉㄧㄥˋ ㄉㄢ",
+      "en": "export orders",
+      "note": "Orders Taiwanese firms take from foreign buyers, reported monthly by the economics ministry."
+    },
+    {
+      "zh": "加權指數",
+      "pinyin": "jiā quán zhǐ shù",
+      "zhuyin": "ㄐㄧㄚ ㄑㄩㄢˊ ㄓˇ ㄕㄨˋ",
+      "en": "Taiex",
+      "note": "The weighted index of the Taiwan Stock Exchange, the main measure of Taiwan's stock market."
+    },
+    {
+      "zh": "台積電",
+      "pinyin": "tái jī diàn",
+      "zhuyin": "ㄊㄞˊ ㄐㄧ ㄉㄧㄢˋ",
+      "en": "Taiwan Semiconductor Manufacturing Co.",
+      "note": "Contract chipmaker that accounts for over 40 percent of the Taiwan stock market's value."
+    },
+    {
+      "zh": "外資",
+      "pinyin": "wài zī",
+      "zhuyin": "ㄨㄞˋ ㄗ",
+      "en": "foreign investors",
+      "note": "Foreign institutional investors, whose daily buying and selling moves Taiwan's stocks and currency."
+    },
+    {
+      "zh": "台指期",
+      "pinyin": "tái zhǐ qí",
+      "zhuyin": "ㄊㄞˊ ㄓˇ ㄑㄧˊ",
+      "en": "Taiwan index futures",
+      "note": "Futures contracts on the Taiex, which also trade in a night session."
+    },
+    {
+      "zh": "晶圓代工",
+      "pinyin": "jīng yuán dài gōng",
+      "zhuyin": "ㄐㄧㄥ ㄩㄢˊ ㄉㄞˋ ㄍㄨㄥ",
+      "en": "contract chipmaking (foundry)",
+      "note": "Making chips to other companies' designs, the business model of TSMC and the core of Taiwan's chip industry."
+    },
+    {
+      "zh": "出口管制",
+      "pinyin": "chū kǒu guǎn zhì",
+      "zhuyin": "ㄔㄨ ㄎㄡˇ ㄍㄨㄢˇ ㄓˋ",
+      "en": "export controls",
+      "note": "Government limits on selling sensitive goods abroad, here U.S. rules on AI chips and chipmaking tools."
+    },
+    {
+      "zh": "黃偉傑",
+      "pinyin": "huáng wěi jié",
+      "zhuyin": "ㄏㄨㄤˊ ㄨㄟˇ ㄐㄧㄝˊ",
+      "en": "Huang Wei-jie",
+      "note": "Head of the Ministry of Economic Affairs' Department of Statistics."
+    },
+    {
+      "zh": "東協",
+      "pinyin": "dōng xié",
+      "zhuyin": "ㄉㄨㄥ ㄒㄧㄝˊ",
+      "en": "ASEAN",
+      "note": "The Association of Southeast Asian Nations."
+    },
+    {
+      "zh": "庫存",
+      "pinyin": "kù cún",
+      "zhuyin": "ㄎㄨˋ ㄘㄨㄣˊ",
+      "en": "inventory",
+      "note": "Goods made but not yet shipped."
+    },
+    {
+      "zh": "商務部",
+      "pinyin": "shāng wù bù",
+      "zhuyin": "ㄕㄤ ㄨˋ ㄅㄨˋ",
+      "en": "Commerce Ministry",
+      "note": "China's Ministry of Commerce, which handles trade policy and announces countermeasures to foreign trade curbs."
+    }
+  ],
+  "chart": {
+    "title": "Taiwan's export orders from the United States nearly doubled in November",
+    "subtitle": "Export orders by source, November 2026, US$ billions",
+    "type": "bar",
+    "rows": [
+      {
+        "label": "United States",
+        "value": 56.01,
+        "party": null
+      },
+      {
+        "label": "ASEAN",
+        "value": 25.04,
+        "party": null
+      },
+      {
+        "label": "China and Hong Kong",
+        "value": 15.75,
+        "party": null
+      },
+      {
+        "label": "Europe",
+        "value": 14.32,
+        "party": null
+      },
+      {
+        "label": "Japan",
+        "value": 4.39,
+        "party": null
+      }
+    ],
+    "source": "Ministry of Economic Affairs, as reported by the Liberty Times",
+    "source_url": "https://ec.ltn.com.tw/article/breakingnews/5680768"
+  }
+}

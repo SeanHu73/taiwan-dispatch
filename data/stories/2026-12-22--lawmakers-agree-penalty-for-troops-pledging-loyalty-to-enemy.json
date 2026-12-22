@@ -1,0 +1,207 @@
+{
+  "id": "lawmakers-agree-penalty-for-troops-pledging-loyalty-to-enemy",
+  "date": "2026-12-22",
+  "beat": "cross-strait",
+  "headline": "Lawmakers agree to jail service members who pledge loyalty to the enemy for up to seven years",
+  "headline_zh": "陸海空軍刑法修正條文協商　對敵效忠致軍事不利益最重關7年",
+  "context": "Taiwan's military criminal code could not be applied to a former army colonel who signed a pledge to surrender to China; he was convicted of taking bribes instead.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Legislators from Taiwan's three main parties agreed on Dec. 22 to amend the 陸海空軍刑法 (Criminal Code of the Armed Forces) so that service members who express allegiance (效忠) to the enemy by words, gestures, writing, images, electronic records or other means, in a way that could harm military interests, would face one to seven years in prison. [1][2]",
+        "The agreement came in cross-party negotiations (朝野協商) convened by 莊瑞雄 (Chuang Jui-hsiung) of the 民進黨 (Democratic Progressive Party), after the 立法院 (Legislative Yuan) committees reviewing the bills could not agree on sentences. [1][3] The text also raises the penalty for surrendering (投降) to the enemy without doing one's duty from one to seven years in prison to three to ten years, and punishes preparing or plotting to surrender with six months to five years. [1][2]",
+        "The parties also agreed to separate the penalties for drug-driving (毒駕) by service members from those for drunk-driving (酒駕). Drug-driving would carry six months to five years in prison, and causing a death seven years or more; a second offence within 10 years that kills someone could bring the death penalty. [1][2]",
+        "翁曉玲 (Weng Hsiao-ling), a 國民黨 (Kuomintang) legislator, said she supported punishing pledges of loyalty, but that a maximum of seven years was out of proportion and close to the minimum of three years for leading troops to surrender. [3] She called the change \"very dangerous\" (translated) and said soldiers would bear the consequences, but did not insist on her objection, China Times reported. [3] 鍾樹明 (Chung Shu-ming), a deputy defence minister, said that if such conduct were forgiven it would damage the morale of the armed forces and public trust in them. [2][3] Mr. Chuang said the defence ministry had added the phrase about harming military interests, which meant that soldiers joking online would not be punished, and that the clause targets intentional acts. [2]",
+        "The talks followed days of argument over a Facebook reply by Ms. Weng that \"defecting to the Communists (投共) is not surrender\" (translated). She repeated the point in an interview, saying the idea of defecting is broad and lacks a clear legal definition, and the Democratic Progressive Party accused the Kuomintang of seeking lighter sentences for soldiers who defect. [5][6]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The cabinet approved its draft of the amendment in December 2025 in response to Chinese infiltration, and several Democratic Progressive Party legislators proposed tougher versions, PTS reported when a committee took up the bills in January. [4] At that hearing, lawmakers from both main parties asked how an expression of loyalty would be defined, and the 司法院 (Judicial Yuan) said the wording was too broad and suggested requiring harm to military interests, a condition the agreed text now contains. [4][1]",
+        "The Liberty Times reported that a former army colonel who was recruited as a spy for China and signed a pledge to surrender was sentenced to seven and a half years for taking bribes, because the existing military code did not cover his conduct; the amendment is meant to close that gap. [2]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Reports differed on one sentence: the Central News Agency said drug-driving that causes serious injury would carry three to ten years, while the Liberty Times said five to twelve years. [1][2] The reports did not say when the full legislature would vote on the agreed text. [1][2][3]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times, SETN",
+      "text": "Tied the amendment to the case of the former colonel and to Ms. Weng's remark that defecting is not surrender, and carried the Democratic Progressive Party's attacks on it."
+    },
+    {
+      "camp": "blue",
+      "outlets": "China Times",
+      "text": "Gave most space to Ms. Weng's argument that the sentence was disproportionate, and noted that she did not block the agreement."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, PTS",
+      "text": "Set out the agreed penalties in detail; PTS earlier reported doubts across parties and from the Judicial Yuan about how loyalty would be defined."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "陸海空軍刑法修正條文協商　對敵效忠致軍事不利益最重關7年",
+      "title_en": "Armed forces criminal code negotiated: up to 7 years for pledging loyalty to the enemy in ways harmful to the military",
+      "url": "https://www.cna.com.tw/news/aipl/202612220294.aspx",
+      "date": "2026-12-22"
+    },
+    {
+      "n": 2,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "陸海空軍刑法修法協商通過 對敵人表示效忠、且生軍事不利者最重關7年",
+      "title_en": "Armed forces criminal code amendment passes negotiation: up to 7 years for pledging loyalty to the enemy that harms the military",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5680706",
+      "date": "2026-12-22"
+    },
+    {
+      "n": 3,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "陸海空軍刑法修法獲共識 軍人以文字對敵人效忠最重判7年",
+      "title_en": "Consensus on armed forces criminal code: soldiers who pledge loyalty to the enemy in writing face up to 7 years",
+      "url": "https://www.chinatimes.com/realtimenews/20261222003613-260407",
+      "date": "2026-12-22"
+    },
+    {
+      "n": 4,
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "今審《陸海空軍刑法》修法 軍人對敵人表達效忠可關7年",
+      "title_en": "Armed forces criminal code amendment reviewed today: soldiers expressing loyalty to the enemy could get 7 years",
+      "url": "https://news.pts.org.tw/article/789666",
+      "date": "2026-01-08"
+    },
+    {
+      "n": 5,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "「投共不是投降」被罵翻！翁曉玲再吐金句：投資中共算不算投共？",
+      "title_en": "Criticized for 'defecting is not surrender,' Weng Hsiao-ling asks whether investing in China counts as defecting",
+      "url": "https://www.setn.com/news/1959900",
+      "date": "2026-12-22"
+    },
+    {
+      "n": 6,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "翁曉玲喊「投共不是投降」引譁然！民進黨酸爆：「他」會同意嗎",
+      "title_en": "Weng Hsiao-ling's 'defecting is not surrender' causes uproar; DPP mocks: would 'he' agree?",
+      "url": "https://www.setn.com/news/1959941",
+      "date": "2026-12-22"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "陸海空軍刑法",
+      "pinyin": "lù hǎi kōng jūn xíng fǎ",
+      "zhuyin": "ㄌㄨˋ ㄏㄞˇ ㄎㄨㄥ ㄐㄩㄣ ㄒㄧㄥˊ ㄈㄚˇ",
+      "en": "Criminal Code of the Armed Forces",
+      "note": "The law that sets out crimes specific to military personnel, such as surrender and desertion."
+    },
+    {
+      "zh": "效忠",
+      "pinyin": "xiào zhōng",
+      "zhuyin": "ㄒㄧㄠˋ ㄓㄨㄥ",
+      "en": "allegiance, to pledge loyalty",
+      "note": "Used in Taiwan's news for service members who declare loyalty to China's forces."
+    },
+    {
+      "zh": "朝野協商",
+      "pinyin": "cháo yě xié shāng",
+      "zhuyin": "ㄔㄠˊ ㄧㄝˇ ㄒㄧㄝˊ ㄕㄤ",
+      "en": "cross-party negotiations",
+      "note": "Talks among the legislature's party caucuses to settle disputed clauses before a floor vote."
+    },
+    {
+      "zh": "莊瑞雄",
+      "pinyin": "zhuāng ruì xióng",
+      "zhuyin": "ㄓㄨㄤ ㄖㄨㄟˋ ㄒㄩㄥˊ",
+      "en": "Chuang Jui-hsiung",
+      "note": "Democratic Progressive Party legislator and caucus whip."
+    },
+    {
+      "zh": "民進黨",
+      "pinyin": "mín jìn dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ",
+      "en": "Democratic Progressive Party",
+      "note": "Taiwan's governing party."
+    },
+    {
+      "zh": "立法院",
+      "pinyin": "lì fǎ yuàn",
+      "zhuyin": "ㄌㄧˋ ㄈㄚˇ ㄩㄢˋ",
+      "en": "Legislative Yuan",
+      "note": "Taiwan's legislature."
+    },
+    {
+      "zh": "投降",
+      "pinyin": "tóu xiáng",
+      "zhuyin": "ㄊㄡˊ ㄒㄧㄤˊ",
+      "en": "surrender",
+      "note": "A defined crime in the military code, distinct from the looser political term 投共."
+    },
+    {
+      "zh": "毒駕",
+      "pinyin": "dú jià",
+      "zhuyin": "ㄉㄨˊ ㄐㄧㄚˋ",
+      "en": "drug-driving",
+      "note": "Driving under the influence of drugs, a recurring target of tougher penalties."
+    },
+    {
+      "zh": "酒駕",
+      "pinyin": "jiǔ jià",
+      "zhuyin": "ㄐㄧㄡˇ ㄐㄧㄚˋ",
+      "en": "drunk-driving",
+      "note": "Driving under the influence of alcohol."
+    },
+    {
+      "zh": "翁曉玲",
+      "pinyin": "wēng xiǎo líng",
+      "zhuyin": "ㄨㄥ ㄒㄧㄠˇ ㄌㄧㄥˊ",
+      "en": "Weng Hsiao-ling",
+      "note": "Kuomintang legislator."
+    },
+    {
+      "zh": "國民黨",
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "Taiwan's main opposition party."
+    },
+    {
+      "zh": "鍾樹明",
+      "pinyin": "zhōng shù míng",
+      "zhuyin": "ㄓㄨㄥ ㄕㄨˋ ㄇㄧㄥˊ",
+      "en": "Chung Shu-ming",
+      "note": "Deputy minister of national defense."
+    },
+    {
+      "zh": "投共",
+      "pinyin": "tóu gòng",
+      "zhuyin": "ㄊㄡˊ ㄍㄨㄥˋ",
+      "en": "to defect to the Communists",
+      "note": "A political term for going over to China's side, without a fixed legal definition."
+    },
+    {
+      "zh": "司法院",
+      "pinyin": "sī fǎ yuàn",
+      "zhuyin": "ㄙ ㄈㄚˇ ㄩㄢˋ",
+      "en": "Judicial Yuan",
+      "note": "Taiwan's highest judicial body, which comments on bills affecting the courts."
+    }
+  ],
+  "chart": null
+}
