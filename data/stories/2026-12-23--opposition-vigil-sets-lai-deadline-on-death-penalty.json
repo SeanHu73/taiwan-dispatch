@@ -1,0 +1,293 @@
+{
+  "id": "opposition-vigil-sets-lai-deadline-on-death-penalty",
+  "date": "2026-12-23",
+  "beat": "politics",
+  "headline": "Opposition parties hold a vigil over the police killings ruling and set Lai a New Year's Day deadline",
+  "headline_zh": "傅崐萁宣布藍白推「終身監禁不得假釋」 黃國昌限賴清德元旦交代",
+  "context": "An appeals court on Dec. 18 replaced the death sentences of a man who killed two Tainan police officers in 2022 with life imprisonment; prosecutors have appealed.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "The 國民黨 (Kuomintang) and the 民眾黨 (Taiwan People's Party) held a sit-in vigil near the 司法院 (Judicial Yuan) and the 法務部 (Justice Ministry) on the evening of Dec. 23, five days after an appeals court spared a man who killed two police officers, and said their legislative caucuses would push to bar parole (假釋) for life sentences. [1][2]",
+        "About 1,000 people took part, the Liberty Times reported. [1] 傅崐萁 (Fu Kun-chi), the Kuomintang caucus whip, said the opposition caucuses would amend the law so that when judges reduce a death sentence (死刑) to life imprisonment (無期徒刑), the life term would carry no parole. [1][2] 陳清龍 (Chen Ching-lung), the Taiwan People's Party caucus whip, said the 司法及法制委員會 (Judiciary and Organic Laws and Statutes Committee) would review the amendment to the 刑法 (Criminal Code) article by article on Dec. 30. [1]",
+        "黃國昌 (Huang Kuo-chang), the Taiwan People's Party chairman, demanded that President 賴清德 (Lai Ching-te) say in his New Year's Day address (元旦文告) what concrete steps he would take to correct the harm done by a 2024 death penalty ruling of the 憲法法庭 (Constitutional Court). He said the party would announce its next step after hearing the speech, and that \"the next action will not be just sitting here\" (translated). [1][3]",
+        "The two parties then took different courses. Kuomintang legislators led the sister of one of the officers toward the Judicial Yuan, inside a zone where assemblies are restricted, to lay flowers; police blocked them and there was a brief scuffle before she laid the flowers outside the building, Storm Media reported. [4] The Taiwan People's Party stayed at the sit-in, and Mr. Huang said the event had been planned so as not to make trouble for police officers on duty. [3][4]",
+        "Earlier in the day Kuomintang councilors in Tainan and supporters, among them the father of one of the officers, marched to the 台灣高等法院台南分院 (Tainan Branch of the Taiwan High Court) chanting \"Kill a police officer, only death\" (translated). A court representative accepted a petition, and there was no confrontation, the Central News Agency reported. [5][6][10]",
+        "韓國瑜 (Han Kuo-yu), the legislative speaker, wrote on Facebook: \"We respect judicial independence, but it is absolutely not a free pass from oversight\" (translated). [7] The 民進黨 (Democratic Progressive Party) noted that Mr. Huang had signed a 2010 open letter for a moratorium on executions and said ordinary legislation cannot overturn a constitutional ruling. [8] Mr. Huang replied that he supports carrying out executions under the law and called the attack \"cognitive warfare\" (translated). [9]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The 2024 ruling requires the unanimous agreement (一致決) of the judges at every level of the courts before a death sentence can be imposed, TVBS noted. [3] The appeals court found that the defendant had severe alcohol use disorder, a mental illness under Taiwan's mental health law, and that he was not without the possibility of rehabilitation. [5] Prosecutors filed a further appeal (上訴) on Dec. 21. [7]",
+        "A forensic psychiatrist involved in the first trial's evaluation told PTS that the appeals court reached a different verdict from the same psychiatric report without ordering a new one. [6]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "After Mr. Lai's Jan. 1 address, Mr. Huang said, the party would call supporters out again. [3] Mr. Huang said his party would propose its bill in the next session and that it would then be up to the Lai government whether it again declined to countersign or carry out a law, United Daily News reported. [9]",
+        "The Democratic Progressive Party said in its post that the opposition, which has held a legislative majority for nearly three years, had produced no review of the system, and urged the parties to sit down and discuss amendments that can be made instead of promising to overturn the ruling. [8] The psychiatrist told PTS that the law should set clearer boundaries on what evaluators can and cannot judge, so that they are not left bearing the weight of a verdict. [6]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Mr. Huang has not said what action the party would take after Jan. 1. [1][3] The scope of the parole ban has not been spelled out: Mr. Fu described it as applying when judges reduce a death sentence to life, while Mr. Chen described an amendment barring parole for life imprisonment. [1][2]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times, SETN",
+      "text": "Reported the vigil and the opposition's demands in detail, and gave prominence to the DPP's account of Mr. Huang's past support for a moratorium on executions."
+    },
+    {
+      "camp": "blue",
+      "outlets": "China Times, TVBS, United Daily News",
+      "text": "Centered the officers' families, Mr. Fu's pledge and Mr. Huang's deadline, and carried Mr. Huang's rebuttal of the DPP's charge that he had changed his position."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, PTS, Storm Media",
+      "text": "Covered the Tainan march without editorializing, raised questions about the psychiatric evidence, and reported the scuffle as the Kuomintang tried to reach the Judicial Yuan."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "傅崐萁宣布藍白推「終身監禁不得假釋」 黃國昌限賴清德元旦交代",
+      "title_en": "Fu Kun-chi announces blue-white push for life imprisonment without parole; Huang Kuo-chang gives Lai until New Year's Day to explain",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5682057",
+      "date": "2026-12-23"
+    },
+    {
+      "n": 2,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "藍白號召反廢死 傅崐萁：推動修法死刑改判不得假釋",
+      "title_en": "Blue and white rally against abolition; Fu Kun-chi: amend law so commuted death sentences carry no parole",
+      "url": "https://www.chinatimes.com/realtimenews/20261223004647-260407",
+      "date": "2026-12-23"
+    },
+    {
+      "n": 3,
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "憲判8號死刑難關重重！黃國昌要求賴清德元旦提補救措施：下次不會只靜坐",
+      "title_en": "Ruling No. 8 makes death sentences hard; Huang Kuo-chang demands Lai offer remedies on New Year's Day: next time we won't just sit",
+      "url": "https://news.tvbs.com.tw/politics/4069737",
+      "date": "2026-12-23"
+    },
+    {
+      "n": 4,
+      "outlet": "Storm Media",
+      "lean": "independent",
+      "title": "「我只是想幫弟弟放一朵花」　殉職警凃明誠二姐司法院前獻花受阻！現場一度爆衝突",
+      "title_en": "\"I just want to lay a flower for my brother\": slain officer's sister blocked from laying flowers at Judicial Yuan; brief scuffle",
+      "url": "https://www.storm.mg/article/11193939",
+      "date": "2026-12-23"
+    },
+    {
+      "n": 5,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "殺警案林信吾二審逃死　台南藍營遊行抗議未釀衝突",
+      "title_en": "Police killer spared death on appeal; Kuomintang march in Tainan passes without clashes",
+      "url": "https://www.cna.com.tw/news/asoc/202612230323.aspx",
+      "date": "2026-12-23"
+    },
+    {
+      "n": 6,
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "殺警案二審未重新精神鑑定 同一份報告判決不同引爭議",
+      "title_en": "Appeals court ordered no new psychiatric evaluation in police killings case; different verdict from same report draws dispute",
+      "url": "https://news.pts.org.tw/article/841341",
+      "date": "2026-12-23"
+    },
+    {
+      "n": 7,
+      "outlet": "Storm Media",
+      "lean": "independent",
+      "title": "韓國瑜為殺警案發聲　「司法獨立不是免死金牌」：加害者更生可審酌，殉職員警的人生如何衡量？",
+      "title_en": "Han Kuo-yu speaks on police killings case: judicial independence is not a pass from oversight",
+      "url": "https://www.storm.mg/article/11193936",
+      "date": "2026-12-23"
+    },
+    {
+      "n": 8,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "昔簽暫停死刑公開信！ 民進黨翻出3大紀錄打臉黃國昌：昨日今非又一樁",
+      "title_en": "Signed moratorium letter: DPP cites three records against Huang Kuo-chang",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5681614",
+      "date": "2026-12-23"
+    },
+    {
+      "n": 9,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "民進黨指死刑立場轉彎 黃國昌反嗆認知作戰：彷彿忘記邁向執政第11年",
+      "title_en": "DPP says Huang changed stance on death penalty; Huang calls it cognitive warfare",
+      "url": "https://udn.com/news/story/6656/9958549",
+      "date": "2026-12-23"
+    },
+    {
+      "n": 10,
+      "outlet": "SETN (carrying a Central News Agency report)",
+      "lean": "green",
+      "title": "殺警案林信吾二審逃死　台南藍營遊行抗議未釀衝突",
+      "title_en": "Police killer spared death on appeal; Kuomintang march in Tainan passes without clashes",
+      "url": "https://www.setn.com/news/1960697",
+      "date": "2026-12-23"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "國民黨",
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "Kuomintang (KMT), the main opposition party (blue camp)."
+    },
+    {
+      "zh": "民眾黨",
+      "pinyin": "mín zhòng dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄓㄨㄥˋ ㄉㄤˇ",
+      "en": "Taiwan People's Party",
+      "note": "Taiwan People's Party (TPP), the smaller opposition party (white camp)."
+    },
+    {
+      "zh": "司法院",
+      "pinyin": "Sī fǎ Yuàn",
+      "zhuyin": "ㄙ ㄈㄚˇ ㄩㄢˋ",
+      "en": "Judicial Yuan",
+      "note": "The branch of government that runs Taiwan's courts."
+    },
+    {
+      "zh": "法務部",
+      "pinyin": "fǎ wù bù",
+      "zhuyin": "ㄈㄚˇ ㄨˋ ㄅㄨˋ",
+      "en": "Justice Ministry",
+      "note": "Ministry of Justice."
+    },
+    {
+      "zh": "假釋",
+      "pinyin": "jiǎ shì",
+      "zhuyin": "ㄐㄧㄚˇ ㄕˋ",
+      "en": "parole",
+      "note": "Early conditional release from prison."
+    },
+    {
+      "zh": "傅崐萁",
+      "pinyin": "fù kūn qí",
+      "zhuyin": "ㄈㄨˋ ㄎㄨㄣ ㄑㄧˊ",
+      "en": "Fu Kun-chi",
+      "note": "Kuomintang legislator from Hualien and leader of the party's legislative caucus."
+    },
+    {
+      "zh": "死刑",
+      "pinyin": "sǐ xíng",
+      "zhuyin": "ㄙˇ ㄒㄧㄥˊ",
+      "en": "death penalty",
+      "note": "Capital punishment, which Taiwan retains."
+    },
+    {
+      "zh": "無期徒刑",
+      "pinyin": "wú qí tú xíng",
+      "zhuyin": "ㄨˊ ㄑㄧˊ ㄊㄨˊ ㄒㄧㄥˊ",
+      "en": "life imprisonment",
+      "note": "A life sentence."
+    },
+    {
+      "zh": "陳清龍",
+      "pinyin": "chén qīng lóng",
+      "zhuyin": "ㄔㄣˊ ㄑㄧㄥ ㄌㄨㄥˊ",
+      "en": "Chen Ching-lung",
+      "note": "Taiwan People's Party legislator and the party's legislative caucus whip."
+    },
+    {
+      "zh": "司法及法制委員會",
+      "pinyin": "sī fǎ jí fǎ zhì wěi yuán huì",
+      "zhuyin": "ㄙ ㄈㄚˇ ㄐㄧˊ ㄈㄚˇ ㄓˋ ㄨㄟˇ ㄩㄢˊ ㄏㄨㄟˋ",
+      "en": "Judiciary and Organic Laws and Statutes Committee",
+      "note": "The legislative committee that reviews criminal law and court bills."
+    },
+    {
+      "zh": "刑法",
+      "pinyin": "xíng fǎ",
+      "zhuyin": "ㄒㄧㄥˊ ㄈㄚˇ",
+      "en": "Criminal Code",
+      "note": "Taiwan's main law defining crimes and punishments."
+    },
+    {
+      "zh": "黃國昌",
+      "pinyin": "huáng guó chāng",
+      "zhuyin": "ㄏㄨㄤˊ ㄍㄨㄛˊ ㄔㄤ",
+      "en": "Huang Kuo-chang",
+      "note": "Chairman of the Taiwan People's Party."
+    },
+    {
+      "zh": "賴清德",
+      "pinyin": "lài qīng dé",
+      "zhuyin": "ㄌㄞˋ ㄑㄧㄥ ㄉㄜˊ",
+      "en": "Lai Ching-te",
+      "note": "President of Taiwan and chairman of the Democratic Progressive Party."
+    },
+    {
+      "zh": "元旦文告",
+      "pinyin": "yuán dàn wén gào",
+      "zhuyin": "ㄩㄢˊ ㄉㄢˋ ㄨㄣˊ ㄍㄠˋ",
+      "en": "New Year's Day address",
+      "note": "The president's annual policy speech on Jan. 1."
+    },
+    {
+      "zh": "憲法法庭",
+      "pinyin": "Xiànfǎ Fǎtíng",
+      "zhuyin": "ㄒㄧㄢˋ ㄈㄚˇ ㄈㄚˇ ㄊㄧㄥˊ",
+      "en": "Constitutional Court",
+      "note": "Taiwan's constitutional tribunal, made up of the grand justices."
+    },
+    {
+      "zh": "台灣高等法院台南分院",
+      "pinyin": "tái wān gāo děng fǎ yuàn tái nán fēn yuàn",
+      "zhuyin": "ㄊㄞˊ ㄨㄢ ㄍㄠ ㄉㄥˇ ㄈㄚˇ ㄩㄢˋ ㄊㄞˊ ㄋㄢˊ ㄈㄣ ㄩㄢˋ",
+      "en": "Tainan Branch of the Taiwan High Court",
+      "note": "The appeals court for cases from Tainan and nearby areas."
+    },
+    {
+      "zh": "韓國瑜",
+      "pinyin": "hán guó yú",
+      "zhuyin": "ㄏㄢˊ ㄍㄨㄛˊ ㄩˊ",
+      "en": "Han Kuo-yu",
+      "note": "Speaker of the Legislative Yuan, Kuomintang."
+    },
+    {
+      "zh": "民進黨",
+      "pinyin": "mín jìn dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ",
+      "en": "Democratic Progressive Party",
+      "note": "Democratic Progressive Party, Taiwan's governing party (green camp)."
+    },
+    {
+      "zh": "一致決",
+      "pinyin": "yí zhì jué",
+      "zhuyin": "ㄧˊ ㄓˋ ㄐㄩㄝˊ",
+      "en": "unanimous decision",
+      "note": "A decision all judges on a panel must agree to."
+    },
+    {
+      "zh": "上訴",
+      "pinyin": "shàng sù",
+      "zhuyin": "ㄕㄤˋ ㄙㄨˋ",
+      "en": "appeal",
+      "note": "To take a court ruling to a higher court."
+    }
+  ],
+  "chart": null
+}

@@ -1,0 +1,684 @@
+{
+  "date": "2026-12-23",
+  "week": "2026-12-21",
+  "summaries": {
+    "all": "The links cover the council speaker contests before Dec. 25, the second day of heavy stock losses over U.S. chip export curbs, the opposition's death-penalty vigil and the cash handout schedule. They also include a reshuffle of Taiwan's top generals, a Chinese air and naval patrol, post-election vote-buying cases and a deadly fire in Tainan.",
+    "politics": "Speaker races in Taipei, Taichung, Kaohsiung, Tainan and New Taipei, the opposition's vigil over the police killings ruling, the handout timetable and the budget dispute, and by-election and corruption cases.",
+    "economy": "The Taiex's 3.6 percent fall, Trump's doubts about the chip bill, China's possible rare earth response, the stabilization fund, and record retail and industrial figures.",
+    "cross-strait": "A Chinese joint combat readiness patrol, the army and air force command change, reservist training and Mainland Affairs Council responses on Jimmy Lai, veterans and Pingtan.",
+    "society": "Vote-buying detentions, a fatal fire in housing for migrant workers, the minimum wage, advance medical decisions and health insurance changes.",
+    "culture": "Sports Elite Awards and Taiwanese singers booked for Chinese New Year's Eve shows."
+  },
+  "links": [
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "北市正副議長選舉　陳炳甫：22名國民黨議員反對藍白合",
+      "title_en": "Taipei speaker election: Chen Ping-fu says 22 Kuomintang councilors oppose blue-white cooperation",
+      "url": "https://www.cna.com.tw/news/aloc/202612230282.aspx",
+      "date": "2026-12-23",
+      "note": "Source for: Kuomintang councilors in Taipei reject sharing the council leadership with the Taiwan People's Party before Friday's votes"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "會張志豪談北市正副議長選舉　蔣萬安：盼有圓滿結果",
+      "title_en": "After meeting Chang Chih-hao on the Taipei speaker election, Chiang Wan-an hopes for a satisfactory result",
+      "url": "https://www.cna.com.tw/news/aloc/202612230247.aspx",
+      "date": "2026-12-23",
+      "note": "Source for: Kuomintang councilors in Taipei reject sharing the council leadership with the Taiwan People's Party before Friday's votes"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "北市議長藍白合卡關！黃國昌喊自提 周軒：民眾黨恐被丟包",
+      "title_en": "Blue-white deal on Taipei speaker stalls; Huang Kuo-chang says party will field its own; commentator says TPP may be dumped",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5681941",
+      "date": "2026-12-23",
+      "note": "Source for: Kuomintang councilors in Taipei reject sharing the council leadership with the Taiwan People's Party before Friday's votes"
+    },
+    {
+      "beat": "politics",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "有人跑票！陳炳甫曝藍議員三人改支持議長藍白合　這兩人全說了",
+      "title_en": "Chen Ping-fu says three Kuomintang councilors now back a blue-white deal on the speakership; two speak out",
+      "url": "https://news.tvbs.com.tw/politics/4069689",
+      "date": "2026-12-23",
+      "note": "Source for: Kuomintang councilors in Taipei reject sharing the council leadership with the Taiwan People's Party before Friday's votes"
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "陳炳甫稱藍22人反對北市正副議長合作  白營：溝通到最後一刻",
+      "title_en": "Chen Ping-fu says 22 Kuomintang councilors oppose cooperation; TPP says it will talk until the last moment",
+      "url": "https://www.chinatimes.com/realtimenews/20261223004578-260407",
+      "date": "2026-12-23",
+      "note": "Source for: Kuomintang councilors in Taipei reject sharing the council leadership with the Taiwan People's Party before Friday's votes"
+    },
+    {
+      "beat": "politics",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "台中綠白合？黃國昌爆新潮流「開價官位」　何欣純嗆：幻想",
+      "title_en": "Green-white deal in Taichung? Huang Kuo-chang says New Tide offered posts; Ho Hsin-chun's camp calls it fantasy",
+      "url": "https://news.tvbs.com.tw/politics/4069319",
+      "date": "2026-12-23",
+      "note": "Source for: Kuomintang councilors in Taipei reject sharing the council leadership with the Taiwan People's Party before Friday's votes"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "黃國昌爆新潮流開條件談台中議會綠白合 蔡其昌：看到鬼了嗎？",
+      "title_en": "Huang Kuo-chang says New Tide offered terms for Taichung council cooperation; Tsai Chi-chang: did you see a ghost?",
+      "url": "https://udn.com/news/story/125082/9958822",
+      "date": "2026-12-23",
+      "note": "Source for: Kuomintang councilors in Taipei reject sharing the council leadership with the Taiwan People's Party before Friday's votes"
+    },
+    {
+      "beat": "politics",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "黃國昌再爆蔡其昌傳話談台中綠白合！蔡不認怒開嗆：看到鬼嗎？",
+      "title_en": "Huang Kuo-chang says Tsai Chi-chang passed on Taichung offer; Tsai denies it",
+      "url": "https://news.tvbs.com.tw/politics/4069718",
+      "date": "2026-12-23",
+      "note": "Source for: Kuomintang councilors in Taipei reject sharing the council leadership with the Taiwan People's Party before Friday's votes"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "新潮流通吃！康裕成搭配張勝富 出戰高雄議長副議長",
+      "title_en": "New Tide takes all: Kang Yu-cheng and a New Tide councilor to run for Kaohsiung speaker and deputy",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5682007",
+      "date": "2026-12-23",
+      "note": "Source for: Kuomintang councilors in Taipei reject sharing the council leadership with the Taiwan People's Party before Friday's votes"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台南議會龍頭之爭　陳亭妃：尊重黨中央最後決定",
+      "title_en": "Tainan council leadership fight: Chen Ting-fei says she respects the party's final decision",
+      "url": "https://www.cna.com.tw/news/aloc/202612230337.aspx",
+      "date": "2026-12-23",
+      "note": "Source for: Kuomintang councilors in Taipei reject sharing the council leadership with the Taiwan People's Party before Friday's votes"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "民進黨台南議長重大轉折 陳亭妃求全整合13席：支持黨中央",
+      "title_en": "Turn in DPP's Tainan speaker race: Chen Ting-fei brings 13 councilors behind party leadership",
+      "url": "https://udn.com/news/story/125082/9958252",
+      "date": "2026-12-23",
+      "note": "Source for: Kuomintang councilors in Taipei reject sharing the council leadership with the Taiwan People's Party before Friday's votes"
+    },
+    {
+      "beat": "politics",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "賴清德撂狠話防跑票！正副議長選舉若違紀將嚴懲　點名縣市長扛責任",
+      "title_en": "Lai warns against defections in speaker votes, says violators will be punished and mayors must take responsibility",
+      "url": "https://news.tvbs.com.tw/politics/4069661",
+      "date": "2026-12-23",
+      "note": "Source for: Kuomintang councilors in Taipei reject sharing the council leadership with the Taiwan People's Party before Friday's votes"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "白營陳世軒殺出爭新北副議長 藍：蔣根煌搭配陳鴻源來努力",
+      "title_en": "TPP councilor enters New Taipei deputy speaker race; Kuomintang still backs Chiang Ken-huang and Chen Hung-yuan",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5682000",
+      "date": "2026-12-23",
+      "note": "Source for: Kuomintang councilors in Taipei reject sharing the council leadership with the Taiwan People's Party before Friday's votes"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Huang Kuo-chang re-elected to four-year term as TPP chair",
+      "title_en": "Huang Kuo-chang re-elected to four-year term as TPP chair",
+      "url": "https://focustaiwan.tw/politics/202612230015",
+      "date": "2026-12-23",
+      "note": "Source for: Kuomintang councilors in Taipei reject sharing the council leadership with the Taiwan People's Party before Friday's votes"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Taiex drops nearly 1,400 points after Nvidia credit downgrade",
+      "title_en": "Taiex drops nearly 1,400 points after Nvidia credit downgrade",
+      "url": "https://focustaiwan.tw/business/202612230016",
+      "date": "2026-12-23",
+      "note": "Source for: Taiwan stocks fall 3.6 percent after an Nvidia downgrade; Trump warns the U.S. chip export bill could start a trade war"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "三大法人賣超台股32.03億元",
+      "title_en": "Three major institutional investors net sell NT$3.203 billion of Taiwan shares",
+      "url": "https://www.cna.com.tw/news/afe/202612230183.aspx",
+      "date": "2026-12-23",
+      "note": "Source for: Taiwan stocks fall 3.6 percent after an Nvidia downgrade; Trump warns the U.S. chip export bill could start a trade war"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Economic Daily News",
+      "lean": "blue",
+      "title": "台股連兩日跌2,249點 AI 股怎麼操作？分析師揭年底3原則",
+      "title_en": "Taiex falls 2,249 points in two days; how to handle AI stocks? Analyst gives three year-end rules",
+      "url": "https://money.udn.com/money/story/5607/9958412",
+      "date": "2026-12-23",
+      "note": "Source for: Taiwan stocks fall 3.6 percent after an Nvidia downgrade; Trump warns the U.S. chip export bill could start a trade war"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "華爾街日報：川普稱美中目前往來順利　晶片管制恐致大規模貿易戰",
+      "title_en": "Wall Street Journal: Trump says U.S.-China ties are going well and chip controls could cause a large-scale trade war",
+      "url": "https://www.cna.com.tw/news/aopl/202612230321.aspx",
+      "date": "2026-12-23",
+      "note": "Source for: Taiwan stocks fall 3.6 percent after an Nvidia downgrade; Trump warns the U.S. chip export bill could start a trade war"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Storm Media",
+      "lean": "independent",
+      "title": "「美國跟中國處得很好，台灣也沒被攻擊！」川普表態反對晶片管制法案，警告恐爆大規模貿易戰",
+      "title_en": "\"We get along with China and Taiwan hasn't been attacked\": Trump opposes chip control bill, warns of large-scale trade war",
+      "url": "https://www.storm.mg/article/11193911",
+      "date": "2026-12-23",
+      "note": "Source for: Taiwan stocks fall 3.6 percent after an Nvidia downgrade; Trump warns the U.S. chip export bill could start a trade war"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Reuters (as carried by the Central News Agency)",
+      "lean": "international",
+      "title": "路透：中國考慮擴大稀土出口管制　報復美國晶片法案",
+      "title_en": "Reuters: China considers expanding rare earth export controls in retaliation for U.S. chip bill",
+      "url": "https://www.cna.com.tw/news/aopl/202612230339.aspx",
+      "date": "2026-12-23",
+      "note": "Source for: Taiwan stocks fall 3.6 percent after an Nvidia downgrade; Trump warns the U.S. chip export bill could start a trade war"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "大摩經濟學家：中美科技博弈　北京「稀土牌」有用",
+      "title_en": "Morgan Stanley economist: in the U.S.-China tech contest, Beijing's rare earth card works",
+      "url": "https://www.cna.com.tw/news/acn/202612230271.aspx",
+      "date": "2026-12-23",
+      "note": "Source for: Taiwan stocks fall 3.6 percent after an Nvidia downgrade; Trump warns the U.S. chip export bill could start a trade war"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Legislative committee approves doubling stabilization fund to NT$1 trillion",
+      "title_en": "Legislative committee approves doubling stabilization fund to NT$1 trillion",
+      "url": "https://focustaiwan.tw/business/202612230013",
+      "date": "2026-12-23",
+      "note": "Source for: Taiwan stocks fall 3.6 percent after an Nvidia downgrade; Trump warns the U.S. chip export bill could start a trade war"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "國安基金：前3次護盤處分後淨利益186億元　並無虧損",
+      "title_en": "Stabilization fund: first three interventions netted NT$18.6 billion, no losses",
+      "url": "https://www.cna.com.tw/news/afe/202612230342.aspx",
+      "date": "2026-12-23",
+      "note": "Source for: Taiwan stocks fall 3.6 percent after an Nvidia downgrade; Trump warns the U.S. chip export bill could start a trade war"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "國安基金闢謠：9次護盤均獲利  合計繳庫664億",
+      "title_en": "Stabilization fund rebuts rumors: all nine interventions profitable, NT$66.4 billion paid to treasury",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5682026",
+      "date": "2026-12-23",
+      "note": "Source for: Taiwan stocks fall 3.6 percent after an Nvidia downgrade; Trump warns the U.S. chip export bill could start a trade war"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "Reactions to new US chip curbs mixed",
+      "title_en": "Reactions to new US chip curbs mixed",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/23/2003869942",
+      "date": "2026-12-23",
+      "note": "Source for: Taiwan stocks fall 3.6 percent after an Nvidia downgrade; Trump warns the U.S. chip export bill could start a trade war"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "傅崐萁宣布藍白推「終身監禁不得假釋」 黃國昌限賴清德元旦交代",
+      "title_en": "Fu Kun-chi announces blue-white push for life imprisonment without parole; Huang Kuo-chang gives Lai until New Year's Day to explain",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5682057",
+      "date": "2026-12-23",
+      "note": "Source for: Opposition parties hold a vigil over the police killings ruling and set Lai a New Year's Day deadline"
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "藍白號召反廢死 傅崐萁：推動修法死刑改判不得假釋",
+      "title_en": "Blue and white rally against abolition; Fu Kun-chi: amend law so commuted death sentences carry no parole",
+      "url": "https://www.chinatimes.com/realtimenews/20261223004647-260407",
+      "date": "2026-12-23",
+      "note": "Source for: Opposition parties hold a vigil over the police killings ruling and set Lai a New Year's Day deadline"
+    },
+    {
+      "beat": "politics",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "憲判8號死刑難關重重！黃國昌要求賴清德元旦提補救措施：下次不會只靜坐",
+      "title_en": "Ruling No. 8 makes death sentences hard; Huang Kuo-chang demands Lai offer remedies on New Year's Day: next time we won't just sit",
+      "url": "https://news.tvbs.com.tw/politics/4069737",
+      "date": "2026-12-23",
+      "note": "Source for: Opposition parties hold a vigil over the police killings ruling and set Lai a New Year's Day deadline"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Storm Media",
+      "lean": "independent",
+      "title": "「我只是想幫弟弟放一朵花」　殉職警凃明誠二姐司法院前獻花受阻！現場一度爆衝突",
+      "title_en": "\"I just want to lay a flower for my brother\": slain officer's sister blocked from laying flowers at Judicial Yuan; brief scuffle",
+      "url": "https://www.storm.mg/article/11193939",
+      "date": "2026-12-23",
+      "note": "Source for: Opposition parties hold a vigil over the police killings ruling and set Lai a New Year's Day deadline"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "殺警案林信吾二審逃死　台南藍營遊行抗議未釀衝突",
+      "title_en": "Police killer spared death on appeal; Kuomintang march in Tainan passes without clashes",
+      "url": "https://www.cna.com.tw/news/asoc/202612230323.aspx",
+      "date": "2026-12-23",
+      "note": "Source for: Opposition parties hold a vigil over the police killings ruling and set Lai a New Year's Day deadline"
+    },
+    {
+      "beat": "politics",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "殺警案二審未重新精神鑑定 同一份報告判決不同引爭議",
+      "title_en": "Appeals court ordered no new psychiatric evaluation in police killings case; different verdict from same report draws dispute",
+      "url": "https://news.pts.org.tw/article/841341",
+      "date": "2026-12-23",
+      "note": "Source for: Opposition parties hold a vigil over the police killings ruling and set Lai a New Year's Day deadline"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Storm Media",
+      "lean": "independent",
+      "title": "韓國瑜為殺警案發聲　「司法獨立不是免死金牌」：加害者更生可審酌，殉職員警的人生如何衡量？",
+      "title_en": "Han Kuo-yu speaks on police killings case: judicial independence is not a pass from oversight",
+      "url": "https://www.storm.mg/article/11193936",
+      "date": "2026-12-23",
+      "note": "Source for: Opposition parties hold a vigil over the police killings ruling and set Lai a New Year's Day deadline"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "昔簽暫停死刑公開信！ 民進黨翻出3大紀錄打臉黃國昌：昨日今非又一樁",
+      "title_en": "Signed moratorium letter: DPP cites three records against Huang Kuo-chang",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5681614",
+      "date": "2026-12-23",
+      "note": "Source for: Opposition parties hold a vigil over the police killings ruling and set Lai a New Year's Day deadline"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "民進黨指死刑立場轉彎 黃國昌反嗆認知作戰：彷彿忘記邁向執政第11年",
+      "title_en": "DPP says Huang changed stance on death penalty; Huang calls it cognitive warfare",
+      "url": "https://udn.com/news/story/6656/9958549",
+      "date": "2026-12-23",
+      "note": "Source for: Opposition parties hold a vigil over the police killings ruling and set Lai a New Year's Day deadline"
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN (carrying a Central News Agency report)",
+      "lean": "green",
+      "title": "殺警案林信吾二審逃死　台南藍營遊行抗議未釀衝突",
+      "title_en": "Police killer spared death on appeal; Kuomintang march in Tainan passes without clashes",
+      "url": "https://www.setn.com/news/1960697",
+      "date": "2026-12-23",
+      "note": "Source for: Opposition parties hold a vigil over the police killings ruling and set Lai a New Year's Day deadline"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "普發1萬時程出爐　財部：5管道領取、1/20起分流登記",
+      "title_en": "NT$10,000 handout schedule set; finance ministry: five ways to collect, staggered registration from Jan. 20",
+      "url": "https://www.cna.com.tw/news/afe/202612230309.aspx",
+      "date": "2026-12-23",
+      "note": "Source for: Registration for the NT$10,000 cash handout opens Jan. 20, with first payments on Jan. 26, while the rest of the budget remains in committee"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "Online registration for NT$10,000 handout to open Jan. 20",
+      "title_en": "Online registration for NT$10,000 handout to open Jan. 20",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/23/2003869975",
+      "date": "2026-12-23",
+      "note": "Source for: Registration for the NT$10,000 cash handout opens Jan. 20, with first payments on Jan. 26, while the rest of the budget remains in committee"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "普發1萬明年1/20上網登記  財長：近6成過年前可以領到",
+      "title_en": "NT$10,000 handout online registration from Jan. 20; finance minister: nearly 60 percent can be paid before the New Year",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5681192",
+      "date": "2026-12-23",
+      "note": "Source for: Registration for the NT$10,000 cash handout opens Jan. 20, with first payments on Jan. 26, while the rest of the budget remains in committee"
+    },
+    {
+      "beat": "politics",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "「普發1萬」大紅包來了！行政院：1/20上網預登記、1/26開始領",
+      "title_en": "NT$10,000 handout coming: cabinet says online pre-registration from Jan. 20, payments from Jan. 26",
+      "url": "https://news.tvbs.com.tw/politics/4069220",
+      "date": "2026-12-23",
+      "note": "Source for: Registration for the NT$10,000 cash handout opens Jan. 20, with first payments on Jan. 26, while the rest of the budget remains in committee"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "再呼籲立院 賴總統：盡速通過明年度總預算案",
+      "title_en": "Lai again urges legislature to pass next year's general budget quickly",
+      "url": "https://udn.com/news/story/6656/9958153",
+      "date": "2026-12-23",
+      "note": "Source for: Registration for the NT$10,000 cash handout opens Jan. 20, with first payments on Jan. 26, while the rest of the budget remains in committee"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "年前普發1萬卻有遺憾 賴清德喊話：盼立院加速通過總預算",
+      "title_en": "Handout before New Year, but with regret: Lai urges legislature to speed up the general budget",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5681651",
+      "date": "2026-12-23",
+      "note": "Source for: Registration for the NT$10,000 cash handout opens Jan. 20, with first payments on Jan. 26, while the rest of the budget remains in committee"
+    },
+    {
+      "beat": "politics",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "行政院公布普發現金1萬規劃 明年1/20登記、1/26領取",
+      "title_en": "Cabinet announces NT$10,000 handout plan: registration Jan. 20, payment Jan. 26",
+      "url": "https://news.pts.org.tw/article/841208",
+      "date": "2026-12-23",
+      "note": "Source for: Registration for the NT$10,000 cash handout opens Jan. 20, with first payments on Jan. 26, while the rest of the budget remains in committee"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "18架次共機越中線配合共艦戰備警巡　國軍嚴密監控",
+      "title_en": "18 Chinese aircraft cross the median line in a 'joint combat readiness patrol'",
+      "url": "https://www.cna.com.tw/news/aipl/202612230276.aspx",
+      "date": "2026-12-23",
+      "note": "The defence ministry said 22 Chinese aircraft flew out from noon, 18 of them crossing the median line, alongside warships."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "22架次共機來亂 共軍又喊「聯合戰備警巡」",
+      "title_en": "22 Chinese aircraft harass Taiwan as PLA declares another joint combat readiness patrol",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5681841",
+      "date": "2026-12-23",
+      "note": "The same patrol, with the aircraft types the ministry detected."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "複合式威脅成常態　賴總統籲整合三軍戰力",
+      "title_en": "Hybrid threats are the norm; Lai urges integration of the armed forces",
+      "url": "https://www.cna.com.tw/news/aipl/202612230306.aspx",
+      "date": "2026-12-23",
+      "note": "Lai promoted generals and urged them to think beyond single services as the army and air force got new commanders."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "President Lai appoints new military strategy advisors",
+      "title_en": "President Lai appoints new military strategy advisors",
+      "url": "https://focustaiwan.tw/politics/202612230006",
+      "date": "2026-12-23",
+      "note": "The vice minister for armaments and the air force commander became presidential strategy advisers in a top-level reshuffle."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "賴總統核定國軍上將人事 呂坤修接軍備副部長、陸空軍司令換人",
+      "title_en": "Lai approves generals' reshuffle: Lu Kun-hsiu becomes vice minister for armaments, army and air force chiefs change",
+      "url": "https://udn.com/news/story/10930/9957175",
+      "date": "2026-12-23",
+      "note": "Backgrounds of the new army commander and the new executive deputy chief of the general staff."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "主持將官晉任典禮！賴總統：以整體防衛需求為核心 整合三軍戰力",
+      "title_en": "At promotion ceremony, Lai says overall defence needs must be the core",
+      "url": "https://udn.com/news/story/10930/9958551",
+      "date": "2026-12-23",
+      "note": "Lai's account of each outgoing commander's record, including drones and air defence."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "Defense ministry details expanded reservist training",
+      "title_en": "Defense ministry details expanded reservist training",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/23/2003869944",
+      "date": "2026-12-23",
+      "note": "Reservist training will call up 214,000 people, with NT$10,000 for a voluntary fifth recall."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "全社會防衛韌性會議24日登場　明年防災士拚40萬人",
+      "title_en": "Whole-of-society resilience meeting on Dec. 24; target of 400,000 trained disaster responders next year",
+      "url": "https://www.cna.com.tw/news/aipl/202612230245.aspx",
+      "date": "2026-12-23",
+      "note": "Seven ministries will report on civil defence; disaster-responder training passed 200,000 this year."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "傳黎智英因病住院  陸委會呼籲港府對外說明",
+      "title_en": "Jimmy Lai reportedly hospitalised; Mainland Affairs Council urges Hong Kong to explain",
+      "url": "https://www.cna.com.tw/news/acn/202612230292.aspx",
+      "date": "2026-12-23",
+      "note": "The council called again for the jailed publisher's release."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "持退伍軍人證赴陸旅遊可享優待？陸委會：已有9人遭中共留置盤查",
+      "title_en": "Discounts in China for veterans' cards? MAC says nine retired officers have been detained for questioning",
+      "url": "https://www.cna.com.tw/news/acn/202612230320.aspx",
+      "date": "2026-12-23",
+      "note": "The council called the discounts a united-front tactic and warned travellers."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "北京擴大平潭免稅政策  陸委會：拉攏台商赴陸需警惕投資風險",
+      "title_en": "Beijing widens Pingtan tax exemptions; MAC warns Taiwanese investors of risks",
+      "url": "https://www.cna.com.tw/news/acn/202612230317.aspx",
+      "date": "2026-12-23",
+      "note": "New tax rules for Pingtan island take effect Jan. 1."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "綠營立委補選盤點人選　蘇治芬翁章梁陳世凱獲點名",
+      "title_en": "DPP weighs by-election candidates, including a former Yunlin magistrate, the Chiayi County magistrate and the transport minister",
+      "url": "https://www.cna.com.tw/news/aipl/202612230312.aspx",
+      "date": "2026-12-23",
+      "note": "The DPP's coordinating group held its first meeting before the March 13 legislative by-elections."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "林姿妙長子涉信大案交保　新科議員就職前免羈押",
+      "title_en": "Yilan magistrate's eldest son released on bail in cement bribery case",
+      "url": "https://www.cna.com.tw/news/asoc/202612230350.aspx",
+      "date": "2026-12-23",
+      "note": "Prosecutors suspect the magistrate's family took more than NT$20 million in disguised bribes."
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "嘉義縣議員與議員當選人父子涉賄選　檢聲押獲准",
+      "title_en": "Chiayi County councilor and councilor-elect son detained in vote-buying case",
+      "url": "https://www.cna.com.tw/news/asoc/202612230328.aspx",
+      "date": "2026-12-23",
+      "note": "A court ordered both held incommunicado in a post-election vote-buying probe."
+    },
+    {
+      "beat": "society",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "台南鐵皮屋民宅火警釀3死6傷 34名租客多為外籍移工",
+      "title_en": "Fire in Tainan sheet-metal building kills three, injures six; most of 34 tenants were migrant workers",
+      "url": "https://news.pts.org.tw/article/841342",
+      "date": "2026-12-23",
+      "note": "The building had not filed public safety inspections and will be fined."
+    },
+    {
+      "beat": "society",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "最低工資明年將調升至30900元 勞動部擬提高薪資揭露門檻",
+      "title_en": "Minimum wage rises to NT$30,900 next year; labor ministry plans higher pay-disclosure threshold",
+      "url": "https://news.pts.org.tw/article/841335",
+      "date": "2026-12-23",
+      "note": "Labour ministry pay measures, set against average starting salaries."
+    },
+    {
+      "beat": "society",
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "Amendments to advance medical decisions pass",
+      "title_en": "Amendments to advance medical decisions pass",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/23/2003869943",
+      "date": "2026-12-23",
+      "note": "Doctors must honour patients' advance decisions, which family members cannot override."
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "衛福部盤點71項手術　2027年擬推當日住院手術給付",
+      "title_en": "Health ministry lists 71 surgeries for same-day admission coverage in 2027",
+      "url": "https://www.cna.com.tw/news/aipl/202612230243.aspx",
+      "date": "2026-12-23",
+      "note": "Same-day surgery would count as admission, a change that affects insurance claims."
+    },
+    {
+      "beat": "society",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Taiwan revises morning-after pill trial plan, lowers proposed age limit to 16",
+      "title_en": "Taiwan revises morning-after pill trial plan, lowers proposed age limit to 16",
+      "url": "https://focustaiwan.tw/society/202612230019",
+      "date": "2026-12-23",
+      "note": "The drug regulator would allow over-the-counter sale from age 16."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "遭網路攻擊　研華：啟動應變機制、未影響營運",
+      "title_en": "Advantech hit by cyberattack, says operations unaffected",
+      "url": "https://www.cna.com.tw/news/afe/202612230348.aspx",
+      "date": "2026-12-23",
+      "note": "The industrial computer maker disclosed a security incident and said it had contained it."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "11月零售營收創高、餐飲轉負成長　經部：消費力道仍平穩",
+      "title_en": "November retail sales hit a record while restaurant sales fall",
+      "url": "https://www.cna.com.tw/news/afe/202612230344.aspx",
+      "date": "2026-12-23",
+      "note": "Retail sales reached NT$448.2 billion, up 0.4 percent from a year earlier."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "AI drives 33rd consecutive month of industrial production growth",
+      "title_en": "AI drives 33rd consecutive month of industrial production growth",
+      "url": "https://focustaiwan.tw/business/202612230020",
+      "date": "2026-12-23",
+      "note": "Industrial output rose nearly 30 percent in November from a year earlier."
+    },
+    {
+      "beat": "economy",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "墨西哥擬部分對美順差轉台 經部：未必符美原產地認定標準",
+      "title_en": "Mexico seeks to shift part of its U.S. surplus to Taiwan; ministry says it may not meet U.S. origin rules",
+      "url": "https://news.pts.org.tw/article/841334",
+      "date": "2026-12-23",
+      "note": "Mexico has talked with Taiwanese officials and electronics makers about how chips are declared."
+    },
+    {
+      "beat": "culture",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "林郁婷3度獲精英獎最佳女運動員　笑盼2028再獲獎",
+      "title_en": "Lin Yu-ting wins best female athlete at the Sports Elite Awards for a third time",
+      "url": "https://www.cna.com.tw/news/aspt/202612230269.aspx",
+      "date": "2026-12-23",
+      "note": "The boxer won after Asian Games gold this year."
+    },
+    {
+      "beat": "culture",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "7組台灣歌手赴中國跨年！徐懷鈺、任賢齊、動力火車入列「名單全曝光」",
+      "title_en": "Seven Taiwanese acts to perform at Chinese New Year's Eve galas",
+      "url": "https://ent.ltn.com.tw/news/breakingnews/5681935",
+      "date": "2026-12-23",
+      "note": "Taiwanese singers on the line-ups of seven Chinese satellite channels' countdown shows."
+    }
+  ]
+}

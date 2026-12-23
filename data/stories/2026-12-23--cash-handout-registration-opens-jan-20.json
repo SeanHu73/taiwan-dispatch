@@ -1,0 +1,257 @@
+{
+  "id": "cash-handout-registration-opens-jan-20",
+  "date": "2026-12-23",
+  "beat": "politics",
+  "headline": "Registration for the NT$10,000 cash handout opens Jan. 20, with first payments on Jan. 26, while the rest of the budget remains in committee",
+  "headline_zh": "普發1萬時程出爐　財部：5管道領取、1/20起分流登記",
+  "context": "The legislature on Dec. 18 let the cabinet spend NT$235.7 billion on a universal NT$10,000 payment before the rest of the 2027 budget is passed.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "People in Taiwan will be able to register online from Jan. 20 for the government's NT$10,000 cash handout (普發現金), and the first payments will reach bank accounts on Jan. 26, ahead of the Lunar New Year, the 財政部 (Ministry of Finance) said on Dec. 23. [1][2]",
+        "Online pre-registration (預登記) will run from Jan. 20 to Jan. 24, staggered by the last digit of each person's national ID or residence permit number, and registration will open to everyone from Jan. 25. People in designated remote areas (偏鄉) can be registered from Jan. 8 to Jan. 12. [1] Withdrawals in cash at ATMs will open on Feb. 15 and at post offices on Feb. 22. [1][3] Recipients can choose among five methods: deposit after registration (登記入帳), direct deposit, ATM withdrawal, post office withdrawal and distribution from local rosters. [1]",
+        "莊翠雲 (Chuang Tsui-yun), the finance minister, told the legislature's 財政委員會 (Finance Committee) that in the previous handout 4.58 million people, or 20 percent, were paid by direct deposit and 9.03 million, or 38.65 percent, after registering, so nearly 60 percent could be paid before the holiday. [2][3] She said opening ATM withdrawals before the holiday, when demand for cash and new banknotes is high, could cause disorder. [2][3]",
+        "Eligibility follows the handouts of 2023 and 2025: it covers nationals with household registration, nationals without it who hold residence permits, foreigners with permanent residency, spouses of Taiwanese nationals from China, Hong Kong, Macau or other countries who hold residence permits, and government staff posted abroad and their dependents with Taiwanese nationality. [2][3] The ministry said payments had not yet begun, warned that scammers were already exploiting the program, and said the 行政院 (cabinet) would announce the official website at a news conference in early January. [1][2]",
+        "The rest of the 2027 general budget (總預算) is still in committee. 張惇涵 (Xavier Chang), the cabinet secretary-general, said 94 percent of it had yet to be reviewed. [4][7] President 賴清德 (Lai Ching-te), speaking as chairman of the 民進黨 (Democratic Progressive Party), urged the legislature to speed up, and 蔡其昌 (Tsai Chi-chang), the party's caucus whip, told the meeting, according to participants, that only four of the eight standing committees had finished their reviews and that passage by Dec. 31 was impossible, the Liberty Times reported. [5][6]",
+        "賴士葆 (Lai Shyh-bao), a 國民黨 (Kuomintang) legislator, said the committees were reviewing the budget almost every week and suggested that Mr. Lai order the DPP's committee conveners to schedule budget reviews every day. 范雲 (Fan Yun), the DPP caucus secretary-general, said every committee's agenda had been pushed back because the opposition had earlier stalled the budget. [7]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The legislature voted on Dec. 18, with the Kuomintang's numbers, to allow advance use (先行動支) of NT$235.7 billion for the handout, which the government calls \"AI dividends shared by all\" (translated). The 民眾黨 (Taiwan People's Party)'s eight legislators voted against, and the 40 DPP legislators present abstained, the Liberty Times reported. [1][6] The cabinet received the legislature's letter of consent on Dec. 23. [1]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Mr. Tsai said that finishing the second and third readings by Jan. 31 would be a relief, the Liberty Times reported. [6] 石崇良 (Shih Chung-liang), the health minister, said in remarks carried by PTS that the late passage of this year's budget had put heavy pressure on spending it, and asked lawmakers not to repeat that. [7] Mr. Chang said the cuts and freezes to the cabinet office's own budget up for review on Dec. 23 came to about NT$199 million, nearly 45 percent of its operating funds, which he said showed the need for more communication between the branches. [4]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The official registration website has not been announced. [1][2] When the legislature will vote on the full 2027 budget is not known. [6]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times, Taipei Times",
+      "text": "Paired the payout dates with Mr. Lai's appeal and the DPP's account of the budget delay, including the vote breakdown on the advance spending."
+    },
+    {
+      "camp": "blue",
+      "outlets": "TVBS, United Daily News",
+      "text": "Led with when people can collect the money and gave the timetable in detail; carried Mr. Lai's appeal on the budget without much comment."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, PTS",
+      "text": "Gave the ministry's full schedule, and PTS set the cabinet's and the DPP's complaints beside a Kuomintang legislator's reply."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "普發1萬時程出爐　財部：5管道領取、1/20起分流登記",
+      "title_en": "NT$10,000 handout schedule set; finance ministry: five ways to collect, staggered registration from Jan. 20",
+      "url": "https://www.cna.com.tw/news/afe/202612230309.aspx",
+      "date": "2026-12-23"
+    },
+    {
+      "n": 2,
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "Online registration for NT$10,000 handout to open Jan. 20",
+      "title_en": "Online registration for NT$10,000 handout to open Jan. 20",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/23/2003869975",
+      "date": "2026-12-23"
+    },
+    {
+      "n": 3,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "普發1萬明年1/20上網登記  財長：近6成過年前可以領到",
+      "title_en": "NT$10,000 handout online registration from Jan. 20; finance minister: nearly 60 percent can be paid before the New Year",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5681192",
+      "date": "2026-12-23"
+    },
+    {
+      "n": 4,
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "「普發1萬」大紅包來了！行政院：1/20上網預登記、1/26開始領",
+      "title_en": "NT$10,000 handout coming: cabinet says online pre-registration from Jan. 20, payments from Jan. 26",
+      "url": "https://news.tvbs.com.tw/politics/4069220",
+      "date": "2026-12-23"
+    },
+    {
+      "n": 5,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "再呼籲立院 賴總統：盡速通過明年度總預算案",
+      "title_en": "Lai again urges legislature to pass next year's general budget quickly",
+      "url": "https://udn.com/news/story/6656/9958153",
+      "date": "2026-12-23"
+    },
+    {
+      "n": 6,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "年前普發1萬卻有遺憾 賴清德喊話：盼立院加速通過總預算",
+      "title_en": "Handout before New Year, but with regret: Lai urges legislature to speed up the general budget",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5681651",
+      "date": "2026-12-23"
+    },
+    {
+      "n": 7,
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "行政院公布普發現金1萬規劃 明年1/20登記、1/26領取",
+      "title_en": "Cabinet announces NT$10,000 handout plan: registration Jan. 20, payment Jan. 26",
+      "url": "https://news.pts.org.tw/article/841208",
+      "date": "2026-12-23"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "普發現金",
+      "pinyin": "pǔ fā xiàn jīn",
+      "zhuyin": "ㄆㄨˇ ㄈㄚ ㄒㄧㄢˋ ㄐㄧㄣ",
+      "en": "universal cash payment",
+      "note": "A cash handout paid to every citizen."
+    },
+    {
+      "zh": "財政部",
+      "pinyin": "cái zhèng bù",
+      "zhuyin": "ㄘㄞˊ ㄓㄥˋ ㄅㄨˋ",
+      "en": "Ministry of Finance",
+      "note": "The cabinet ministry that publishes Taiwan's monthly customs trade figures."
+    },
+    {
+      "zh": "預登記",
+      "pinyin": "yù dēng jì",
+      "zhuyin": "ㄩˋ ㄉㄥ ㄐㄧˋ",
+      "en": "pre-registration",
+      "note": "Signing up in advance, here to receive the cash handout."
+    },
+    {
+      "zh": "偏鄉",
+      "pinyin": "piān xiāng",
+      "zhuyin": "ㄆㄧㄢ ㄒㄧㄤ",
+      "en": "remote areas",
+      "note": "Rural and outlying townships far from cities."
+    },
+    {
+      "zh": "登記入帳",
+      "pinyin": "dēng jì rù zhàng",
+      "zhuyin": "ㄉㄥ ㄐㄧˋ ㄖㄨˋ ㄓㄤˋ",
+      "en": "deposit after registration",
+      "note": "Registering a bank account so the handout is paid into it."
+    },
+    {
+      "zh": "莊翠雲",
+      "pinyin": "zhuāng cuì yún",
+      "zhuyin": "ㄓㄨㄤ ㄘㄨㄟˋ ㄩㄣˊ",
+      "en": "Chuang Tsui-yun",
+      "note": "Minister of Finance."
+    },
+    {
+      "zh": "財政委員會",
+      "pinyin": "cái zhèng wěi yuán huì",
+      "zhuyin": "ㄘㄞˊ ㄓㄥˋ ㄨㄟˇ ㄩㄢˊ ㄏㄨㄟˋ",
+      "en": "Finance Committee",
+      "note": "The Legislative Yuan committee that reviews tax, finance and banking bills."
+    },
+    {
+      "zh": "行政院",
+      "pinyin": "xíng zhèng yuàn",
+      "zhuyin": "ㄒㄧㄥˊ ㄓㄥˋ ㄩㄢˋ",
+      "en": "cabinet",
+      "note": "Executive Yuan, Taiwan's cabinet, headed by the premier."
+    },
+    {
+      "zh": "總預算",
+      "pinyin": "zǒng yù suàn",
+      "zhuyin": "ㄗㄨㄥˇ ㄩˋ ㄙㄨㄢˋ",
+      "en": "general budget",
+      "note": "The central government's annual budget, which the legislature must approve."
+    },
+    {
+      "zh": "張惇涵",
+      "pinyin": "zhāng dūn hán",
+      "zhuyin": "ㄓㄤ ㄉㄨㄣ ㄏㄢˊ",
+      "en": "Xavier Chang",
+      "note": "Secretary-general of the Executive Yuan (cabinet)."
+    },
+    {
+      "zh": "賴清德",
+      "pinyin": "lài qīng dé",
+      "zhuyin": "ㄌㄞˋ ㄑㄧㄥ ㄉㄜˊ",
+      "en": "Lai Ching-te",
+      "note": "President of Taiwan and chairman of the Democratic Progressive Party."
+    },
+    {
+      "zh": "民進黨",
+      "pinyin": "mín jìn dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ",
+      "en": "Democratic Progressive Party",
+      "note": "Democratic Progressive Party, Taiwan's governing party (green camp)."
+    },
+    {
+      "zh": "蔡其昌",
+      "pinyin": "cài qí chāng",
+      "zhuyin": "ㄘㄞˋ ㄑㄧˊ ㄔㄤ",
+      "en": "Tsai Chi-chang",
+      "note": "Democratic Progressive Party legislator and the party's legislative caucus whip."
+    },
+    {
+      "zh": "賴士葆",
+      "pinyin": "Lài Shìbǎo",
+      "zhuyin": "ㄌㄞˋ ㄕˋ ㄅㄠˇ",
+      "en": "Lai Shyh-bao",
+      "note": "Kuomintang legislator."
+    },
+    {
+      "zh": "國民黨",
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "Kuomintang (KMT), the main opposition party (blue camp)."
+    },
+    {
+      "zh": "范雲",
+      "pinyin": "fàn yún",
+      "zhuyin": "ㄈㄢˋ ㄩㄣˊ",
+      "en": "Fan Yun",
+      "note": "Democratic Progressive Party legislator and secretary-general of its legislative caucus."
+    },
+    {
+      "zh": "先行動支",
+      "pinyin": "xiān xíng dòng zhī",
+      "zhuyin": "ㄒㄧㄢ ㄒㄧㄥˊ ㄉㄨㄥˋ ㄓ",
+      "en": "advance use (of budget funds)",
+      "note": "Permission for the government to spend a budget item before the whole budget is passed."
+    },
+    {
+      "zh": "民眾黨",
+      "pinyin": "mín zhòng dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄓㄨㄥˋ ㄉㄤˇ",
+      "en": "Taiwan People's Party",
+      "note": "Taiwan People's Party (TPP), the smaller opposition party (white camp)."
+    },
+    {
+      "zh": "石崇良",
+      "pinyin": "shí chóng liáng",
+      "zhuyin": "ㄕˊ ㄔㄨㄥˊ ㄌㄧㄤˊ",
+      "en": "Shih Chung-liang",
+      "note": "Minister of Health and Welfare."
+    }
+  ],
+  "chart": null
+}

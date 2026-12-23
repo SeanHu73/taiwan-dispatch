@@ -1,0 +1,286 @@
+{
+  "id": "taiwan-stocks-drop-as-trump-questions-chip-bill",
+  "date": "2026-12-23",
+  "beat": "economy",
+  "headline": "Taiwan stocks fall 3.6 percent after an Nvidia downgrade; Trump warns the U.S. chip export bill could start a trade war",
+  "headline_zh": "台股連兩日跌2,249點 AI 股怎麼操作？分析師揭年底3原則",
+  "context": "Taiwanese companies make most of the world's advanced AI chips and servers, so U.S. limits on chip sales to China move Taiwan's stock market, where TSMC is over 40 percent of value.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Taiwan's main stock index fell 3.61 percent on Dec. 23, a second day of heavy losses, after S&P Global Ratings cut Nvidia's credit rating and as investors weighed a U.S. bill to tighten exports of AI chips to China, the Central News Agency reported. [1]",
+        "The 加權指數 (Taiex) closed down 1,396.36 points at 37,271.13, on turnover of NT$708.11 billion. [1][2] Over two trading days it lost 2,249.56 points, the Economic Daily News reported. [3] 台積電 (Taiwan Semiconductor Manufacturing Co.) fell 3.73 percent to NT$2,065 and accounted for about 640 points of the decline, and 聯發科 (MediaTek) fell 5.90 percent. [1]",
+        "Foreign investors (外資) were net buyers of NT$10.39 billion of shares while local investment trusts and dealers sold, leaving the three major institutional investors (三大法人) as net sellers of NT$3.2 billion. [2] Alex Huang, an analyst at Mega International Investment Services, told the news agency that Taiwan's market was \"highly correlated with U.S. tech stocks\" because many Taiwanese companies make AI hardware. [1]",
+        "In a text message to The Wall Street Journal early on Dec. 23, U.S. time, President Trump said the bill was likely to set off a large-scale trade war or worse, the Central News Agency and Storm Media reported, citing the newspaper. [4][5] He wrote that relations with China were going very well, including on tariffs and the fact that Taiwan had not been attacked, and that the United States should protect only Nvidia's Blackwell and future top chips and sell the rest to China. [4][5] He did not say whether he would veto it. [4]",
+        "Reuters, citing two people familiar with the matter, reported that China was considering expanding its export restrictions on rare earths (稀土), possibly to a full ban, in retaliation for the bill, and was weighing whether to extend controls to foreign-made chipmaking equipment that contains Chinese rare earths. Reuters said it could not confirm whether Beijing had decided on any measure. [6]",
+        "In Taipei, the legislature's 財政委員會 (Finance Committee) approved a bill on Dec. 23 doubling the 國安基金 (National Financial Stabilization Fund) to NT$1 trillion and sent it to the floor without the need for party negotiations. [8] The fund, which was authorized on Nov. 6 to support the market, said it had been in the market since Nov. 9 on its 10th such intervention (護盤). [8][9] Rebutting online claims that it lost heavily on its first intervention in 2000, it said its nine completed interventions had produced NT$76 billion in gains on share sales and NT$66.403 billion paid to the treasury after interest and other costs. [9][10]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The U.S. House passed the export controls package 331 to 0 on Dec. 21, a day after the Senate approved it unanimously, and Mr. Trump has 10 days to sign or veto it before it becomes law automatically, the Taipei Times reported. [11] It would bar exports of Nvidia's Blackwell chips to China and press allies such as the Netherlands and Japan to tighten controls on chipmaking equipment sales to China or face U.S. penalties. [5][6] The 經濟部 (Ministry of Economic Affairs) said Taiwanese manufacturers would work with their customers to comply. [11]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "A U.S. official told Reuters that Washington expected Beijing to assess how the new law is carried out before deciding how to retaliate. [6] Paul Triolo, a partner at DGA Group, told Reuters that any such retaliation would sharply raise the risks of enforcing the MATCH Act, the part of the bill aimed at allies' equipment. [6] 邢自強 (Robin Xing), Morgan Stanley's chief China economist, said at a closed-door meeting that, without new purchases, China's stock of DUV lithography tools could last through 2027, that a bottleneck would come in 2029, and that Beijing's rare earth leverage would remain effective for at least two to three years, the Central News Agency reported. [7]",
+        "For Taiwan's market, an analyst quoted by the Economic Daily News advised investors not to rush to buy on a rebound, citing foreign investors' Christmas holidays and year-end book closing by local institutions. [3]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Mr. Trump has not said whether he will sign the bill. China's existing suspension of its broader October 2025 rare earth rules, part of a trade truce, expires on Jan. 10, and the two sides are negotiating an extension, Reuters reported. [6]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times, Taipei Times",
+      "text": "Focused on which stocks foreign investors sold, the stabilization fund's rebuttal of claims of past losses, and the government's pledge that Taiwanese firms will comply with the U.S. rules."
+    },
+    {
+      "camp": "blue",
+      "outlets": "Economic Daily News",
+      "text": "Framed the fall as a year-end turn for the market and offered investors advice on handling AI stocks, without political commentary."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Focus Taiwan, Storm Media",
+      "text": "Carried the market figures and dealers' explanation, and translated U.S. and Reuters reporting on Mr. Trump's doubts and China's possible rare earth response."
+    },
+    {
+      "camp": "international",
+      "outlets": "Reuters (as carried by the Central News Agency)",
+      "text": "Reported, from unnamed sources, that Beijing was weighing wider rare earth curbs and that U.S. officials expected it to wait and see how the law is enforced."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Taiex drops nearly 1,400 points after Nvidia credit downgrade",
+      "title_en": "Taiex drops nearly 1,400 points after Nvidia credit downgrade",
+      "url": "https://focustaiwan.tw/business/202612230016",
+      "date": "2026-12-23"
+    },
+    {
+      "n": 2,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "三大法人賣超台股32.03億元",
+      "title_en": "Three major institutional investors net sell NT$3.203 billion of Taiwan shares",
+      "url": "https://www.cna.com.tw/news/afe/202612230183.aspx",
+      "date": "2026-12-23"
+    },
+    {
+      "n": 3,
+      "outlet": "Economic Daily News",
+      "lean": "blue",
+      "title": "台股連兩日跌2,249點 AI 股怎麼操作？分析師揭年底3原則",
+      "title_en": "Taiex falls 2,249 points in two days; how to handle AI stocks? Analyst gives three year-end rules",
+      "url": "https://money.udn.com/money/story/5607/9958412",
+      "date": "2026-12-23"
+    },
+    {
+      "n": 4,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "華爾街日報：川普稱美中目前往來順利　晶片管制恐致大規模貿易戰",
+      "title_en": "Wall Street Journal: Trump says U.S.-China ties are going well and chip controls could cause a large-scale trade war",
+      "url": "https://www.cna.com.tw/news/aopl/202612230321.aspx",
+      "date": "2026-12-23"
+    },
+    {
+      "n": 5,
+      "outlet": "Storm Media",
+      "lean": "independent",
+      "title": "「美國跟中國處得很好，台灣也沒被攻擊！」川普表態反對晶片管制法案，警告恐爆大規模貿易戰",
+      "title_en": "\"We get along with China and Taiwan hasn't been attacked\": Trump opposes chip control bill, warns of large-scale trade war",
+      "url": "https://www.storm.mg/article/11193911",
+      "date": "2026-12-23"
+    },
+    {
+      "n": 6,
+      "outlet": "Reuters (as carried by the Central News Agency)",
+      "lean": "international",
+      "title": "路透：中國考慮擴大稀土出口管制　報復美國晶片法案",
+      "title_en": "Reuters: China considers expanding rare earth export controls in retaliation for U.S. chip bill",
+      "url": "https://www.cna.com.tw/news/aopl/202612230339.aspx",
+      "date": "2026-12-23"
+    },
+    {
+      "n": 7,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "大摩經濟學家：中美科技博弈　北京「稀土牌」有用",
+      "title_en": "Morgan Stanley economist: in the U.S.-China tech contest, Beijing's rare earth card works",
+      "url": "https://www.cna.com.tw/news/acn/202612230271.aspx",
+      "date": "2026-12-23"
+    },
+    {
+      "n": 8,
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Legislative committee approves doubling stabilization fund to NT$1 trillion",
+      "title_en": "Legislative committee approves doubling stabilization fund to NT$1 trillion",
+      "url": "https://focustaiwan.tw/business/202612230013",
+      "date": "2026-12-23"
+    },
+    {
+      "n": 9,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "國安基金：前3次護盤處分後淨利益186億元　並無虧損",
+      "title_en": "Stabilization fund: first three interventions netted NT$18.6 billion, no losses",
+      "url": "https://www.cna.com.tw/news/afe/202612230342.aspx",
+      "date": "2026-12-23"
+    },
+    {
+      "n": 10,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "國安基金闢謠：9次護盤均獲利  合計繳庫664億",
+      "title_en": "Stabilization fund rebuts rumors: all nine interventions profitable, NT$66.4 billion paid to treasury",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5682026",
+      "date": "2026-12-23"
+    },
+    {
+      "n": 11,
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "Reactions to new US chip curbs mixed",
+      "title_en": "Reactions to new US chip curbs mixed",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/23/2003869942",
+      "date": "2026-12-23"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "加權指數",
+      "pinyin": "jiā quán zhǐ shù",
+      "zhuyin": "ㄐㄧㄚ ㄑㄩㄢˊ ㄓˇ ㄕㄨˋ",
+      "en": "Taiex",
+      "note": "The Taiwan Stock Exchange's main index, literally 'weighted index'."
+    },
+    {
+      "zh": "台積電",
+      "pinyin": "tái jī diàn",
+      "zhuyin": "ㄊㄞˊ ㄐㄧ ㄉㄧㄢˋ",
+      "en": "Taiwan Semiconductor Manufacturing Co.",
+      "note": "The world's largest contract chipmaker and the biggest stock on Taiwan's market."
+    },
+    {
+      "zh": "聯發科",
+      "pinyin": "lián fā kē",
+      "zhuyin": "ㄌㄧㄢˊ ㄈㄚ ㄎㄜ",
+      "en": "MediaTek",
+      "note": "Taiwanese chip designer."
+    },
+    {
+      "zh": "外資",
+      "pinyin": "wài zī",
+      "zhuyin": "ㄨㄞˋ ㄗ",
+      "en": "foreign investors",
+      "note": "Foreign institutional investors, whose buying and selling moves Taiwan's stock market."
+    },
+    {
+      "zh": "三大法人",
+      "pinyin": "sān dà fǎ rén",
+      "zhuyin": "ㄙㄢ ㄉㄚˋ ㄈㄚˇ ㄖㄣˊ",
+      "en": "three major institutional investors",
+      "note": "Foreign investors, investment trusts and proprietary dealers, whose daily net trades are reported after each session."
+    },
+    {
+      "zh": "稀土",
+      "pinyin": "xī tǔ",
+      "zhuyin": "ㄒㄧ ㄊㄨˇ",
+      "en": "rare earths",
+      "note": "Metals used in magnets and chipmaking; China dominates their refining."
+    },
+    {
+      "zh": "財政委員會",
+      "pinyin": "cái zhèng wěi yuán huì",
+      "zhuyin": "ㄘㄞˊ ㄓㄥˋ ㄨㄟˇ ㄩㄢˊ ㄏㄨㄟˋ",
+      "en": "Finance Committee",
+      "note": "The Legislative Yuan committee that reviews tax, finance and banking bills."
+    },
+    {
+      "zh": "國安基金",
+      "pinyin": "guó ān jī jīn",
+      "zhuyin": "ㄍㄨㄛˊ ㄢ ㄐㄧ ㄐㄧㄣ",
+      "en": "National Financial Stabilization Fund",
+      "note": "A government fund set up in 2000 that can buy shares to steady the stock market."
+    },
+    {
+      "zh": "護盤",
+      "pinyin": "hù pán",
+      "zhuyin": "ㄏㄨˋ ㄆㄢˊ",
+      "en": "market support",
+      "note": "Buying shares to prop up the stock market, usually by the stabilization fund."
+    },
+    {
+      "zh": "經濟部",
+      "pinyin": "jīng jì bù",
+      "zhuyin": "ㄐㄧㄥ ㄐㄧˋ ㄅㄨˋ",
+      "en": "Ministry of Economic Affairs",
+      "note": "Ministry of Economic Affairs."
+    },
+    {
+      "zh": "邢自強",
+      "pinyin": "xíng zì qiáng",
+      "zhuyin": "ㄒㄧㄥˊ ㄗˋ ㄑㄧㄤˊ",
+      "en": "Robin Xing",
+      "note": "Chief China economist at Morgan Stanley."
+    }
+  ],
+  "chart": {
+    "title": "The Taiex fell 3.61 percent on Dec. 23, led by chip stocks",
+    "subtitle": "Daily change in closing price, Dec. 23, 2026, percent",
+    "type": "bar",
+    "rows": [
+      {
+        "label": "Taiex",
+        "value": -3.61,
+        "party": null
+      },
+      {
+        "label": "Electronics index",
+        "value": -4.28,
+        "party": null
+      },
+      {
+        "label": "TSMC",
+        "value": -3.73,
+        "party": null
+      },
+      {
+        "label": "MediaTek",
+        "value": -5.9,
+        "party": null
+      },
+      {
+        "label": "Nanya Technology",
+        "value": -4.16,
+        "party": null
+      },
+      {
+        "label": "Hon Hai",
+        "value": -2.66,
+        "party": null
+      },
+      {
+        "label": "Financial sector",
+        "value": -1.0,
+        "party": null
+      }
+    ],
+    "source": "Central News Agency (Focus Taiwan), from Taiwan Stock Exchange closing data",
+    "source_url": "https://focustaiwan.tw/business/202612230016"
+  }
+}

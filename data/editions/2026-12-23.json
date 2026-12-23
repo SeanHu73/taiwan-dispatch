@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-23",
+  "week": "2026-12-21",
+  "written_hour": 22,
+  "sentence": "Taipei's Kuomintang councilors resist sharing power with their ally before Friday's speaker votes, stocks fall 3.6 percent on chip worries, the opposition sets Lai a death-penalty deadline, and handout dates are fixed.",
+  "source_count": 71,
+  "blocked": [
+    "Reuters (reuters.com) - HTTP 401; Reuters reporting read as carried by the Central News Agency",
+    "FTV (ftvnews.com.tw/realtime) - HTTP 403 bot check page",
+    "BBC Chinese Taiwan topic page - HTTP 404",
+    "Nikkei Asia Taiwan page - only navigation links readable, no articles",
+    "The Guardian Taiwan page and The Diplomat - opened, nothing on the day's stories",
+    "The Reporter (twreporter.org) - home page loaded but carried nothing on the day's stories",
+    "United Daily News article udn.com/news/story/7314/9957511 - page loaded without article text"
+  ],
+  "audit": {
+    "checked": 176,
+    "corrected": 12,
+    "removed": 7
+  },
+  "stories": [
+    {
+      "id": "kmt-councilors-reject-sharing-taipei-speakership",
+      "beat": "politics",
+      "headline": "Kuomintang councilors in Taipei reject sharing the council leadership with the Taiwan People's Party before Friday's votes",
+      "headline_zh": "北市正副議長選舉　陳炳甫：22名國民黨議員反對藍白合",
+      "context": "Newly elected city and county councils choose their speakers on Dec. 25, the day members take office; no party holds a majority in Taipei or New Taipei.",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ]
+    },
+    {
+      "id": "taiwan-stocks-drop-as-trump-questions-chip-bill",
+      "beat": "economy",
+      "headline": "Taiwan stocks fall 3.6 percent after an Nvidia downgrade; Trump warns the U.S. chip export bill could start a trade war",
+      "headline_zh": "台股連兩日跌2,249點 AI 股怎麼操作？分析師揭年底3原則",
+      "context": "Taiwanese companies make most of the world's advanced AI chips and servers, so U.S. limits on chip sales to China move Taiwan's stock market, where TSMC is over 40 percent of value.",
+      "camps": [
+        "blue",
+        "green",
+        "independent",
+        "international"
+      ]
+    },
+    {
+      "id": "opposition-vigil-sets-lai-deadline-on-death-penalty",
+      "beat": "politics",
+      "headline": "Opposition parties hold a vigil over the police killings ruling and set Lai a New Year's Day deadline",
+      "headline_zh": "傅崐萁宣布藍白推「終身監禁不得假釋」 黃國昌限賴清德元旦交代",
+      "context": "An appeals court on Dec. 18 replaced the death sentences of a man who killed two Tainan police officers in 2022 with life imprisonment; prosecutors have appealed.",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ]
+    },
+    {
+      "id": "cash-handout-registration-opens-jan-20",
+      "beat": "politics",
+      "headline": "Registration for the NT$10,000 cash handout opens Jan. 20, with first payments on Jan. 26, while the rest of the budget remains in committee",
+      "headline_zh": "普發1萬時程出爐　財部：5管道領取、1/20起分流登記",
+      "context": "The legislature on Dec. 18 let the cabinet spend NT$235.7 billion on a universal NT$10,000 payment before the rest of the 2027 budget is passed.",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ]
+    }
+  ]
+}
