@@ -1,5 +1,6 @@
 {
   "editions": [
+    "2026-12-24",
     "2026-12-23",
     "2026-12-22",
     "2026-12-21",
@@ -29,6 +30,7 @@
     "2026-11-27"
   ],
   "linkdays": [
+    "2026-12-24",
     "2026-12-23",
     "2026-12-22",
     "2026-12-21",
@@ -64,6 +66,12 @@
     "2026-11-23"
   ],
   "stories": {
+    "2026-12-24": [
+      "china-second-enforcement-operation-east-of-taiwan",
+      "tpp-backs-kmt-speaker-but-runs-own-deputy-in-taipei",
+      "prosecutors-seek-detention-of-yilan-magistrate-lin-zi-miao",
+      "taiwan-stocks-rebound-as-us-china-truce-extended"
+    ],
     "2026-12-18": [
       "legislature-clears-early-funding-cash-handout",
       "us-disputes-beijing-account-trump-taiwan-remarks",

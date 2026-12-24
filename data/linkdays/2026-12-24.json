@@ -1,0 +1,625 @@
+{
+  "date": "2026-12-24",
+  "week": "2026-12-21",
+  "summaries": {
+    "all": "The day's links cover China's second maritime enforcement operation east of Taiwan and Kinmen incursions, the eve of council speaker votes, the Yilan cement bribery case and markets after the U.S.-China truce extension. Further items include Han Kuo-yu's envoy mission, defense resilience plans, bank and clinic data breaches and a holiday cold wave.",
+    "politics": "Speaker races in Taipei, Changhua, New Taipei and Taichung, the detention request for Yilan's magistrate, Han Kuo-yu's mission to the Marshall Islands and court rulings in defamation and espionage cases.",
+    "cross-strait": "China's enforcement operation east of Taiwan and coast guard ships at Kinmen, plus defense resilience planning, submarine trials and a new air force commander.",
+    "world": "Jimmy Lai's reported hospitalization and Taipei's reading of Japan's new security documents.",
+    "economy": "The Taiex rebound after the truce extension, rare earth risks, the stabilization fund's record, bank cyber incidents and rising mortgage delinquencies.",
+    "society": "A clinic patient-data leak, a deadly sewer accident in Kaohsiung, the food-waste pig feed ban, a cold wave and record airport traffic.",
+    "culture": "Taiwanese artists' wins at the Japan International Manga Award."
+  },
+  "links": [
+    {
+      "beat": "cross-strait",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "海巡署指中國稱對台灣東部海域執法  違反國際法且背離事實",
+      "title_en": "Coast guard says China's claimed law enforcement in waters east of Taiwan violates international law and departs from the facts",
+      "url": "https://www.cna.com.tw/news/asoc/202612240124.aspx",
+      "date": "2026-12-24",
+      "note": "Source for: China starts a second maritime 'law enforcement' operation east of Taiwan, and Taipei tells ships to ignore it"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "陸委會：遺憾中國宣稱對台灣東部海域執法",
+      "title_en": "Mainland Affairs Council regrets China's claimed law enforcement in waters east of Taiwan",
+      "url": "https://www.cna.com.tw/news/acn/202612240297.aspx",
+      "date": "2026-12-24",
+      "note": "Source for: China starts a second maritime 'law enforcement' operation east of Taiwan, and Taipei tells ships to ignore it"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "航港局：中國無權在台灣海域執法或執行海上交通管制",
+      "title_en": "Maritime and Port Bureau: China has no right to enforce law or control sea traffic in Taiwan's waters",
+      "url": "https://www.cna.com.tw/news/ahel/202612240347.aspx",
+      "date": "2026-12-24",
+      "note": "Source for: China starts a second maritime 'law enforcement' operation east of Taiwan, and Taipei tells ships to ignore it"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "UDN",
+      "lean": "blue",
+      "title": "中國大陸再對我東部海域執法 我航港局怒斥：假執法、真擴權、真騷擾",
+      "title_en": "China again conducts law enforcement in our eastern waters; Maritime and Port Bureau: fake enforcement, real expansion of power, real harassment",
+      "url": "https://udn.com/news/story/7331/9961142",
+      "date": "2026-12-24",
+      "note": "Source for: China starts a second maritime 'law enforcement' operation east of Taiwan, and Taipei tells ships to ignore it"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "中方台灣東部海域執法 航港局斥「中共無權」：船舶不用理會",
+      "title_en": "China's law enforcement east of Taiwan: bureau says Beijing has no right and ships need not respond",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5683149",
+      "date": "2026-12-24",
+      "note": "Source for: China starts a second maritime 'law enforcement' operation east of Taiwan, and Taipei tells ships to ignore it"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "中國4公務船再擾台灣東部海域！海巡出動5艦監控　航港局硬起來：別理會",
+      "title_en": "Four Chinese official ships harass waters east of Taiwan again; coast guard sends five vessels to monitor; bureau says ignore them",
+      "url": "https://www.setn.com/news/1961252",
+      "date": "2026-12-24",
+      "note": "Source for: China starts a second maritime 'law enforcement' operation east of Taiwan, and Taipei tells ships to ignore it"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "China's Ministry of Transport (via The Paper)",
+      "lean": "prc",
+      "title": "第二次台湾岛以东海域海上交通专项执法启动",
+      "title_en": "Second special maritime traffic law enforcement operation in waters east of Taiwan island launched",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34779876",
+      "date": "2026-12-24",
+      "note": "Source for: China starts a second maritime 'law enforcement' operation east of Taiwan, and Taipei tells ships to ignore it"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "4中國海警船侵擾金門水域　海巡巡防艇併航監控",
+      "title_en": "Four China Coast Guard ships intrude into Kinmen waters; patrol boats shadow them",
+      "url": "https://www.cna.com.tw/news/acn/202612240299.aspx",
+      "date": "2026-12-24",
+      "note": "Source for: China starts a second maritime 'law enforcement' operation east of Taiwan, and Taipei tells ships to ignore it"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "金門海域「平安夜」不平靜 大陸海警船編隊侵擾海巡併航強勢驅離",
+      "title_en": "No silent night off Kinmen: China Coast Guard formation intrudes and is driven off",
+      "url": "https://www.chinatimes.com/realtimenews/20261224004300-260402",
+      "date": "2026-12-24",
+      "note": "Source for: China starts a second maritime 'law enforcement' operation east of Taiwan, and Taipei tells ships to ignore it"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "UDN",
+      "lean": "blue",
+      "title": "反制日菲 陸展開台灣東部海上執法",
+      "title_en": "Countering Japan and the Philippines, Beijing begins maritime law enforcement east of Taiwan",
+      "url": "https://udn.com/news/story/7331/9550444",
+      "date": "2026-06-07",
+      "note": "Source for: China starts a second maritime 'law enforcement' operation east of Taiwan, and Taipei tells ships to ignore it"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "UDN",
+      "lean": "blue",
+      "title": "陸在台灣東部海域「專項執法」 陸媒：補齊台島東部海底地圖",
+      "title_en": "China's 'special enforcement' east of Taiwan; Chinese media: it completed the seabed map of eastern Taiwan",
+      "url": "https://udn.com/news/story/7331/9559571",
+      "date": "2026-06-11",
+      "note": "Source for: China starts a second maritime 'law enforcement' operation east of Taiwan, and Taipei tells ships to ignore it"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Want Daily (China Times group)",
+      "lean": "blue",
+      "title": "新聞透視》政經分離？中日台微妙連動 兩樣情",
+      "title_en": "News analysis: separating politics and economics? The subtle interplay of China, Japan and Taiwan",
+      "url": "https://www.chinatimes.com/realtimenews/20261224004894-260409",
+      "date": "2026-12-24",
+      "note": "Source for: China starts a second maritime 'law enforcement' operation east of Taiwan, and Taipei tells ships to ignore it"
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "黃國昌：北市議長挺藍陳炳甫、副議長投白張志豪",
+      "title_en": "Huang Kuo-chang: for Taipei speaker we back the KMT's Chen Ping-fu, for deputy our own Chang Chih-hao",
+      "url": "https://www.cna.com.tw/news/aipl/202612240259.aspx",
+      "date": "2026-12-24",
+      "note": "Source for: Taiwan People's Party will vote for the Kuomintang's Taipei speaker but run its own deputy, on the eve of council votes"
+    },
+    {
+      "beat": "politics",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "蔣萬安親訪黃國昌！藍白合仍談崩　白：唯一支持張志豪任副議長",
+      "title_en": "Chiang Wan-an visits Huang Kuo-chang, but blue-white talks still collapse; TPP backs only Chang Chih-hao for deputy",
+      "url": "https://news.tvbs.com.tw/politics/4070067",
+      "date": "2026-12-24",
+      "note": "Source for: Taiwan People's Party will vote for the Kuomintang's Taipei speaker but run its own deputy, on the eve of council votes"
+    },
+    {
+      "beat": "politics",
+      "outlet": "UDN",
+      "lean": "blue",
+      "title": "蔣萬安出手！北市副議長「藍白只合半套」 國民黨北市黨部：明推陳葉配",
+      "title_en": "Chiang steps in, but blue-white cooperation covers only half; KMT Taipei chapter will field the Chen-Yeh ticket",
+      "url": "https://udn.com/news/story/7323/9960777",
+      "date": "2026-12-24",
+      "note": "Source for: Taiwan People's Party will vote for the Kuomintang's Taipei speaker but run its own deputy, on the eve of council votes"
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "幕後》白盼蔣萬安「公平對待」陳炳甫釋善意協調委員會召集人",
+      "title_en": "Behind the scenes: TPP wants fair treatment from Chiang; Chen offers help on committee convener posts",
+      "url": "https://www.chinatimes.com/realtimenews/20261224004420-260407",
+      "date": "2026-12-24",
+      "note": "Source for: Taiwan People's Party will vote for the Kuomintang's Taipei speaker but run its own deputy, on the eve of council votes"
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "被國民黨丟包黃國昌還硬撐？他點破現實：不敲竹槓都對不起自己",
+      "title_en": "Dumped by the KMT, is Huang Kuo-chang putting on a brave face? Commentator spells out the reality",
+      "url": "https://www.setn.com/news/1961233",
+      "date": "2026-12-24",
+      "note": "Source for: Taiwan People's Party will vote for the Kuomintang's Taipei speaker but run its own deputy, on the eve of council votes"
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "彰化議長選舉　國民黨推曾温泉、民進黨挺藍綠合",
+      "title_en": "Changhua speaker race: KMT nominates Tseng, DPP backs blue-green cooperation",
+      "url": "https://www.cna.com.tw/news/aloc/202612240311.aspx",
+      "date": "2026-12-24",
+      "note": "Source for: Taiwan People's Party will vote for the Kuomintang's Taipei speaker but run its own deputy, on the eve of council votes"
+    },
+    {
+      "beat": "politics",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "新北議長選舉綠白配？陳世軒爭副議長　黃國昌表態「堅定支持」",
+      "title_en": "Green-white pairing in New Taipei? TPP councilor seeks deputy speaker post with Huang's firm backing",
+      "url": "https://news.tvbs.com.tw/politics/4070139",
+      "date": "2026-12-24",
+      "note": "Source for: Taiwan People's Party will vote for the Kuomintang's Taipei speaker but run its own deputy, on the eve of council votes"
+    },
+    {
+      "beat": "politics",
+      "outlet": "UDN",
+      "lean": "blue",
+      "title": "台中正副議長選舉引隔空互嗆 黃國昌：蔡其昌透過陳清龍表達合作意願",
+      "title_en": "Taichung speaker race sparks exchange of barbs; Huang: Tsai Chi-chang offered cooperation through Chen Ching-lung",
+      "url": "https://udn.com/news/story/7325/9961103",
+      "date": "2026-12-24",
+      "note": "Source for: Taiwan People's Party will vote for the Kuomintang's Taipei speaker but run its own deputy, on the eve of council votes"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "蔡其昌駁交換 陳清龍說有接觸卻避談內容",
+      "title_en": "Tsai denies offering a deal; Chen Ching-lung confirms contacts but avoids details",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5683160",
+      "date": "2026-12-24",
+      "note": "Source for: Taiwan People's Party will vote for the Kuomintang's Taipei speaker but run its own deputy, on the eve of council votes"
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "台中議員當選人古秀英涉現金買票　就職前夕遭起訴",
+      "title_en": "Taichung councilor-elect indicted for cash vote-buying on the eve of taking office",
+      "url": "https://www.cna.com.tw/news/asoc/202612240301.aspx",
+      "date": "2026-12-24",
+      "note": "Source for: Taiwan People's Party will vote for the Kuomintang's Taipei speaker but run its own deputy, on the eve of council votes"
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "涉信大水泥交易弊案　林姿妙遭聲押",
+      "title_en": "Lin Zi-miao faces detention request in Hsing Ta Cement trading scandal",
+      "url": "https://www.cna.com.tw/news/asoc/202612240278.aspx",
+      "date": "2026-12-24",
+      "note": "Source for: Prosecutors ask a court to detain Yilan's suspended magistrate in a cement company bribery case"
+    },
+    {
+      "beat": "politics",
+      "outlet": "UDN",
+      "lean": "blue",
+      "title": "罪嫌重大喊冤無效 林姿妙捲信大水泥弊案檢方訊後聲押",
+      "title_en": "Protest of innocence fails: prosecutors seek detention of Lin Zi-miao in Hsing Ta Cement case",
+      "url": "https://udn.com/news/story/7321/9960896",
+      "date": "2026-12-24",
+      "note": "Source for: Prosecutors ask a court to detain Yilan's suspended magistrate in a cement company bribery case"
+    },
+    {
+      "beat": "politics",
+      "outlet": "UDN",
+      "lean": "blue",
+      "title": "信大水泥弊案延燒 林姿妙應訊喊冤：我冤枉、我沒做",
+      "title_en": "Hsing Ta Cement case spreads; Lin Zi-miao says at questioning: I am wronged, I didn't do it",
+      "url": "https://udn.com/news/story/7321/9960666",
+      "date": "2026-12-24",
+      "note": "Source for: Prosecutors ask a court to detain Yilan's suspended magistrate in a cement company bribery case"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "信大水泥弊案移送地檢署 林姿妙聲押禁見",
+      "title_en": "Lin Zi-miao taken to prosecutors in Hsing Ta Cement case; detention incommunicado sought",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5682717",
+      "date": "2026-12-24",
+      "note": "Source for: Prosecutors ask a court to detain Yilan's suspended magistrate in a cement company bribery case"
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "信大水泥案持續擴大！宜蘭縣長林姿妙遭聲押",
+      "title_en": "Hsing Ta Cement case widens: Yilan magistrate Lin Zi-miao faces detention request",
+      "url": "https://www.setn.com/news/1961192",
+      "date": "2026-12-24",
+      "note": "Source for: Prosecutors ask a court to detain Yilan's suspended magistrate in a cement company bribery case"
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "林姿妙母女二審均辯無罪　林羿伶否認政治企圖",
+      "title_en": "Lin Zi-miao and daughter plead not guilty on appeal; daughter denies political ambitions",
+      "url": "https://www.cna.com.tw/news/asoc/202610070168.aspx",
+      "date": "2026-10-07",
+      "note": "Source for: Prosecutors ask a court to detain Yilan's suspended magistrate in a cement company bribery case"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Taipei Times (as carried by Liberty Times)",
+      "lean": "green",
+      "title": "Yilan official, daughter charged with corruption",
+      "title_en": "Yilan official, daughter charged with corruption",
+      "url": "https://news.ltn.com.tw/news/focus/breakingnews/4035160",
+      "date": "2022-08-24",
+      "note": "Source for: Prosecutors ask a court to detain Yilan's suspended magistrate in a cement company bribery case"
+    },
+    {
+      "beat": "economy",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "中國商務部：中美貿易休戰協議再延6個月至2027/7/10",
+      "title_en": "China's Commerce Ministry: U.S.-China trade truce extended six more months to July 10, 2027",
+      "url": "https://www.cna.com.tw/news/acn/202612240142.aspx",
+      "date": "2026-12-24",
+      "note": "Source for: Taiwan stocks rebound 2 percent after Beijing says the U.S.-China trade truce will run to July"
+    },
+    {
+      "beat": "economy",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "台股收盤／收漲768點站穩3萬8！台積電漲55元　信驊逆勢跌9%",
+      "title_en": "Taiwan stocks close up 768 points, holding 38,000; TSMC up NT$55, ASPEED down 9%",
+      "url": "https://news.tvbs.com.tw/money/4069818",
+      "date": "2026-12-24",
+      "note": "Source for: Taiwan stocks rebound 2 percent after Beijing says the U.S.-China trade truce will run to July"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "台股收盤》台積電勁揚55元！指數大漲768點收38040點",
+      "title_en": "Taiwan stocks close: TSMC jumps NT$55, index up 768 points at 38,040",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5682216",
+      "date": "2026-12-24",
+      "note": "Source for: Taiwan stocks rebound 2 percent after Beijing says the U.S.-China trade truce will run to July"
+    },
+    {
+      "beat": "economy",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "美中貿易休兵激勵股匯雙漲　新台幣連2升收33.043元",
+      "title_en": "U.S.-China truce lifts stocks and currency; Taiwan dollar rises for second day to 33.043",
+      "url": "https://www.cna.com.tw/news/afe/202612240292.aspx",
+      "date": "2026-12-24",
+      "note": "Source for: Taiwan stocks rebound 2 percent after Beijing says the U.S.-China trade truce will run to July"
+    },
+    {
+      "beat": "economy",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "中國傳擴大稀土出口管制　經部：不樂見衝擊全球產業",
+      "title_en": "China reportedly weighs wider rare earth export curbs; economy ministry does not want global industry hurt",
+      "url": "https://www.cna.com.tw/news/afe/202612240318.aspx",
+      "date": "2026-12-24",
+      "note": "Source for: Taiwan stocks rebound 2 percent after Beijing says the U.S.-China trade truce will run to July"
+    },
+    {
+      "beat": "economy",
+      "outlet": "UDN",
+      "lean": "blue",
+      "title": "美中貿易休戰延半年、晶片與稀土角力升溫 經濟部：台灣措施將與美對齊",
+      "title_en": "U.S.-China truce extended half a year as chip and rare earth tussle heats up; ministry says Taiwan will align with U.S.",
+      "url": "https://udn.com/news/story/7238/9961087",
+      "date": "2026-12-24",
+      "note": "Source for: Taiwan stocks rebound 2 percent after Beijing says the U.S.-China trade truce will run to July"
+    },
+    {
+      "beat": "economy",
+      "outlet": "UDN",
+      "lean": "blue",
+      "title": "美中科技戰延燒稀土！台積電傳啟動設備去稀土化 供應鏈啟動備援計畫",
+      "title_en": "U.S.-China tech war spreads to rare earths; TSMC reportedly moves to rare-earth-free equipment as suppliers make backup plans",
+      "url": "https://udn.com/news/story/7240/9960490",
+      "date": "2026-12-24",
+      "note": "Source for: Taiwan stocks rebound 2 percent after Beijing says the U.S.-China trade truce will run to July"
+    },
+    {
+      "beat": "economy",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "國安基金護盤逾月台股跌逾6%　亞股日韓漲、中港星跌",
+      "title_en": "Taiwan stocks down over 6% a month into stabilization fund support; Japan and Korea up, China, Hong Kong and Singapore down",
+      "url": "https://www.cna.com.tw/news/afe/202612240353.aspx",
+      "date": "2026-12-24",
+      "note": "Source for: Taiwan stocks rebound 2 percent after Beijing says the U.S.-China trade truce will run to July"
+    },
+    {
+      "beat": "economy",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "川普又稱台灣偷晶片！喊台積電砸8150億　比官方多5274億",
+      "title_en": "Trump again says Taiwan stole chips, puts TSMC spending at US$815 billion, US$527.4 billion above official figures",
+      "url": "https://news.tvbs.com.tw/world/4069847",
+      "date": "2026-12-24",
+      "note": "Source for: Taiwan stocks rebound 2 percent after Beijing says the U.S.-China trade truce will run to July"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Taiwan headline news",
+      "title_en": "Taiwan headline news",
+      "url": "https://focustaiwan.tw/society/202612240002",
+      "date": "2026-12-24",
+      "note": "Source for: Taiwan stocks rebound 2 percent after Beijing says the U.S.-China trade truce will run to July"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Han Kuo-yu named envoy for Marshall Islands parliament inauguration",
+      "title_en": "Han Kuo-yu named envoy for Marshall Islands parliament inauguration",
+      "url": "https://focustaiwan.tw/politics/202612240016",
+      "date": "2026-12-24",
+      "note": "Legislative Speaker Han Kuo-yu of the Kuomintang will lead a cross-party delegation to the Marshall Islands on Jan. 14-16 as President Lai's envoy."
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "王鴻薇誹謗案獲判無罪　林飛帆指未經合理查證",
+      "title_en": "Kuomintang legislator Wang Hung-wei acquitted of defamation; Lin Fei-fan says her claim was not checked",
+      "url": "https://www.cna.com.tw/news/aipl/202612240346.aspx",
+      "date": "2026-12-24",
+      "note": "A court acquitted a KMT legislator sued for alleging state banks arranged a loan for Lin Fei-fan; he says he will appeal."
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "政院：已提修法聚焦重大犯罪不得假釋　研議擴大適用",
+      "title_en": "Cabinet: it has already proposed no parole for serious crimes and is studying wider use",
+      "url": "https://www.cna.com.tw/news/aipl/202612240253.aspx",
+      "date": "2026-12-24",
+      "note": "The cabinet says its August amendment to the Criminal Code already targets parole for grave crimes, answering the opposition's life-without-parole push."
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "為中國發展組織　台商鄭明嘉判10年6月定讞",
+      "title_en": "Taiwanese businessman sentenced to 10 years and six months, final, for building a network for China",
+      "url": "https://www.cna.com.tw/news/asoc/202612240189.aspx",
+      "date": "2026-12-24",
+      "note": "The Supreme Court upheld sentences for a businessman and a former cabinet section chief who recruited for Beijing's united front."
+    },
+    {
+      "beat": "world",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "傳黎智英健康惡化住院　總統府籲立即釋放",
+      "title_en": "Jimmy Lai reportedly hospitalized as health worsens; Presidential Office calls for his immediate release",
+      "url": "https://www.cna.com.tw/news/aipl/202612240335.aspx",
+      "date": "2026-12-24",
+      "note": "The Presidential Office urged Hong Kong to free the 79-year-old jailed publisher after reports of his hospitalization."
+    },
+    {
+      "beat": "world",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "日本新安保3文書　外交部：政策基調延續高度關切台海",
+      "title_en": "Japan's new security documents: Foreign Ministry says policy continues, with close attention to the Taiwan Strait",
+      "url": "https://www.cna.com.tw/news/aipl/202612240333.aspx",
+      "date": "2026-12-24",
+      "note": "The Foreign Ministry said Japan's three revised security documents, adopted on Dec. 18, continue its 2022 policy line and close attention to the Taiwan Strait."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "賴總統：明年演訓深化軍民整合　擴大地方及民間參與",
+      "title_en": "President Lai: next year's drills will deepen civil-military integration and widen local and civilian participation",
+      "url": "https://www.cna.com.tw/news/aipl/202612240337.aspx",
+      "date": "2026-12-24",
+      "note": "Lai's four instructions at the whole-of-society defense resilience committee."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "強化防衛韌性　經長：民生物資推無償配給　安全存量提高至4個月",
+      "title_en": "Economics minister: free rationing of essential goods; safety stocks raised to four months",
+      "url": "https://www.cna.com.tw/news/afe/202612240307.aspx",
+      "date": "2026-12-24",
+      "note": "Resilience plans for essential supplies presented at the presidential committee."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "台船：海鯤號第一次深水潛航　已完成淺水潛航測試",
+      "title_en": "CSBC: Hai Kun submarine makes first deep dive after completing shallow-dive tests",
+      "url": "https://www.cna.com.tw/news/aipl/202612240304.aspx",
+      "date": "2026-12-24",
+      "note": "The domestically built submarine's 27th sea trial."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "黃志偉接任空軍司令　顧立雄期勉持續推展鳳翔專案",
+      "title_en": "Huang Chih-wei takes over as air force commander",
+      "url": "https://www.cna.com.tw/news/aipl/202612240331.aspx",
+      "date": "2026-12-24",
+      "note": "Defense Minister Wellington Koo urged him to carry on the F-16 Block 70 program."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "China shows no sign of easing military pressure on Taiwan: Minister",
+      "title_en": "China shows no sign of easing military pressure on Taiwan: Minister",
+      "url": "https://focustaiwan.tw/politics/202612240015",
+      "date": "2026-12-24",
+      "note": "Defense ministry counts of Chinese aircraft and ships and the minister's comments on joint combat readiness patrols."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "陸委會：恢復滬閩居民來台旅遊  要觀光小兩會先溝通",
+      "title_en": "MAC: to resume tourism by Shanghai and Fujian residents, the tourism associations must talk first",
+      "url": "https://www.cna.com.tw/news/acn/202612240302.aspx",
+      "date": "2026-12-24",
+      "note": "The council says Beijing has not answered a February 2025 letter on cross-strait tourism talks."
+    },
+    {
+      "beat": "economy",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "瑞興銀疑遭駭客開數位帳戶　金管會收到重大偶發通報",
+      "title_en": "Bank suspected of hacker-opened digital accounts; regulator receives major incident report",
+      "url": "https://www.cna.com.tw/news/afe/202612240308.aspx",
+      "date": "2026-12-24",
+      "note": "A second bank reports a cyber incident, after Cathay United Bank was attacked on Dec. 20."
+    },
+    {
+      "beat": "economy",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "賴總統示警境外勢力破壞金融穩定　籲強化備援",
+      "title_en": "President Lai warns foreign forces are undermining financial stability, urges stronger backups",
+      "url": "https://www.cna.com.tw/news/aipl/202612240226.aspx",
+      "date": "2026-12-24",
+      "note": "Lai told the resilience committee that disrupting finance has become a tool of coercion."
+    },
+    {
+      "beat": "economy",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "11月房貸逾放近百億逾5年半新高　金管會：風險仍相對可控",
+      "title_en": "November mortgage delinquencies near NT$10 billion, a five-and-a-half-year high; regulator says risk remains manageable",
+      "url": "https://www.cna.com.tw/news/afe/202612240349.aspx",
+      "date": "2026-12-24",
+      "note": "Monthly housing and construction loan figures from the Financial Supervisory Commission."
+    },
+    {
+      "beat": "economy",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "台股本週下跌397點　上市公司總市值減少1.29兆元",
+      "title_en": "Taiwan stocks fall 397 points this week; listed companies' market value drops NT$1.29 trillion",
+      "url": "https://www.cna.com.tw/news/afe/202612240281.aspx",
+      "date": "2026-12-24",
+      "note": "The holiday-shortened week ended down 1.03 percent."
+    },
+    {
+      "beat": "society",
+      "outlet": "UDN",
+      "lean": "blue",
+      "title": "獨／駭客暗網兜售台灣診所資料 病患資料高達422萬筆、開價2000美元",
+      "title_en": "Exclusive: hacker sells Taiwanese clinics' data on the dark web, 4.22 million patient records for US$2,000",
+      "url": "https://udn.com/news/story/7315/9960864",
+      "date": "2026-12-24",
+      "note": "UDN reports patient files from clinics in several cities offered for sale on a dark web forum."
+    },
+    {
+      "beat": "society",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "高雄下水道工程疑氣體外洩　5移工送醫2人不治",
+      "title_en": "Suspected gas leak at Kaohsiung sewer works; five migrant workers hospitalized, two die",
+      "url": "https://www.cna.com.tw/news/asoc/202612240316.aspx",
+      "date": "2026-12-24",
+      "note": "An industrial accident under the high-speed rail viaduct in Yanchao."
+    },
+    {
+      "beat": "society",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "元旦起全面禁止廚餘養豬　違者最高開罰100萬元",
+      "title_en": "Feeding food waste to pigs banned from Jan. 1; fines up to NT$1 million",
+      "url": "https://www.cna.com.tw/news/aipl/202612240231.aspx",
+      "date": "2026-12-24",
+      "note": "The cabinet's final step after the African swine fever case in 2025."
+    },
+    {
+      "beat": "society",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "寒流明天南下　27日清晨中部以北低溫探8度",
+      "title_en": "Cold wave moves south tomorrow; lows near 8 degrees north of central Taiwan early on the 27th",
+      "url": "https://www.cna.com.tw/news/ahel/202612240280.aspx",
+      "date": "2026-12-24",
+      "note": "Weather outlook for the holiday weekend."
+    },
+    {
+      "beat": "society",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "桃園機場年旅運量再創新高　首破5000萬人次",
+      "title_en": "Taoyuan airport's annual passenger traffic hits a record, topping 50 million for the first time",
+      "url": "https://www.cna.com.tw/news/aloc/202612240315.aspx",
+      "date": "2026-12-24",
+      "note": "Passenger numbers passed the 2019 peak on Dec. 15."
+    },
+    {
+      "beat": "culture",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "日本國際漫畫獎  台灣漫畫家摘1銀、2銅",
+      "title_en": "Japan International Manga Award: Taiwanese artists win one silver and two bronzes",
+      "url": "https://www.cna.com.tw/news/acul/202612240313.aspx",
+      "date": "2026-12-24",
+      "note": "Taiwanese winners at the 20th awards run by Japan's Foreign Ministry."
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+{
+  "id": "taiwan-stocks-rebound-as-us-china-truce-extended",
+  "date": "2026-12-24",
+  "beat": "economy",
+  "headline": "Taiwan stocks rebound 2 percent after Beijing says the U.S.-China trade truce will run to July",
+  "headline_zh": "中國商務部：中美貿易休戰協議再延6個月至2027/7/10",
+  "context": "Taiwan's market fell 3.61 percent on Dec. 23 on worries about a U.S. bill restricting chip sales to China and Beijing's possible retaliation.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Taiwan's main stock index (加權指數) rose 2.06 percent on Dec. 24, a day after a 3.61 percent fall, after China's 商務部 (Ministry of Commerce) said the U.S.-China trade truce (貿易休戰) would be extended by six months, to July 10, 2027. [1][2][9]",
+        "The Taiex closed up 768.89 points at 38,040.02 on turnover of NT$573.2 billion, and 台積電 (Taiwan Semiconductor Manufacturing Co., or TSMC) rose NT$55 to NT$2,120. [2][3] The 新台幣 (New Taiwan dollar) rose 0.053 to close at 33.043 per U.S. dollar; traders cited the truce and a second day of net buying of Taiwanese shares by foreign investors (外資). [4]",
+        "The ministry said the two governments had agreed to extend arrangements from talks in Kuala Lumpur in October 2025, which were due to expire on Jan. 10, following the fourth meeting between Presidents Trump and Xi Jinping, which ended on Dec. 15. Under those arrangements Washington suspended a 24 percent \"reciprocal\" tariff on Chinese goods, among other steps, and Beijing suspended countermeasures including rare earth (稀土) export controls announced on Oct. 9, 2025. [1]",
+        "Markets are also weighing a U.S. bill to limit China's access to advanced AI chips and chipmaking equipment. Reuters reported that China was considering wider rare earth export limits, possibly a full ban, in retaliation, the Central News Agency said. [5] 何晉滄 (Ho Chin-tsang), a deputy minister of 經濟部 (Economic Affairs), said Taiwan did not want to see export controls (出口管制) hurt global industry, that the bill still awaited Mr. Trump's decision, and that Taiwan, having signed a reciprocal trade agreement and an investment memorandum with the United States, would align its measures with American policy. [5][6]",
+        "UDN reported that 95.3 percent of Taiwan's imports of permanent magnets and related products came from China in 2024, though chipmakers buy most rare earth materials from American, Japanese and European suppliers, leaving them exposed mainly through the supply chains of equipment makers. It said TSMC was reported to have asked suppliers about motors that use no rare earths, which the company had not confirmed. [7]",
+        "Separately, the 金管會 (Financial Supervisory Commission) said Taiwan's index fell 6.12 percent from Nov. 9 to Dec. 23, after the 國安基金 (National Financial Stabilization Fund) announced on Nov. 6 that it would buy shares, while Japan's market rose 4.81 percent and South Korea's 3.24 percent. A commission official said, \"These are all market performance\" (translated). [8]",
+        "At a farm bill signing in Florida, Mr. Trump praised TSMC's chairman, 魏哲家 (C.C. Wei), but again said America's chip industry had been taken away, TVBS reported. He said TSMC was investing US$365 billion in Arizona and might spend up to US$450 billion in Texas; the company has announced US$265 billion for Arizona and US$22.6 billion for a Texas plant. [9]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The truce had already been extended once, by two months to Jan. 10, at talks in New York and Washington in September. [1] A legislative committee has approved doubling the stabilization fund to NT$1 trillion, according to the Liberty Times as summarized by Focus Taiwan. [10]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Currency traders told the Central News Agency that the market was still waiting for Mr. Trump's position on the chip bill, and expected the Taiwan dollar to trade around 33.1 in the short term, with stronger-than-expected U.S. inflation feeding bets on further Federal Reserve rate increases in 2027. [4] TVBS listed the same two risks, noting that the U.S. core personal consumption expenditures price index rose 3.4 percent in November from a year earlier, a three-year high. [2]",
+        "UDN wrote that the truce extension might head off further U.S.-China conflict but that a full Chinese rare earth embargo still needed close watching; tighter supply could lengthen delivery times for chipmaking equipment and speed a shift to equipment that does not need rare earths. [7]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Whether Mr. Trump will sign the chip bill, and whether China will widen its rare earth curbs, remained open; the report of a possible ban came from Reuters, not from Beijing. [5] Mr. Trump's figures for TSMC's American investment are far above the company's own. [9]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Gave a straight market report crediting the chip rally on Wall Street and the truce extension."
+    },
+    {
+      "camp": "blue",
+      "outlets": "TVBS, UDN",
+      "text": "Paid more attention to risks: U.S. inflation, Taiwan's dependence on Chinese rare earths, and Mr. Trump's remarks about Taiwan and chips."
+    },
+    {
+      "camp": "independent",
+      "outlets": "CNA",
+      "text": "Reported the Chinese ministry's announcement, the government's response, and the regulator's comparison of market performance since the fund intervened."
+    },
+    {
+      "camp": "international",
+      "outlets": "Reuters (as carried by CNA)",
+      "text": "Its report that Beijing was weighing a wider or total rare earth export ban framed the day's discussion of Taiwan's exposure."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "中國商務部：中美貿易休戰協議再延6個月至2027/7/10",
+      "title_en": "China's Commerce Ministry: U.S.-China trade truce extended six more months to July 10, 2027",
+      "url": "https://www.cna.com.tw/news/acn/202612240142.aspx",
+      "date": "2026-12-24"
+    },
+    {
+      "n": 2,
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "台股收盤／收漲768點站穩3萬8！台積電漲55元　信驊逆勢跌9%",
+      "title_en": "Taiwan stocks close up 768 points, holding 38,000; TSMC up NT$55, ASPEED down 9%",
+      "url": "https://news.tvbs.com.tw/money/4069818",
+      "date": "2026-12-24"
+    },
+    {
+      "n": 3,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "台股收盤》台積電勁揚55元！指數大漲768點收38040點",
+      "title_en": "Taiwan stocks close: TSMC jumps NT$55, index up 768 points at 38,040",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5682216",
+      "date": "2026-12-24"
+    },
+    {
+      "n": 4,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "美中貿易休兵激勵股匯雙漲　新台幣連2升收33.043元",
+      "title_en": "U.S.-China truce lifts stocks and currency; Taiwan dollar rises for second day to 33.043",
+      "url": "https://www.cna.com.tw/news/afe/202612240292.aspx",
+      "date": "2026-12-24"
+    },
+    {
+      "n": 5,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "中國傳擴大稀土出口管制　經部：不樂見衝擊全球產業",
+      "title_en": "China reportedly weighs wider rare earth export curbs; economy ministry does not want global industry hurt",
+      "url": "https://www.cna.com.tw/news/afe/202612240318.aspx",
+      "date": "2026-12-24"
+    },
+    {
+      "n": 6,
+      "outlet": "UDN",
+      "lean": "blue",
+      "title": "美中貿易休戰延半年、晶片與稀土角力升溫 經濟部：台灣措施將與美對齊",
+      "title_en": "U.S.-China truce extended half a year as chip and rare earth tussle heats up; ministry says Taiwan will align with U.S.",
+      "url": "https://udn.com/news/story/7238/9961087",
+      "date": "2026-12-24"
+    },
+    {
+      "n": 7,
+      "outlet": "UDN",
+      "lean": "blue",
+      "title": "美中科技戰延燒稀土！台積電傳啟動設備去稀土化 供應鏈啟動備援計畫",
+      "title_en": "U.S.-China tech war spreads to rare earths; TSMC reportedly moves to rare-earth-free equipment as suppliers make backup plans",
+      "url": "https://udn.com/news/story/7240/9960490",
+      "date": "2026-12-24"
+    },
+    {
+      "n": 8,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "國安基金護盤逾月台股跌逾6%　亞股日韓漲、中港星跌",
+      "title_en": "Taiwan stocks down over 6% a month into stabilization fund support; Japan and Korea up, China, Hong Kong and Singapore down",
+      "url": "https://www.cna.com.tw/news/afe/202612240353.aspx",
+      "date": "2026-12-24"
+    },
+    {
+      "n": 9,
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "川普又稱台灣偷晶片！喊台積電砸8150億　比官方多5274億",
+      "title_en": "Trump again says Taiwan stole chips, puts TSMC spending at US$815 billion, US$527.4 billion above official figures",
+      "url": "https://news.tvbs.com.tw/world/4069847",
+      "date": "2026-12-24"
+    },
+    {
+      "n": 10,
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Taiwan headline news",
+      "title_en": "Taiwan headline news",
+      "url": "https://focustaiwan.tw/society/202612240002",
+      "date": "2026-12-24"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "加權指數",
+      "pinyin": "jiā quán zhǐ shù",
+      "zhuyin": "ㄐㄧㄚ ㄑㄩㄢˊ ㄓˇ ㄕㄨˋ",
+      "en": "Taiex",
+      "note": "The Taiwan Stock Exchange's main index, literally 'weighted index'."
+    },
+    {
+      "zh": "商務部",
+      "pinyin": "shāng wù bù",
+      "zhuyin": "ㄕㄤ ㄨˋ ㄅㄨˋ",
+      "en": "Commerce Ministry",
+      "note": "China's Ministry of Commerce, which handles trade policy."
+    },
+    {
+      "zh": "貿易休戰",
+      "pinyin": "mào yì xiū zhàn",
+      "zhuyin": "ㄇㄠˋ ㄧˋ ㄒㄧㄡ ㄓㄢˋ",
+      "en": "trade truce",
+      "note": "The U.S.-China pause on escalating tariffs and export curbs."
+    },
+    {
+      "zh": "台積電",
+      "pinyin": "tái jī diàn",
+      "zhuyin": "ㄊㄞˊ ㄐㄧ ㄉㄧㄢˋ",
+      "en": "Taiwan Semiconductor Manufacturing Co.",
+      "note": "The world's largest contract chipmaker and the biggest stock on Taiwan's market."
+    },
+    {
+      "zh": "新台幣",
+      "pinyin": "xīn tái bì",
+      "zhuyin": "ㄒㄧㄣ ㄊㄞˊ ㄅㄧˋ",
+      "en": "New Taiwan dollar",
+      "note": "Taiwan's currency, written NT$."
+    },
+    {
+      "zh": "外資",
+      "pinyin": "wài zī",
+      "zhuyin": "ㄨㄞˋ ㄗ",
+      "en": "foreign investors",
+      "note": "Foreign institutional investors, whose buying and selling moves Taiwan's market."
+    },
+    {
+      "zh": "稀土",
+      "pinyin": "xī tǔ",
+      "zhuyin": "ㄒㄧ ㄊㄨˇ",
+      "en": "rare earths",
+      "note": "Metals used in magnets and chipmaking; China dominates their refining."
+    },
+    {
+      "zh": "何晉滄",
+      "pinyin": "hé jìn cāng",
+      "zhuyin": "ㄏㄜˊ ㄐㄧㄣˋ ㄘㄤ",
+      "en": "Ho Chin-tsang",
+      "note": "Deputy minister of economic affairs."
+    },
+    {
+      "zh": "經濟部",
+      "pinyin": "jīng jì bù",
+      "zhuyin": "ㄐㄧㄥ ㄐㄧˋ ㄅㄨˋ",
+      "en": "Ministry of Economic Affairs",
+      "note": "Ministry of Economic Affairs."
+    },
+    {
+      "zh": "出口管制",
+      "pinyin": "chū kǒu guǎn zhì",
+      "zhuyin": "ㄔㄨ ㄎㄡˇ ㄍㄨㄢˇ ㄓˋ",
+      "en": "export controls",
+      "note": "Government limits on selling certain goods abroad."
+    },
+    {
+      "zh": "金管會",
+      "pinyin": "jīn guǎn huì",
+      "zhuyin": "ㄐㄧㄣ ㄍㄨㄢˇ ㄏㄨㄟˋ",
+      "en": "Financial Supervisory Commission",
+      "note": "Taiwan's financial regulator."
+    },
+    {
+      "zh": "國安基金",
+      "pinyin": "guó ān jī jīn",
+      "zhuyin": "ㄍㄨㄛˊ ㄢ ㄐㄧ ㄐㄧㄣ",
+      "en": "National Financial Stabilization Fund",
+      "note": "A government fund that can buy shares to steady the stock market."
+    },
+    {
+      "zh": "魏哲家",
+      "pinyin": "wèi zhé jiā",
+      "zhuyin": "ㄨㄟˋ ㄓㄜˊ ㄐㄧㄚ",
+      "en": "C.C. Wei",
+      "note": "Chairman and chief executive of TSMC."
+    }
+  ],
+  "chart": {
+    "title": "Taiwan's market fell 6.12 percent after the stabilization fund stepped in, while Japan and South Korea rose",
+    "subtitle": "Change in main stock indexes from Nov. 9 to Dec. 23, 2026, percent",
+    "type": "bar",
+    "rows": [
+      {
+        "label": "Philadelphia Semiconductor",
+        "value": 4.7,
+        "party": null
+      },
+      {
+        "label": "Japan",
+        "value": 4.81,
+        "party": null
+      },
+      {
+        "label": "South Korea",
+        "value": 3.24,
+        "party": null
+      },
+      {
+        "label": "Shanghai",
+        "value": -1.93,
+        "party": null
+      },
+      {
+        "label": "Taiwan",
+        "value": -6.12,
+        "party": null
+      },
+      {
+        "label": "Shenzhen",
+        "value": -6.61,
+        "party": null
+      },
+      {
+        "label": "Singapore",
+        "value": -7.2,
+        "party": null
+      },
+      {
+        "label": "Hong Kong",
+        "value": -7.71,
+        "party": null
+      }
+    ],
+    "source": "Financial Supervisory Commission, via the Central News Agency",
+    "source_url": "https://www.cna.com.tw/news/afe/202612240353.aspx"
+  }
+}

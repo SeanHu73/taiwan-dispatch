@@ -1,0 +1,200 @@
+{
+  "id": "prosecutors-seek-detention-of-yilan-magistrate-lin-zi-miao",
+  "date": "2026-12-24",
+  "beat": "politics",
+  "headline": "Prosecutors ask a court to detain Yilan's suspended magistrate in a cement company bribery case",
+  "headline_zh": "涉信大水泥交易弊案　林姿妙遭聲押",
+  "context": "Yilan's magistrate was suspended after a district court sentenced her to 12 and a half years in a separate corruption case, which is now on appeal.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Prosecutors in Yilan asked a court on Dec. 24 to detain 林姿妙 (Lin Zi-miao), the suspended (停職) magistrate of Yilan County, and to bar her from contact with others, saying she was seriously suspected of corruption and money laundering in dealings with the 信大水泥 (Hsing Ta Cement) company. [1][2]",
+        "The 宜蘭地檢署 (Yilan District Prosecutors Office) applied for detention (聲押) on suspicion that she accepted bribes for acts within her official duties, an offense under the 貪污治罪條例 (Anti-Corruption Act) and broke the money laundering law, according to UDN and SETN. [2][5] Arriving for questioning in the afternoon, Ms. Lin, who was elected with the backing of the 國民黨 (Kuomintang), told reporters: \"I am wronged, I didn't do it\" (translated). [2][3][7] She had been due to be questioned on Dec. 22 but was taken to a hospital after feeling unwell. [1][3] The 宜蘭地院 (Yilan District Court) was to hold a detention hearing that night, UDN reported. [2]",
+        "Investigators suspect that in 2019 Ms. Lin, her two sons and a former legislator, 楊吉雄 (Yang Chi-hsiung), learned they could profit from buying limestone (石灰石) cheaply and reselling it, and arranged for the company's application for an air pollution operating permit to be held up before trading its approval for low-priced supplies, the Central News Agency reported. [1] UDN reported that businesses set up in friends' names by the sons made about NT$20 million reselling the material, while the cement company lost more than NT$5 million by supplying it cheaply. [2] The Liberty Times noted that these were prosecutors' accusations that a court had not yet ruled on. [4]",
+        "On Dec. 23 the district court released her elder son, a newly elected county councilor, and Mr. Yang on bail (交保) of NT$1 million each and the younger son on NT$500,000, and barred them from contacting Ms. Lin or witnesses. [1] The court found the suspicions against the three serious and a risk that they would collude, but said detention was not necessary given the state of the investigation and the evidence prosecutors held; prosecutors said they might appeal. [3] The court also found that Mr. Yang had admitted lending Ms. Lin large sums several times without asking for repayment, and could not give a reasonable explanation, UDN reported. [3]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The investigators carried out their fourth round of searches in the case on Dec. 22, at 13 locations, and summoned 13 people. [2][5] Ms. Lin was suspended after the Yilan District Court sentenced her to a combined 12 years and six months in prison in a separate case that the court found involved land tax relief linked to the use of a property as a Kuomintang campaign office, and more than NT$70 million in unusual flows through her farmers' association account. At an appeal hearing at the 台灣高等法院 (Taiwan High Court) on Oct. 7, she and her daughter both asked to be found not guilty. [6]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The court had not announced whether it would detain Ms. Lin when this edition was written. No one has been indicted in the cement case, and Ms. Lin denies wrongdoing. [1][2] Prosecutors have not said whether they will appeal the bail rulings for her sons and Mr. Yang. [3]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times, SETN",
+      "text": "Presented the case as widening, set out the legal articles prosecutors cited, and the Liberty Times noted that the allegations were unproven."
+    },
+    {
+      "camp": "blue",
+      "outlets": "UDN",
+      "text": "Coverage was similar; UDN's headline set her protest of innocence against the prosecutors' finding, and it gave the most detail on the bail court's reasoning."
+    },
+    {
+      "camp": "independent",
+      "outlets": "CNA",
+      "text": "Gave a straight account of the detention request and the bail rulings for the other suspects."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "涉信大水泥交易弊案　林姿妙遭聲押",
+      "title_en": "Lin Zi-miao faces detention request in Hsing Ta Cement trading scandal",
+      "url": "https://www.cna.com.tw/news/asoc/202612240278.aspx",
+      "date": "2026-12-24"
+    },
+    {
+      "n": 2,
+      "outlet": "UDN",
+      "lean": "blue",
+      "title": "罪嫌重大喊冤無效 林姿妙捲信大水泥弊案檢方訊後聲押",
+      "title_en": "Protest of innocence fails: prosecutors seek detention of Lin Zi-miao in Hsing Ta Cement case",
+      "url": "https://udn.com/news/story/7321/9960896",
+      "date": "2026-12-24"
+    },
+    {
+      "n": 3,
+      "outlet": "UDN",
+      "lean": "blue",
+      "title": "信大水泥弊案延燒 林姿妙應訊喊冤：我冤枉、我沒做",
+      "title_en": "Hsing Ta Cement case spreads; Lin Zi-miao says at questioning: I am wronged, I didn't do it",
+      "url": "https://udn.com/news/story/7321/9960666",
+      "date": "2026-12-24"
+    },
+    {
+      "n": 4,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "信大水泥弊案移送地檢署 林姿妙聲押禁見",
+      "title_en": "Lin Zi-miao taken to prosecutors in Hsing Ta Cement case; detention incommunicado sought",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5682717",
+      "date": "2026-12-24"
+    },
+    {
+      "n": 5,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "信大水泥案持續擴大！宜蘭縣長林姿妙遭聲押",
+      "title_en": "Hsing Ta Cement case widens: Yilan magistrate Lin Zi-miao faces detention request",
+      "url": "https://www.setn.com/news/1961192",
+      "date": "2026-12-24"
+    },
+    {
+      "n": 6,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "林姿妙母女二審均辯無罪　林羿伶否認政治企圖",
+      "title_en": "Lin Zi-miao and daughter plead not guilty on appeal; daughter denies political ambitions",
+      "url": "https://www.cna.com.tw/news/asoc/202610070168.aspx",
+      "date": "2026-10-07"
+    },
+    {
+      "n": 7,
+      "outlet": "Taipei Times (as carried by Liberty Times)",
+      "lean": "green",
+      "title": "Yilan official, daughter charged with corruption",
+      "title_en": "Yilan official, daughter charged with corruption",
+      "url": "https://news.ltn.com.tw/news/focus/breakingnews/4035160",
+      "date": "2022-08-24"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "林姿妙",
+      "pinyin": "lín zī miào",
+      "zhuyin": "ㄌㄧㄣˊ ㄗ ㄇㄧㄠˋ",
+      "en": "Lin Zi-miao",
+      "note": "Magistrate of Yilan County, elected with Kuomintang backing; suspended after a first-instance corruption conviction."
+    },
+    {
+      "zh": "停職",
+      "pinyin": "tíng zhí",
+      "zhuyin": "ㄊㄧㄥˊ ㄓˊ",
+      "en": "suspended from office",
+      "note": "Removal of an official from duty, without dismissal, while a case is pending."
+    },
+    {
+      "zh": "信大水泥",
+      "pinyin": "xìn dà shuǐ ní",
+      "zhuyin": "ㄒㄧㄣˋ ㄉㄚˋ ㄕㄨㄟˇ ㄋㄧˊ",
+      "en": "Hsing Ta Cement",
+      "note": "A listed cement maker with operations in Yilan County."
+    },
+    {
+      "zh": "宜蘭地檢署",
+      "pinyin": "yí lán dì jiǎn shǔ",
+      "zhuyin": "ㄧˊ ㄌㄢˊ ㄉㄧˋ ㄐㄧㄢˇ ㄕㄨˇ",
+      "en": "Yilan District Prosecutors Office",
+      "note": "The prosecutors' office for Yilan County."
+    },
+    {
+      "zh": "聲押",
+      "pinyin": "shēng yā",
+      "zhuyin": "ㄕㄥ ㄧㄚ",
+      "en": "apply for detention",
+      "note": "Short for prosecutors asking a court to detain a suspect before charges are filed."
+    },
+    {
+      "zh": "貪污治罪條例",
+      "pinyin": "tān wū zhì zuì tiáo lì",
+      "zhuyin": "ㄊㄢ ㄨ ㄓˋ ㄗㄨㄟˋ ㄊㄧㄠˊ ㄌㄧˋ",
+      "en": "Anti-Corruption Act",
+      "note": "The law under which officials are charged with bribery and profiteering."
+    },
+    {
+      "zh": "國民黨",
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "Kuomintang (KMT), the main opposition party (blue camp)."
+    },
+    {
+      "zh": "宜蘭地院",
+      "pinyin": "yí lán dì yuàn",
+      "zhuyin": "ㄧˊ ㄌㄢˊ ㄉㄧˋ ㄩㄢˋ",
+      "en": "Yilan District Court",
+      "note": "The district court for Yilan County."
+    },
+    {
+      "zh": "楊吉雄",
+      "pinyin": "yáng jí xióng",
+      "zhuyin": "ㄧㄤˊ ㄐㄧˊ ㄒㄩㄥˊ",
+      "en": "Yang Chi-hsiung",
+      "note": "Former legislator and a suspect in the Hsing Ta Cement case."
+    },
+    {
+      "zh": "石灰石",
+      "pinyin": "shí huī shí",
+      "zhuyin": "ㄕˊ ㄏㄨㄟ ㄕˊ",
+      "en": "limestone",
+      "note": "A rock that is the main raw material for cement."
+    },
+    {
+      "zh": "交保",
+      "pinyin": "jiāo bǎo",
+      "zhuyin": "ㄐㄧㄠ ㄅㄠˇ",
+      "en": "release on bail",
+      "note": "Release of a suspect or defendant after posting a bond."
+    },
+    {
+      "zh": "台灣高等法院",
+      "pinyin": "tái wān gāo děng fǎ yuàn",
+      "zhuyin": "ㄊㄞˊ ㄨㄢ ㄍㄠ ㄉㄥˇ ㄈㄚˇ ㄩㄢˋ",
+      "en": "Taiwan High Court",
+      "note": "The appeals court that hears second-instance cases."
+    }
+  ],
+  "chart": null
+}

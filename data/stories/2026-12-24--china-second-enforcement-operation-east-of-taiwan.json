@@ -1,0 +1,294 @@
+{
+  "id": "china-second-enforcement-operation-east-of-taiwan",
+  "date": "2026-12-24",
+  "beat": "cross-strait",
+  "headline": "China starts a second maritime 'law enforcement' operation east of Taiwan, and Taipei tells ships to ignore it",
+  "headline_zh": "海巡署指中國稱對台灣東部海域執法  違反國際法且背離事實",
+  "context": "Beijing first sent maritime safety ships east of Taiwan in June, saying it was answering Japan and the Philippines' decision to negotiate a sea boundary there.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "China's 交通運輸部 (Ministry of Transport) said it began a second \"special maritime traffic law enforcement\" operation (專項執法) in the waters east of Taiwan on Dec. 23, and Taiwan's government told ships in the area on Dec. 24 to ignore any instructions from Chinese vessels. [1][3][7]",
+        "The ministry said the Fujian and Shanghai maritime safety administrations (海事局) and the East China Sea rescue bureau were carrying out the operation and a sea rescue drill to \"exercise our country's maritime administrative law enforcement jurisdiction\" (translated). It called the step a necessary response to Japan and the Philippines' decision to open maritime boundary talks (劃界談判) east of \"China's Taiwan island\" (translated). [7]",
+        "The 海巡署 (Coast Guard Administration) said it detected three Chinese government ships, the patrol ships Haixun 01 and Haixun 06 and the rescue ship Donghaijiu 113, leaving Xiamen at 7 a.m. on Dec. 23 with a 中國海警 (China Coast Guard) ship as escort, and sailing along the outer line of Taiwan's restricted waters (限制水域) toward the southeast. [1] It sent two cutters and three patrol boats to shadow them and said the Chinese ships had stayed outside those waters. [1][6]",
+        "The coast guard said China had no sovereign rights or jurisdiction in Taiwan's waters, that the move violated international law, and that ships should not respond to radio calls or requests from Chinese official vessels. [1] The 航港局 (Maritime and Port Bureau) issued notices to shipping saying that under the 聯合國海洋法公約 (United Nations Convention on the Law of the Sea) Taiwan is the coastal state (沿岸國) entitled to control ship traffic around it, and condemned what it called \"fake law enforcement, real expansion of power, real harassment\" (translated). [3][4][5]",
+        "梁文傑 (Liang Wen-chieh), the deputy head and spokesman of the 陸委會 (Mainland Affairs Council), said the eastern waters were Taiwan's territorial sea and economic waters and that the coast guard and navy were prepared. He noted that Taipei's mayor, 蔣萬安 (Chiang Wan-an), had called at the Taipei-Shanghai forum the week before for an end to standoffs between the two sides' ships and aircraft, \"and now it comes again right away. We express regret\" (translated). [2]",
+        "Separately, on the afternoon of Dec. 24, four China Coast Guard ships entered the restricted waters around 金門 (Kinmen) in pairs from two directions; Taiwan's coast guard shadowed them, broadcast warnings in Chinese and English, and said they had all left by 4:53 p.m. [8][9]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "Japan and the Philippines announced on May 28 that they would begin talks on delimiting their exclusive economic zones and continental shelves, in waters that include areas east of Taiwan. [6][10] China's first such operation followed in early June. UDN reported at the time that it was the first publicly announced traffic enforcement operation by China's maritime safety agencies east of Taiwan; their earlier operations had concentrated on the Taiwan Strait. Unlike the China Coast Guard, which answers to the Central Military Commission, the maritime safety administrations handle shipping safety and registration under the transport ministry, UDN said. [10]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "The 旺報 (Want Daily), part of the blue-leaning China Times group, wrote that by again tying the operation to boundary talks announced almost seven months earlier, Beijing was telling Japan that the matter was not closed, and was using maritime enforcement to strengthen its claim to jurisdiction around Taiwan as rivalry around eastern Taiwan and Japan's southwestern islands grows more concrete. [12] Taiwan's coast guard said China was using the occasion to raise its gray-zone harassment (灰色襲擾) and to create a false appearance of jurisdiction. [1]",
+        "After the June operation, the Chinese media outlet 玉淵譚天 (Yuyuan Tantian) described it as a model of \"offshore governance\" (translated) that brought the waters east of Taiwan into a \"verifiable daily management grid\" (translated), and quoted unnamed experts as saying more agencies could take part in future, including in scientific surveys and seabed mineral exploration, UDN reported. [11]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The ministry's statement did not say how long the operation would last or where the ships would go. [7] Taiwanese outlets counted the ships differently: the coast guard listed three government ships plus a coast guard escort, while SETN's headline spoke of four official ships. [1][6]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times, SETN",
+      "text": "Led with the Maritime and Port Bureau's message that ships need not obey China, and recalled the June operation and the Japan-Philippines talks behind it."
+    },
+    {
+      "camp": "blue",
+      "outlets": "UDN, China Times, Want Daily",
+      "text": "UDN also headlined the bureau's condemnation; China Times stressed the coast guard's one-on-one response at Kinmen, and Want Daily placed the move in a wider China-Japan-Taiwan contest."
+    },
+    {
+      "camp": "independent",
+      "outlets": "CNA, Focus Taiwan",
+      "text": "Carried the coast guard, bureau and Mainland Affairs Council statements in detail, along with the defense ministry's aircraft counts."
+    },
+    {
+      "camp": "prc",
+      "outlets": "Ministry of Transport (via The Paper)",
+      "text": "Presented the operation as lawful administration and a response to Japan and the Philippines, without mentioning Taiwan's authorities."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "海巡署指中國稱對台灣東部海域執法  違反國際法且背離事實",
+      "title_en": "Coast guard says China's claimed law enforcement in waters east of Taiwan violates international law and departs from the facts",
+      "url": "https://www.cna.com.tw/news/asoc/202612240124.aspx",
+      "date": "2026-12-24"
+    },
+    {
+      "n": 2,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "陸委會：遺憾中國宣稱對台灣東部海域執法",
+      "title_en": "Mainland Affairs Council regrets China's claimed law enforcement in waters east of Taiwan",
+      "url": "https://www.cna.com.tw/news/acn/202612240297.aspx",
+      "date": "2026-12-24"
+    },
+    {
+      "n": 3,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "航港局：中國無權在台灣海域執法或執行海上交通管制",
+      "title_en": "Maritime and Port Bureau: China has no right to enforce law or control sea traffic in Taiwan's waters",
+      "url": "https://www.cna.com.tw/news/ahel/202612240347.aspx",
+      "date": "2026-12-24"
+    },
+    {
+      "n": 4,
+      "outlet": "UDN",
+      "lean": "blue",
+      "title": "中國大陸再對我東部海域執法 我航港局怒斥：假執法、真擴權、真騷擾",
+      "title_en": "China again conducts law enforcement in our eastern waters; Maritime and Port Bureau: fake enforcement, real expansion of power, real harassment",
+      "url": "https://udn.com/news/story/7331/9961142",
+      "date": "2026-12-24"
+    },
+    {
+      "n": 5,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "中方台灣東部海域執法 航港局斥「中共無權」：船舶不用理會",
+      "title_en": "China's law enforcement east of Taiwan: bureau says Beijing has no right and ships need not respond",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5683149",
+      "date": "2026-12-24"
+    },
+    {
+      "n": 6,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "中國4公務船再擾台灣東部海域！海巡出動5艦監控　航港局硬起來：別理會",
+      "title_en": "Four Chinese official ships harass waters east of Taiwan again; coast guard sends five vessels to monitor; bureau says ignore them",
+      "url": "https://www.setn.com/news/1961252",
+      "date": "2026-12-24"
+    },
+    {
+      "n": 7,
+      "outlet": "China's Ministry of Transport (via The Paper)",
+      "lean": "prc",
+      "title": "第二次台湾岛以东海域海上交通专项执法启动",
+      "title_en": "Second special maritime traffic law enforcement operation in waters east of Taiwan island launched",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34779876",
+      "date": "2026-12-24"
+    },
+    {
+      "n": 8,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "4中國海警船侵擾金門水域　海巡巡防艇併航監控",
+      "title_en": "Four China Coast Guard ships intrude into Kinmen waters; patrol boats shadow them",
+      "url": "https://www.cna.com.tw/news/acn/202612240299.aspx",
+      "date": "2026-12-24"
+    },
+    {
+      "n": 9,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "金門海域「平安夜」不平靜 大陸海警船編隊侵擾海巡併航強勢驅離",
+      "title_en": "No silent night off Kinmen: China Coast Guard formation intrudes and is driven off",
+      "url": "https://www.chinatimes.com/realtimenews/20261224004300-260402",
+      "date": "2026-12-24"
+    },
+    {
+      "n": 10,
+      "outlet": "UDN",
+      "lean": "blue",
+      "title": "反制日菲 陸展開台灣東部海上執法",
+      "title_en": "Countering Japan and the Philippines, Beijing begins maritime law enforcement east of Taiwan",
+      "url": "https://udn.com/news/story/7331/9550444",
+      "date": "2026-06-07"
+    },
+    {
+      "n": 11,
+      "outlet": "UDN",
+      "lean": "blue",
+      "title": "陸在台灣東部海域「專項執法」 陸媒：補齊台島東部海底地圖",
+      "title_en": "China's 'special enforcement' east of Taiwan; Chinese media: it completed the seabed map of eastern Taiwan",
+      "url": "https://udn.com/news/story/7331/9559571",
+      "date": "2026-06-11"
+    },
+    {
+      "n": 12,
+      "outlet": "Want Daily (China Times group)",
+      "lean": "blue",
+      "title": "新聞透視》政經分離？中日台微妙連動 兩樣情",
+      "title_en": "News analysis: separating politics and economics? The subtle interplay of China, Japan and Taiwan",
+      "url": "https://www.chinatimes.com/realtimenews/20261224004894-260409",
+      "date": "2026-12-24"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "交通運輸部",
+      "pinyin": "jiāo tōng yùn shū bù",
+      "zhuyin": "ㄐㄧㄠ ㄊㄨㄥ ㄩㄣˋ ㄕㄨ ㄅㄨˋ",
+      "en": "Ministry of Transport",
+      "note": "China's transport ministry, which oversees its civilian maritime safety and rescue agencies."
+    },
+    {
+      "zh": "專項執法",
+      "pinyin": "zhuān xiàng zhí fǎ",
+      "zhuyin": "ㄓㄨㄢ ㄒㄧㄤˋ ㄓˊ ㄈㄚˇ",
+      "en": "special law enforcement operation",
+      "note": "Beijing's term for targeted enforcement campaigns, now used for its ship operations east of Taiwan."
+    },
+    {
+      "zh": "海事局",
+      "pinyin": "hǎi shì jú",
+      "zhuyin": "ㄏㄞˇ ㄕˋ ㄐㄩˊ",
+      "en": "maritime safety administration",
+      "note": "Chinese civilian agencies for shipping safety and registration, under the transport ministry."
+    },
+    {
+      "zh": "劃界談判",
+      "pinyin": "huà jiè tán pàn",
+      "zhuyin": "ㄏㄨㄚˋ ㄐㄧㄝˋ ㄊㄢˊ ㄆㄢˋ",
+      "en": "boundary delimitation talks",
+      "note": "Negotiations to fix where one country's sea zones end and another's begin."
+    },
+    {
+      "zh": "海巡署",
+      "pinyin": "hǎi xún shǔ",
+      "zhuyin": "ㄏㄞˇ ㄒㄩㄣˊ ㄕㄨˇ",
+      "en": "Coast Guard Administration",
+      "note": "Taiwan's coast guard."
+    },
+    {
+      "zh": "中國海警",
+      "pinyin": "zhōng guó hǎi jǐng",
+      "zhuyin": "ㄓㄨㄥ ㄍㄨㄛˊ ㄏㄞˇ ㄐㄧㄥˇ",
+      "en": "China Coast Guard",
+      "note": "China's maritime law enforcement force, under its military command."
+    },
+    {
+      "zh": "限制水域",
+      "pinyin": "xiàn zhì shuǐ yù",
+      "zhuyin": "ㄒㄧㄢˋ ㄓˋ ㄕㄨㄟˇ ㄩˋ",
+      "en": "restricted waters",
+      "note": "Waters Taiwan bars Chinese vessels from entering without permission."
+    },
+    {
+      "zh": "航港局",
+      "pinyin": "háng gǎng jú",
+      "zhuyin": "ㄏㄤˊ ㄍㄤˇ ㄐㄩˊ",
+      "en": "Maritime and Port Bureau",
+      "note": "The agency under Taiwan's Ministry of Transportation that regulates shipping and ports."
+    },
+    {
+      "zh": "聯合國海洋法公約",
+      "pinyin": "lián hé guó hǎi yáng fǎ gōng yuē",
+      "zhuyin": "ㄌㄧㄢˊ ㄏㄜˊ ㄍㄨㄛˊ ㄏㄞˇ ㄧㄤˊ ㄈㄚˇ ㄍㄨㄥ ㄩㄝ",
+      "en": "United Nations Convention on the Law of the Sea",
+      "note": "The treaty that sets out territorial seas, economic zones and freedom of navigation."
+    },
+    {
+      "zh": "沿岸國",
+      "pinyin": "yán àn guó",
+      "zhuyin": "ㄧㄢˊ ㄢˋ ㄍㄨㄛˊ",
+      "en": "coastal state",
+      "note": "In the law of the sea, the country whose coast a sea zone adjoins."
+    },
+    {
+      "zh": "梁文傑",
+      "pinyin": "liáng wén jié",
+      "zhuyin": "ㄌㄧㄤˊ ㄨㄣˊ ㄐㄧㄝˊ",
+      "en": "Liang Wen-chieh",
+      "note": "Deputy head and spokesman of the Mainland Affairs Council."
+    },
+    {
+      "zh": "陸委會",
+      "pinyin": "lù wěi huì",
+      "zhuyin": "ㄌㄨˋ ㄨㄟˇ ㄏㄨㄟˋ",
+      "en": "Mainland Affairs Council",
+      "note": "Mainland Affairs Council, the cabinet agency for China policy."
+    },
+    {
+      "zh": "蔣萬安",
+      "pinyin": "jiǎng wàn ān",
+      "zhuyin": "ㄐㄧㄤˇ ㄨㄢˋ ㄢ",
+      "en": "Chiang Wan-an",
+      "note": "Mayor of Taipei, Kuomintang."
+    },
+    {
+      "zh": "金門",
+      "pinyin": "jīn mén",
+      "zhuyin": "ㄐㄧㄣ ㄇㄣˊ",
+      "en": "Kinmen",
+      "note": "Taiwan-held islands a few kilometers off the Chinese city of Xiamen."
+    },
+    {
+      "zh": "旺報",
+      "pinyin": "wàng bào",
+      "zhuyin": "ㄨㄤˋ ㄅㄠˋ",
+      "en": "Want Daily",
+      "note": "A cross-strait affairs newspaper in the China Times group."
+    },
+    {
+      "zh": "灰色襲擾",
+      "pinyin": "huī sè xí rǎo",
+      "zhuyin": "ㄏㄨㄟ ㄙㄜˋ ㄒㄧˊ ㄖㄠˇ",
+      "en": "gray-zone harassment",
+      "note": "Pressure short of war, such as coast guard and militia ship incursions."
+    },
+    {
+      "zh": "玉淵譚天",
+      "pinyin": "yù yuān tán tiān",
+      "zhuyin": "ㄩˋ ㄩㄢ ㄊㄢˊ ㄊㄧㄢ",
+      "en": "Yuyuan Tantian",
+      "note": "A Chinese social media news account that comments on foreign and Taiwan affairs."
+    }
+  ],
+  "chart": null
+}

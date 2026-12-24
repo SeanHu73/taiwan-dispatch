@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-24",
+  "week": "2026-12-21",
+  "written_hour": 22,
+  "sentence": "China opens a second maritime enforcement operation east of Taiwan, the smaller opposition party splits its Taipei speaker votes, prosecutors seek to detain Yilan's magistrate, and stocks rebound on a trade truce.",
+  "source_count": 68,
+  "blocked": [
+    "Liberty Times and Taipei Times (ltn.com.tw, taipeitimes.com) - HTTP 403 to direct requests; Liberty Times articles read only through a summarizing fetch tool",
+    "FTV (ftvnews.com.tw) - HTTP 403 bot check page",
+    "Reuters (reuters.com) - HTTP 401; Reuters reporting read as carried by the Central News Agency",
+    "AP (apnews.com) and The Diplomat - HTTP 403",
+    "CommonWealth (cw.com.tw) - Cloudflare bot check page",
+    "NHK World - fetch refused by the tool",
+    "BBC, Nikkei Asia and The Guardian Taiwan pages - opened, nothing on the day's stories",
+    "Storm Media article list - page content loads by script, no links readable",
+    "Liberty Times analysis 5683069 - page loaded without article text (video only)",
+    "Focus Taiwan 202612240007 - page loaded without article text"
+  ],
+  "audit": {
+    "checked": 174,
+    "corrected": 11,
+    "removed": 6
+  },
+  "stories": [
+    {
+      "id": "china-second-enforcement-operation-east-of-taiwan",
+      "beat": "cross-strait",
+      "headline": "China starts a second maritime 'law enforcement' operation east of Taiwan, and Taipei tells ships to ignore it",
+      "headline_zh": "海巡署指中國稱對台灣東部海域執法  違反國際法且背離事實",
+      "context": "Beijing first sent maritime safety ships east of Taiwan in June, saying it was answering Japan and the Philippines' decision to negotiate a sea boundary there.",
+      "camps": [
+        "blue",
+        "green",
+        "independent",
+        "prc"
+      ]
+    },
+    {
+      "id": "tpp-backs-kmt-speaker-but-runs-own-deputy-in-taipei",
+      "beat": "politics",
+      "headline": "Taiwan People's Party will vote for the Kuomintang's Taipei speaker but run its own deputy, on the eve of council votes",
+      "headline_zh": "黃國昌：北市議長挺藍陳炳甫、副議長投白張志豪",
+      "context": "City and county councils across Taiwan elect their speakers on Dec. 25, the day new members and local leaders take office; no party holds a majority in Taipei.",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ]
+    },
+    {
+      "id": "prosecutors-seek-detention-of-yilan-magistrate-lin-zi-miao",
+      "beat": "politics",
+      "headline": "Prosecutors ask a court to detain Yilan's suspended magistrate in a cement company bribery case",
+      "headline_zh": "涉信大水泥交易弊案　林姿妙遭聲押",
+      "context": "Yilan's magistrate was suspended after a district court sentenced her to 12 and a half years in a separate corruption case, which is now on appeal.",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ]
+    },
+    {
+      "id": "taiwan-stocks-rebound-as-us-china-truce-extended",
+      "beat": "economy",
+      "headline": "Taiwan stocks rebound 2 percent after Beijing says the U.S.-China trade truce will run to July",
+      "headline_zh": "中國商務部：中美貿易休戰協議再延6個月至2027/7/10",
+      "context": "Taiwan's market fell 3.61 percent on Dec. 23 on worries about a U.S. bill restricting chip sales to China and Beijing's possible retaliation.",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ]
+    }
+  ]
+}
