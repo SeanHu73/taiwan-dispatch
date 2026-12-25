@@ -1,0 +1,755 @@
+{
+  "date": "2026-12-25",
+  "week": "2026-12-21",
+  "summaries": {
+    "all": "The day's links cover the council speaker votes and inaugurations across Taiwan's 22 cities and counties, Honduras's review of restoring ties, and the U.S. chip export bill. They also include China's maritime operation east of Taiwan, a navy fire death, record export orders and the detention of Yilan's former magistrate.",
+    "politics": "Speaker votes, defections and party discipline in 22 councils, the new mayors' first day, Lu Shiow-yen's exit from Taichung and the court-ordered detention of Lin Zi-miao.",
+    "cross-strait": "Taiwan's security officials condemned China's second enforcement operation east of Taiwan, a defence think tank charted rising Chinese government ship activity, and the president mourned a sailor killed in a ship fire.",
+    "world": "Honduras says its review of restoring ties with Taiwan is done; Okinawa plans an evacuation drill premised on a Taiwan contingency.",
+    "economy": "The U.S. chip export bill and its cost for Taiwanese suppliers, the New York Times report on Chinese chip espionage, record export orders and the economics minister's 13.54 percent growth estimate.",
+    "society": "A claimed leak of clinic patients' data and a bus fire in Tainan.",
+    "culture": "Taiwanese wins at Japan's international manga awards and a dispute over who should lead the baseball league."
+  },
+  "links": [
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "22縣市議長選舉結果出爐　藍14席綠3席無黨籍5席",
+      "title_en": "Speaker results in 22 cities and counties: KMT 14, DPP 3, independents 5",
+      "url": "https://www.cna.com.tw/news/aipl/202612250199.aspx",
+      "date": "2026-12-25",
+      "note": "Source for: Kuomintang wins 14 of 22 council speakerships, but defections cost it Keelung and split Changhua"
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "22議會完成正副議長選舉　議長新任、連任各11人",
+      "title_en": "22 councils elect speakers; 11 new and 11 re-elected",
+      "url": "https://www.cna.com.tw/news/aipl/202612250154.aspx",
+      "date": "2026-12-25",
+      "note": "Source for: Kuomintang wins 14 of 22 council speakerships, but defections cost it Keelung and split Changhua"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "KMT wins 14 of 22 local council speakerships",
+      "title_en": "KMT wins 14 of 22 local council speakerships",
+      "url": "https://focustaiwan.tw/politics/202612250010",
+      "date": "2026-12-25",
+      "note": "Source for: Kuomintang wins 14 of 22 council speakerships, but defections cost it Keelung and split Changhua"
+    },
+    {
+      "beat": "politics",
+      "outlet": "UDN",
+      "lean": "blue",
+      "title": "各黨席次出爐！全台22縣市正副議長名單一次看 國民黨奪26席、民進黨8席",
+      "title_en": "Party tallies: the full list of speakers and deputies; KMT 26, DPP 8",
+      "url": "https://udn.com/news/story/125082/9962565",
+      "date": "2026-12-25",
+      "note": "Source for: Kuomintang wins 14 of 22 council speakerships, but defections cost it Keelung and split Changhua"
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "基隆藍營角逐正副議長失利　林沛祥：國民黨須改革",
+      "title_en": "KMT loses Keelung speaker races; Lin Pei-hsiang says the party must reform",
+      "url": "https://www.cna.com.tw/news/aloc/202612250236.aspx",
+      "date": "2026-12-25",
+      "note": "Source for: Kuomintang wins 14 of 22 council speakerships, but defections cost it Keelung and split Changhua"
+    },
+    {
+      "beat": "politics",
+      "outlet": "UDN",
+      "lean": "blue",
+      "title": "【即時短評】政黨約束力勢微改革迫在眉睫 基隆議長選戰藍綠釀5議員退黨",
+      "title_en": "Commentary: parties' hold weakens as Keelung speaker race drives five councilors from their parties",
+      "url": "https://udn.com/news/story/125082/9962729",
+      "date": "2026-12-25",
+      "note": "Source for: Kuomintang wins 14 of 22 council speakerships, but defections cost it Keelung and split Changhua"
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "正副議長選舉　國民黨：違紀一律開除黨籍",
+      "title_en": "Speaker votes: KMT says violators will all be expelled",
+      "url": "https://www.cna.com.tw/news/aipl/202612250170.aspx",
+      "date": "2026-12-25",
+      "note": "Source for: Kuomintang wins 14 of 22 council speakerships, but defections cost it Keelung and split Changhua"
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "正副議長選舉　民進黨：違紀投票一律開除黨籍",
+      "title_en": "Speaker votes: DPP says members who vote against the party will be expelled",
+      "url": "https://www.cna.com.tw/news/aipl/202612250130.aspx",
+      "date": "2026-12-25",
+      "note": "Source for: Kuomintang wins 14 of 22 council speakerships, but defections cost it Keelung and split Changhua"
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "彰化縣議員張雪如跑票　民眾黨移送中評會建請除名",
+      "title_en": "Changhua councilor Chang Hsueh-ju breaks ranks; TPP seeks her expulsion",
+      "url": "https://www.cna.com.tw/news/aipl/202612250221.aspx",
+      "date": "2026-12-25",
+      "note": "Source for: Kuomintang wins 14 of 22 council speakerships, but defections cost it Keelung and split Changhua"
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "雙北議長選舉跨黨合、副議長各走各的！藍營人士揭白營策略",
+      "title_en": "Cross-party deal for speakers, separate paths for deputies in Taipei and New Taipei",
+      "url": "https://www.chinatimes.com/realtimenews/20261225003212-260407",
+      "date": "2026-12-25",
+      "note": "Source for: Kuomintang wins 14 of 22 council speakerships, but defections cost it Keelung and split Changhua"
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "解碼》正副議長都喬不攏  2028在野整合如何跨過地方這一關？",
+      "title_en": "Analysis: no deal even on speakers; how can opposition cooperation for 2028 clear the local hurdle?",
+      "url": "https://www.chinatimes.com/realtimenews/20261225002379-260407",
+      "date": "2026-12-25",
+      "note": "Source for: Kuomintang wins 14 of 22 council speakerships, but defections cost it Keelung and split Changhua"
+    },
+    {
+      "beat": "politics",
+      "outlet": "UDN",
+      "lean": "blue",
+      "title": "新北副議長選舉激烈 陳世軒：明天過後不再是藍白合",
+      "title_en": "Close New Taipei deputy race; Chen Shih-hsuan says no more blue-white cooperation after today",
+      "url": "https://udn.com/news/story/125082/9961979",
+      "date": "2026-12-25",
+      "note": "Source for: Kuomintang wins 14 of 22 council speakerships, but defections cost it Keelung and split Changhua"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "22縣市正副議長選舉落幕！張益贍曝綠營「3亮眼操作」",
+      "title_en": "Speaker votes end; commentator lists the DPP's three standout moves",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5683917",
+      "date": "2026-12-25",
+      "note": "Source for: Kuomintang wins 14 of 22 council speakerships, but defections cost it Keelung and split Changhua"
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "國民黨基隆翻車！正副議長全丟　林沛祥喊話：必須改革",
+      "title_en": "KMT crashes in Keelung, losing both posts; Lin Pei-hsiang says it must reform",
+      "url": "https://www.setn.com/news/1961738",
+      "date": "2026-12-25",
+      "note": "Source for: Kuomintang wins 14 of 22 council speakerships, but defections cost it Keelung and split Changhua"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "張雪如議長跑票給國民黨 周軒：黃國昌面臨究極考驗",
+      "title_en": "Chang Hsueh-ju votes for the KMT; commentator says Huang Kuo-chang faces his ultimate test",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5684058",
+      "date": "2026-12-25",
+      "note": "Source for: Kuomintang wins 14 of 22 council speakerships, but defections cost it Keelung and split Changhua"
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "彰化縣議會首次藍綠合 許原龍當選議長、李俊諭當選副議長",
+      "title_en": "First blue-green pairing in Changhua council: Hsu Yuan-lung speaker, Li Jun-yu deputy",
+      "url": "https://www.chinatimes.com/realtimenews/20261225002769-260407",
+      "date": "2026-12-25",
+      "note": "Source for: Kuomintang wins 14 of 22 council speakerships, but defections cost it Keelung and split Changhua"
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "內政部：全台15名議員當選人未宣誓就職",
+      "title_en": "Interior ministry: 15 councilors-elect did not take the oath",
+      "url": "https://www.cna.com.tw/news/aipl/202612250202.aspx",
+      "date": "2026-12-25",
+      "note": "Source for: Kuomintang wins 14 of 22 council speakerships, but defections cost it Keelung and split Changhua"
+    },
+    {
+      "beat": "politics",
+      "outlet": "UDN",
+      "lean": "blue",
+      "title": "何欣純宣誓就職典禮盧秀燕致詞挨噓 白營議員嘆：感覺真的不好",
+      "title_en": "Lu Shiow-yen booed during speech at Ho Hsin-chun's swearing-in; TPP councilor says it felt bad",
+      "url": "https://udn.com/news/story/125082/9961792",
+      "date": "2026-12-25",
+      "note": "Source for: Lu Shiow-yen is booed as she hands Taichung to the governing party, then sets out on a tour of Taiwan"
+    },
+    {
+      "beat": "politics",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "台中何欣純上任　喊當「有溫度」市長　盧秀燕啟動全台傾聽之旅",
+      "title_en": "Ho Hsin-chun takes office vowing to be a mayor 'with warmth'; Lu Shiow-yen starts a listening tour",
+      "url": "https://news.tvbs.com.tw/politics/4070448",
+      "date": "2026-12-25",
+      "note": "Source for: Lu Shiow-yen is booed as she hands Taichung to the governing party, then sets out on a tour of Taiwan"
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "盧秀燕進駐新辦公室  宣布展開「聽台灣之旅」首站家鄉基隆出發",
+      "title_en": "Lu Shiow-yen moves into new office, announces 'Listen to Taiwan' tour starting in Keelung",
+      "url": "https://www.cna.com.tw/news/aloc/202612250155.aspx",
+      "date": "2026-12-25",
+      "note": "Source for: Lu Shiow-yen is booed as she hands Taichung to the governing party, then sets out on a tour of Taiwan"
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "盧秀燕卸任致詞遭噓爆！開箱新辦隔30公尺盯市府　黃創夏：政治恐慌",
+      "title_en": "Lu Shiow-yen booed in farewell speech; opens office 30 meters from city hall; commentator calls it political panic",
+      "url": "https://www.setn.com/news/1961742",
+      "date": "2026-12-25",
+      "note": "Source for: Lu Shiow-yen is booed as she hands Taichung to the governing party, then sets out on a tour of Taiwan"
+    },
+    {
+      "beat": "politics",
+      "outlet": "UDN",
+      "lean": "blue",
+      "title": "盧秀燕交接致詞遭嗆、比倒讚 王鴻薇：得意忘形「欣」存惡意",
+      "title_en": "Lu heckled and given thumbs-down at handover; Wang Hung-wei accuses winners of malice",
+      "url": "https://udn.com/news/story/125082/9962440",
+      "date": "2026-12-25",
+      "note": "Source for: Lu Shiow-yen is booed as she hands Taichung to the governing party, then sets out on a tour of Taiwan"
+    },
+    {
+      "beat": "politics",
+      "outlet": "UDN",
+      "lean": "blue",
+      "title": "【重磅快評】盧秀燕卸任第一天 綠營急著開戰2028？",
+      "title_en": "Commentary: on Lu's first day out of office, is the green camp rushing to start the 2028 fight?",
+      "url": "https://udn.com/news/story/6656/9962595",
+      "date": "2026-12-25",
+      "note": "Source for: Lu Shiow-yen is booed as she hands Taichung to the governing party, then sets out on a tour of Taiwan"
+    },
+    {
+      "beat": "politics",
+      "outlet": "UDN",
+      "lean": "blue",
+      "title": "【即時短評】一邊送上車、一邊喝倒采 政黨輪替的兩種風景",
+      "title_en": "Commentary: seen to the car in one place, booed in another; two scenes of a change of power",
+      "url": "https://udn.com/news/story/6656/9962625",
+      "date": "2026-12-25",
+      "note": "Source for: Lu Shiow-yen is booed as she hands Taichung to the governing party, then sets out on a tour of Taiwan"
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "上午卸任、下午開箱新辦公室！盧秀燕宣布「聽台灣之旅」　首站回基隆",
+      "title_en": "Out of office in the morning, new office in the afternoon: Lu announces 'Listen to Taiwan' tour",
+      "url": "https://www.setn.com/news/1961572",
+      "date": "2026-12-25",
+      "note": "Source for: Lu Shiow-yen is booed as she hands Taichung to the governing party, then sets out on a tour of Taiwan"
+    },
+    {
+      "beat": "politics",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "TVBS民調／政治人物聲望榜洗牌！侯友宜66％居首、盧秀燕暴跌　鄭麗文墊底",
+      "title_en": "TVBS poll: politicians' ratings reshuffled; Hou Yu-ih first at 66%, Lu Shiow-yen plunges, Cheng Li-wun last",
+      "url": "https://news.tvbs.com.tw/politics/4065942",
+      "date": "2026-12-16",
+      "note": "Source for: Lu Shiow-yen is booed as she hands Taichung to the governing party, then sets out on a tour of Taiwan"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Taiwan's newly elected local leaders take office, outline priorities",
+      "title_en": "Taiwan's newly elected local leaders take office, outline priorities",
+      "url": "https://focustaiwan.tw/politics/202612250006",
+      "date": "2026-12-25",
+      "note": "Source for: Lu Shiow-yen is booed as she hands Taichung to the governing party, then sets out on a tour of Taiwan"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "歷史鏡頭！張溫鷹、林佳龍、何欣純  綠營「台中市長」三代同框",
+      "title_en": "Historic photo: three generations of DPP Taichung mayors together",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5684051",
+      "date": "2026-12-25",
+      "note": "Source for: Lu Shiow-yen is booed as she hands Taichung to the governing party, then sets out on a tour of Taiwan"
+    },
+    {
+      "beat": "world",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "宏都拉斯完成與台復交評估　國會友台小組明年初訪台",
+      "title_en": "Honduras completes assessment of restoring ties with Taiwan; parliamentary friendship group to visit early next year",
+      "url": "https://www.cna.com.tw/news/aipl/202612250167.aspx",
+      "date": "2026-12-25",
+      "note": "Source for: Honduras says it has finished studying a return to diplomatic ties with Taiwan"
+    },
+    {
+      "beat": "world",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "宏都拉斯完成與台復交評估　外交部：願續推動交流合作",
+      "title_en": "Honduras completes assessment; Foreign Ministry says it will keep promoting exchanges",
+      "url": "https://www.cna.com.tw/news/aipl/202612250226.aspx",
+      "date": "2026-12-25",
+      "note": "Source for: Honduras says it has finished studying a return to diplomatic ties with Taiwan"
+    },
+    {
+      "beat": "world",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "斷交3年想回頭？宏都拉斯傳出復交訊號　外交部說話了",
+      "title_en": "Wanting to turn back after three years? Honduras signals restored ties; the Foreign Ministry responds",
+      "url": "https://news.tvbs.com.tw/politics/4070626",
+      "date": "2026-12-25",
+      "note": "Source for: Honduras says it has finished studying a return to diplomatic ties with Taiwan"
+    },
+    {
+      "beat": "world",
+      "outlet": "UDN",
+      "lean": "blue",
+      "title": "2023年斷交…宏都拉斯完成與台灣復交評估 國會友台小組明年初訪台",
+      "title_en": "Cut ties in 2023: Honduras completes assessment of restoring ties; friendship group to visit",
+      "url": "https://udn.com/news/story/6656/9962492",
+      "date": "2026-12-25",
+      "note": "Source for: Honduras says it has finished studying a return to diplomatic ties with Taiwan"
+    },
+    {
+      "beat": "world",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "宏都拉斯完成與台復交評估　外交部：願續推動交流合作",
+      "title_en": "Honduras completes assessment; Foreign Ministry says it will keep promoting exchanges",
+      "url": "https://www.setn.com/news/1961739",
+      "date": "2026-12-25",
+      "note": "Source for: Honduras says it has finished studying a return to diplomatic ties with Taiwan"
+    },
+    {
+      "beat": "world",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Honduran legislative Taiwan Friendship Group signals 'positive developments': MOFA",
+      "title_en": "Honduran legislative Taiwan Friendship Group signals 'positive developments': MOFA",
+      "url": "https://focustaiwan.tw/politics/202612170005",
+      "date": "2026-12-17",
+      "note": "Source for: Honduras says it has finished studying a return to diplomatic ties with Taiwan"
+    },
+    {
+      "beat": "world",
+      "outlet": "The News Lens",
+      "lean": "independent",
+      "title": "宏都拉斯完成對中協議審查：借鏡巴拉圭模式，台灣如何以制度合作贏回邦誼？",
+      "title_en": "Honduras finishes review of China agreements: how can Taiwan win back ties through institutional cooperation, following Paraguay?",
+      "url": "https://www.thenewslens.com/article/271645",
+      "date": "2026-12-14",
+      "note": "Source for: Honduras says it has finished studying a return to diplomatic ties with Taiwan"
+    },
+    {
+      "beat": "world",
+      "outlet": "The News Lens",
+      "lean": "independent",
+      "title": "台灣不必等宏都拉斯外交轉向，善用「白蝦」輿論與國會外交重建關係",
+      "title_en": "Taiwan need not wait for Honduras to switch: use 'white shrimp' opinion and parliamentary diplomacy to rebuild ties",
+      "url": "https://www.thenewslens.com/article/271892",
+      "date": "2026-12-23",
+      "note": "Source for: Honduras says it has finished studying a return to diplomatic ties with Taiwan"
+    },
+    {
+      "beat": "world",
+      "outlet": "UDN",
+      "lean": "blue",
+      "title": "宏都拉斯副總統談逐步復交台灣 正審視與中國所簽協議",
+      "title_en": "Honduran vice president says ties with Taiwan will be restored gradually; agreements with China under review",
+      "url": "https://udn.com/news/story/6656/9322068",
+      "date": "2026-02-10",
+      "note": "Source for: Honduras says it has finished studying a return to diplomatic ties with Taiwan"
+    },
+    {
+      "beat": "economy",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "川普允簽最嚴晶片管制法案　轉折、後續發展一次看",
+      "title_en": "Trump agrees to sign the strictest chip control bill: the turn and what comes next",
+      "url": "https://www.cna.com.tw/news/aopl/202612250044.aspx",
+      "date": "2026-12-25",
+      "note": "Source for: Trump says he will sign a strict chip export bill, Beijing threatens a response and Taiwan's suppliers weigh the cost"
+    },
+    {
+      "beat": "economy",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "川普允簽晶片出口管制法案　北京重申將反制",
+      "title_en": "Trump agrees to sign chip export bill; Beijing repeats it will retaliate",
+      "url": "https://www.cna.com.tw/news/acn/202612250151.aspx",
+      "date": "2026-12-25",
+      "note": "Source for: Trump says he will sign a strict chip export bill, Beijing threatens a response and Taiwan's suppliers weigh the cost"
+    },
+    {
+      "beat": "economy",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "分析：美晶片管制對台積電影響有限　留意台廠客戶結構",
+      "title_en": "Analysis: U.S. chip controls have limited effect on TSMC; watch Taiwanese firms' customer mix",
+      "url": "https://www.cna.com.tw/news/afe/202612250032.aspx",
+      "date": "2026-12-25",
+      "note": "Source for: Trump says he will sign a strict chip export bill, Beijing threatens a response and Taiwan's suppliers weigh the cost"
+    },
+    {
+      "beat": "economy",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "美國晶片出口管制趨嚴　台廠帳上庫存與資金壓力漸增",
+      "title_en": "As U.S. chip export controls tighten, Taiwanese firms face growing inventory and cash pressure",
+      "url": "https://www.cna.com.tw/news/afe/202612250074.aspx",
+      "date": "2026-12-25",
+      "note": "Source for: Trump says he will sign a strict chip export bill, Beijing threatens a response and Taiwan's suppliers weigh the cost"
+    },
+    {
+      "beat": "economy",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "川普將簽署晶片新法 野村投信：台廠接單洗牌 客戶結構與毛利率成關鍵",
+      "title_en": "Trump to sign new chip law; Nomura: orders will be reshuffled among Taiwanese firms",
+      "url": "https://www.chinatimes.com/realtimenews/20261225003181-260410",
+      "date": "2026-12-25",
+      "note": "Source for: Trump says he will sign a strict chip export bill, Beijing threatens a response and Taiwan's suppliers weigh the cost"
+    },
+    {
+      "beat": "economy",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "川普突送「聖誕大禮包」！達人憂晶片禁令迴力鏢：台灣供應鏈躺槍",
+      "title_en": "Trump's surprise 'Christmas gift': pundit fears the chip ban will boomerang on Taiwan's supply chain",
+      "url": "https://www.chinatimes.com/realtimenews/20261225001672-260410",
+      "date": "2026-12-25",
+      "note": "Source for: Trump says he will sign a strict chip export bill, Beijing threatens a response and Taiwan's suppliers weigh the cost"
+    },
+    {
+      "beat": "economy",
+      "outlet": "UDN",
+      "lean": "blue",
+      "title": "美國AI晶片管制恐成反向七傷拳 威剛董座陳立白：加速大陸科技自主",
+      "title_en": "U.S. AI chip controls may backfire, says ADATA chairman Simon Chen: they speed China's tech self-reliance",
+      "url": "https://udn.com/news/story/7240/9962517",
+      "date": "2026-12-25",
+      "note": "Source for: Trump says he will sign a strict chip export bill, Beijing threatens a response and Taiwan's suppliers weigh the cost"
+    },
+    {
+      "beat": "economy",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "中國獵取台灣晶片技術　紐時揭間諜、人頭公司與走私手法",
+      "title_en": "China hunts Taiwan's chip technology: New York Times details spies, front companies and smuggling",
+      "url": "https://www.cna.com.tw/news/aopl/202612250191.aspx",
+      "date": "2026-12-25",
+      "note": "Source for: Trump says he will sign a strict chip export bill, Beijing threatens a response and Taiwan's suppliers weigh the cost"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "中國覬覦台灣晶片技術！紐時揭共諜盯上台積電 檢方憂產業鏈遭「複製貼上」",
+      "title_en": "China covets Taiwan's chip technology: NYT says Chinese spies targeted TSMC; prosecutors fear the industry being copied",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5683962",
+      "date": "2026-12-25",
+      "note": "Source for: Trump says he will sign a strict chip export bill, Beijing threatens a response and Taiwan's suppliers weigh the cost"
+    },
+    {
+      "beat": "economy",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "龔明鑫：不擔心AI短期風雨　有廠商預定2030年後土地",
+      "title_en": "Kung Ming-hsin: not worried about short-term AI turbulence; some firms have booked land beyond 2030",
+      "url": "https://www.cna.com.tw/news/afe/202612250222.aspx",
+      "date": "2026-12-25",
+      "note": "Source for: Trump says he will sign a strict chip export bill, Beijing threatens a response and Taiwan's suppliers weigh the cost"
+    },
+    {
+      "beat": "economy",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "AI晶片管制升級 對台廠反而是利多？總經專家曝2027年關鍵轉機",
+      "title_en": "Tighter AI chip controls actually good for Taiwanese firms? Economist points to a 2027 turnaround",
+      "url": "https://www.chinatimes.com/realtimenews/20261225002886-260410",
+      "date": "2026-12-25",
+      "note": "Source for: Trump says he will sign a strict chip export bill, Beijing threatens a response and Taiwan's suppliers weigh the cost"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Ex-Yilan magistrate Lin detained in cement company corruption case",
+      "title_en": "Ex-Yilan magistrate Lin detained in cement company corruption case",
+      "url": "https://focustaiwan.tw/society/202612250008",
+      "date": "2026-12-25",
+      "note": "The Yilan District Court ordered former magistrate Lin Zi-miao detained incommunicado in the Hsing Ta Cement case; her son took his council seat the same day."
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "賴總統籲立院依法審總預算案　讓地方建設順利推動",
+      "title_en": "President Lai urges the Legislature to review the central budget so local projects can proceed",
+      "url": "https://www.cna.com.tw/news/aipl/202612250157.aspx",
+      "date": "2026-12-25",
+      "note": "Speaking in Taitung, President Lai said long-term care 3.0 and a NT$5,000-a-month child allowance depend on passing the 2027 budget."
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "侯友宜卸任員工夾道歡送　李四川盼續為國服務",
+      "title_en": "Hou Yu-ih leaves office to a farewell from staff; Lee Szu-chuan hopes he keeps serving the country",
+      "url": "https://www.cna.com.tw/news/aipl/202612250232.aspx",
+      "date": "2026-12-25",
+      "note": "New Taipei's outgoing mayor was seen off by city employees after 16 years in the city government."
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "李四川上任首站視察大巨蛋基地　盼加速審查8年完工",
+      "title_en": "Lee Szu-chuan's first stop as mayor is the site of a planned New Taipei dome",
+      "url": "https://www.cna.com.tw/news/aloc/202612250196.aspx",
+      "date": "2026-12-25",
+      "note": "New Taipei's new mayor wants faster reviews so a domed stadium can be finished within eight years."
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "何欣純上任首份公文　約聘僱人員契約延長3個月",
+      "title_en": "Ho Hsin-chun's first order extends contract staff by three months",
+      "url": "https://www.cna.com.tw/news/aloc/202612250156.aspx",
+      "date": "2026-12-25",
+      "note": "Taichung's new mayor signed an extension for contract workers and assistants on her first day."
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "韓瑩從採訪世界到治理家鄉　37歲出任宜蘭副縣長",
+      "title_en": "Han Ying, from reporting the world to governing her hometown, becomes Yilan's deputy magistrate at 37",
+      "url": "https://www.cna.com.tw/news/aipl/202612250131.aspx",
+      "date": "2026-12-25",
+      "note": "Profile of the former Democratic Progressive Party spokeswoman appointed by Yilan's new magistrate."
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "彰化正副議長選舉　藍分裂投票是否違規擬考紀會處理",
+      "title_en": "Changhua speaker vote: whether the KMT's split vote breaks rules goes to disciplinary committee",
+      "url": "https://www.cna.com.tw/news/aloc/202612250198.aspx",
+      "date": "2026-12-25",
+      "note": "The Kuomintang's Changhua chief has resigned; the Taiwan People's Party says one of its councilors broke ranks."
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "蔣萬安找白這人掌翡翠水庫！康仁俊酸酬庸到難看：選前把水庫說得多重要",
+      "title_en": "Chiang Wan-an puts a TPP figure in charge of Feitsui Reservoir; commentator calls it ugly patronage",
+      "url": "https://www.setn.com/news/1961634",
+      "date": "2026-12-25",
+      "note": "A SETN talk-show guest criticised Taipei's appointment of the Taiwan People's Party think tank chief to run the reservoir authority."
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "新北副議長選舉吞敗！陳世軒曝選後心聲　謝父扛黨壓力挺藍白合",
+      "title_en": "Chen Shih-hsuan loses New Taipei deputy speaker race and thanks his father for backing him",
+      "url": "https://www.setn.com/news/1961724",
+      "date": "2026-12-25",
+      "note": "The Taiwan People's Party councilor on his defeat and his Kuomintang father's vote."
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "新北白營要副市長＋副議長致合作破局？藍營議員：沒聽說",
+      "title_en": "Did the TPP want both a deputy mayor and the deputy speakership in New Taipei? KMT councilors say they never heard so",
+      "url": "https://www.chinatimes.com/realtimenews/20261225003242-260407",
+      "date": "2026-12-25",
+      "note": "Kuomintang councilors warn that city hall's relations with the Taiwan People's Party caucus may be harder under Lee Szu-chuan."
+    },
+    {
+      "beat": "politics",
+      "outlet": "UDN",
+      "lean": "blue",
+      "title": "跑票竟是投錯票！屏東縣正副議長藍營「盧周配」雙雙過半勝出",
+      "title_en": "The defection was a mistaken vote: Pingtung KMT pair win speaker and deputy with majorities",
+      "url": "https://udn.com/news/story/125082/9962054",
+      "date": "2026-12-25",
+      "note": "Pingtung's new Kuomintang speaker won 31 of 54 votes; one stray Kuomintang vote was called a mistake."
+    },
+    {
+      "beat": "politics",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "盧秀燕卸任首日設台中辦公室！喊話國民黨「聽台灣」才能重返執政",
+      "title_en": "Lu Shiow-yen opens a Taichung office on her first day out of office, says the KMT must 'listen to Taiwan' to return to power",
+      "url": "https://news.tvbs.com.tw/politics/4070619",
+      "date": "2026-12-25",
+      "note": "TVBS on Ms. Lu's new office and her three conditions for the Kuomintang."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "中國宣稱台灣東部海域執法　吳釗燮批擴張主義",
+      "title_en": "China claims enforcement in waters east of Taiwan; Wu Jaushieh condemns expansionism",
+      "url": "https://www.cna.com.tw/news/aipl/202612250204.aspx",
+      "date": "2026-12-25",
+      "note": "The National Security Council chief and his deputy criticised Beijing's second maritime enforcement operation east of Taiwan."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "中共公務船台海活動增　國防院學官：由低頻轉高強度",
+      "title_en": "Chinese government ships active around Taiwan more often; defence institute officer says activity has turned high-intensity",
+      "url": "https://www.cna.com.tw/news/aipl/202612250115.aspx",
+      "date": "2026-12-25",
+      "note": "An INDSR analysis counts 881 Chinese government ship sorties in January to November, about 3.4 times the year before."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "UDN",
+      "lean": "blue",
+      "title": "大陸宣稱台灣東部海域執法 吳釗燮批擴張主義",
+      "title_en": "China claims enforcement in eastern waters; Wu Jaushieh criticises expansionism",
+      "url": "https://udn.com/news/story/10930/9962600",
+      "date": "2026-12-25",
+      "note": "UDN's report of the security officials' posts on X."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "顧立雄赴七聯隊視導F-16V新機飛返進度　慰勉接裝辛勞",
+      "title_en": "Wellington Koo visits 7th Wing to check on new F-16V jets",
+      "url": "https://www.cna.com.tw/news/aipl/202612250195.aspx",
+      "date": "2026-12-25",
+      "note": "The defence minister inspected delivery and training progress for the F-16 Block 70 in Taitung."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "UDN",
+      "lean": "blue",
+      "title": "海軍不幸殉職 賴清德赴台東致哀：務必查明事故原因給家屬交代",
+      "title_en": "Navy death: Lai goes to Taitung to mourn and orders the cause of the accident found",
+      "url": "https://udn.com/news/story/10930/9961987",
+      "date": "2026-12-25",
+      "note": "President Lai paid respects to a petty officer who died in a fire aboard the frigate Yi Yang at Suao naval port."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "親赴宜陽艦殉職上士靈堂致意 賴清德指示儘速查明事故原因",
+      "title_en": "Lai visits memorial for petty officer killed aboard the Yi Yang, orders a quick inquiry",
+      "url": "https://news.pts.org.tw/article/841709",
+      "date": "2026-12-25",
+      "note": "PTS report on the president's visit and the navy fire."
+    },
+    {
+      "beat": "world",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "沖繩明年1月大規模撤離演練 日媒：以「台灣有事」為假設",
+      "title_en": "Okinawa to hold large evacuation drill in January premised on a Taiwan contingency, Japanese media say",
+      "url": "https://news.pts.org.tw/article/841421",
+      "date": "2026-12-24",
+      "note": "Japanese reports say the drill assumes a 'Taiwan emergency'."
+    },
+    {
+      "beat": "economy",
+      "outlet": "UDN",
+      "lean": "blue",
+      "title": "外銷訂單首破1兆美元 海外生產比率可望連三年低於五成",
+      "title_en": "Export orders top US$1 trillion for the first time; overseas production share may stay below half for a third year",
+      "url": "https://udn.com/news/story/7238/9962608",
+      "date": "2026-12-25",
+      "note": "Export orders for January to November reached US$1.074 trillion, up 60.9 percent, with 47.7 percent produced abroad."
+    },
+    {
+      "beat": "economy",
+      "outlet": "UDN",
+      "lean": "blue",
+      "title": "龔明鑫：今年GDP增幅上看13.54% 科技業訂單看到2029年",
+      "title_en": "Kung Ming-hsin: GDP growth may reach 13.54%; tech orders visible to 2029",
+      "url": "https://udn.com/news/story/7238/9962590",
+      "date": "2026-12-25",
+      "note": "UDN's report of the economics minister's interview."
+    },
+    {
+      "beat": "society",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "暗網傳售診所病患個資　石崇良：與數發部合作釐清真偽",
+      "title_en": "Clinic patients' data offered on dark web; health minister says ministries are checking",
+      "url": "https://www.setn.com/news/1961614",
+      "date": "2026-12-25",
+      "note": "Health Minister Shih Chung-liang said his ministry and the digital ministry were verifying a Chinese forum's claim; no breach had been reported yet."
+    },
+    {
+      "beat": "society",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "台南柴油公車起火緊急疏散　同批6輛立刻停駛",
+      "title_en": "Diesel bus catches fire in Tainan; six of the same batch pulled from service",
+      "url": "https://www.cna.com.tw/news/asoc/202612250215.aspx",
+      "date": "2026-12-25",
+      "note": "More than 20 passengers were evacuated without injury; the city halted six other 2012 buses."
+    },
+    {
+      "beat": "culture",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Taiwanese manga creators win silver, 2 bronze awards in Japan",
+      "title_en": "Taiwanese manga creators win silver, 2 bronze awards in Japan",
+      "url": "https://focustaiwan.tw/culture/202612250004",
+      "date": "2026-12-25",
+      "note": "D2 won silver at the 20th Japan International Manga Award; two other Taiwanese works won bronze."
+    },
+    {
+      "beat": "culture",
+      "outlet": "UDN",
+      "lean": "blue",
+      "title": "沈伯洋傳接中職會長 林于凱：反對擅用意識形態分化台灣人的政治人物",
+      "title_en": "Puma Shen rumored for CPBL commissioner; Lin Yu-kai objects to politicians who divide Taiwanese by ideology",
+      "url": "https://udn.com/news/story/6656/9962709",
+      "date": "2026-12-25",
+      "note": "Lin Yu-kai said he opposed reports that the Democratic Progressive Party legislator could lead the baseball league and named others he thought better suited."
+    },
+    {
+      "beat": "culture",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "狂美交響管樂團10週年　連5年蟬聯OPENTIX音樂類冠軍",
+      "title_en": "Kuang Mei wind orchestra marks 10 years, tops OPENTIX music chart for a fifth year",
+      "url": "https://www.cna.com.tw/news/acul/202612250235.aspx",
+      "date": "2026-12-25",
+      "note": "Arts brief from CNA."
+    }
+  ]
+}

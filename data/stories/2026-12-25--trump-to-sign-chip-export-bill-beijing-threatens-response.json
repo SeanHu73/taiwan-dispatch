@@ -1,0 +1,251 @@
+{
+  "id": "trump-to-sign-chip-export-bill-beijing-threatens-response",
+  "date": "2026-12-25",
+  "beat": "economy",
+  "headline": "Trump says he will sign a strict chip export bill, Beijing threatens a response and Taiwan's suppliers weigh the cost",
+  "headline_zh": "川普允簽晶片出口管制法案　北京重申將反制",
+  "context": "Most advanced AI chips designed in the United States are made in Taiwan, so U.S. rules on where they may go fall heavily on Taiwanese companies.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "President Trump said on Dec. 24 that he would sign a package of strict export controls (出口管制) on advanced chips aimed at China, and Beijing warned on Dec. 25 that it would \"resolutely counter\" (堅決反制; translated) if the law took effect. [1][2] Analysts and suppliers in Taiwan, which makes most American-designed AI chips, said the largest companies would feel little direct effect but compliance checks would slow some shipments. [3][4][8]",
+        "The Export Controls Modernization Act, passed without objection in both houses of Congress, writes the ban on selling the most advanced AI chips to China and other adversaries into law, lets Congress review and veto some export licenses, bars sales of chipmaking equipment to companies in adversary countries and requires mechanisms to detect illegal transshipment, according to American reports compiled by the Central News Agency. [1] Mr. Trump said he would sign it, The Washington Post reported, but suggested he could limit its effect, saying many details were up to the president and that he wanted to protect only the most advanced chips. [1]",
+        "郭嘉昆 (Guo Jiakun), a spokesman for the 中國外交部 (Chinese Foreign Ministry), said the bill departed from the two leaders' consensus and would disrupt global chip supply chains, and urged Washington not to let it take effect. [2] China is considering broad new curbs on rare earth (稀土) exports, possibly a total ban, if the bill becomes law, the Central News Agency reported, citing foreign media. [3]",
+        "An analyst at Counterpoint Research told the agency that North American customers provided 79 percent of 台積電 (Taiwan Semiconductor Manufacturing Co.)'s third-quarter revenue and Chinese customers 5 percent, so the direct effect would be limited; the analyst said the main cost would be compliance (合規) reviews, weighing most on second-tier suppliers with more customers in China and Southeast Asia. [3] Contract manufacturers told the agency privately that the rules mainly target buyers with layers of resellers, and that delays for smaller cloud companies could add to inventory and cash pressure. A brand-company executive said that needing a license should not be read as being unable to sell. [4]",
+        "Taiwan stock index futures fell 299 points, or 0.78 percent, to 37,988 in night trading after Mr. Trump's remarks, China Times reported. [6] 龔明鑫 (Kung Ming-hsin), the economics minister, said he was not worried by short-term swings in AI, that some high-tech orders were visible to 2029 and that growth this year could reach 13.54 percent. [10]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "Washington and Beijing announced on Dec. 23 that they would extend their trade truce by six months from its Jan. 10, 2027, expiry. [1] The U.S. Commerce Department this month added 10 Taiwanese companies and two individuals to its 實體清單 (Entity List). [8] On Dec. 25, The New York Times reported, as carried by the Central News Agency and Liberty Times, that China was using spies, front companies (人頭公司) and smuggling to obtain Taiwan's chip technology; Hsinchu prosecutors said they had handled more than 60 such cases in seven years. [8][9]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Nomura's Taiwan fund arm told China Times the law would reshuffle orders among Taiwanese suppliers, favoring those whose customers are North American cloud companies with clear delivery points, while those relying on restricted markets face licensing delays. [5] An economist quoted by China Times argued that it removed uncertainty over 輝達 (Nvidia) and would slow Chinese rivals, which the economist called good news for Taiwan. [11] 陳立白 (Simon Chen), chairman of the memory maker 威剛 (ADATA Technology), told UDN the controls would hurt the United States more than China by speeding Chinese self-reliance. [7]",
+        "The Counterpoint analyst named Jan. 10, when China's pause on its October 2025 rare earth curbs ends, and Feb. 17, a licensing deadline for existing remote computing, as dates to watch. [3] Michael Cunningham of the Stimson Center said countries asked to tighten equipment controls, such as Japan and the Netherlands, would face the harshest Chinese retaliation, the Central News Agency reported. [1]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Bloomberg noted, as cited by the Central News Agency, that the administration has 150 days to seek allies' agreement on equipment limits, may use a national security waiver of up to 90 days and has discretion over some sanctions. [1] Whether China will impose new rare earth curbs is not known. [3]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "blue",
+      "outlets": "China Times, UDN",
+      "text": "Gathered investors' and executives' views on winners and losers, including warnings that the controls could backfire and arguments that they help Taiwan."
+    },
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Gave prominence to The New York Times report on Chinese espionage and chip smuggling in Taiwan, stressing the security threat to the industry."
+    },
+    {
+      "camp": "independent",
+      "outlets": "CNA",
+      "text": "Explained the bill's provisions from American reports, carried Beijing's warning and interviewed analysts and suppliers on compliance costs."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "川普允簽最嚴晶片管制法案　轉折、後續發展一次看",
+      "title_en": "Trump agrees to sign the strictest chip control bill: the turn and what comes next",
+      "url": "https://www.cna.com.tw/news/aopl/202612250044.aspx",
+      "date": "2026-12-25"
+    },
+    {
+      "n": 2,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "川普允簽晶片出口管制法案　北京重申將反制",
+      "title_en": "Trump agrees to sign chip export bill; Beijing repeats it will retaliate",
+      "url": "https://www.cna.com.tw/news/acn/202612250151.aspx",
+      "date": "2026-12-25"
+    },
+    {
+      "n": 3,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "分析：美晶片管制對台積電影響有限　留意台廠客戶結構",
+      "title_en": "Analysis: U.S. chip controls have limited effect on TSMC; watch Taiwanese firms' customer mix",
+      "url": "https://www.cna.com.tw/news/afe/202612250032.aspx",
+      "date": "2026-12-25"
+    },
+    {
+      "n": 4,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "美國晶片出口管制趨嚴　台廠帳上庫存與資金壓力漸增",
+      "title_en": "As U.S. chip export controls tighten, Taiwanese firms face growing inventory and cash pressure",
+      "url": "https://www.cna.com.tw/news/afe/202612250074.aspx",
+      "date": "2026-12-25"
+    },
+    {
+      "n": 5,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "川普將簽署晶片新法 野村投信：台廠接單洗牌 客戶結構與毛利率成關鍵",
+      "title_en": "Trump to sign new chip law; Nomura: orders will be reshuffled among Taiwanese firms",
+      "url": "https://www.chinatimes.com/realtimenews/20261225003181-260410",
+      "date": "2026-12-25"
+    },
+    {
+      "n": 6,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "川普突送「聖誕大禮包」！達人憂晶片禁令迴力鏢：台灣供應鏈躺槍",
+      "title_en": "Trump's surprise 'Christmas gift': pundit fears the chip ban will boomerang on Taiwan's supply chain",
+      "url": "https://www.chinatimes.com/realtimenews/20261225001672-260410",
+      "date": "2026-12-25"
+    },
+    {
+      "n": 7,
+      "outlet": "UDN",
+      "lean": "blue",
+      "title": "美國AI晶片管制恐成反向七傷拳 威剛董座陳立白：加速大陸科技自主",
+      "title_en": "U.S. AI chip controls may backfire, says ADATA chairman Simon Chen: they speed China's tech self-reliance",
+      "url": "https://udn.com/news/story/7240/9962517",
+      "date": "2026-12-25"
+    },
+    {
+      "n": 8,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "中國獵取台灣晶片技術　紐時揭間諜、人頭公司與走私手法",
+      "title_en": "China hunts Taiwan's chip technology: New York Times details spies, front companies and smuggling",
+      "url": "https://www.cna.com.tw/news/aopl/202612250191.aspx",
+      "date": "2026-12-25"
+    },
+    {
+      "n": 9,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "中國覬覦台灣晶片技術！紐時揭共諜盯上台積電 檢方憂產業鏈遭「複製貼上」",
+      "title_en": "China covets Taiwan's chip technology: NYT says Chinese spies targeted TSMC; prosecutors fear the industry being copied",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5683962",
+      "date": "2026-12-25"
+    },
+    {
+      "n": 10,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "龔明鑫：不擔心AI短期風雨　有廠商預定2030年後土地",
+      "title_en": "Kung Ming-hsin: not worried about short-term AI turbulence; some firms have booked land beyond 2030",
+      "url": "https://www.cna.com.tw/news/afe/202612250222.aspx",
+      "date": "2026-12-25"
+    },
+    {
+      "n": 11,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "AI晶片管制升級 對台廠反而是利多？總經專家曝2027年關鍵轉機",
+      "title_en": "Tighter AI chip controls actually good for Taiwanese firms? Economist points to a 2027 turnaround",
+      "url": "https://www.chinatimes.com/realtimenews/20261225002886-260410",
+      "date": "2026-12-25"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "出口管制",
+      "pinyin": "chū kǒu guǎn zhì",
+      "zhuyin": "ㄔㄨ ㄎㄡˇ ㄍㄨㄢˇ ㄓˋ",
+      "en": "export controls",
+      "note": "Government limits on what goods and technology may be sold abroad and to whom."
+    },
+    {
+      "zh": "堅決反制",
+      "pinyin": "jiān jué fǎn zhì",
+      "zhuyin": "ㄐㄧㄢ ㄐㄩㄝˊ ㄈㄢˇ ㄓˋ",
+      "en": "resolutely counter",
+      "note": "A standard phrase in Beijing's warnings that it will retaliate."
+    },
+    {
+      "zh": "稀土",
+      "pinyin": "xī tǔ",
+      "zhuyin": "ㄒㄧ ㄊㄨˇ",
+      "en": "rare earths",
+      "note": "Minerals used in magnets and electronics, whose supply China dominates."
+    },
+    {
+      "zh": "合規",
+      "pinyin": "hé guī",
+      "zhuyin": "ㄏㄜˊ ㄍㄨㄟ",
+      "en": "compliance",
+      "note": "Meeting legal and regulatory requirements, such as export licensing checks."
+    },
+    {
+      "zh": "實體清單",
+      "pinyin": "shí tǐ qīng dān",
+      "zhuyin": "ㄕˊ ㄊㄧˇ ㄑㄧㄥ ㄉㄢ",
+      "en": "Entity List",
+      "note": "The U.S. Commerce Department's list of companies that need licenses to receive American technology."
+    },
+    {
+      "zh": "人頭公司",
+      "pinyin": "rén tóu gōng sī",
+      "zhuyin": "ㄖㄣˊ ㄊㄡˊ ㄍㄨㄥ ㄙ",
+      "en": "front company",
+      "note": "A company set up in another's name to hide who really owns or runs it."
+    },
+    {
+      "zh": "郭嘉昆",
+      "pinyin": "guō jiā kūn",
+      "zhuyin": "ㄍㄨㄛ ㄐㄧㄚ ㄎㄨㄣ",
+      "en": "Guo Jiakun",
+      "note": "Spokesman of China's Foreign Ministry."
+    },
+    {
+      "zh": "中國外交部",
+      "pinyin": "zhōng guó wài jiāo bù",
+      "zhuyin": "ㄓㄨㄥ ㄍㄨㄛˊ ㄨㄞˋ ㄐㄧㄠ ㄅㄨˋ",
+      "en": "Chinese Foreign Ministry",
+      "note": "The People's Republic of China's foreign ministry."
+    },
+    {
+      "zh": "台積電",
+      "pinyin": "tái jī diàn",
+      "zhuyin": "ㄊㄞˊ ㄐㄧ ㄉㄧㄢˋ",
+      "en": "Taiwan Semiconductor Manufacturing Co.",
+      "note": "The world's largest contract chipmaker, known in English as TSMC."
+    },
+    {
+      "zh": "龔明鑫",
+      "pinyin": "gōng míng xīn",
+      "zhuyin": "ㄍㄨㄥ ㄇㄧㄥˊ ㄒㄧㄣ",
+      "en": "Kung Ming-hsin",
+      "note": "Taiwan's minister of economic affairs."
+    },
+    {
+      "zh": "輝達",
+      "pinyin": "huī dá",
+      "zhuyin": "ㄏㄨㄟ ㄉㄚˊ",
+      "en": "Nvidia",
+      "note": "The American designer of the AI chips at the center of the export rules."
+    },
+    {
+      "zh": "陳立白",
+      "pinyin": "chén lì bái",
+      "zhuyin": "ㄔㄣˊ ㄌㄧˋ ㄅㄞˊ",
+      "en": "Simon Chen",
+      "note": "Chairman of the Taiwanese memory maker ADATA Technology."
+    },
+    {
+      "zh": "威剛",
+      "pinyin": "wēi gāng",
+      "zhuyin": "ㄨㄟ ㄍㄤ",
+      "en": "ADATA Technology",
+      "note": "A Taiwanese maker of memory products."
+    }
+  ],
+  "chart": null
+}

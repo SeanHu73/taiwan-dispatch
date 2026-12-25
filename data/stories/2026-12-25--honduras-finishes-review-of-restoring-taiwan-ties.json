@@ -1,0 +1,197 @@
+{
+  "id": "honduras-finishes-review-of-restoring-taiwan-ties",
+  "date": "2026-12-25",
+  "beat": "world",
+  "headline": "Honduras says it has finished studying a return to diplomatic ties with Taiwan",
+  "headline_zh": "宏都拉斯完成與台復交評估　國會友台小組明年初訪台",
+  "context": "Honduras switched recognition to Beijing in 2023; its president, Nasry Asfura, promised in his campaign to restore ties with Taipei.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "The foreign ministry of 宏都拉斯 (Honduras) has finished an assessment (評估) of whether to restore diplomatic relations (復交) with Taiwan and has given its analysis to President Nasry Asfura, the Central News Agency reported on Dec. 25, citing the Honduran newspaper La Prensa. [1] Foreign Minister Mireya Agüero said the review weighed political, trade and economic factors so that the president could decide what best served the national interest. [1][3]",
+        "Tomás Zambrano, the president of the National Congress, called Taiwan a \"friendly country\" (translated) and said members of a new Honduras-Taiwan parliamentary friendship group (國會友台小組) would make an official visit to Taiwan early next year, according to El Diario de Honduras. [1] He said the decision belonged to the president rather than Congress, but that most lawmakers supported restoring ties. He added that the break had hurt Honduras, especially the white shrimp (白蝦) farmers of the south he represents, who hoped to regain the Taiwanese market. [1][4]",
+        "Taiwan's 外交部 (Ministry of Foreign Affairs) said it respected the Honduran government's assessment and decision, welcomed \"positive voices\" (translated) in Honduras supporting rebuilt ties, and was open to relations in every field. 蕭光偉 (Hsiao Kuang-wei), its spokesman, said Taiwan sincerely welcomed the lawmakers' planned visit. [2][5]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "Honduras cut diplomatic ties (斷交) with Taiwan in March 2023, ending relations of 82 years, when the left-wing president Xiomara Castro recognized Beijing. [2] La Prensa reported that the Chinese purchases Hondurans had hoped for did not follow: the trade deficit with China widened, small businesses closed under competition from Chinese imports and Beijing did not deliver financing it had promised. [1]",
+        "Mr. Asfura, who took office in January, pledged during his campaign to restore ties. [6] In February, Vice President María Antonieta Mejía said doing so would be gradual and that a technical team was reviewing 16 agreements signed with China under Ms. Castro. [9] Earlier this month the Honduran Congress voted to form the friendship group; Taiwan's foreign ministry said more than 80 percent of the 128 lawmakers backed the motion, which states that the group respects the executive's authority over foreign policy. [6]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "A Taipei-based Honduran journalist wrote in The News Lens on Dec. 14 that Mr. Asfura had taken a cautious line since his election, that Honduras had shelved free trade talks with China in July because of the trade imbalance, and that Taiwan should offer cooperation on industrial upgrading and training, which the column called the Paraguay model, to show concrete value. [7]",
+        "A Dec. 23 column in The News Lens argued that the congressional group gave Taiwan a channel for cooperation that does not depend on formal recognition, and that it reflected a growing debate in Honduras over the break with Taiwan. [8]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Mr. Asfura has not announced a decision, and as of Dec. 17 neither government had disclosed formal talks on restoring ties, the Central News Agency reported. [6] According to The News Lens, the Honduran foreign ministry said on Dec. 16 that reviewing the China agreements did not mean it was weighing whether to keep relations with Beijing. [8]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "blue",
+      "outlets": "UDN, TVBS",
+      "text": "Carried the Central News Agency's report; TVBS framed it as Honduras wanting to 'turn back' after three years and stressed that Chinese purchases fell short."
+    },
+    {
+      "camp": "green",
+      "outlets": "SETN",
+      "text": "Ran the foreign ministry's response almost word for word; coverage was similar across camps and drew on the same wire report."
+    },
+    {
+      "camp": "independent",
+      "outlets": "CNA, Focus Taiwan, The News Lens",
+      "text": "CNA compiled the Honduran press reports; The News Lens columns weighed what Taiwan could offer and the limits of the Honduran government's review."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "宏都拉斯完成與台復交評估　國會友台小組明年初訪台",
+      "title_en": "Honduras completes assessment of restoring ties with Taiwan; parliamentary friendship group to visit early next year",
+      "url": "https://www.cna.com.tw/news/aipl/202612250167.aspx",
+      "date": "2026-12-25"
+    },
+    {
+      "n": 2,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "宏都拉斯完成與台復交評估　外交部：願續推動交流合作",
+      "title_en": "Honduras completes assessment; Foreign Ministry says it will keep promoting exchanges",
+      "url": "https://www.cna.com.tw/news/aipl/202612250226.aspx",
+      "date": "2026-12-25"
+    },
+    {
+      "n": 3,
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "斷交3年想回頭？宏都拉斯傳出復交訊號　外交部說話了",
+      "title_en": "Wanting to turn back after three years? Honduras signals restored ties; the Foreign Ministry responds",
+      "url": "https://news.tvbs.com.tw/politics/4070626",
+      "date": "2026-12-25"
+    },
+    {
+      "n": 4,
+      "outlet": "UDN",
+      "lean": "blue",
+      "title": "2023年斷交…宏都拉斯完成與台灣復交評估 國會友台小組明年初訪台",
+      "title_en": "Cut ties in 2023: Honduras completes assessment of restoring ties; friendship group to visit",
+      "url": "https://udn.com/news/story/6656/9962492",
+      "date": "2026-12-25"
+    },
+    {
+      "n": 5,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "宏都拉斯完成與台復交評估　外交部：願續推動交流合作",
+      "title_en": "Honduras completes assessment; Foreign Ministry says it will keep promoting exchanges",
+      "url": "https://www.setn.com/news/1961739",
+      "date": "2026-12-25"
+    },
+    {
+      "n": 6,
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Honduran legislative Taiwan Friendship Group signals 'positive developments': MOFA",
+      "title_en": "Honduran legislative Taiwan Friendship Group signals 'positive developments': MOFA",
+      "url": "https://focustaiwan.tw/politics/202612170005",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 7,
+      "outlet": "The News Lens",
+      "lean": "independent",
+      "title": "宏都拉斯完成對中協議審查：借鏡巴拉圭模式，台灣如何以制度合作贏回邦誼？",
+      "title_en": "Honduras finishes review of China agreements: how can Taiwan win back ties through institutional cooperation, following Paraguay?",
+      "url": "https://www.thenewslens.com/article/271645",
+      "date": "2026-12-14"
+    },
+    {
+      "n": 8,
+      "outlet": "The News Lens",
+      "lean": "independent",
+      "title": "台灣不必等宏都拉斯外交轉向，善用「白蝦」輿論與國會外交重建關係",
+      "title_en": "Taiwan need not wait for Honduras to switch: use 'white shrimp' opinion and parliamentary diplomacy to rebuild ties",
+      "url": "https://www.thenewslens.com/article/271892",
+      "date": "2026-12-23"
+    },
+    {
+      "n": 9,
+      "outlet": "UDN",
+      "lean": "blue",
+      "title": "宏都拉斯副總統談逐步復交台灣 正審視與中國所簽協議",
+      "title_en": "Honduran vice president says ties with Taiwan will be restored gradually; agreements with China under review",
+      "url": "https://udn.com/news/story/6656/9322068",
+      "date": "2026-02-10"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "宏都拉斯",
+      "pinyin": "hóng dū lā sī",
+      "zhuyin": "ㄏㄨㄥˊ ㄉㄨ ㄌㄚ ㄙ",
+      "en": "Honduras",
+      "note": "The Central American country that switched recognition from Taipei to Beijing in 2023."
+    },
+    {
+      "zh": "評估",
+      "pinyin": "píng gū",
+      "zhuyin": "ㄆㄧㄥˊ ㄍㄨ",
+      "en": "assessment",
+      "note": "An evaluation or review, a word common in policy news."
+    },
+    {
+      "zh": "復交",
+      "pinyin": "fù jiāo",
+      "zhuyin": "ㄈㄨˋ ㄐㄧㄠ",
+      "en": "restore diplomatic ties",
+      "note": "Re-establishing formal relations after a break."
+    },
+    {
+      "zh": "斷交",
+      "pinyin": "duàn jiāo",
+      "zhuyin": "ㄉㄨㄢˋ ㄐㄧㄠ",
+      "en": "sever diplomatic ties",
+      "note": "Used when a country ends recognition of Taipei, usually to recognize Beijing."
+    },
+    {
+      "zh": "國會友台小組",
+      "pinyin": "guó huì yǒu tái xiǎo zǔ",
+      "zhuyin": "ㄍㄨㄛˊ ㄏㄨㄟˋ ㄧㄡˇ ㄊㄞˊ ㄒㄧㄠˇ ㄗㄨˇ",
+      "en": "parliamentary friendship group with Taiwan",
+      "note": "A group of foreign lawmakers formed to build ties with Taiwan."
+    },
+    {
+      "zh": "白蝦",
+      "pinyin": "bái xiā",
+      "zhuyin": "ㄅㄞˊ ㄒㄧㄚ",
+      "en": "white shrimp",
+      "note": "Honduras's main shrimp export, once sold widely in Taiwan."
+    },
+    {
+      "zh": "外交部",
+      "pinyin": "wài jiāo bù",
+      "zhuyin": "ㄨㄞˋ ㄐㄧㄠ ㄅㄨˋ",
+      "en": "Ministry of Foreign Affairs",
+      "note": "Taiwan's foreign ministry."
+    },
+    {
+      "zh": "蕭光偉",
+      "pinyin": "xiāo guāng wěi",
+      "zhuyin": "ㄒㄧㄠ ㄍㄨㄤ ㄨㄟˇ",
+      "en": "Hsiao Kuang-wei",
+      "note": "Spokesman of Taiwan's Ministry of Foreign Affairs."
+    }
+  ],
+  "chart": null
+}

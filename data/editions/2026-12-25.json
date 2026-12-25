@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-25",
+  "week": "2026-12-21",
+  "written_hour": 22,
+  "sentence": "The Kuomintang wins most council speakerships despite defections, Lu Shiow-yen is booed leaving Taichung, Honduras finishes reviewing a return to Taiwan, and Trump agrees to sign a strict chip export bill.",
+  "source_count": 81,
+  "blocked": [
+    "Liberty Times (news.ltn.com.tw, ec.ltn.com.tw) - HTTP 403 to direct requests; articles read only through a summarizing fetch tool, and one analysis page (5684010) loaded without article text",
+    "Taipei Times (taipeitimes.com) - HTTP 403",
+    "FTV (ftvnews.com.tw) - HTTP 403",
+    "PTS article pages - body text did not load for direct requests; only headlines and tags were readable",
+    "Reuters, AP, Bloomberg and The New York Times - not opened directly; their reporting was read as carried by the Central News Agency and Liberty Times",
+    "BBC Chinese and The Guardian Taiwan pages opened, nothing on the day's stories; NHK, Nikkei Asia and The Diplomat not checked in this run"
+  ],
+  "audit": {
+    "checked": 192,
+    "corrected": 12,
+    "removed": 5
+  },
+  "stories": [
+    {
+      "id": "kmt-wins-most-speakerships-but-loses-keelung",
+      "beat": "politics",
+      "headline": "Kuomintang wins 14 of 22 council speakerships, but defections cost it Keelung and split Changhua",
+      "headline_zh": "22縣市議長選舉結果出爐　藍14席綠3席無黨籍5席",
+      "context": "Councilors elected on Nov. 28 took office on Dec. 25 and chose their speakers the same day; in many councils no party holds a majority.",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ]
+    },
+    {
+      "id": "lu-shiow-yen-booed-at-taichung-handover",
+      "beat": "politics",
+      "headline": "Lu Shiow-yen is booed as she hands Taichung to the governing party, then sets out on a tour of Taiwan",
+      "headline_zh": "何欣純宣誓就職典禮盧秀燕致詞挨噓 白營議員嘆：感覺真的不好",
+      "context": "Ms. Lu, a two-term Kuomintang mayor, is widely seen as a possible 2028 presidential candidate; her party lost Taichung in the Nov. 28 local elections.",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ]
+    },
+    {
+      "id": "honduras-finishes-review-of-restoring-taiwan-ties",
+      "beat": "world",
+      "headline": "Honduras says it has finished studying a return to diplomatic ties with Taiwan",
+      "headline_zh": "宏都拉斯完成與台復交評估　國會友台小組明年初訪台",
+      "context": "Honduras switched recognition to Beijing in 2023; its president, Nasry Asfura, promised in his campaign to restore ties with Taipei.",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ]
+    },
+    {
+      "id": "trump-to-sign-chip-export-bill-beijing-threatens-response",
+      "beat": "economy",
+      "headline": "Trump says he will sign a strict chip export bill, Beijing threatens a response and Taiwan's suppliers weigh the cost",
+      "headline_zh": "川普允簽晶片出口管制法案　北京重申將反制",
+      "context": "Most advanced AI chips designed in the United States are made in Taiwan, so U.S. rules on where they may go fall heavily on Taiwanese companies.",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ]
+    }
+  ]
+}
