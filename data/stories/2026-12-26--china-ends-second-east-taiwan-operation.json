@@ -1,0 +1,268 @@
+{
+  "id": "china-ends-second-east-taiwan-operation",
+  "date": "2026-12-26",
+  "beat": "cross-strait",
+  "headline": "China ends a second 'law enforcement' operation east of Taiwan after its ship radios passing freighters",
+  "headline_zh": "中國結束侵擾台灣東部海域　海巡署：全程監控反制",
+  "context": "Since June, Beijing has sent government ships to waters east of Taiwan, saying it is answering Japan and the Philippines' plans to negotiate a sea boundary there.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "China said on Dec. 26 that it had finished a four-day maritime traffic law enforcement (執法) operation in waters east of Taiwan, its second there this year. Taiwan's 海巡署 (Coast Guard Administration) said one of the Chinese ships had radioed passing merchant vessels inside Taiwan's exclusive economic zone (專屬經濟海域) during the operation, and that a Taiwanese cutter had told the freighters to ignore it. [1][2][3]",
+        "The coast guard said three Chinese government ships (公務船), the Haixun 01, the Haixun 06 and the rescue ship Donghaijiu 113, sailed north outside Taiwan's eastern restricted waters (限制水域) on Dec. 25. At about 4:50 p.m., a Taiwanese cutter was tracking them 30 nautical miles southeast of 三貂角 (Sandiao Cape), nine nautical miles outside the restricted waters. The Haixun 06 then called a merchant ship identified only as \"M\" and, at about 7:40 p.m., another identified as \"C.\" [1][4][5]",
+        "The Taiwanese cutter answered in Chinese and English: \"This is the Republic of China (Taiwan)'s exclusive economic zone. China has no jurisdiction. Please do not harass vessels\" (translated). It told the freighters to keep sailing normally. [1][5] The coast guard said Beijing was using \"fake law enforcement, real expansion of power\" (translated) to create an appearance of jurisdiction, and vowed to defeat China's cognitive warfare (認知作戰). [1][4]",
+        "China's state broadcaster CCTV, as reported by United Daily News, said ships sent by China's 交通運輸部 (Ministry of Transport) from Dec. 23 to 26 covered 1,075 nautical miles, checked 205 passing vessels and held a rescue drill near the 台灣淺灘 (Taiwan Shoal), and it called the operation a necessary response to Japan and the Philippines announcing boundary talks over waters east of Taiwan. [3] The Central News Agency reported the same figures from Xinhua. [1]",
+        "吳釗燮 (Joseph Wu), secretary-general of the 國安會 (National Security Council), praised the coast guard on X for sailing out in rough seas to stop what he called illegal harassment of merchant ships. [2][6] After the operation was announced, Mr. Wu had called it \"naked expansionism\" (translated) and noted that it came on Christmas Eve. [7]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "Beijing began such operations east of Taiwan in June. Reuters reported on June 1 that China's coast guard described patrols there as a response to Japan and the Philippines' plans to start talks on delimiting their exclusive economic zones, in waters Beijing considers its own; Taiwan's foreign ministry said China had no right to interfere. [10] 梁文傑 (Liang Wen-chieh), deputy head of the 陸委會 (Mainland Affairs Council), said on Dec. 24 that Chinese ships had rotated rather than left since the first mission in June, United Daily News reported. [3]",
+        "An analysis by 陳冠豪 (Chen Kuan-hao), a visiting military fellow at the 國防安全研究院 (Institute for National Defense and Security Research), found that detections of Chinese non-military government ships around Taiwan from January through November rose 3.4-fold from a year earlier, while naval detections, at 2,346, were roughly unchanged, the Taipei Times reported. [8]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Mr. Chen wrote that Beijing may increasingly rely on \"a persistent maritime presence\" rather than large military exercises alone, which would put a heavier burden on Taiwan's surveillance and response, and that government ship activity had become routine and independent of the navy, according to the Taipei Times. [8] In a report sent to the Legislature, the coast guard said it would put Chinese ships with party or government backgrounds on a watch list, and, when necessary, use less-lethal weapons developed with the 中科院 (National Chung-Shan Institute of Science and Technology), China Times reported. [9]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Beijing says its ships checked 205 vessels; Taiwan's coast guard says they stayed outside the restricted waters. The reports do not say whether any merchant ship answered the Chinese calls. [1][3] Beijing has declared this operation over, but Mr. Liang's account of earlier rotations leaves open whether Chinese ships will remain east of Taiwan. [3]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times, SETN, Taipei Times",
+      "text": "Stressed Taiwan's rebuttal and Mr. Wu's praise for the coast guard, and the Taipei Times put the operation in the context of a defence institute's finding that Chinese government ship patrols have surged."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, China Times",
+      "text": "Reported the coast guard's rebuttal in full but called the vessels 'mainland' ships, and United Daily News laid out CCTV's account and Beijing's stated reason, the Japan-Philippines boundary talks."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency",
+      "text": "Carried the coast guard's detailed timeline alongside Xinhua's figures; its headline on Mr. Wu described the ship as a Chinese coast guard vessel, though the coast guard's statement called it a government ship."
+    },
+    {
+      "camp": "international",
+      "outlets": "Reuters (as carried by Arab News)",
+      "text": "No international report on this operation was found; Reuters' June account set out Beijing's claim that the patrols answer the Japan-Philippines boundary talks."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "中國結束侵擾台灣東部海域　海巡署：全程監控反制",
+      "title_en": "China ends incursion into waters east of Taiwan; coast guard says it monitored and countered throughout",
+      "url": "https://www.cna.com.tw/news/acn/202612260162.aspx",
+      "date": "2026-12-26"
+    },
+    {
+      "n": 2,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "中國海警騷擾商船　吳釗燮讚海巡勇敢捍衛航行自由",
+      "title_en": "Chinese ship harasses merchant vessels; Joseph Wu praises coast guard for bravely defending freedom of navigation",
+      "url": "https://www.cna.com.tw/news/aipl/202612260169.aspx",
+      "date": "2026-12-26"
+    },
+    {
+      "n": 3,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "陸宣稱2度台灣東部海域執法結束 「在台灣淺灘附近海域演練」",
+      "title_en": "Mainland says second law enforcement operation east of Taiwan has ended, with a drill 'near the Taiwan Shoal'",
+      "url": "https://udn.com/news/story/7331/9963657",
+      "date": "2026-12-26"
+    },
+    {
+      "n": 4,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "3艘大陸公務船東部海域向商貨輪廣播 海巡「新北艦」反制：不必理會",
+      "title_en": "Three mainland government ships radio freighters in eastern waters; coast guard cutter counters: no need to respond",
+      "url": "https://www.chinatimes.com/realtimenews/20261226002776-260402",
+      "date": "2026-12-26"
+    },
+    {
+      "n": 5,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "中國「海巡06」向航經商貨輪廣播！海巡署嚴正駁斥違反國際法不必理會",
+      "title_en": "China's Haixun 06 radios passing freighters; coast guard rebuts it as a breach of international law",
+      "url": "https://www.setn.com/news/1962093",
+      "date": "2026-12-26"
+    },
+    {
+      "n": 6,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "新北艦反制中國公務船「認知作戰 」  吳釗燮：為海巡署大大按個讚",
+      "title_en": "Coast guard cutter counters Chinese ships' 'cognitive warfare'; Joseph Wu gives the coast guard a big thumbs-up",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5684660",
+      "date": "2026-12-26"
+    },
+    {
+      "n": 7,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "吳釗燮：中國對台灣東部海域執法為擴張主義、令人憤慨",
+      "title_en": "Joseph Wu: China's law enforcement east of Taiwan is outrageous expansionism",
+      "url": "https://www.cna.com.tw/news/aipl/202612250204.aspx",
+      "date": "2026-12-25"
+    },
+    {
+      "n": 8,
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "China state ship patrols intensify: study",
+      "title_en": "China state ship patrols intensify: study",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/26/2003870110",
+      "date": "2026-12-26"
+    },
+    {
+      "n": 9,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "海上民兵近年異常滯留... 海巡署將黨政背景船納監控 必要透過低致命武器反制",
+      "title_en": "Maritime militia lingering abnormally; coast guard to monitor party- and state-linked ships and use less-lethal weapons if needed",
+      "url": "https://www.chinatimes.com/realtimenews/20261226002961-260407",
+      "date": "2026-12-26"
+    },
+    {
+      "n": 10,
+      "outlet": "Reuters (as carried by Arab News)",
+      "lean": "international",
+      "title": "China patrols waters east of Taiwan in response to Japan, Philippine maritime border talks",
+      "title_en": "China patrols waters east of Taiwan in response to Japan, Philippine maritime border talks",
+      "url": "https://www.arabnews.com/node/2645609/world",
+      "date": "2026-06-01"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "執法",
+      "pinyin": "zhí fǎ",
+      "zhuyin": "ㄓˊ ㄈㄚˇ",
+      "en": "law enforcement",
+      "note": "Beijing labels its ship deployments around Taiwan 'law enforcement' to assert jurisdiction; Taipei calls this fake enforcement."
+    },
+    {
+      "zh": "專屬經濟海域",
+      "pinyin": "zhuān shǔ jīng jì hǎi yù",
+      "zhuyin": "ㄓㄨㄢ ㄕㄨˇ ㄐㄧㄥ ㄐㄧˋ ㄏㄞˇ ㄩˋ",
+      "en": "exclusive economic zone",
+      "note": "The sea area out to 200 nautical miles where a state holds rights to resources; Taiwan's term in disputes with Chinese ships."
+    },
+    {
+      "zh": "公務船",
+      "pinyin": "gōng wù chuán",
+      "zhuyin": "ㄍㄨㄥ ㄨˋ ㄔㄨㄢˊ",
+      "en": "government ship",
+      "note": "Non-military state vessels, such as coast guard or maritime safety ships, that China increasingly sends near Taiwan."
+    },
+    {
+      "zh": "限制水域",
+      "pinyin": "xiàn zhì shuǐ yù",
+      "zhuyin": "ㄒㄧㄢˋ ㄓˋ ㄕㄨㄟˇ ㄩˋ",
+      "en": "restricted waters",
+      "note": "Taiwan's band of controlled waters near its coast, used as the line for reporting Chinese ship movements."
+    },
+    {
+      "zh": "認知作戰",
+      "pinyin": "rèn zhī zuò zhàn",
+      "zhuyin": "ㄖㄣˋ ㄓ ㄗㄨㄛˋ ㄓㄢˋ",
+      "en": "cognitive warfare",
+      "note": "Taiwan's term for Chinese efforts to shape perceptions through propaganda, disinformation or symbolic actions."
+    },
+    {
+      "zh": "海巡署",
+      "pinyin": "hǎi xún shǔ",
+      "zhuyin": "ㄏㄞˇ ㄒㄩㄣˊ ㄕㄨˇ",
+      "en": "Coast Guard Administration",
+      "note": "Taiwan's coast guard, under the Ocean Affairs Council."
+    },
+    {
+      "zh": "三貂角",
+      "pinyin": "Sān diāo jiǎo",
+      "zhuyin": "ㄙㄢ ㄉㄧㄠ ㄐㄧㄠˇ",
+      "en": "Sandiao Cape",
+      "note": "A cape on Taiwan's northeast coast, the island's easternmost point."
+    },
+    {
+      "zh": "交通運輸部",
+      "pinyin": "jiāo tōng yùn shū bù",
+      "zhuyin": "ㄐㄧㄠ ㄊㄨㄥ ㄩㄣˋ ㄕㄨ ㄅㄨˋ",
+      "en": "Ministry of Transport",
+      "note": "China's transport ministry, whose maritime safety ships carried out the operation."
+    },
+    {
+      "zh": "台灣淺灘",
+      "pinyin": "Tái wān qiǎn tān",
+      "zhuyin": "ㄊㄞˊ ㄨㄢ ㄑㄧㄢˇ ㄊㄢ",
+      "en": "Taiwan Shoal",
+      "note": "A shallow bank in the southern Taiwan Strait."
+    },
+    {
+      "zh": "吳釗燮",
+      "pinyin": "Wú Zhāoxiè",
+      "zhuyin": "ㄨˊ ㄓㄠ ㄒㄧㄝˋ",
+      "en": "Joseph Wu",
+      "note": "Secretary-general of the National Security Council, a former foreign minister."
+    },
+    {
+      "zh": "國安會",
+      "pinyin": "guó ān huì",
+      "zhuyin": "ㄍㄨㄛˊ ㄢ ㄏㄨㄟˋ",
+      "en": "National Security Council",
+      "note": "The president's national security advisory body."
+    },
+    {
+      "zh": "梁文傑",
+      "pinyin": "Liáng Wénjié",
+      "zhuyin": "ㄌㄧㄤˊ ㄨㄣˊ ㄐㄧㄝˊ",
+      "en": "Liang Wen-chieh",
+      "note": "Deputy minister and spokesman of the Mainland Affairs Council."
+    },
+    {
+      "zh": "陸委會",
+      "pinyin": "lù wěi huì",
+      "zhuyin": "ㄌㄨˋ ㄨㄟˇ ㄏㄨㄟˋ",
+      "en": "Mainland Affairs Council",
+      "note": "The cabinet agency in charge of China policy."
+    },
+    {
+      "zh": "陳冠豪",
+      "pinyin": "Chén Guànháo",
+      "zhuyin": "ㄔㄣˊ ㄍㄨㄢˋ ㄏㄠˊ",
+      "en": "Chen Kuan-hao",
+      "note": "Lieutenant colonel and visiting military fellow at the Institute for National Defense and Security Research."
+    },
+    {
+      "zh": "國防安全研究院",
+      "pinyin": "guó fáng ān quán yán jiù yuàn",
+      "zhuyin": "ㄍㄨㄛˊ ㄈㄤˊ ㄢ ㄑㄩㄢˊ ㄧㄢˊ ㄐㄧㄡˋ ㄩㄢˋ",
+      "en": "Institute for National Defense and Security Research",
+      "note": "A think tank affiliated with the Ministry of National Defense."
+    },
+    {
+      "zh": "中科院",
+      "pinyin": "zhōng kē yuàn",
+      "zhuyin": "ㄓㄨㄥ ㄎㄜ ㄩㄢˋ",
+      "en": "National Chung-Shan Institute of Science and Technology",
+      "note": "Taiwan's main military research and weapons development institute."
+    }
+  ],
+  "chart": null
+}

@@ -1,0 +1,267 @@
+{
+  "id": "overseas-council-chip-firm-lion-travel-report-breaches",
+  "date": "2026-12-26",
+  "beat": "economy",
+  "headline": "A government council, a chip company and Lion Travel disclose cyber breaches as a wave of attacks continues",
+  "headline_zh": "僑委會獎學金申請系統一度遭駭　籲僑生提高警覺",
+  "context": "Since autumn, Taiwanese companies, banks and insurers have reported a run of hacking incidents, many involving stolen personal data that officials say is used in scams.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Taiwan's 僑委會 (Overseas Community Affairs Council) said the personal data of about 5,400 overseas students who applied for its scholarships may have leaked (外洩) in a cyberattack, one of three breaches reported on Dec. 26, alongside incidents at the chip company 晶豪科 (Elite Semiconductor) and the travel agency 雄獅旅行社 (Lion Travel), the Central News Agency reported. [1][3][5]",
+        "The council said in a notice on its website that it found the attack on its scholarship application system on Dec. 9, shut the affected systems, reported the incident to the cybersecurity authorities and hired an outside forensic team. The exposed records, from scholarship applications for 2025 and 2026 (years 114 and 115 on Taiwan's calendar), may include names, schools, departments, grades, conduct scores, places of overseas residence, addresses, dates of birth, phone numbers and email addresses. It warned students that it would never ask for passwords, text-message verification codes or bank account details, urged them to call the 165 anti-fraud hotline about suspected scams (詐騙) and apologized. [1][2]",
+        "Elite Semiconductor, which trades under the stock code 3006, said in a public announcement that some of its information systems had been attacked and that a hacker (駭客) group had claimed on the dark web (暗網) to have obtained company data. It said some data had leaked and that the content and extent were still being determined, but that operations were normal and a preliminary assessment found no major effect on its finances or business. [3][4]",
+        "Lion Travel said its security team had detected abnormal access to some systems, that it had tightened controls and protections, and that it had reported the incident to regulators and law enforcement. It said its products, services and tours were running normally and that it had warned travelers about scams on its website and by phone and text message. [5][6]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The disclosures add to a run of incidents. Costco's Taiwan unit said on Dec. 24 that hackers had used compromised member accounts to reach the records of 870 members, 511 of which contained personal information such as national identification numbers. [7] On Dec. 20, 國泰世華銀行 (Cathay United Bank) temporarily shut some identity verification functions after customers received verification texts they had not requested and saw failed logins from abroad; the bank said all outside login attempts had failed. [8] The 金管會 (Financial Supervisory Commission) said it had received 61 reports of major cybersecurity (資安) incidents at financial firms since October, including a breach at 台灣人壽 (Taiwan Life Insurance) that preliminarily involved 545,329 personal data (個資) records, Liberty Times reported on Dec. 9. [9]",
+        "In November, the 數位發展部 (Ministry of Digital Affairs) said nearly half of recent attacks on more than 10 Taiwanese businesses and online platforms involved artificial intelligence and had affected more than 1 million personal records. Officials said some attack traffic appeared to come from Hong Kong, though the minister cautioned that this did not establish where the hackers were. [10]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Banks are changing how customers confirm transactions. The Financial Supervisory Commission plans to phase out text-message one-time passwords for online transfers to accounts a customer has not registered by the end of the first quarter of 2027, and eight state-owned banks are adding biometric (生物辨識) checks and steps such as shaking the phone, the Central News Agency reported. [12]",
+        "A Taipei Times editorial on Dec. 18 said artificial intelligence had cut the time between a network break-in and an attack's first impact to as little as eight minutes, citing the security firm Cyfirma, and said experts urge Taiwan to fight AI with AI through automated detection and response. [11] The overseas council said leaked data could be used to defraud students. [1]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "None of the three organizations said who attacked it. Elite Semiconductor did not say which data leaked or name the group making claims on the dark web, and Lion Travel did not say which systems were accessed or whether customer data was taken. [3][5] The overseas council said it alerted students on Dec. 11 and 15 and issued its public notice because some may not have received individual notices. [1]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Focus Taiwan",
+      "text": "Reported each disclosure from the organizations' statements and tied the council's notice to frequent security incidents; its English service has tracked the wider wave, including the digital ministry's figures."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News",
+      "text": "Carried the same company statements, adding Elite Semiconductor's stock code and Lion Travel's customer hotline; coverage did not differ much from the Central News Agency's."
+    },
+    {
+      "camp": "green",
+      "outlets": "Liberty Times, Taipei Times",
+      "text": "Had not reported the day's breaches in pages found in this run; earlier pieces stressed the scale of incidents at financial firms and, in the Taipei Times, state-linked hacking groups targeting Taiwan."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "僑委會獎學金申請系統一度遭駭　籲僑生提高警覺",
+      "title_en": "Overseas Community Affairs Council's scholarship system was hacked; overseas students urged to stay alert",
+      "url": "https://www.cna.com.tw/news/aipl/202612260016.aspx",
+      "date": "2026-12-26"
+    },
+    {
+      "n": 2,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "僑委會獎學金申請系統一度遭駭 籲僑生提高警覺",
+      "title_en": "Overseas Community Affairs Council's scholarship system was hacked; overseas students urged to stay alert",
+      "url": "https://udn.com/news/story/7314/9963116",
+      "date": "2026-12-26"
+    },
+    {
+      "n": 3,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "晶豪科資訊系統遭駭　已採取必要防護及風險控管措施",
+      "title_en": "Elite Semiconductor's information systems hacked; necessary protection and risk control measures taken",
+      "url": "https://www.cna.com.tw/news/afe/202612260127.aspx",
+      "date": "2026-12-26"
+    },
+    {
+      "n": 4,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "晶豪科網路資訊安全事件 已採取必要防護及風險控管措施",
+      "title_en": "Elite Semiconductor cybersecurity incident: necessary protection and risk control measures taken",
+      "url": "https://udn.com/news/story/7240/9963615",
+      "date": "2026-12-26"
+    },
+    {
+      "n": 5,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "雄獅系統遭異常存取　已更新防護機制",
+      "title_en": "Lion Travel systems hit by abnormal access; protections updated",
+      "url": "https://www.cna.com.tw/news/afe/202612260078.aspx",
+      "date": "2026-12-26"
+    },
+    {
+      "n": 6,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "雄獅旅遊系統遭異常存取 啟動資安應變機制「營運及出團正常」",
+      "title_en": "Lion Travel systems accessed abnormally; security response launched, 'operations and tours normal'",
+      "url": "https://udn.com/news/story/7266/9963798",
+      "date": "2026-12-26"
+    },
+    {
+      "n": 7,
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Taiwan Costco says 870 members' records accessed in data breach",
+      "title_en": "Taiwan Costco says 870 members' records accessed in data breach",
+      "url": "https://focustaiwan.tw/business/202612240017",
+      "date": "2026-12-24"
+    },
+    {
+      "n": 8,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "國泰世華證實網銀遭異常登入　部分身分驗證功能暫時關閉",
+      "title_en": "Cathay United Bank confirms abnormal online banking logins, temporarily shuts some verification functions",
+      "url": "https://www.cna.com.tw/news/afe/202612200061.aspx",
+      "date": "2026-12-20"
+    },
+    {
+      "n": 9,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "10月以來 金融資安重大偶發通報已達61件",
+      "title_en": "61 major financial cybersecurity incidents reported since October",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5667067",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 10,
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Nearly half of recent cyberattacks on Taiwan firms AI-linked: MODA",
+      "title_en": "Nearly half of recent cyberattacks on Taiwan firms AI-linked: MODA",
+      "url": "https://focustaiwan.tw/sci-tech/202611110020",
+      "date": "2026-11-11"
+    },
+    {
+      "n": 11,
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "EDITORIAL: Cybersecurity threats are rising",
+      "title_en": "EDITORIAL: Cybersecurity threats are rising",
+      "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/18/2003869657",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 12,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "非約定轉帳OTP退場倒數　公股銀推生物辨識、搖一搖強化資安",
+      "title_en": "SMS one-time passwords for transfers to unregistered accounts being phased out; state banks roll out biometrics and phone-shaking checks",
+      "url": "https://www.cna.com.tw/news/afe/202612260025.aspx",
+      "date": "2026-12-26"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "外洩",
+      "pinyin": "wài xiè",
+      "zhuyin": "ㄨㄞˋ ㄒㄧㄝˋ",
+      "en": "leak",
+      "note": "Used for data leaks, as in 個資外洩, a personal data leak."
+    },
+    {
+      "zh": "詐騙",
+      "pinyin": "zhà piàn",
+      "zhuyin": "ㄓㄚˋ ㄆㄧㄢˋ",
+      "en": "fraud; scam",
+      "note": "Phone and online scams are a major social problem in Taiwan; 165 is the anti-fraud hotline."
+    },
+    {
+      "zh": "駭客",
+      "pinyin": "hài kè",
+      "zhuyin": "ㄏㄞˋ ㄎㄜˋ",
+      "en": "hacker",
+      "note": "A loan-sound of the English word; 遭駭 means 'to be hacked'."
+    },
+    {
+      "zh": "暗網",
+      "pinyin": "àn wǎng",
+      "zhuyin": "ㄢˋ ㄨㄤˇ",
+      "en": "dark web",
+      "note": "Hidden websites where hacker groups advertise or sell stolen data."
+    },
+    {
+      "zh": "資安",
+      "pinyin": "zī ān",
+      "zhuyin": "ㄗ ㄢ",
+      "en": "cybersecurity",
+      "note": "Short for 資訊安全, information security."
+    },
+    {
+      "zh": "個資",
+      "pinyin": "gè zī",
+      "zhuyin": "ㄍㄜˋ ㄗ",
+      "en": "personal data",
+      "note": "Short for 個人資料; protected under the Personal Data Protection Act."
+    },
+    {
+      "zh": "生物辨識",
+      "pinyin": "shēng wù biàn shì",
+      "zhuyin": "ㄕㄥ ㄨˋ ㄅㄧㄢˋ ㄕˋ",
+      "en": "biometrics",
+      "note": "Identification by fingerprint or face, which banks are adopting to replace text-message codes."
+    },
+    {
+      "zh": "僑委會",
+      "pinyin": "qiáo wěi huì",
+      "zhuyin": "ㄑㄧㄠˊ ㄨㄟˇ ㄏㄨㄟˋ",
+      "en": "Overseas Community Affairs Council",
+      "note": "The cabinet agency for overseas compatriot affairs, which runs scholarships for overseas students."
+    },
+    {
+      "zh": "晶豪科",
+      "pinyin": "Jīng háo kē",
+      "zhuyin": "ㄐㄧㄥ ㄏㄠˊ ㄎㄜ",
+      "en": "Elite Semiconductor",
+      "note": "A listed Taiwanese chip company, stock code 3006."
+    },
+    {
+      "zh": "雄獅旅行社",
+      "pinyin": "Xióng shī lǚ xíng shè",
+      "zhuyin": "ㄒㄩㄥˊ ㄕ ㄌㄩˇ ㄒㄧㄥˊ ㄕㄜˋ",
+      "en": "Lion Travel",
+      "note": "A Taiwanese travel agency."
+    },
+    {
+      "zh": "國泰世華銀行",
+      "pinyin": "guó tài shì huá yín háng",
+      "zhuyin": "ㄍㄨㄛˊ ㄊㄞˋ ㄕˋ ㄏㄨㄚˊ ㄧㄣˊ ㄏㄤˊ",
+      "en": "Cathay United Bank",
+      "note": "A Taiwanese commercial bank."
+    },
+    {
+      "zh": "金管會",
+      "pinyin": "jīn guǎn huì",
+      "zhuyin": "ㄐㄧㄣ ㄍㄨㄢˇ ㄏㄨㄟˋ",
+      "en": "Financial Supervisory Commission",
+      "note": "Taiwan's financial regulator."
+    },
+    {
+      "zh": "台灣人壽",
+      "pinyin": "tái wān rén shòu",
+      "zhuyin": "ㄊㄞˊ ㄨㄢ ㄖㄣˊ ㄕㄡˋ",
+      "en": "Taiwan Life Insurance",
+      "note": "A life insurer that reported a large data breach this autumn."
+    },
+    {
+      "zh": "數位發展部",
+      "pinyin": "shù wèi fā zhǎn bù",
+      "zhuyin": "ㄕㄨˋ ㄨㄟˋ ㄈㄚ ㄓㄢˇ ㄅㄨˋ",
+      "en": "Ministry of Digital Affairs",
+      "note": "The ministry in charge of digital policy and cybersecurity, often shortened to 數位部."
+    }
+  ],
+  "chart": null
+}

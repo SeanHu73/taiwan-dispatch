@@ -1,0 +1,706 @@
+{
+  "date": "2026-12-26",
+  "week": "2026-12-21",
+  "summaries": {
+    "all": "The day's links cover China's second operation east of Taiwan, the Kuomintang's 2028 nomination debate and the Taiwan People's Party's by-election moves, a string of data breaches and the death of Cangjie inventor Chu Bong-foo, plus vote-buying cases, a train derailment and São Tomé's 'one China' statement.",
+    "politics": "Chiang Wan-an rules out a 2028 run, the TPP expels a councilor and readies by-election candidates, Hsu Yung-ming joins the TPP, and two councilors-elect face vote-buying charges.",
+    "cross-strait": "China ends its maritime operation east of Taiwan while the coast guard plans to monitor state-linked ships; Beijing condemns the U.S. chip export bill.",
+    "world": "Taiwan rebuts São Tomé and Príncipe's 'one China' statement, and Richard Gere praises Taiwan's democracy.",
+    "economy": "Three organizations disclose hacks as banks retire text-message passwords; analysts see the Taiex near 50,000 next year and experts discuss a sovereign fund.",
+    "energy": "CPC holds fuel prices for the week from Dec. 28.",
+    "society": "A new Tze-Chiang train derails in Tainan, a record share of babies take their mother's surname, and a cold snap brings snow pellets to the mountains.",
+    "culture": "Cangjie input inventor Chu Bong-foo dies at 89, and Taiwanese manga artists win awards in Japan."
+  },
+  "links": [
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "中國結束侵擾台灣東部海域　海巡署：全程監控反制",
+      "title_en": "China ends incursion into waters east of Taiwan; coast guard says it monitored and countered throughout",
+      "url": "https://www.cna.com.tw/news/acn/202612260162.aspx",
+      "date": "2026-12-26",
+      "note": "Source for: China ends a second 'law enforcement' operation east of Taiwan after its ship radios passing freighters"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "中國海警騷擾商船　吳釗燮讚海巡勇敢捍衛航行自由",
+      "title_en": "Chinese ship harasses merchant vessels; Joseph Wu praises coast guard for bravely defending freedom of navigation",
+      "url": "https://www.cna.com.tw/news/aipl/202612260169.aspx",
+      "date": "2026-12-26",
+      "note": "Source for: China ends a second 'law enforcement' operation east of Taiwan after its ship radios passing freighters"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "陸宣稱2度台灣東部海域執法結束 「在台灣淺灘附近海域演練」",
+      "title_en": "Mainland says second law enforcement operation east of Taiwan has ended, with a drill 'near the Taiwan Shoal'",
+      "url": "https://udn.com/news/story/7331/9963657",
+      "date": "2026-12-26",
+      "note": "Source for: China ends a second 'law enforcement' operation east of Taiwan after its ship radios passing freighters"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "3艘大陸公務船東部海域向商貨輪廣播 海巡「新北艦」反制：不必理會",
+      "title_en": "Three mainland government ships radio freighters in eastern waters; coast guard cutter counters: no need to respond",
+      "url": "https://www.chinatimes.com/realtimenews/20261226002776-260402",
+      "date": "2026-12-26",
+      "note": "Source for: China ends a second 'law enforcement' operation east of Taiwan after its ship radios passing freighters"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "中國「海巡06」向航經商貨輪廣播！海巡署嚴正駁斥違反國際法不必理會",
+      "title_en": "China's Haixun 06 radios passing freighters; coast guard rebuts it as a breach of international law",
+      "url": "https://www.setn.com/news/1962093",
+      "date": "2026-12-26",
+      "note": "Source for: China ends a second 'law enforcement' operation east of Taiwan after its ship radios passing freighters"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "新北艦反制中國公務船「認知作戰 」  吳釗燮：為海巡署大大按個讚",
+      "title_en": "Coast guard cutter counters Chinese ships' 'cognitive warfare'; Joseph Wu gives the coast guard a big thumbs-up",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5684660",
+      "date": "2026-12-26",
+      "note": "Source for: China ends a second 'law enforcement' operation east of Taiwan after its ship radios passing freighters"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "吳釗燮：中國對台灣東部海域執法為擴張主義、令人憤慨",
+      "title_en": "Joseph Wu: China's law enforcement east of Taiwan is outrageous expansionism",
+      "url": "https://www.cna.com.tw/news/aipl/202612250204.aspx",
+      "date": "2026-12-25",
+      "note": "Source for: China ends a second 'law enforcement' operation east of Taiwan after its ship radios passing freighters"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "China state ship patrols intensify: study",
+      "title_en": "China state ship patrols intensify: study",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/26/2003870110",
+      "date": "2026-12-26",
+      "note": "Source for: China ends a second 'law enforcement' operation east of Taiwan after its ship radios passing freighters"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "海上民兵近年異常滯留... 海巡署將黨政背景船納監控 必要透過低致命武器反制",
+      "title_en": "Maritime militia lingering abnormally; coast guard to monitor party- and state-linked ships and use less-lethal weapons if needed",
+      "url": "https://www.chinatimes.com/realtimenews/20261226002961-260407",
+      "date": "2026-12-26",
+      "note": "Source for: China ends a second 'law enforcement' operation east of Taiwan after its ship radios passing freighters"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Reuters (as carried by Arab News)",
+      "lean": "international",
+      "title": "China patrols waters east of Taiwan in response to Japan, Philippine maritime border talks",
+      "title_en": "China patrols waters east of Taiwan in response to Japan, Philippine maritime border talks",
+      "url": "https://www.arabnews.com/node/2645609/world",
+      "date": "2026-06-01",
+      "note": "Source for: China ends a second 'law enforcement' operation east of Taiwan after its ship radios passing freighters"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "蔣萬安談2028總統大選　盼黨中央盡快決定提名辦法及人選",
+      "title_en": "Chiang Wan-an on the 2028 election: hopes party headquarters will soon decide nomination rules and candidate",
+      "url": "https://www.cna.com.tw/news/aipl/202612260026.aspx",
+      "date": "2026-12-26",
+      "note": "Source for: Chiang Wan-an rules out a 2028 run and urges the Kuomintang to pick a nominee soon, as its ally stops waiting on by-elections"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "重申做滿8年不選2028 蔣萬安：不用再把我放入可能的人選裡",
+      "title_en": "Reaffirming he will serve eight years and not run in 2028, Chiang Wan-an: no need to include me among possible candidates",
+      "url": "https://udn.com/news/story/6656/9963441",
+      "date": "2026-12-26",
+      "note": "Source for: Chiang Wan-an rules out a 2028 run and urges the Kuomintang to pick a nominee soon, as its ally stops waiting on by-elections"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "盧秀燕：國民黨若要重返執政　在野團結很重要",
+      "title_en": "Lu Shiow-yen: opposition unity is important if the Kuomintang wants to return to power",
+      "url": "https://www.cna.com.tw/news/aipl/202612260167.aspx",
+      "date": "2026-12-26",
+      "note": "Source for: Chiang Wan-an rules out a 2028 run and urges the Kuomintang to pick a nominee soon, as its ally stops waiting on by-elections"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "「聽台灣之旅」首站家鄉基隆 盧秀燕談2028總統選舉在野整合",
+      "title_en": "First stop of 'Listen to Taiwan' tour in hometown Keelung; Lu Shiow-yen discusses opposition integration for 2028",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5684423",
+      "date": "2026-12-26",
+      "note": "Source for: Chiang Wan-an rules out a 2028 run and urges the Kuomintang to pick a nominee soon, as its ally stops waiting on by-elections"
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "證實「正在找」台北辦公室！盧秀燕笑了：地價蠻高的",
+      "title_en": "Lu Shiow-yen confirms she is looking for a Taipei office, laughing: land is quite expensive",
+      "url": "https://www.setn.com/news/1961938",
+      "date": "2026-12-26",
+      "note": "Source for: Chiang Wan-an rules out a 2028 run and urges the Kuomintang to pick a nominee soon, as its ally stops waiting on by-elections"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "出席北市感恩茶會　鄭麗文：迎向2028國家美好未來也不遠了",
+      "title_en": "At Taipei thank-you tea party, Cheng Li-wun: a good future for the country in 2028 is not far off",
+      "url": "https://www.cna.com.tw/news/aipl/202612260039.aspx",
+      "date": "2026-12-26",
+      "note": "Source for: Chiang Wan-an rules out a 2028 run and urges the Kuomintang to pick a nominee soon, as its ally stops waiting on by-elections"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "比「噓」避談議長選舉跑票與2028 鄭麗文：相信春天不遠",
+      "title_en": "Making a hushing gesture, Cheng Li-wun avoids speakership defections and 2028: spring is not far off",
+      "url": "https://udn.com/news/story/6656/9963482",
+      "date": "2026-12-26",
+      "note": "Source for: Chiang Wan-an rules out a 2028 run and urges the Kuomintang to pick a nominee soon, as its ally stops waiting on by-elections"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "民眾黨中評會決議除名　彰化議員張雪如：不提申覆",
+      "title_en": "TPP disciplinary committee expels Changhua councilor Chang Hsueh-ju, who says she will not appeal",
+      "url": "https://www.cna.com.tw/news/aipl/202612260129.aspx",
+      "date": "2026-12-26",
+      "note": "Source for: Chiang Wan-an rules out a 2028 run and urges the Kuomintang to pick a nominee soon, as its ally stops waiting on by-elections"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "獨／民眾黨不等了 傳徵召吳皇昇戰台中立委補選、彰化也有人選",
+      "title_en": "Exclusive: TPP stops waiting, reportedly drafting candidate for Taichung legislative by-election, with a pick for Changhua too",
+      "url": "https://udn.com/news/story/125082/9963675",
+      "date": "2026-12-26",
+      "note": "Source for: Chiang Wan-an rules out a 2028 run and urges the Kuomintang to pick a nominee soon, as its ally stops waiting on by-elections"
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "民眾黨不等了！傳徵召吳皇昇補選台中立委 陳清龍證實了",
+      "title_en": "TPP won't wait: party reportedly drafting candidate for Taichung by-election, branch chief confirms",
+      "url": "https://www.chinatimes.com/realtimenews/20261226002591-260407",
+      "date": "2026-12-26",
+      "note": "Source for: Chiang Wan-an rules out a 2028 run and urges the Kuomintang to pick a nominee soon, as its ally stops waiting on by-elections"
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "輸賴清德12.5%又遭侯蔣夾殺！溫朗東看衰盧秀燕：難翻身",
+      "title_en": "Trailing Lai by 12.5 points and squeezed by Hou and Chiang, Wen Lang-tung says Lu will struggle to recover",
+      "url": "https://www.setn.com/news/1962017",
+      "date": "2026-12-26",
+      "note": "Source for: Chiang Wan-an rules out a 2028 run and urges the Kuomintang to pick a nominee soon, as its ally stops waiting on by-elections"
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "2028國民黨誰來拚大位？學者分析最新民調點名2可能人選",
+      "title_en": "Who will run for the KMT in 2028? Scholar analyzes latest poll and names two likely candidates",
+      "url": "https://www.chinatimes.com/realtimenews/20261226002910-260407",
+      "date": "2026-12-26",
+      "note": "Source for: Chiang Wan-an rules out a 2028 run and urges the Kuomintang to pick a nominee soon, as its ally stops waiting on by-elections"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "【即時短評】盧侯互為變數 藍營還在等「周天子」號令？",
+      "title_en": "Commentary: Lu and Hou are each other's wild card; is the blue camp still waiting for orders from on high?",
+      "url": "https://udn.com/news/story/11091/9963722",
+      "date": "2026-12-26",
+      "note": "Source for: Chiang Wan-an rules out a 2028 run and urges the Kuomintang to pick a nominee soon, as its ally stops waiting on by-elections"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "盧秀燕卸任環台 林楚茵列6大爛帳轟：別想拍拍屁股走人",
+      "title_en": "As Lu Shiow-yen tours Taiwan after leaving office, Lin Chu-yin lists six problems: don't think you can just walk away",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5684360",
+      "date": "2026-12-26",
+      "note": "Source for: Chiang Wan-an rules out a 2028 run and urges the Kuomintang to pick a nominee soon, as its ally stops waiting on by-elections"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "彰化立委補選》民眾黨將徵召縣黨部副主委賴銀柱參選",
+      "title_en": "Changhua by-election: TPP to draft county branch deputy chairman",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5684592",
+      "date": "2026-12-26",
+      "note": "Source for: Chiang Wan-an rules out a 2028 run and urges the Kuomintang to pick a nominee soon, as its ally stops waiting on by-elections"
+    },
+    {
+      "beat": "politics",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "盧秀燕證實獲AIT邀請訪美 啟動聽台灣之旅首赴基隆",
+      "title_en": "Lu Shiow-yen confirms AIT invitation to visit the U.S., starts 'Listen to Taiwan' tour in Keelung",
+      "url": "https://news.pts.org.tw/article/841783",
+      "date": "2026-12-26",
+      "note": "Source for: Chiang Wan-an rules out a 2028 run and urges the Kuomintang to pick a nominee soon, as its ally stops waiting on by-elections"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "僑委會獎學金申請系統一度遭駭　籲僑生提高警覺",
+      "title_en": "Overseas Community Affairs Council's scholarship system was hacked; overseas students urged to stay alert",
+      "url": "https://www.cna.com.tw/news/aipl/202612260016.aspx",
+      "date": "2026-12-26",
+      "note": "Source for: A government council, a chip company and Lion Travel disclose cyber breaches as a wave of attacks continues"
+    },
+    {
+      "beat": "economy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "僑委會獎學金申請系統一度遭駭 籲僑生提高警覺",
+      "title_en": "Overseas Community Affairs Council's scholarship system was hacked; overseas students urged to stay alert",
+      "url": "https://udn.com/news/story/7314/9963116",
+      "date": "2026-12-26",
+      "note": "Source for: A government council, a chip company and Lion Travel disclose cyber breaches as a wave of attacks continues"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "晶豪科資訊系統遭駭　已採取必要防護及風險控管措施",
+      "title_en": "Elite Semiconductor's information systems hacked; necessary protection and risk control measures taken",
+      "url": "https://www.cna.com.tw/news/afe/202612260127.aspx",
+      "date": "2026-12-26",
+      "note": "Source for: A government council, a chip company and Lion Travel disclose cyber breaches as a wave of attacks continues"
+    },
+    {
+      "beat": "economy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "晶豪科網路資訊安全事件 已採取必要防護及風險控管措施",
+      "title_en": "Elite Semiconductor cybersecurity incident: necessary protection and risk control measures taken",
+      "url": "https://udn.com/news/story/7240/9963615",
+      "date": "2026-12-26",
+      "note": "Source for: A government council, a chip company and Lion Travel disclose cyber breaches as a wave of attacks continues"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "雄獅系統遭異常存取　已更新防護機制",
+      "title_en": "Lion Travel systems hit by abnormal access; protections updated",
+      "url": "https://www.cna.com.tw/news/afe/202612260078.aspx",
+      "date": "2026-12-26",
+      "note": "Source for: A government council, a chip company and Lion Travel disclose cyber breaches as a wave of attacks continues"
+    },
+    {
+      "beat": "economy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "雄獅旅遊系統遭異常存取 啟動資安應變機制「營運及出團正常」",
+      "title_en": "Lion Travel systems accessed abnormally; security response launched, 'operations and tours normal'",
+      "url": "https://udn.com/news/story/7266/9963798",
+      "date": "2026-12-26",
+      "note": "Source for: A government council, a chip company and Lion Travel disclose cyber breaches as a wave of attacks continues"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Taiwan Costco says 870 members' records accessed in data breach",
+      "title_en": "Taiwan Costco says 870 members' records accessed in data breach",
+      "url": "https://focustaiwan.tw/business/202612240017",
+      "date": "2026-12-24",
+      "note": "Source for: A government council, a chip company and Lion Travel disclose cyber breaches as a wave of attacks continues"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "國泰世華證實網銀遭異常登入　部分身分驗證功能暫時關閉",
+      "title_en": "Cathay United Bank confirms abnormal online banking logins, temporarily shuts some verification functions",
+      "url": "https://www.cna.com.tw/news/afe/202612200061.aspx",
+      "date": "2026-12-20",
+      "note": "Source for: A government council, a chip company and Lion Travel disclose cyber breaches as a wave of attacks continues"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "10月以來 金融資安重大偶發通報已達61件",
+      "title_en": "61 major financial cybersecurity incidents reported since October",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5667067",
+      "date": "2026-12-09",
+      "note": "Source for: A government council, a chip company and Lion Travel disclose cyber breaches as a wave of attacks continues"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Nearly half of recent cyberattacks on Taiwan firms AI-linked: MODA",
+      "title_en": "Nearly half of recent cyberattacks on Taiwan firms AI-linked: MODA",
+      "url": "https://focustaiwan.tw/sci-tech/202611110020",
+      "date": "2026-11-11",
+      "note": "Source for: A government council, a chip company and Lion Travel disclose cyber breaches as a wave of attacks continues"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "EDITORIAL: Cybersecurity threats are rising",
+      "title_en": "EDITORIAL: Cybersecurity threats are rising",
+      "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/18/2003869657",
+      "date": "2026-12-18",
+      "note": "Source for: A government council, a chip company and Lion Travel disclose cyber breaches as a wave of attacks continues"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "非約定轉帳OTP退場倒數　公股銀推生物辨識、搖一搖強化資安",
+      "title_en": "SMS one-time passwords for transfers to unregistered accounts being phased out; state banks roll out biometrics and phone-shaking checks",
+      "url": "https://www.cna.com.tw/news/afe/202612260025.aspx",
+      "date": "2026-12-26",
+      "note": "Source for: A government council, a chip company and Lion Travel disclose cyber breaches as a wave of attacks continues"
+    },
+    {
+      "beat": "culture",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "倉頡輸入法發明人朱邦復辭世　享壽89歲",
+      "title_en": "Cangjie input method inventor Chu Bong-foo dies at 89",
+      "url": "https://www.cna.com.tw/news/ait/202612260140.aspx",
+      "date": "2026-12-26",
+      "note": "Source for: Chu Bong-foo, who invented the Cangjie method for typing Chinese and gave it away, dies at 89"
+    },
+    {
+      "beat": "culture",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "快訊》發明倉頡輸入法！「中文電腦之父」朱邦復辭世 享耆壽89歲",
+      "title_en": "Breaking: Chu Bong-foo, 'father of Chinese computers' and inventor of Cangjie, dies at 89",
+      "url": "https://www.chinatimes.com/realtimenews/20261226002274-260405",
+      "date": "2026-12-26",
+      "note": "Source for: Chu Bong-foo, who invented the Cangjie method for typing Chinese and gave it away, dies at 89"
+    },
+    {
+      "beat": "culture",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "倉頡輸入法發明人、「中文電腦之父」朱邦復辭世 享耆壽89歲",
+      "title_en": "Cangjie inventor and 'father of Chinese computers' Chu Bong-foo dies at 89",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5684524",
+      "date": "2026-12-26",
+      "note": "Source for: Chu Bong-foo, who invented the Cangjie method for typing Chinese and gave it away, dies at 89"
+    },
+    {
+      "beat": "culture",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "發明倉頡輸入法！「中文電腦之父」朱邦復辭世 享壽89歲",
+      "title_en": "Inventor of Cangjie input, 'father of Chinese computers' Chu Bong-foo dies at 89",
+      "url": "https://udn.com/news/story/7266/9963800",
+      "date": "2026-12-26",
+      "note": "Source for: Chu Bong-foo, who invented the Cangjie method for typing Chinese and gave it away, dies at 89"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "前時力黨主席徐永明加入民眾黨　首要目標推動司改",
+      "title_en": "Former New Power Party chair Hsu Yung-ming joins the TPP, aiming first at judicial reform",
+      "url": "https://www.cna.com.tw/news/aipl/202612260065.aspx",
+      "date": "2026-12-26",
+      "note": "Hsu, acquitted on appeal in a bribery case, says he joined at Huang Kuo-chang's invitation."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Ex-NPP chair Hsu Yung-ming joins TPP",
+      "title_en": "Ex-NPP chair Hsu Yung-ming joins TPP",
+      "url": "https://focustaiwan.tw/politics/202612260011",
+      "date": "2026-12-26",
+      "note": "English report on Hsu Yung-ming joining the Taiwan People's Party."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "藍委籲回應人民期待　反廢死應列總統參選人首要政見",
+      "title_en": "KMT legislator says opposing abolition of the death penalty should be a top plank for the party's presidential candidate",
+      "url": "https://www.cna.com.tw/news/aipl/202612260144.aspx",
+      "date": "2026-12-26",
+      "note": "Hung Meng-kai proposes that a KMT president carry out final death sentences within a month of taking office."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台南市議員當選人翁語含涉賄起訴移審　地院裁定羈押",
+      "title_en": "Tainan councilor-elect indicted for vote buying; court orders detention",
+      "url": "https://www.cna.com.tw/news/asoc/202612260163.aspx",
+      "date": "2026-12-26",
+      "note": "Prosecutors allege discounted trips to China were used to buy votes; the court cited risk of collusion."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "中市議員涉賄選  中檢起訴書指拜票塞錢選民褲袋",
+      "title_en": "Taichung councilor indicted for vote buying; indictment says cash was slipped into a voter's pocket",
+      "url": "https://www.cna.com.tw/news/aloc/202612260132.aspx",
+      "date": "2026-12-26",
+      "note": "Prosecutors also filed a suit to void the indigenous councilor's election; she denies it."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "民進黨：強化國防兼顧民生　明年最低工資再調升",
+      "title_en": "DPP: strengthening defence while caring for livelihoods; minimum wage rises again next year",
+      "url": "https://www.cna.com.tw/news/aipl/202612260088.aspx",
+      "date": "2026-12-26",
+      "note": "The DPP says all of the third batch of F-16 Block 70 jets have arrived and the monthly minimum wage rises to NT$30,900."
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "陳世軒喊「沒藍白合」 蔣萬安：溝通待強化、2028沒時間浪費",
+      "title_en": "After TPP councilor declares 'no blue-white cooperation', Chiang says communication needs work",
+      "url": "https://udn.com/news/story/6656/9963465",
+      "date": "2026-12-26",
+      "note": "A TPP councilor who lost the New Taipei deputy speaker vote declares an end to cooperation with the KMT."
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "蔣萬安重申不選2028 藍委肯定：仍是「復仇者聯盟」關鍵成員",
+      "title_en": "KMT legislators back Chiang's decision not to run in 2028",
+      "url": "https://udn.com/news/story/6656/9963767",
+      "date": "2026-12-26",
+      "note": "KMT legislators say Chiang's clarity helps party unity."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "侯蔣夾殺盧秀燕？ 溫朗東：盧被提名機率低於韓國瑜",
+      "title_en": "Squeezed by Hou and Chiang? Wen Lang-tung says Lu is less likely than Han to be nominated",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5684435",
+      "date": "2026-12-26",
+      "note": "Commentary on the My-Formosa poll, with its field dates and sample."
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "不等藍白合？傳民眾黨要派他戰台中立委補選　本人認了有被徵詢",
+      "title_en": "Not waiting for blue-white cooperation? TPP reportedly drafting its spokesman for Taichung by-election",
+      "url": "https://www.setn.com/news/1962049",
+      "date": "2026-12-26",
+      "note": "The TPP policy chief confirms he has been asked to run in Taichung's 7th district."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "KMT wins 14 of 22 local council speakerships",
+      "title_en": "KMT wins 14 of 22 local council speakerships",
+      "url": "https://focustaiwan.tw/politics/202612250010",
+      "date": "2026-12-25",
+      "note": "English roundup of the Dec. 25 speakership votes."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "國防部精進中共軍事部署預警　研議AI輔助情資分析",
+      "title_en": "Defence ministry refines early warning of Chinese military deployments, studies AI-assisted intelligence analysis",
+      "url": "https://www.cna.com.tw/news/aipl/202612260149.aspx",
+      "date": "2026-12-26",
+      "note": "Report on the military's plans to use AI in analysing Chinese deployments."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "川普擬簽新法收緊晶片出口　中國商務部：嚴重破壞國際經貿秩序",
+      "title_en": "Trump to sign law tightening chip exports; China's commerce ministry says it gravely damages the trade order",
+      "url": "https://www.cna.com.tw/news/acn/202612260018.aspx",
+      "date": "2026-12-26",
+      "note": "Beijing's response to the U.S. chip export control bill."
+    },
+    {
+      "beat": "world",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "駁斥聖多美　外交部：中華民國台灣是主權獨立國家、兩岸互不隸屬",
+      "title_en": "Rebutting São Tomé, foreign ministry says the Republic of China (Taiwan) is sovereign and independent",
+      "url": "https://www.cna.com.tw/news/aipl/202612260021.aspx",
+      "date": "2026-12-26",
+      "note": "Taiwan rejects a 'one China' statement by São Tomé and Príncipe."
+    },
+    {
+      "beat": "world",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Taiwan condemns São Tomé and Príncipe's 'one-China' statement",
+      "title_en": "Taiwan condemns São Tomé and Príncipe's 'one-China' statement",
+      "url": "https://focustaiwan.tw/politics/202612260010",
+      "date": "2026-12-26",
+      "note": "English report on the foreign ministry's response."
+    },
+    {
+      "beat": "world",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "李察吉爾盛讚台灣是燈塔　籲勿讓中國侵蝕自由民主",
+      "title_en": "Richard Gere praises Taiwan as a beacon, urges that China not be allowed to erode freedom",
+      "url": "https://www.cna.com.tw/news/aipl/202612260121.aspx",
+      "date": "2026-12-26",
+      "note": "The American actor's remarks on Taiwan's democracy."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "打造主權基金強化經濟安全　專家建議：300億國家自有資本起步",
+      "title_en": "Experts suggest a sovereign fund start with NT$30 billion of state capital",
+      "url": "https://www.cna.com.tw/news/afe/202612260072.aspx",
+      "date": "2026-12-26",
+      "note": "Proposals for how a Taiwanese sovereign wealth fund could be capitalized."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Taiex may reach 50,000 in 2027 despite slower gains: Analysts",
+      "title_en": "Taiex may reach 50,000 in 2027 despite slower gains: Analysts",
+      "url": "https://focustaiwan.tw/business/202612260013",
+      "date": "2026-12-26",
+      "note": "Analysts' forecasts for Taiwan's stock market next year."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Taiwan manufacturing business sentiment edges up in November: Think tank",
+      "title_en": "Taiwan manufacturing business sentiment edges up in November: Think tank",
+      "url": "https://focustaiwan.tw/business/202612260008",
+      "date": "2026-12-26",
+      "note": "Monthly business sentiment survey."
+    },
+    {
+      "beat": "energy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "中油：12/28起汽柴油價格不調整　累計吸收385億元",
+      "title_en": "CPC: gasoline and diesel prices unchanged from Dec. 28; cumulative absorbed costs reach NT$38.5 billion",
+      "url": "https://www.cna.com.tw/news/ahel/202612260116.aspx",
+      "date": "2026-12-26",
+      "note": "The state refiner holds pump prices steady and reports the cost it has absorbed."
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台鐵新自強號第9車廂台南柳營站出軌　1人送醫",
+      "title_en": "Ninth car of new Tze-Chiang train derails at Tainan's Liuying station; one hospitalized",
+      "url": "https://www.cna.com.tw/news/asoc/202612260097.aspx",
+      "date": "2026-12-26",
+      "note": "Train 132's bogie derailed inside the station; a 65-year-old woman was taken to hospital."
+    },
+    {
+      "beat": "society",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Taiwan Railways train derails at Tainan's Liuying Station",
+      "title_en": "Taiwan Railways train derails at Tainan's Liuying Station",
+      "url": "https://focustaiwan.tw/society/202612260012",
+      "date": "2026-12-26",
+      "note": "English report on the derailment."
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "出生嬰兒從母姓比率6.5%　歷年新高",
+      "title_en": "Share of newborns taking the mother's surname reaches a record 6.5%",
+      "url": "https://www.cna.com.tw/news/aipl/202612260028.aspx",
+      "date": "2026-12-26",
+      "note": "Interior ministry figures on surname choices."
+    },
+    {
+      "beat": "society",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Taiwan reviews 5 weight-loss drug ingredients over rare eye condition risk",
+      "title_en": "Taiwan reviews 5 weight-loss drug ingredients over rare eye condition risk",
+      "url": "https://focustaiwan.tw/society/202612260014",
+      "date": "2026-12-26",
+      "note": "Drug regulator's safety review."
+    },
+    {
+      "beat": "society",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Bus driver dies in Pingtung crash; 3 foreigners among injured",
+      "title_en": "Bus driver dies in Pingtung crash; 3 foreigners among injured",
+      "url": "https://focustaiwan.tw/society/202612260017",
+      "date": "2026-12-26",
+      "note": "Report on a fatal bus crash in Pingtung."
+    },
+    {
+      "beat": "society",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Temperatures could fall to 6°C early Sunday: CWA",
+      "title_en": "Temperatures could fall to 6°C early Sunday: CWA",
+      "url": "https://focustaiwan.tw/society/202612260016",
+      "date": "2026-12-26",
+      "note": "Cold snap forecast for the holiday weekend."
+    },
+    {
+      "beat": "culture",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Taiwanese manga creators win silver, 2 bronze awards in Japan",
+      "title_en": "Taiwanese manga creators win silver, 2 bronze awards in Japan",
+      "url": "https://focustaiwan.tw/culture/202612250004",
+      "date": "2026-12-25",
+      "note": "Taiwanese creators win a silver and two bronze awards in Japan."
+    }
+  ]
+}

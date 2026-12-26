@@ -1,0 +1,217 @@
+{
+  "id": "cangjie-inventor-chu-bong-foo-dies",
+  "date": "2026-12-26",
+  "beat": "culture",
+  "headline": "Chu Bong-foo, who invented the Cangjie method for typing Chinese and gave it away, dies at 89",
+  "headline_zh": "倉頡輸入法發明人朱邦復辭世　享壽89歲",
+  "context": "Cangjie is a way of typing traditional Chinese characters by breaking them into components on a standard keyboard, long common in Hong Kong and Taiwan.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "朱邦復 (Chu Bong-foo), who invented the Cangjie input method (倉頡輸入法) for typing Chinese characters on computers and gave up his patent rights (專利權) so that anyone could use it free, died (辭世) early on Dec. 25 at age 89, the Central News Agency reported. [1][4]",
+        "His studio announced on its website message board that \"Teacher Chu passed away peacefully at 3:55 a.m. on Dec. 25\" (translated). It did not give a cause of death or funeral plans; messages on the board indicated that he had been bedridden by illness for years, the Central News Agency reported. [1][2] Liberty Times reported that the notice was posted as a reply to a 2020 message from someone close to him asking how he was. [3]",
+        "Mr. Chu published what he called a \"shape-meaning\" character retrieval method (形意檢字法) at the end of 1976, using 52 letters as lookup keys. 蔣緯國 (Chiang Wei-kuo), then head of the 三軍大學 (Armed Forces University), named it Cangjie, after the legendary figure said to have created Chinese writing. To spread Chinese computing, Mr. Chu announced in newspapers in 1982 that he was giving up the patent and opened the method to all. [1][2]",
+        "He also invented a Chinese computer terminal and the Chinese character card (漢卡), and worked with 宏碁 (Acer) to develop the 天龍中文電腦 (Tianlong Chinese computer), work that laid foundations for computing in Chinese, according to the Central News Agency. [1] The agency said the free method had benefited generations of traditional Chinese (繁體中文) users in Hong Kong, Macao and Taiwan, where he is known as the \"father of Chinese computers\" (中文電腦之父). [1][3] Liberty Times noted that his unconventional thinking also earned him the nickname \"Chinese computer madman.\" [3]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "Mr. Chu was born in Hubei Province on Oct. 12, 1937, and moved to Taiwan with his parents in 1950. He graduated in agronomy from Taiwan Provincial College of Agriculture, the predecessor of 中興大學 (National Chung Hsing University), taught briefly after military service and then studied music theory and composition in Brazil. He returned to Taiwan in 1973 and began research on retrieving Chinese characters. [1]",
+        "In 1999 he became vice chairman of 文化傳信 (Culturecom) in Hong Kong and moved to Macao. In later years he worked on Chinese e-books and on what he called the genes of Chinese characters (漢字基因); China Times said that theory drew the most attention among his many writings, which also covered classical Chinese literature and traditional culture. [1][2]",
+        "After the news spread, users of the social platform Threads posted tributes, some typing \"一路好走\" (\"farewell\") in Cangjie character components (字根), and others thanking him for letting them type Chinese, China Times reported. [2]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "His studio has not announced the cause of death or funeral arrangements. [1][2]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency",
+      "text": "Wrote the fullest obituary, stressing that he gave up the patent and the method's benefit to traditional Chinese users in Hong Kong, Macao and Taiwan."
+    },
+    {
+      "camp": "blue",
+      "outlets": "China Times, United Daily News",
+      "text": "United Daily News carried the Central News Agency's text; China Times added his work on classical literature and readers' tributes typed in Cangjie code."
+    },
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Ran a short report noting how the death was announced and his nickname; coverage did not differ by camp in substance."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "倉頡輸入法發明人朱邦復辭世　享壽89歲",
+      "title_en": "Cangjie input method inventor Chu Bong-foo dies at 89",
+      "url": "https://www.cna.com.tw/news/ait/202612260140.aspx",
+      "date": "2026-12-26"
+    },
+    {
+      "n": 2,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "快訊》發明倉頡輸入法！「中文電腦之父」朱邦復辭世 享耆壽89歲",
+      "title_en": "Breaking: Chu Bong-foo, 'father of Chinese computers' and inventor of Cangjie, dies at 89",
+      "url": "https://www.chinatimes.com/realtimenews/20261226002274-260405",
+      "date": "2026-12-26"
+    },
+    {
+      "n": 3,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "倉頡輸入法發明人、「中文電腦之父」朱邦復辭世 享耆壽89歲",
+      "title_en": "Cangjie inventor and 'father of Chinese computers' Chu Bong-foo dies at 89",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5684524",
+      "date": "2026-12-26"
+    },
+    {
+      "n": 4,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "發明倉頡輸入法！「中文電腦之父」朱邦復辭世 享壽89歲",
+      "title_en": "Inventor of Cangjie input, 'father of Chinese computers' Chu Bong-foo dies at 89",
+      "url": "https://udn.com/news/story/7266/9963800",
+      "date": "2026-12-26"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "輸入法",
+      "pinyin": "shū rù fǎ",
+      "zhuyin": "ㄕㄨ ㄖㄨˋ ㄈㄚˇ",
+      "en": "input method",
+      "note": "A system for typing Chinese characters on a keyboard."
+    },
+    {
+      "zh": "倉頡輸入法",
+      "pinyin": "Cāng Jié shū rù fǎ",
+      "zhuyin": "ㄘㄤ ㄐㄧㄝˊ ㄕㄨ ㄖㄨˋ ㄈㄚˇ",
+      "en": "Cangjie input method",
+      "note": "Named after Cangjie, the legendary inventor of Chinese writing."
+    },
+    {
+      "zh": "專利權",
+      "pinyin": "zhuān lì quán",
+      "zhuyin": "ㄓㄨㄢ ㄌㄧˋ ㄑㄩㄢˊ",
+      "en": "patent rights",
+      "note": "Mr. Chu gave up his in 1982 so the method could be used free."
+    },
+    {
+      "zh": "辭世",
+      "pinyin": "cí shì",
+      "zhuyin": "ㄘˊ ㄕˋ",
+      "en": "pass away",
+      "note": "A respectful word for dying, common in obituary headlines."
+    },
+    {
+      "zh": "繁體中文",
+      "pinyin": "fán tǐ zhōng wén",
+      "zhuyin": "ㄈㄢˊ ㄊㄧˇ ㄓㄨㄥ ㄨㄣˊ",
+      "en": "traditional Chinese",
+      "note": "The character set used in Taiwan, Hong Kong and Macao."
+    },
+    {
+      "zh": "字根",
+      "pinyin": "zì gēn",
+      "zhuyin": "ㄗˋ ㄍㄣ",
+      "en": "character component",
+      "note": "The building blocks a Cangjie user types to compose a character."
+    },
+    {
+      "zh": "一路好走",
+      "pinyin": "yī lù hǎo zǒu",
+      "zhuyin": "ㄧ ㄌㄨˋ ㄏㄠˇ ㄗㄡˇ",
+      "en": "farewell; have a safe journey",
+      "note": "A customary phrase of farewell to someone who has died."
+    },
+    {
+      "zh": "中文電腦之父",
+      "pinyin": "zhōng wén diàn nǎo zhī fù",
+      "zhuyin": "ㄓㄨㄥ ㄨㄣˊ ㄉㄧㄢˋ ㄋㄠˇ ㄓ ㄈㄨˋ",
+      "en": "father of Chinese computers",
+      "note": "The honorific by which Mr. Chu was known."
+    },
+    {
+      "zh": "形意檢字法",
+      "pinyin": "xíng yì jiǎn zì fǎ",
+      "zhuyin": "ㄒㄧㄥˊ ㄧˋ ㄐㄧㄢˇ ㄗˋ ㄈㄚˇ",
+      "en": "shape-meaning character retrieval method",
+      "note": "Mr. Chu's original name for the system later called Cangjie."
+    },
+    {
+      "zh": "漢卡",
+      "pinyin": "hàn kǎ",
+      "zhuyin": "ㄏㄢˋ ㄎㄚˇ",
+      "en": "Chinese character card",
+      "note": "A Chinese character card for computers, one of Mr. Chu's inventions."
+    },
+    {
+      "zh": "漢字基因",
+      "pinyin": "hàn zì jī yīn",
+      "zhuyin": "ㄏㄢˋ ㄗˋ ㄐㄧ ㄧㄣ",
+      "en": "genes of Chinese characters",
+      "note": "Mr. Chu's later theory about the structure of Chinese characters."
+    },
+    {
+      "zh": "朱邦復",
+      "pinyin": "Zhū Bāngfù",
+      "zhuyin": "ㄓㄨ ㄅㄤ ㄈㄨˋ",
+      "en": "Chu Bong-foo",
+      "note": "Inventor of the Cangjie input method, 1937-2026."
+    },
+    {
+      "zh": "蔣緯國",
+      "pinyin": "Jiǎng Wěiguó",
+      "zhuyin": "ㄐㄧㄤˇ ㄨㄟˇ ㄍㄨㄛˊ",
+      "en": "Chiang Wei-kuo",
+      "note": "General who, as head of the Armed Forces University, named the Cangjie method."
+    },
+    {
+      "zh": "三軍大學",
+      "pinyin": "sān jūn dà xué",
+      "zhuyin": "ㄙㄢ ㄐㄩㄣ ㄉㄚˋ ㄒㄩㄝˊ",
+      "en": "Armed Forces University",
+      "note": "The military university Chiang Wei-kuo headed in the 1970s."
+    },
+    {
+      "zh": "宏碁",
+      "pinyin": "Hóngqí",
+      "zhuyin": "ㄏㄨㄥˊ ㄑㄧˊ",
+      "en": "Acer",
+      "note": "Taiwanese computer maker."
+    },
+    {
+      "zh": "天龍中文電腦",
+      "pinyin": "tiān lóng zhōng wén diàn nǎo",
+      "zhuyin": "ㄊㄧㄢ ㄌㄨㄥˊ ㄓㄨㄥ ㄨㄣˊ ㄉㄧㄢˋ ㄋㄠˇ",
+      "en": "Tianlong Chinese computer",
+      "note": "An early Chinese-language computer developed with Acer."
+    },
+    {
+      "zh": "中興大學",
+      "pinyin": "zhōng xīng dà xué",
+      "zhuyin": "ㄓㄨㄥ ㄒㄧㄥ ㄉㄚˋ ㄒㄩㄝˊ",
+      "en": "National Chung Hsing University",
+      "note": "A national university, formerly Taiwan Provincial College of Agriculture."
+    },
+    {
+      "zh": "文化傳信",
+      "pinyin": "wén huà chuán xìn",
+      "zhuyin": "ㄨㄣˊ ㄏㄨㄚˋ ㄔㄨㄢˊ ㄒㄧㄣˋ",
+      "en": "Culturecom",
+      "note": "A Hong Kong company where Mr. Chu became vice chairman in 1999."
+    }
+  ],
+  "chart": null
+}

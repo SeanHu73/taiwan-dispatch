@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-26",
+  "week": "2026-12-21",
+  "written_hour": 22,
+  "sentence": "China ends a second law enforcement operation east of Taiwan, Chiang Wan-an rules out a 2028 run as Kuomintang figures press for a nominee, three organizations report hacks, and Cangjie's inventor dies.",
+  "source_count": 85,
+  "blocked": [
+    "Liberty Times (news.ltn.com.tw, ec.ltn.com.tw) - HTTP 403 to direct requests; articles read only through a summarizing fetch tool",
+    "Taipei Times (taipeitimes.com) - HTTP 403 to direct requests; two pages read through a summarizing fetch tool",
+    "FTV (ftvnews.com.tw) - HTTP 403",
+    "PTS article pages - body text did not load for direct requests; one article read through a summarizing fetch tool",
+    "My-Formosa (my-formosa.com) - redirect loop; poll figures taken from United Daily News and SETN",
+    "TVBS - realtime list loaded but story links could not be extracted; not used",
+    "Reuters, AP, AFP, Bloomberg - no report on the day's stories found; Reuters' June 1 report read as carried by Arab News; BBC, Guardian, NHK, Nikkei Asia and The Diplomat Taiwan pages not checked in this run"
+  ],
+  "audit": {
+    "checked": 192,
+    "corrected": 9,
+    "removed": 6
+  },
+  "stories": [
+    {
+      "id": "china-ends-second-east-taiwan-operation",
+      "beat": "cross-strait",
+      "headline": "China ends a second 'law enforcement' operation east of Taiwan after its ship radios passing freighters",
+      "headline_zh": "中國結束侵擾台灣東部海域　海巡署：全程監控反制",
+      "context": "Since June, Beijing has sent government ships to waters east of Taiwan, saying it is answering Japan and the Philippines' plans to negotiate a sea boundary there.",
+      "camps": [
+        "blue",
+        "green",
+        "independent",
+        "international"
+      ]
+    },
+    {
+      "id": "chiang-rules-out-2028-run-kmt-urged-to-name-nominee",
+      "beat": "politics",
+      "headline": "Chiang Wan-an rules out a 2028 run and urges the Kuomintang to pick a nominee soon, as its ally stops waiting on by-elections",
+      "headline_zh": "蔣萬安談2028總統大選　盼黨中央盡快決定提名辦法及人選",
+      "context": "The Kuomintang has not set rules or a timetable for choosing its 2028 presidential candidate; its legislators want a nominee by mid-March, and parties are preparing candidates for legislative by-elections in eight districts.",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ]
+    },
+    {
+      "id": "overseas-council-chip-firm-lion-travel-report-breaches",
+      "beat": "economy",
+      "headline": "A government council, a chip company and Lion Travel disclose cyber breaches as a wave of attacks continues",
+      "headline_zh": "僑委會獎學金申請系統一度遭駭　籲僑生提高警覺",
+      "context": "Since autumn, Taiwanese companies, banks and insurers have reported a run of hacking incidents, many involving stolen personal data that officials say is used in scams.",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ]
+    },
+    {
+      "id": "cangjie-inventor-chu-bong-foo-dies",
+      "beat": "culture",
+      "headline": "Chu Bong-foo, who invented the Cangjie method for typing Chinese and gave it away, dies at 89",
+      "headline_zh": "倉頡輸入法發明人朱邦復辭世　享壽89歲",
+      "context": "Cangjie is a way of typing traditional Chinese characters by breaking them into components on a standard keyboard, long common in Hong Kong and Taiwan.",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ]
+    }
+  ]
+}
