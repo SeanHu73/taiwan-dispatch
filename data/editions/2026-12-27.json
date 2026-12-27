@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-27",
+  "week": "2026-12-21",
+  "written_hour": 22,
+  "sentence": "A Taiwan Railways express derails in Tainan, a suspected Chinese underwater drone washes up in Penghu, parties line up by-election candidates, and Kinmen's China-trained health chief draws a legal rebuke.",
+  "source_count": 71,
+  "blocked": [
+    "Liberty Times (news.ltn.com.tw) - HTTP 403 to direct requests; articles read only through a summarizing fetch tool",
+    "Taipei Times (taipeitimes.com) - HTTP 403; not used",
+    "FTV (ftvnews.com.tw) - HTTP 403; not used",
+    "Reuters (HTTP 401) and AP (HTTP 403) - not reachable; Guardian, Nikkei Asia and The Diplomat Taiwan pages checked, but no international report on the day's stories found",
+    "Storm Media, The Reporter, CommonWealth - not checked in this run"
+  ],
+  "audit": {
+    "checked": 176,
+    "corrected": 6,
+    "removed": 9
+  },
+  "stories": [
+    {
+      "id": "liuying-derailment-drag-marks",
+      "beat": "society",
+      "headline": "Investigators find drag marks on the track after Taiwan Railways' newest express derails in Tainan",
+      "headline_zh": "台鐵新自強號柳營站出軌　運安會立案調查",
+      "context": "Taiwan Railways became a state-owned company in 2024 after the Puyuma and Taroko derailments of 2018 and 2021; the EMU3000 is its newest intercity train.",
+      "camps": [
+        "independent",
+        "green",
+        "blue"
+      ]
+    },
+    {
+      "id": "penghu-underwater-drone-beidou-antennas",
+      "beat": "cross-strait",
+      "headline": "Suspected Chinese underwater drone washes up in Penghu as Taiwan removes 47 antennas tied to China's BeiDou system",
+      "headline_zh": "澎湖海域發現疑似中國水下無人載具　海巡運回調查",
+      "context": "A Taiwanese defense think tank counts Chinese government ships near Taiwan this year at 3.4 times last year's level; Beijing ran a second maritime operation east of Taiwan Dec. 23-26.",
+      "camps": [
+        "independent",
+        "blue",
+        "green"
+      ]
+    },
+    {
+      "id": "by-election-lineups-lu-floats-coalition",
+      "beat": "politics",
+      "headline": "Parties line up candidates for eight legislative by-elections as Lu Shiow-yen floats an opposition coalition",
+      "headline_zh": "區域立委補選名單浮現　民進黨30日中執會提名",
+      "context": "Eight district legislators won local office in the nine-in-one elections, so their seats go to by-elections on March 13, with candidate registration from Jan. 4 to 8.",
+      "camps": [
+        "independent",
+        "blue",
+        "green"
+      ]
+    },
+    {
+      "id": "kinmen-health-chief-chinese-degrees",
+      "beat": "cross-strait",
+      "headline": "Taiwan does not recognize Kinmen health chief's Chinese medical degrees, Mainland Affairs Council says",
+      "headline_zh": "金門衛生局長張陽揚僅具中國醫師執照　陸委會：學歷不採認",
+      "context": "Taiwan's cross-strait law bars recognition of Chinese university degrees in medicine, dentistry, nursing and pharmacy, so holders of only those degrees cannot practice medicine in Taiwan.",
+      "camps": [
+        "independent",
+        "blue",
+        "green"
+      ]
+    }
+  ]
+}

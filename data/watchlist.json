@@ -1,6 +1,7 @@
 {
   "issues": [
     {
+      "id": "ai-supply-chain-and-export-controls",
       "active": true,
       "added_by": "claude",
       "ask": false,
@@ -10,10 +11,10 @@
       "priority": false,
       "status": "heating",
       "updated": "2026-12-25",
-      "why": "AI server and chip exports are driving double-digit growth, and the statistics agency names new U.S. licensing rules as the main risk to its 2027 forecast.",
-      "id": "ai-supply-chain-and-export-controls"
+      "why": "AI server and chip exports are driving double-digit growth, and the statistics agency names new U.S. licensing rules as the main risk to its 2027 forecast."
     },
     {
+      "id": "cash-handout-and-countersignature",
       "active": true,
       "added_by": "claude",
       "ask": false,
@@ -23,36 +24,36 @@
       "priority": false,
       "status": "steady",
       "updated": "2026-12-25",
-      "why": "The premier refused to sign the opposition's NT$20,000 handout, and the cabinet's NT$10,000 alternative depends on the legislature passing the 2027 budget by Jan. 5.",
-      "id": "cash-handout-and-countersignature"
+      "why": "The premier refused to sign the opposition's NT$20,000 handout, and the cabinet's NT$10,000 alternative depends on the legislature passing the 2027 budget by Jan. 5."
     },
     {
+      "id": "central-bank-rates-and-taiwan-dollar",
       "active": true,
       "added_by": "claude",
-      "ask": false,
+      "ask": true,
       "beat": "economy",
       "latest": "The central bank on Dec. 22 rejected scholars' claims that it holds down the NT dollar and blocks a sovereign fund; the currency closed at 33.12 per U.S. dollar.",
       "name": "Central bank rates and the Taiwan dollar",
       "priority": false,
-      "status": "steady",
+      "status": "cooling",
       "updated": "2026-12-22",
-      "why": "The central bank meets in December with bankers split on a rate rise, while the Taiwan dollar has weakened despite record growth.",
-      "id": "central-bank-rates-and-taiwan-dollar"
+      "why": "The central bank meets in December with bankers split on a rate rise, while the Taiwan dollar has weakened despite record growth."
     },
     {
+      "id": "china-pressure-and-pla-patrols",
       "active": true,
       "added_by": "claude",
       "ask": false,
       "beat": "cross-strait",
-      "latest": "China declared its second maritime operation east of Taiwan over on Dec. 26 after one of its ships radioed freighters in Taiwan's exclusive economic zone; the coast guard told them to ignore it.",
+      "latest": "The foreign ministry condemned China's Dec. 23-26 operation east of Taiwan, a suspected Chinese underwater drone was found on a Penghu beach, and 47 BeiDou-linked antennas were removed.",
       "name": "Chinese pressure around the elections and PLA patrols",
       "priority": false,
       "status": "heating",
-      "updated": "2026-12-26",
-      "why": "Officials report state media campaigns against a Taipei candidate, and joint combat readiness patrols were reported twice in one week.",
-      "id": "china-pressure-and-pla-patrols"
+      "updated": "2026-12-27",
+      "why": "Officials report state media campaigns against a Taipei candidate, and joint combat readiness patrols were reported twice in one week."
     },
     {
+      "id": "cross-border-repression-laws",
       "active": true,
       "added_by": "claude",
       "ask": false,
@@ -62,10 +63,10 @@
       "priority": false,
       "status": "steady",
       "updated": "2026-12-24",
-      "why": "A Hong Kong gang member was jailed for attacking Akio Yaita, and the cabinet is planning Anti-Infiltration Act amendments and studying a foreign agent registry.",
-      "id": "cross-border-repression-laws"
+      "why": "A Hong Kong gang member was jailed for attacking Akio Yaita, and the cabinet is planning Anti-Infiltration Act amendments and studying a foreign agent registry."
     },
     {
+      "id": "election-recounts-and-ballot-handling",
       "active": true,
       "added_by": "claude",
       "ask": true,
@@ -75,23 +76,23 @@
       "priority": false,
       "status": "cooling",
       "updated": "2026-12-17",
-      "why": "Court recounts in Hualien and Yunlin could change two magistrate results, and disputes over ballot handling are spreading.",
-      "id": "election-recounts-and-ballot-handling"
+      "why": "Court recounts in Hualien and Yunlin could change two magistrate results, and disputes over ballot handling are spreading."
     },
     {
+      "id": "election-results-and-party-fallout",
       "active": true,
       "added_by": "claude",
       "ask": false,
       "beat": "politics",
-      "latest": "The TPP expelled Changhua councilor Chang Hsueh-ju for backing the KMT's speaker candidate; KMT chair Cheng Li-wun would not say whether defectors would be expelled.",
+      "latest": "TPP chairman Huang Kuo-chang demanded on Dec. 27 that the KMT explain its speaker pairings with the DPP in Yilan and Changhua, as Lu Shiow-yen floated an opposition coalition.",
       "name": "Local election results and party fallout",
       "priority": false,
       "status": "steady",
-      "updated": "2026-12-26",
-      "why": "Counting begins at 4 p.m. on Nov. 28, and the outcomes in Taipei, New Taipei, Taichung and Kaohsiung will shape leadership questions in both major parties ahead of 2028.",
-      "id": "election-results-and-party-fallout"
+      "updated": "2026-12-27",
+      "why": "Counting begins at 4 p.m. on Nov. 28, and the outcomes in Taipei, New Taipei, Taichung and Kaohsiung will shape leadership questions in both major parties ahead of 2028."
     },
     {
+      "id": "electricity-rate-review",
       "active": true,
       "added_by": "claude",
       "ask": true,
@@ -101,23 +102,23 @@
       "priority": false,
       "status": "cooling",
       "updated": "2026-12-16",
-      "why": "The rate committee meets in December to set prices from Jan. 1 after Taipower calculated a 12.83 percent increase and received a NT$71.1 billion subsidy.",
-      "id": "electricity-rate-review"
+      "why": "The rate committee meets in December to set prices from Jan. 1 after Taipower calculated a 12.83 percent increase and received a NT$71.1 billion subsidy."
     },
     {
+      "id": "legislative-by-elections-2027",
       "active": true,
       "added_by": "claude",
       "ask": false,
       "beat": "politics",
-      "latest": "The TPP said it would field its own candidates in Taichung and Changhua without waiting for the KMT; its central committee may approve them as early as Dec. 28.",
+      "latest": "The DPP will approve candidates on Dec. 30 and the TPP's central committee meets Dec. 28 to draft Lai Yin-chu and Wu Huang-sheng; registration runs Jan. 4 to 8 for the March 13 vote.",
       "name": "Legislative by-elections after the local vote",
       "priority": false,
       "status": "heating",
-      "updated": "2026-12-26",
-      "why": "Eight district legislators won local posts, so by-elections are due within three months of the Dec. 25 inauguration and will test both parties' leadership before 2028.",
-      "id": "legislative-by-elections-2027"
+      "updated": "2026-12-27",
+      "why": "Eight district legislators won local posts, so by-elections are due within three months of the Dec. 25 inauguration and will test both parties' leadership before 2028."
     },
     {
+      "id": "lithuania-office-name-dispute",
       "active": true,
       "added_by": "claude",
       "ask": true,
@@ -127,10 +128,10 @@
       "priority": false,
       "status": "steady",
       "updated": "2026-12-22",
-      "why": "Lithuania's leaders say they could revoke the office's legal status unilaterally while Taipei refuses to rename it, and Vilnius wants to restore ties with Beijing.",
-      "id": "lithuania-office-name-dispute"
+      "why": "Lithuania's leaders say they could revoke the office's legal status unilaterally while Taipei refuses to rename it, and Vilnius wants to restore ties with Beijing."
     },
     {
+      "id": "luzhou-nursing-homes-investigation",
       "active": true,
       "added_by": "claude",
       "ask": true,
@@ -140,10 +141,10 @@
       "priority": false,
       "status": "cooling",
       "updated": "2026-12-07",
-      "why": "Prosecutors have yet to indict, the health ministry begins unannounced inspections of psychiatric nursing homes next week, and the city says it will seek repayment of placement fees.",
-      "id": "luzhou-nursing-homes-investigation"
+      "why": "Prosecutors have yet to indict, the health ministry begins unannounced inspections of psychiatric nursing homes next week, and the city says it will seek repayment of placement fees."
     },
     {
+      "id": "nuclear-power-referendum",
       "active": true,
       "added_by": "claude",
       "ask": true,
@@ -153,10 +154,10 @@
       "priority": false,
       "status": "cooling",
       "updated": "2026-12-18",
-      "why": "The Nov. 28 vote decides whether the government must abandon its nuclear-free policy, and any reactor restart would still need safety reviews.",
-      "id": "nuclear-power-referendum"
+      "why": "The Nov. 28 vote decides whether the government must abandon its nuclear-free policy, and any reactor restart would still need safety reviews."
     },
     {
+      "id": "nurse-staffing-ratios",
       "active": true,
       "added_by": "claude",
       "ask": true,
@@ -166,10 +167,10 @@
       "priority": false,
       "status": "cooling",
       "updated": "2026-12-12",
-      "why": "Binding shift-by-shift patient caps start at medical centers in 2027, and hospitals warn of bed closures while nurses press for faster, fuller rules.",
-      "id": "nurse-staffing-ratios"
+      "why": "Binding shift-by-shift patient caps start at medical centers in 2027, and hospitals warn of bed closures while nurses press for faster, fuller rules."
     },
     {
+      "id": "south-africa-office-and-label-dispute",
       "active": true,
       "added_by": "claude",
       "ask": true,
@@ -179,10 +180,10 @@
       "priority": false,
       "status": "cooling",
       "updated": "2026-12-09",
-      "why": "South Africa has moved to downgrade and relocate Taiwan's office and now labels Taiwanese travelers 'Taiwan, China'; Taipei is weighing countermeasures, including on chips.",
-      "id": "south-africa-office-and-label-dispute"
+      "why": "South Africa has moved to downgrade and relocate Taiwan's office and now labels Taiwanese travelers 'Taiwan, China'; Taipei is weighing countermeasures, including on chips."
     },
     {
+      "id": "stabilization-fund-expansion",
       "active": true,
       "added_by": "claude",
       "ask": false,
@@ -192,10 +193,10 @@
       "priority": false,
       "status": "steady",
       "updated": "2026-12-24",
-      "why": "Legislators of both main parties want to raise the market-support fund's NT$500 billion limit to NT$1 trillion or NT$2 trillion as AI-driven swings shake the Taiex.",
-      "id": "stabilization-fund-expansion"
+      "why": "Legislators of both main parties want to raise the market-support fund's NT$500 billion limit to NT$1 trillion or NT$2 trillion as AI-driven swings shake the Taiex."
     },
     {
+      "id": "taipei-shanghai-twin-city-forum",
       "active": true,
       "added_by": "claude",
       "ask": true,
@@ -205,10 +206,10 @@
       "priority": false,
       "status": "cooling",
       "updated": "2026-12-16",
-      "why": "Taipei plans to host the forum in mid- to late December, and the Mainland Affairs Council says it will not approve Shanghai Taiwan affairs officials at deputy director level or above.",
-      "id": "taipei-shanghai-twin-city-forum"
+      "why": "Taipei plans to host the forum in mid- to late December, and the Mainland Affairs Council says it will not approve Shanghai Taiwan affairs officials at deputy director level or above."
     },
     {
+      "id": "us-arms-sale-package",
       "active": true,
       "added_by": "claude",
       "ask": false,
@@ -218,10 +219,10 @@
       "priority": false,
       "status": "steady",
       "updated": "2026-12-26",
-      "why": "President Trump says a decision is coming on a US$14 billion package that has waited through three meetings with Xi Jinping, who is due in Florida in mid-December.",
-      "id": "us-arms-sale-package"
+      "why": "President Trump says a decision is coming on a US$14 billion package that has waited through three meetings with Xi Jinping, who is due in Florida in mid-December."
     },
     {
+      "id": "us-section-301-tariffs",
       "active": true,
       "added_by": "claude",
       "ask": true,
@@ -231,36 +232,36 @@
       "priority": false,
       "status": "cooling",
       "updated": "2026-12-02",
-      "why": "Comments are due Jan. 5 and hearings start Jan. 25, 2027, before Washington fixes final rates and Taiwan sends its trade agreement to the Legislature.",
-      "id": "us-section-301-tariffs"
+      "why": "Comments are due Jan. 5 and hearings start Jan. 25, 2027, before Washington fixes final rates and Taiwan sends its trade agreement to the Legislature."
     },
     {
+      "id": "xiamen-airport-and-kinmen-links",
       "active": true,
       "added_by": "claude",
       "ask": false,
       "beat": "cross-strait",
-      "latest": "A Taiwanese security official said a proposed Kinmen-Xiamen bridge is intended to facilitate an invasion of Kinmen.",
+      "latest": "Xiang'an airport rehearsed a simulated Xiamen-Taipei flight before its planned Jan. 21 opening; the MAC said Kinmen's Xiamen-trained health chief's Chinese medical degrees are not recognized.",
       "name": "Xiamen's Xiang'an airport and Kinmen links",
       "priority": false,
-      "status": "steady",
-      "updated": "2026-12-22",
-      "why": "Xiamen's new airport about three kilometers from Kinmen opens at the end of 2026, raising flight-safety and ferry questions, while Beijing presses for a Kinmen-Xiamen bridge Taipei has not approved.",
-      "id": "xiamen-airport-and-kinmen-links"
+      "status": "heating",
+      "updated": "2026-12-27",
+      "why": "Xiamen's new airport about three kilometers from Kinmen opens at the end of 2026, raising flight-safety and ferry questions, while Beijing presses for a Kinmen-Xiamen bridge Taipei has not approved."
     },
     {
+      "id": "kmt-2028-presidential-nomination",
       "active": true,
       "added_by": "claude",
       "ask": false,
       "beat": "politics",
-      "latest": "Chiang Wan-an ruled out a 2028 run on Dec. 26 and urged headquarters to set nomination rules soon; Lu Shiow-yen began her tour and confirmed an AIT invitation to visit the U.S.",
+      "latest": "Lu Shiow-yen said on Dec. 27 that nominations should come as early as possible and that joint governance with the TPP was worth considering; Lee Shu-chuan said an early pick was useless without unity.",
       "name": "Kuomintang 2028 presidential nomination",
       "priority": false,
       "status": "heating",
-      "updated": "2026-12-26",
-      "why": "The Kuomintang caucus wants a nominee by mid-March 2027, and the choice will shape talks with the Taiwan People's Party before the 2028 election.",
-      "id": "kmt-2028-presidential-nomination"
+      "updated": "2026-12-27",
+      "why": "The Kuomintang caucus wants a nominee by mid-March 2027, and the choice will shape talks with the Taiwan People's Party before the 2028 election."
     },
     {
+      "id": "taichung-zika-outbreak",
       "active": true,
       "added_by": "claude",
       "ask": false,
@@ -270,10 +271,10 @@
       "priority": false,
       "status": "steady",
       "updated": "2026-12-24",
-      "why": "Health officials are testing mosquitoes and screening hikers in Taichung to learn whether the virus has been spreading unnoticed.",
-      "id": "taichung-zika-outbreak"
+      "why": "Health officials are testing mosquitoes and screening hikers in Taichung to learn whether the virus has been spreading unnoticed."
     },
     {
+      "id": "financial-sector-cyberattacks",
       "active": true,
       "added_by": "claude",
       "ask": false,
@@ -283,10 +284,10 @@
       "priority": false,
       "status": "heating",
       "updated": "2026-12-26",
-      "why": "The financial regulator has logged dozens of serious cybersecurity incidents since October, and a major bank was hit on Dec. 20.",
-      "id": "financial-sector-cyberattacks"
+      "why": "The financial regulator has logged dozens of serious cybersecurity incidents since October, and a major bank was hit on Dec. 20."
     },
     {
+      "id": "migrant-caregiver-pay-and-leave",
       "active": true,
       "added_by": "claude",
       "ask": false,
@@ -296,10 +297,10 @@
       "priority": false,
       "status": "steady",
       "updated": "2026-12-23",
-      "why": "Caregivers and employing families staged rival rallies, and the labor ministry has promised a draft change on care gaps by mid-January.",
-      "id": "migrant-caregiver-pay-and-leave"
+      "why": "Caregivers and employing families staged rival rallies, and the labor ministry has promised a draft change on care gaps by mid-January."
     },
     {
+      "id": "death-penalty-and-police-killing-appeal",
       "active": true,
       "added_by": "claude",
       "ask": false,
@@ -309,23 +310,23 @@
       "priority": false,
       "status": "heating",
       "updated": "2026-12-26",
-      "why": "Prosecutors have taken the life sentence for a man who killed two officers to the Supreme Court, and the parties are fighting over whether executions will resume.",
-      "id": "death-penalty-and-police-killing-appeal"
+      "why": "Prosecutors have taken the life sentence for a man who killed two officers to the Supreme Court, and the parties are fighting over whether executions will resume."
     },
     {
+      "id": "military-loyalty-and-infiltration-laws",
       "active": true,
       "added_by": "claude",
-      "ask": false,
+      "ask": true,
       "beat": "cross-strait",
       "latest": "Cross-party talks on Dec. 22 agreed on one to seven years in prison for pledging loyalty to the enemy in ways that could harm military interests.",
       "name": "Military loyalty and infiltration laws",
       "priority": false,
-      "status": "new",
+      "status": "cooling",
       "updated": "2026-12-22",
-      "why": "Lawmakers agreed to punish service members who pledge loyalty to the enemy, and the bill and related infiltration cases will return to the legislature.",
-      "id": "military-loyalty-and-infiltration-laws"
+      "why": "Lawmakers agreed to punish service members who pledge loyalty to the enemy, and the bill and related infiltration cases will return to the legislature."
     },
     {
+      "id": "yilan-hsing-ta-cement-case",
       "active": true,
       "added_by": "claude",
       "ask": false,
@@ -335,10 +336,10 @@
       "priority": false,
       "status": "heating",
       "updated": "2026-12-25",
-      "why": "Prosecutors seek to detain Yilan's suspended magistrate over a 2019 limestone deal, and her son, a councilor-elect, is among suspects released on bail.",
-      "id": "yilan-hsing-ta-cement-case"
+      "why": "Prosecutors seek to detain Yilan's suspended magistrate over a 2019 limestone deal, and her son, a councilor-elect, is among suspects released on bail."
     },
     {
+      "id": "honduras-diplomatic-ties",
       "active": true,
       "added_by": "claude",
       "ask": false,
@@ -348,8 +349,20 @@
       "priority": false,
       "status": "new",
       "updated": "2026-12-25",
-      "why": "Honduras's foreign ministry has finished assessing a return to ties with Taiwan for President Asfura, and a congressional friendship group plans to visit early next year.",
-      "id": "honduras-diplomatic-ties"
+      "why": "Honduras's foreign ministry has finished assessing a return to ties with Taiwan for President Asfura, and a congressional friendship group plans to visit early next year."
+    },
+    {
+      "id": "taiwan-railways-safety",
+      "active": true,
+      "added_by": "claude",
+      "ask": false,
+      "beat": "society",
+      "latest": "The safety board found the derailed car's bogie twisted and apparent drag marks on the track from Linfengying to Liuying, and will examine the unanswered emergency call.",
+      "name": "Taiwan Railways safety and the Liuying derailment",
+      "priority": false,
+      "status": "new",
+      "updated": "2026-12-27",
+      "why": "The safety board is investigating the Dec. 26 derailment of the railway's newest train, its eighth derailment this year, and the cause and crew response are still unexplained."
     }
   ]
 }

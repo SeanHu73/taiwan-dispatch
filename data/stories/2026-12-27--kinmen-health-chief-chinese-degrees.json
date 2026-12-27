@@ -1,0 +1,255 @@
+{
+  "id": "kinmen-health-chief-chinese-degrees",
+  "date": "2026-12-27",
+  "beat": "cross-strait",
+  "headline": "Taiwan does not recognize Kinmen health chief's Chinese medical degrees, Mainland Affairs Council says",
+  "headline_zh": "金門衛生局長張陽揚僅具中國醫師執照　陸委會：學歷不採認",
+  "context": "Taiwan's cross-strait law bars recognition of Chinese university degrees in medicine, dentistry, nursing and pharmacy, so holders of only those degrees cannot practice medicine in Taiwan.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "The 陸委會 (Mainland Affairs Council) said on Dec. 27 that Taiwan does not recognize Chinese university degrees in medical fields, after 金門 (Kinmen) County named a doctor trained and licensed only in China as head of its health bureau (衛生局). [1][2]",
+        "陳玉珍 (Chen Yu-jen), Kinmen's 國民黨 (Kuomintang) magistrate, announced on Dec. 24 that 張陽揚 (Chang Yang-yang), 37, a Kinmen native, would lead the bureau. According to her office, Mr. Chang holds bachelor's and master's degrees in traditional Chinese medicine from Xiamen University, completed doctoral coursework at Guangzhou University of Chinese Medicine, and worked as an attending physician at Xiamen Chang Gung Hospital. He is also secretary-general of an association of Taiwanese doctors trained in China. [3]",
+        "The council said Article 22 of the Cross-Strait Act (兩岸人民關係條例) bars recognition (採認) of Chinese higher-education degrees for medical personnel as defined in the Medical Care Act, covering Western and Chinese medicine, dentistry, nursing and pharmacy. [1][9]",
+        "An official familiar with cross-strait law told the Liberty Times that as a political appointee (政務職), a county health chief needs no license or professional qualification, but may not hold a Chinese identity card, residence or settlement permit, or passport, and that the authorities would check whether Mr. Chang had applied for one. \"Being unable to practice medicine in Taiwan and being unable to be appointed health bureau chief are, under current law, two different things,\" the official said (translated). [4]",
+        "Mr. Chang told reporters he had never applied for a Chinese identity card or settlement permit. \"I am a genuine citizen of the 中華民國 (Republic of China) who grew up in Kinmen,\" he said (translated), SETN reported. [5] Ms. Chen defended him. \"The essence of medicine is people,\" she said (translated), accusing critics of viewing an outstanding son of Kinmen through a political lens. [6][7] China Times reported that Mr. Chang was due to take office on Dec. 28. [6]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "王定宇 (Wang Ting-yu), a 民進黨 (Democratic Progressive Party) legislator, said on Dec. 26 that appointing someone without a license recognized by the Republic of China amounted to treating Kinmen as a \"one country, two systems\" experimental zone (translated). The Taipei branch chairman of the 台灣基進 (Taiwan Statebuilding Party), a cardiovascular surgeon, called it a prime example of governing before unification (未統先治). [1]",
+        "Mr. Chang had told the website of China Daily, a Chinese state outlet, that seriously ill patients in Kinmen had to be flown more than an hour to Taipei but could reach Xiamen in perhaps 15 minutes, and that opening up the two sides' medical systems would be a better option for emergency care, the Central News Agency reported. [1]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "洪浦釗 (Hung Pu-chao), director of a strategy and democratic resilience research center at the University of Taipei, told the Liberty Times the appointment was \"highly political\" (translated), extending Ms. Chen's support for Kinmen-Xiamen (金廈) integration into local personnel. He urged the central government to set qualifications for heads of professional agencies and bar local governments from using political appointments to recognize Chinese credentials in effect. [8] The official quoted by the Liberty Times said whether such an appointee should oversee medical institutions was a question of political accountability that Ms. Chen must answer to the legislature and the public. [4]",
+        "Ms. Chen and Mr. Chang presented the appointment, in China Times and TVBS, as a way to improve emergency, maternity and elder care in Kinmen, including through cross-strait medical resources. [6][7]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The results of the check on whether Mr. Chang holds Chinese residency documents have not been announced. [4] The council stated the rule on degrees but did not say whether the central government would act against the appointment. [1]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times, SETN",
+      "text": "Emphasized the legal objections, the critics' charge of 'governing before unification' and an official's plan to check for Chinese identity documents; SETN also carried Mr. Chang's denial."
+    },
+    {
+      "camp": "blue",
+      "outlets": "China Times, TVBS, United Daily News",
+      "text": "Led with Ms. Chen's defense and Mr. Chang's goals for Kinmen's health care; United Daily News ran the news agency's account of the council's statement."
+    },
+    {
+      "camp": "independent",
+      "outlets": "CNA",
+      "text": "Reported the council's legal position and the criticism, and recalled Mr. Chang's remarks to Chinese state media about medical links with Xiamen."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "金門衛生局長張陽揚僅具中國醫師執照　陸委會：學歷不採認",
+      "title_en": "Kinmen health chief holds only a Chinese medical license; MAC says degrees not recognized",
+      "url": "https://www.cna.com.tw/news/acn/202612270140.aspx",
+      "date": "2026-12-27"
+    },
+    {
+      "n": 2,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "金門37歲衛生局長僅具大陸醫師執照 陸委會：學歷不採認",
+      "title_en": "Kinmen's 37-year-old health chief holds only a mainland license; MAC says degrees not recognized",
+      "url": "https://udn.com/news/story/7327/9964906",
+      "date": "2026-12-27"
+    },
+    {
+      "n": 3,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "陳玉珍公布金門小內閣 廈門中醫師張陽揚將出任衛生局長",
+      "title_en": "Chen Yu-jen names Kinmen cabinet; Xiamen-trained Chinese medicine doctor to head health bureau",
+      "url": "https://www.cna.com.tw/news/aipl/202612240151.aspx",
+      "date": "2026-12-24"
+    },
+    {
+      "n": 4,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "廈門中醫師當金門衛生局長 官員：將查有無中國身分證",
+      "title_en": "Xiamen doctor as Kinmen health chief; official says Chinese ID will be checked",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5685026",
+      "date": "2026-12-27"
+    },
+    {
+      "n": 5,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "金門衛生局長遭爆「身分疑雲」！張陽揚：我是純正的中華民國國民",
+      "title_en": "Kinmen health chief faces identity questions; Chang says he is a genuine ROC citizen",
+      "url": "https://www.setn.com/news/1962382",
+      "date": "2026-12-27"
+    },
+    {
+      "n": 6,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "金門準衛生局長學經歷惹爭議 陳玉珍這樣回應",
+      "title_en": "Kinmen health chief-designate's background stirs controversy; Chen Yu-jen responds",
+      "url": "https://www.chinatimes.com/realtimenews/20261226002224-260407",
+      "date": "2026-12-26"
+    },
+    {
+      "n": 7,
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "金門衛生局長中國學經歷惹議！陳玉珍反擊：別用政治眼光看",
+      "title_en": "Kinmen health chief's Chinese background stirs debate; Chen says don't view it politically",
+      "url": "https://news.tvbs.com.tw/politics/4070758",
+      "date": "2026-12-26"
+    },
+    {
+      "n": 8,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "中國執照醫師當金門衛生局長 學者批陳玉珍：以金廈融合架空中央政策",
+      "title_en": "Chinese-licensed doctor as Kinmen health chief; scholar says Chen uses Kinmen-Xiamen integration to bypass central policy",
+      "url": "https://news.ltn.com.tw/news/Kinmen/breakingnews/5684761",
+      "date": "2026-12-27"
+    },
+    {
+      "n": 9,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "金門衛生局長僅具中國醫師執照　陸委會：學歷不採認",
+      "title_en": "Kinmen health chief holds only a Chinese license; MAC says degrees not recognized",
+      "url": "https://www.setn.com/news/1962442",
+      "date": "2026-12-27"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "陸委會",
+      "pinyin": "lù wěi huì",
+      "zhuyin": "ㄌㄨˋ ㄨㄟˇ ㄏㄨㄟˋ",
+      "en": "Mainland Affairs Council",
+      "note": "The cabinet body in charge of policy toward China."
+    },
+    {
+      "zh": "金門",
+      "pinyin": "Jīnmén",
+      "zhuyin": "ㄐㄧㄣ ㄇㄣˊ",
+      "en": "Kinmen",
+      "note": "A Taiwanese-governed county of islands off the Chinese city of Xiamen."
+    },
+    {
+      "zh": "衛生局",
+      "pinyin": "wèi shēng jú",
+      "zhuyin": "ㄨㄟˋ ㄕㄥ ㄐㄩˊ",
+      "en": "health bureau",
+      "note": "A city or county government's public health department."
+    },
+    {
+      "zh": "陳玉珍",
+      "pinyin": "Chén Yùzhēn",
+      "zhuyin": "ㄔㄣˊ ㄩˋ ㄓㄣ",
+      "en": "Chen Yu-jen",
+      "note": "Kuomintang magistrate of Kinmen County."
+    },
+    {
+      "zh": "國民黨",
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "The main opposition party."
+    },
+    {
+      "zh": "張陽揚",
+      "pinyin": "zhāng yáng yáng",
+      "zhuyin": "ㄓㄤ ㄧㄤˊ ㄧㄤˊ",
+      "en": "Chang Yang-yang",
+      "note": "Kinmen's new health bureau chief, a doctor of Chinese medicine trained in Xiamen."
+    },
+    {
+      "zh": "兩岸人民關係條例",
+      "pinyin": "Liǎng'àn Rénmín Guānxì Tiáolì",
+      "zhuyin": "ㄌㄧㄤˇ ㄢˋ ㄖㄣˊ ㄇㄧㄣˊ ㄍㄨㄢ ㄒㄧˋ ㄊㄧㄠˊ ㄌㄧˋ",
+      "en": "Cross-Strait Act",
+      "note": "The law governing dealings between people of Taiwan and of China."
+    },
+    {
+      "zh": "採認",
+      "pinyin": "cǎi rèn",
+      "zhuyin": "ㄘㄞˇ ㄖㄣˋ",
+      "en": "to recognize (a qualification)",
+      "note": "Official acceptance of a degree or credential earned elsewhere."
+    },
+    {
+      "zh": "政務職",
+      "pinyin": "zhèng wù zhí",
+      "zhuyin": "ㄓㄥˋ ㄨˋ ㄓˊ",
+      "en": "political appointment",
+      "note": "A post filled by political appointment rather than through the civil service exam system."
+    },
+    {
+      "zh": "中華民國",
+      "pinyin": "zhōng huá mín guó",
+      "zhuyin": "ㄓㄨㄥ ㄏㄨㄚˊ ㄇㄧㄣˊ ㄍㄨㄛˊ",
+      "en": "Republic of China",
+      "note": "Taiwan's official name."
+    },
+    {
+      "zh": "王定宇",
+      "pinyin": "Wáng Dìngyǔ",
+      "zhuyin": "ㄨㄤˊ ㄉㄧㄥˋ ㄩˇ",
+      "en": "Wang Ting-yu",
+      "note": "Democratic Progressive Party legislator."
+    },
+    {
+      "zh": "民進黨",
+      "pinyin": "mín jìn dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ",
+      "en": "Democratic Progressive Party",
+      "note": "The governing party."
+    },
+    {
+      "zh": "台灣基進",
+      "pinyin": "tái wān jī jìn",
+      "zhuyin": "ㄊㄞˊ ㄨㄢ ㄐㄧ ㄐㄧㄣˋ",
+      "en": "Taiwan Statebuilding Party",
+      "note": "A small pro-independence party."
+    },
+    {
+      "zh": "未統先治",
+      "pinyin": "wèi tǒng xiān zhì",
+      "zhuyin": "ㄨㄟˋ ㄊㄨㄥˇ ㄒㄧㄢ ㄓˋ",
+      "en": "governing before unification",
+      "note": "A charge that Beijing is extending control over Taiwanese affairs before any unification."
+    },
+    {
+      "zh": "洪浦釗",
+      "pinyin": "hóng pǔ zhāo",
+      "zhuyin": "ㄏㄨㄥˊ ㄆㄨˇ ㄓㄠ",
+      "en": "Hung Pu-chao",
+      "note": "Director of a strategy and democratic resilience research center at the University of Taipei."
+    },
+    {
+      "zh": "金廈",
+      "pinyin": "jīn xià",
+      "zhuyin": "ㄐㄧㄣ ㄒㄧㄚˋ",
+      "en": "Kinmen-Xiamen",
+      "note": "Shorthand for Kinmen and the neighboring Chinese city of Xiamen, as in proposals to link them."
+    }
+  ],
+  "chart": null
+}

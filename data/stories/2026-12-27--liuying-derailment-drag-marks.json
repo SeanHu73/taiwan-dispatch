@@ -1,0 +1,291 @@
+{
+  "id": "liuying-derailment-drag-marks",
+  "date": "2026-12-27",
+  "beat": "society",
+  "headline": "Investigators find drag marks on the track after Taiwan Railways' newest express derails in Tainan",
+  "headline_zh": "台鐵新自強號柳營站出軌　運安會立案調查",
+  "context": "Taiwan Railways became a state-owned company in 2024 after the Puyuma and Taroko derailments of 2018 and 2021; the EMU3000 is its newest intercity train.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "The ninth car of a 台鐵 (Taiwan Railways) new Tze-Chiang express (新自強號) derailed (出軌) at Liuying station in Tainan shortly after 3 p.m. on Dec. 26 and struck the platform. On Dec. 27 the 運安會 (Taiwan Transportation Safety Board) said it had found marks on the track that appeared to have been left by an object being dragged along it. [1][2][3]",
+        "The northbound EMU3000, Train No. 132, was carrying about 500 passengers, China Times reported. [5][11] All four axles of the ninth car left the rails, and track and signal equipment between Liuying and Linfengying was damaged, the company said. [1] One passenger was taken to hospital. PTS and China Times reported a back injury, while China Times, citing the Tainan fire department, and the Liberty Times said a woman, 65 according to the Liberty Times, had pain in her lower ribs. [4][6][9][11]",
+        "The board said its initial inspection found the ninth car's bogie (轉向架) visibly twisted and deformed, and marks on the ballast and concrete ties from Linfengying station to Liuying that extended south of Liuying. It said it would compare the marks with the car's underside to learn whether equipment had come loose or fallen off or whether a foreign object was involved, and would review maintenance records, onboard footage and surveillance video. [1]",
+        "Passengers described violent shaking. One passenger in the ninth car wrote on Threads, as reported by China Times, that a woman pressed the emergency call button and got no answer, and that the train slowed and then sped up again before stopping at Liuying. [10] The board said it would examine the emergency call system and the crew's response. [5]",
+        "About 60 workers repaired the line overnight, and two-track service resumed at 9:10 a.m. on Dec. 27, Taiwan Railways said. [14] While being towed away, the damaged car slipped off its transport trolleys twice, the second time blocking a level crossing (平交道) about 300 meters south of Xinying station. The company said the car itself had not derailed again and that passenger trains were not affected. [3][4][13]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "It was Taiwan Railways' eighth derailment on main lines or sidings this year, the most in five years, according to figures reported by China Times and PTS. There were 31 in the past five years, an average of 6.2 a year, and 7.3 a year since the railway became a state-owned company (公司化) on Jan. 1, 2024. [3][8]",
+        "The crash quickly became a political dispute. The Liberty Times reported that social media users circulated a video of 黃國昌 (Huang Kuo-chang), now chairman of the 民眾黨 (Taiwan People's Party), moving in January 2025 to cut or freeze NT$100 million for a track safety program; the paper said the final budget froze NT$30 million, which was released in May 2025. [7] Mr. Huang said the freeze was meant to force a report on a November 2024 braking incident involving an EMU3000 at Haiduan station, and accused the 民進黨 (Democratic Progressive Party) of lying, shifting blame and smearing him (translated). [12]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Officials of the railway workers' union told PTS they did not want front-line staff punished as scapegoats and asked whether the company's management and safety policies had gone wrong. [3] China Times wrote that the rise in derailments since the reorganization had again dented passengers' confidence, and noted that legislators had pressed the company in the transportation committee this year over rush-hour equipment failures. [8] The board said that if its inquiry found safety risks in the emergency equipment or the crew's response, it would recommend improvements. [5]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The cause has not been established; the board said it was still gathering facts. [1] China Times reported that a main air compressor was suspected of having fallen off, and that the train may have dragged something for about 3.9 kilometers from Linfengying after apparently hitting a departure signal there; neither the company nor the board has confirmed this. [9][11]",
+        "Why the emergency call went unanswered is also unexplained. A union official told PTS that crew may have been busy or the signal poor, and that only the company's investigation could say. [3]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "SETN, Liberty Times",
+      "text": "Led with passengers' accounts, the unanswered emergency button and the board's inquiry into the crew's response; the Liberty Times also reported the resurfaced video of Mr. Huang's budget motion."
+    },
+    {
+      "camp": "blue",
+      "outlets": "China Times, United Daily News",
+      "text": "Stressed the rising number of derailments since the railway was reorganized and the disruption to holiday travel; United Daily News carried Mr. Huang's charge that the governing party was deflecting blame."
+    },
+    {
+      "camp": "independent",
+      "outlets": "CNA, Focus Taiwan, PTS",
+      "text": "Reported the board's initial findings and the restoration of service; PTS gave space to the railway union's criticism of management."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "台鐵新自強號柳營站出軌  運安會立案調查",
+      "title_en": "Taiwan Railways new Tze-Chiang express derails at Liuying; safety board opens investigation",
+      "url": "https://www.cna.com.tw/news/ahel/202612270090.aspx",
+      "date": "2026-12-27"
+    },
+    {
+      "n": 2,
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Board probes Tainan train derailment; same car derails again",
+      "title_en": "Board probes Tainan train derailment; same car derails again",
+      "url": "https://focustaiwan.tw/society/202612270012",
+      "date": "2026-12-27"
+    },
+    {
+      "n": 3,
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "台鐵新自強號出軌事件初步勘驗 運安會：軌道上有異物拖行痕跡",
+      "title_en": "Initial inspection of derailment: safety board finds drag marks on track",
+      "url": "https://news.pts.org.tw/article/841834",
+      "date": "2026-12-27"
+    },
+    {
+      "n": 4,
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "台鐵新自強號柳營站出軌 今日上午9時恢復雙線通車",
+      "title_en": "Two-track service restored at 9 a.m. after Liuying derailment",
+      "url": "https://news.pts.org.tw/article/841829",
+      "date": "2026-12-27"
+    },
+    {
+      "n": 5,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "台鐵出軌初查曝！沿線疑有異物拖行　「按鈕求救無回應」運安會也將追查",
+      "title_en": "Derailment initial findings: suspected drag marks; board will also look into unanswered emergency button",
+      "url": "https://www.setn.com/news/1962312",
+      "date": "2026-12-27"
+    },
+    {
+      "n": 6,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "以為要死了！新自強號出軌 出事車廂乘客現場恐怖畫面曝光",
+      "title_en": "'I thought I would die': passenger's footage from derailed car",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5684589",
+      "date": "2026-12-26"
+    },
+    {
+      "n": 7,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "台鐵出軌驚魂！網翻黃國昌刪凍鐵軌安全預算還嗆：這錢我刪定了",
+      "title_en": "After derailment, netizens revisit Huang Kuo-chang's motion to cut track safety budget",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5685198",
+      "date": "2026-12-27"
+    },
+    {
+      "n": 8,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "台鐵近5年爆31件出軌事故 公司化後年均7.3件「不減反增」",
+      "title_en": "31 derailments in five years; 7.3 a year since corporatization, 'up, not down'",
+      "url": "https://www.chinatimes.com/realtimenews/20261227000057-260405",
+      "date": "2026-12-27"
+    },
+    {
+      "n": 9,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "新自強號疑「拖行近4公里」出軌！乘客目擊強烈晃動 聞燒焦味",
+      "title_en": "Express suspected of dragging object nearly 4 km before derailing; passengers report shaking and burning smell",
+      "url": "https://www.chinatimes.com/realtimenews/20261226002466-260402",
+      "date": "2026-12-26"
+    },
+    {
+      "n": 10,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "新自強號出軌 乘客控緊急通報鈕失靈 列車「沒停車還加速」",
+      "title_en": "Passenger says emergency button failed and train 'sped up instead of stopping'",
+      "url": "https://www.chinatimes.com/realtimenews/20261227000177-260405",
+      "date": "2026-12-27"
+    },
+    {
+      "n": 11,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "新自強號出軌500客驚魂！今早7班停駛 台鐵公布退換票措施",
+      "title_en": "500 passengers shaken by derailment; seven trains cancelled, refund rules announced",
+      "url": "https://www.chinatimes.com/realtimenews/20261227000973-260402",
+      "date": "2026-12-27"
+    },
+    {
+      "n": 12,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "台鐵柳營站出軌意外 黃國昌痛批民進黨卸責轉移焦點：無能沒下限",
+      "title_en": "Huang Kuo-chang accuses DPP of shifting blame over Liuying derailment",
+      "url": "https://udn.com/news/story/6656/9964848",
+      "date": "2026-12-27"
+    },
+    {
+      "n": 13,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "台鐵柳營事故車廂　疑拖帶過程再度出軌卡平交道",
+      "title_en": "Derailed car apparently derails again while being towed, blocking level crossing",
+      "url": "https://www.cna.com.tw/news/ahel/202612270091.aspx",
+      "date": "2026-12-27"
+    },
+    {
+      "n": 14,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "台鐵又出包！自強號駕駛未具資格證 臨時換人延誤15分鐘",
+      "title_en": "Another Taiwan Railways slip: unqualified driver swapped out, 15-minute delay",
+      "url": "https://www.chinatimes.com/realtimenews/20261227001444-260405",
+      "date": "2026-12-27"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "台鐵",
+      "pinyin": "tái tiě",
+      "zhuyin": "ㄊㄞˊ ㄊㄧㄝˇ",
+      "en": "Taiwan Railways",
+      "note": "Short name for the state-owned Taiwan Railway Corporation, which runs the island's conventional rail network."
+    },
+    {
+      "zh": "新自強號",
+      "pinyin": "xīn zì qiáng hào",
+      "zhuyin": "ㄒㄧㄣ ㄗˋ ㄑㄧㄤˊ ㄏㄠˋ",
+      "en": "new Tze-Chiang express",
+      "note": "The press name for Taiwan Railways' EMU3000 trains, its newest limited-express service."
+    },
+    {
+      "zh": "出軌",
+      "pinyin": "chū guǐ",
+      "zhuyin": "ㄔㄨ ㄍㄨㄟˇ",
+      "en": "derail",
+      "note": "To leave the rails; the standard word in reports of train accidents."
+    },
+    {
+      "zh": "運安會",
+      "pinyin": "yùn ān huì",
+      "zhuyin": "ㄩㄣˋ ㄢ ㄏㄨㄟˋ",
+      "en": "Taiwan Transportation Safety Board",
+      "note": "Independent body that investigates serious air, rail, sea and road accidents."
+    },
+    {
+      "zh": "轉向架",
+      "pinyin": "zhuǎn xiàng jià",
+      "zhuyin": "ㄓㄨㄢˇ ㄒㄧㄤˋ ㄐㄧㄚˋ",
+      "en": "bogie",
+      "note": "The wheeled frame under each end of a rail car."
+    },
+    {
+      "zh": "平交道",
+      "pinyin": "píng jiāo dào",
+      "zhuyin": "ㄆㄧㄥˊ ㄐㄧㄠ ㄉㄠˋ",
+      "en": "level crossing",
+      "note": "A place where a road crosses a railway on the same level."
+    },
+    {
+      "zh": "公司化",
+      "pinyin": "gōng sī huà",
+      "zhuyin": "ㄍㄨㄥ ㄙ ㄏㄨㄚˋ",
+      "en": "corporatization",
+      "note": "Turning a government agency into a state-owned company, as Taiwan Railways was in 2024."
+    },
+    {
+      "zh": "黃國昌",
+      "pinyin": "huáng guó chāng",
+      "zhuyin": "ㄏㄨㄤˊ ㄍㄨㄛˊ ㄔㄤ",
+      "en": "Huang Kuo-chang",
+      "note": "Chairman of the Taiwan People's Party."
+    },
+    {
+      "zh": "民眾黨",
+      "pinyin": "mín zhòng dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄓㄨㄥˋ ㄉㄤˇ",
+      "en": "Taiwan People's Party",
+      "note": "The smaller opposition party, founded by Ko Wen-je."
+    },
+    {
+      "zh": "民進黨",
+      "pinyin": "mín jìn dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ",
+      "en": "Democratic Progressive Party",
+      "note": "The governing party."
+    }
+  ],
+  "chart": {
+    "title": "Taiwan Railways derailments have doubled since 2022",
+    "subtitle": "Derailments on main lines and sidings per year; 2026 through Dec. 26",
+    "type": "bar",
+    "rows": [
+      {
+        "label": "2022",
+        "value": 4,
+        "party": null
+      },
+      {
+        "label": "2023",
+        "value": 5,
+        "party": null
+      },
+      {
+        "label": "2024",
+        "value": 7,
+        "party": null
+      },
+      {
+        "label": "2025",
+        "value": 7,
+        "party": null
+      },
+      {
+        "label": "2026",
+        "value": 8,
+        "party": null
+      }
+    ],
+    "source": "Taiwan Railways figures as reported by China Times",
+    "source_url": "https://www.chinatimes.com/realtimenews/20261227000057-260405"
+  }
+}

@@ -1,0 +1,331 @@
+{
+  "id": "by-election-lineups-lu-floats-coalition",
+  "date": "2026-12-27",
+  "beat": "politics",
+  "headline": "Parties line up candidates for eight legislative by-elections as Lu Shiow-yen floats an opposition coalition",
+  "headline_zh": "區域立委補選名單浮現　民進黨30日中執會提名",
+  "context": "Eight district legislators won local office in the nine-in-one elections, so their seats go to by-elections on March 13, with candidate registration from Jan. 4 to 8.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Taiwan's three main parties moved on Dec. 27 to choose candidates for by-elections (補選) in eight legislative districts vacated by lawmakers who won local office, as 盧秀燕 (Lu Shiow-yen), a possible 國民黨 (Kuomintang) presidential contender, said the opposition could consider governing together if it won national power in 2028. [1][2][7][12]",
+        "The 民進黨 (Democratic Progressive Party) plans to approve its candidates at a Central Executive Committee (中執會) meeting on Dec. 30, after its nominating group meets on Dec. 29; President 賴清德 (Lai Ching-te), the party chairman, will make the final decision, the Central News Agency reported. [1] CNA, citing party sources, said 蘇治芬 (Su Chih-fen), a former Yunlin magistrate, was expected to run again, that there was little objection to 翁章梁 (Weng Chang-liang), who has just stepped down as Chiayi County magistrate, and that 王義川 (Wang I-chuan), an at-large legislator, was favored in Tainan. [1] Mr. Lai has said the party should try not to draft (徵召) sitting or newly elected councilors. [1][4]",
+        "黃國昌 (Huang Kuo-chang), chairman of the 民眾黨 (Taiwan People's Party), said the party's central committee would meet on Dec. 28 to draft 賴銀柱 (Lai Yin-chu), deputy chairman of its Changhua branch, and 吳皇昇 (Wu Huang-sheng), its policy chief, for the Changhua and Taichung seats. [3][6] PTS noted that Mr. Wu had been Ms. Lu's press chief in Taichung. [2] The Kuomintang has not settled on a Changhua candidate; United Daily News reported that party headquarters would meet three hopefuls on Dec. 28 after the county party chairman resigned. [4]",
+        "Visiting Miaoli, where the Kuomintang magistrate 鍾東錦 (Chung Tung-chin) works with a Taiwan People's Party deputy, Ms. Lu said opposition parties should work together toward 2028. \"If there is a chance to govern at the central level, joint governance (聯合執政) is a model worth considering,\" she said (translated). She also said nominations should come as early as possible. [7]",
+        "Mr. Huang replied that joint governance was what his party had already been doing, but asked whether the Kuomintang really meant it. He said the Kuomintang kept emotionally blackmailing (情勒) his party by claiming it could not work with the Democratic Progressive Party, and demanded that the Kuomintang explain why it had paired with that party for council speaker and deputy speaker posts in counties including Yilan and Changhua. [3] 柯文哲 (Ko Wen-je), the party's founding chairman, said any alliance must learn from the failure of 2024 and that cross-strait policy would make a coalition government harder than people imagined. [3]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The by-elections are in Taichung, Yunlin, Kinmen, Chiayi County, Chiayi City, Tainan, Kaohsiung and Changhua. [1] Voting is set for March 13, PTS reported, and the Democratic Progressive Party's Taichung chairman said candidate registration runs from Jan. 4 to 8. [2][5]",
+        "李四川 (Lee Shu-chuan), the Kuomintang mayor of New Taipei, said on Dec. 27 that if the party was not united, an early nomination would be of no use, and that he would support whatever former mayor 侯友宜 (Hou Yu-ih) decided about 2028. [8]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "林俊憲 (Lin Chun-hsien), a Democratic Progressive Party legislator, said blue-white cooperation (藍白合) faced many tests, including the by-elections, and questioned whether Ms. Lu had the standing to unite the Kuomintang's factions, SETN and United Daily News reported. [9][10] 陳家琪 (Chen Chia-chi), a Kuomintang councilor, told China Times that party headquarters should say what it had done to create the conditions for unity instead of asking local members to sacrifice. [11]",
+        "The Kuomintang's former Changhua chairman had said the party should, if possible, field a single candidate with the Taiwan People's Party to improve its chances, United Daily News reported, adding that whether the two parties could agree would be another test. [4]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "It is unclear whether the Kuomintang and the Taiwan People's Party will back joint candidates: the smaller party is moving ahead on its own in Taichung and Changhua, while the Kuomintang's Taichung branch told PTS it hoped to settle candidates through blue-white cooperation. [2][6] The Democratic Progressive Party's list is not final until Dec. 30, and CNA reported that the party had yet to identify a Kinmen candidate. [1]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "SETN",
+      "text": "Gave prominence to Mr. Huang's attack on the Kuomintang and to a DPP legislator's doubts about Ms. Lu's ability to unite her party."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, China Times",
+      "text": "Covered the Kuomintang's unsettled Changhua race and internal complaints that headquarters demands unity without reform, alongside Mr. Huang's criticism."
+    },
+    {
+      "camp": "independent",
+      "outlets": "CNA, PTS",
+      "text": "Laid out each party's likely candidates and the timetable, and reported Ms. Lu's coalition remarks and the replies from the Taiwan People's Party."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "區域立委補選名單浮現　民進黨30日中執會提名",
+      "title_en": "By-election lineups emerge; DPP to nominate at Dec. 30 executive meeting",
+      "url": "https://www.cna.com.tw/news/aipl/202612270103.aspx",
+      "date": "2026-12-27"
+    },
+    {
+      "n": 2,
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "綠營週三拍板立委補選人選 藍營台中黨部稱樂見藍白合",
+      "title_en": "DPP to decide by-election candidates Wednesday; KMT Taichung branch welcomes blue-white cooperation",
+      "url": "https://news.pts.org.tw/article/841835",
+      "date": "2026-12-27"
+    },
+    {
+      "n": 3,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "黃國昌批國民黨情勒　要求解釋議長選舉為何藍綠合作",
+      "title_en": "Huang Kuo-chang accuses KMT of emotional blackmail, demands explanation of KMT-DPP speaker pairings",
+      "url": "https://www.cna.com.tw/news/aipl/202612270118.aspx",
+      "date": "2026-12-27"
+    },
+    {
+      "n": 4,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "彰化立委補選藍營人選未定 傳明天黨中央邀3人協調",
+      "title_en": "KMT yet to pick Changhua by-election candidate; headquarters said to meet three hopefuls tomorrow",
+      "url": "https://udn.com/news/story/125082/9964818",
+      "date": "2026-12-27"
+    },
+    {
+      "n": 5,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "台中立委補選 民進黨市黨部主委：30日決定出人選",
+      "title_en": "Taichung by-election: DPP city chairman says candidate will be decided on the 30th",
+      "url": "https://udn.com/news/story/125082/9964796",
+      "date": "2026-12-27"
+    },
+    {
+      "n": 6,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "民眾黨參戰台中、彰化立委補選！黃國昌：明提案徵召吳皇昇、賴銀柱",
+      "title_en": "TPP to contest Taichung and Changhua by-elections; Huang to propose drafting Wu Huang-sheng and Lai Yin-chu",
+      "url": "https://www.setn.com/news/1962423",
+      "date": "2026-12-27"
+    },
+    {
+      "n": 7,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "會鍾東錦肯定苗栗藍白合　盧秀燕：在野黨應合作邁向2028",
+      "title_en": "Meeting Chung Tung-chin, Lu Shiow-yen praises Miaoli's blue-white cooperation, says opposition should unite for 2028",
+      "url": "https://www.cna.com.tw/news/aipl/202612270084.aspx",
+      "date": "2026-12-27"
+    },
+    {
+      "n": 8,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "談2028提名時程  李四川：國民黨如不團結再早也沒用",
+      "title_en": "On 2028 nomination timing, Lee Shu-chuan says an early pick is useless without KMT unity",
+      "url": "https://www.cna.com.tw/news/aipl/202612270116.aspx",
+      "date": "2026-12-27"
+    },
+    {
+      "n": 9,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "藍白合還有許多考驗！林俊憲：盧秀燕夠分量整合派系嗎？",
+      "title_en": "Blue-white cooperation faces many tests; Lin Chun-hsien asks if Lu can unite factions",
+      "url": "https://www.setn.com/news/1962422",
+      "date": "2026-12-27"
+    },
+    {
+      "n": 10,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "盧秀燕拋2028聯合執政 綠委：藍白合還要經歷很多考驗",
+      "title_en": "Lu floats 2028 joint governance; DPP legislator says blue-white cooperation faces many tests",
+      "url": "https://udn.com/news/story/125082/9964873",
+      "date": "2026-12-27"
+    },
+    {
+      "n": 11,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "李四川喊2028團結 藍營議員反問黨中央：為團結做了哪些努力",
+      "title_en": "Lee calls for unity for 2028; KMT councilor asks what headquarters has done for unity",
+      "url": "https://www.chinatimes.com/realtimenews/20261227002745-260407",
+      "date": "2026-12-27"
+    },
+    {
+      "n": 12,
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Opposition unity key to KMT's return to power: Lu Shiow-yen",
+      "title_en": "Opposition unity key to KMT's return to power: Lu Shiow-yen",
+      "url": "https://focustaiwan.tw/politics/202612270003",
+      "date": "2026-12-27"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "補選",
+      "pinyin": "bǔ xuǎn",
+      "zhuyin": "ㄅㄨˇ ㄒㄩㄢˇ",
+      "en": "by-election",
+      "note": "A vote to fill a seat that has fallen vacant."
+    },
+    {
+      "zh": "盧秀燕",
+      "pinyin": "lú xiù yàn",
+      "zhuyin": "ㄌㄨˊ ㄒㄧㄡˋ ㄧㄢˋ",
+      "en": "Lu Shiow-yen",
+      "note": "Former Kuomintang mayor of Taichung, seen as a possible 2028 presidential candidate."
+    },
+    {
+      "zh": "國民黨",
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "The main opposition party."
+    },
+    {
+      "zh": "民進黨",
+      "pinyin": "mín jìn dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ",
+      "en": "Democratic Progressive Party",
+      "note": "The governing party."
+    },
+    {
+      "zh": "中執會",
+      "pinyin": "zhōng zhí huì",
+      "zhuyin": "ㄓㄨㄥ ㄓˊ ㄏㄨㄟˋ",
+      "en": "Central Executive Committee",
+      "note": "The Democratic Progressive Party's top decision-making body."
+    },
+    {
+      "zh": "賴清德",
+      "pinyin": "lài qīng dé",
+      "zhuyin": "ㄌㄞˋ ㄑㄧㄥ ㄉㄜˊ",
+      "en": "Lai Ching-te",
+      "note": "President of Taiwan and chairman of the Democratic Progressive Party."
+    },
+    {
+      "zh": "蘇治芬",
+      "pinyin": "sū zhì fēn",
+      "zhuyin": "ㄙㄨ ㄓˋ ㄈㄣ",
+      "en": "Su Chih-fen",
+      "note": "Former Yunlin County magistrate, Democratic Progressive Party."
+    },
+    {
+      "zh": "翁章梁",
+      "pinyin": "wēng zhāng liáng",
+      "zhuyin": "ㄨㄥ ㄓㄤ ㄌㄧㄤˊ",
+      "en": "Weng Chang-liang",
+      "note": "Former Chiayi County magistrate, Democratic Progressive Party."
+    },
+    {
+      "zh": "王義川",
+      "pinyin": "wáng yì chuān",
+      "zhuyin": "ㄨㄤˊ ㄧˋ ㄔㄨㄢ",
+      "en": "Wang I-chuan",
+      "note": "At-large legislator, Democratic Progressive Party."
+    },
+    {
+      "zh": "徵召",
+      "pinyin": "zhēng zhào",
+      "zhuyin": "ㄓㄥ ㄓㄠˋ",
+      "en": "to draft (a candidate)",
+      "note": "When a party's leadership picks a candidate directly instead of holding a primary."
+    },
+    {
+      "zh": "黃國昌",
+      "pinyin": "huáng guó chāng",
+      "zhuyin": "ㄏㄨㄤˊ ㄍㄨㄛˊ ㄔㄤ",
+      "en": "Huang Kuo-chang",
+      "note": "Chairman of the Taiwan People's Party."
+    },
+    {
+      "zh": "民眾黨",
+      "pinyin": "mín zhòng dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄓㄨㄥˋ ㄉㄤˇ",
+      "en": "Taiwan People's Party",
+      "note": "The smaller opposition party, founded by Ko Wen-je."
+    },
+    {
+      "zh": "賴銀柱",
+      "pinyin": "lài yín zhù",
+      "zhuyin": "ㄌㄞˋ ㄧㄣˊ ㄓㄨˋ",
+      "en": "Lai Yin-chu",
+      "note": "Deputy chairman of the Taiwan People's Party's Changhua branch."
+    },
+    {
+      "zh": "吳皇昇",
+      "pinyin": "wú huáng shēng",
+      "zhuyin": "ㄨˊ ㄏㄨㄤˊ ㄕㄥ",
+      "en": "Wu Huang-sheng",
+      "note": "Policy chief of the Taiwan People's Party and former Taichung press chief."
+    },
+    {
+      "zh": "鍾東錦",
+      "pinyin": "Zhōng Dōngjǐn",
+      "zhuyin": "ㄓㄨㄥ ㄉㄨㄥ ㄐㄧㄣˇ",
+      "en": "Chung Tung-chin",
+      "note": "Kuomintang magistrate of Miaoli County."
+    },
+    {
+      "zh": "聯合執政",
+      "pinyin": "lián hé zhí zhèng",
+      "zhuyin": "ㄌㄧㄢˊ ㄏㄜˊ ㄓˊ ㄓㄥˋ",
+      "en": "joint governance",
+      "note": "Governing in coalition; floated for a Kuomintang–Taiwan People's Party government."
+    },
+    {
+      "zh": "情勒",
+      "pinyin": "qíng lè",
+      "zhuyin": "ㄑㄧㄥˊ ㄌㄜˋ",
+      "en": "emotional blackmail",
+      "note": "Short for 情緒勒索; a common political insult for pressuring someone through guilt."
+    },
+    {
+      "zh": "柯文哲",
+      "pinyin": "kē wén zhé",
+      "zhuyin": "ㄎㄜ ㄨㄣˊ ㄓㄜˊ",
+      "en": "Ko Wen-je",
+      "note": "Founding chairman of the Taiwan People's Party and former mayor of Taipei."
+    },
+    {
+      "zh": "李四川",
+      "pinyin": "lǐ sì chuān",
+      "zhuyin": "ㄌㄧˇ ㄙˋ ㄔㄨㄢ",
+      "en": "Lee Shu-chuan",
+      "note": "Kuomintang mayor of New Taipei."
+    },
+    {
+      "zh": "侯友宜",
+      "pinyin": "hóu yǒu yí",
+      "zhuyin": "ㄏㄡˊ ㄧㄡˇ ㄧˊ",
+      "en": "Hou Yu-ih",
+      "note": "Former Kuomintang mayor of New Taipei."
+    },
+    {
+      "zh": "林俊憲",
+      "pinyin": "Lín Jùnxiàn",
+      "zhuyin": "ㄌㄧㄣˊ ㄐㄩㄣˋ ㄒㄧㄢˋ",
+      "en": "Lin Chun-hsien",
+      "note": "Democratic Progressive Party legislator."
+    },
+    {
+      "zh": "藍白合",
+      "pinyin": "lán bái hé",
+      "zhuyin": "ㄌㄢˊ ㄅㄞˊ ㄏㄜˊ",
+      "en": "blue-white cooperation",
+      "note": "Cooperation between the Kuomintang (blue) and the Taiwan People's Party (white)."
+    },
+    {
+      "zh": "陳家琪",
+      "pinyin": "chén jiā qí",
+      "zhuyin": "ㄔㄣˊ ㄐㄧㄚ ㄑㄧˊ",
+      "en": "Chen Chia-chi",
+      "note": "Kuomintang local councilor."
+    }
+  ],
+  "chart": null
+}

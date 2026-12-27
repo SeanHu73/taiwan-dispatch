@@ -1,0 +1,263 @@
+{
+  "id": "penghu-underwater-drone-beidou-antennas",
+  "date": "2026-12-27",
+  "beat": "cross-strait",
+  "headline": "Suspected Chinese underwater drone washes up in Penghu as Taiwan removes 47 antennas tied to China's BeiDou system",
+  "headline_zh": "澎湖海域發現疑似中國水下無人載具　海巡運回調查",
+  "context": "A Taiwanese defense think tank counts Chinese government ships near Taiwan this year at 3.4 times last year's level; Beijing ran a second maritime operation east of Taiwan Dec. 23-26.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Coast guard officers on a dawn beach patrol in Penghu found an orange, torpedo-shaped device on Dec. 27 that the 海巡署 (Coast Guard Administration) described as a suspected Chinese-made unmanned underwater vehicle (水下無人載具), the Central News Agency reported. [1][2]",
+        "Officers from the Zhuwan inspection post found it at 6 a.m. about 50 meters from a small pier near the Yuwengdao visitor center. The device is about five meters long and one meter wide, weighs about one metric ton, has a sheet-metal hull and cross-shaped tail fins, and bears the name 天和防務 (Tianhe Defense) of Xi'an, the coast guard's Penghu command said. Its hull was scratched, with paint chipped and rope tangled around it. [1][2] Focus Taiwan identified the company as Xi'an Tianhe Defense Technology, a listed Chinese firm. [2] The device will be sent to Taipei for examination, and national security and military authorities have been notified. [1][3] A coast guard officer in Penghu told PTS it might be a new type of underwater drone but that experts would have to confirm it. [3]",
+        "The same day the 國安局 (National Security Bureau) said that all 47 satellite positioning (衛星定位) antennas installed in Taiwan for Geodnet, a foreign company, had been removed as of Dec. 25. The bureau said Geodnet had recruited people on social media to set up base stations that collect precise location data and support China's 北斗 (BeiDou) navigation system. [4] Such stations raise positioning accuracy from meters to centimeters and may not be installed privately in Taiwan, United Daily News reported. [5] The 國家通訊傳播委員會 (National Communications Commission) and police visited each site the bureau identified; Taoyuan had the most, 11. [4] The bureau said the commission and customs would draw up an import control list, customs would review past imports of Chinese satellite antennas, and the 調查局 (Investigation Bureau) would look for illegal Chinese funding and networks that helped bring the equipment in. [4]",
+        "The 外交部 (Ministry of Foreign Affairs) condemned Chinese government ships for radioing two passing freighters east of Taiwan on Dec. 25, saying China was harassing navigation in waters Taiwan had peacefully administered for more than 70 years, and urged it to stop its gray-zone (灰色地帶) incursions. [6] PTS reported that China said its operation from Dec. 23 to 26 covered 1,075 nautical miles and checked 205 ships. [3]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "An analysis by the 國防安全研究院 (Institute for National Defense and Security Research) found that from January to November, Chinese government ships near Taiwan were counted 881 times, about 3.4 times as many as a year earlier, while Chinese military aircraft sorties fell about 48 percent, from 4,963 to 2,558, PTS reported. [7]",
+        "王定宇 (Wang Ting-yu), a 民進黨 (Democratic Progressive Party) legislator, said the waters off Penghu lie near the median line (海峽中線) of the Taiwan Strait and are crossed by Taiwan's Hai Kun submarine on deep-diving tests, and that the device might have been recording acoustic signatures or hydrographic data. [8]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "蘇紫雲 (Su Tzu-yun), a division director at the Institute for National Defense and Security Research, told the Liberty Times that Tianhe's underwater vehicles are mainly used for seabed mapping, that such data could serve amphibious landings, anti-submarine warfare or torpedo attacks, and that the find suggested frequent Chinese mapping in the strait, with more devices probably undetected. He urged an underwater listening network and anti-submarine nets at naval ports. [9]",
+        "林穎佑 (Lin Ying-yu), an associate professor at Tamkang University, told PTS that Chinese ships around Taiwan may be trying to learn the patterns of Taiwan's coast guard and navy and to gather hydrographic data. [3] The coast guard said it would make more use of radar and patrols and was developing low-lethality weapons with defense researchers, PTS reported. [3]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Officials have not confirmed who operated the device or what it was doing. Mr. Su told the Liberty Times it probably lost power after a fishing net fouled its propeller; a marine conservation volunteer told PTS it was likely tangled in floating debris. [3][9] The Liberty Times placed the find near the Penghu Cross-Sea Bridge, while CNA and United Daily News placed it by the Yuwengdao visitor center. [1][9][10]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "SETN, Liberty Times",
+      "text": "Stressed the intelligence threat, quoting a DPP legislator and a defense scholar who said the device was likely mapping the seabed for possible military use."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News",
+      "text": "Carried the news agency's factual account of the drone and the antenna removals without added commentary, alongside its own reporting on criticism of recent military promotions."
+    },
+    {
+      "camp": "independent",
+      "outlets": "CNA, Focus Taiwan, PTS",
+      "text": "Gave the coast guard's and the bureau's accounts; PTS linked the find to China's operation east of Taiwan and to coast guard countermeasures."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "澎湖海域發現疑似中國水下無人載具　海巡運回調查",
+      "title_en": "Suspected Chinese underwater drone found off Penghu; coast guard takes it for investigation",
+      "url": "https://www.cna.com.tw/news/asoc/202612270112.aspx",
+      "date": "2026-12-27"
+    },
+    {
+      "n": 2,
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Suspected Chinese-made underwater drone found on Penghu shore",
+      "title_en": "Suspected Chinese-made underwater drone found on Penghu shore",
+      "url": "https://focustaiwan.tw/society/202612270013",
+      "date": "2026-12-27"
+    },
+    {
+      "n": 3,
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "澎湖發現疑中製水下無人載具 海巡署：將送回台北鑑定",
+      "title_en": "Suspected Chinese underwater drone found in Penghu; coast guard to send it to Taipei",
+      "url": "https://news.pts.org.tw/article/841828",
+      "date": "2026-12-27"
+    },
+    {
+      "n": 4,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "國安局：全數移除全台47處支援中共北斗衛星定位天線",
+      "title_en": "Security bureau: all 47 antennas supporting China's BeiDou removed",
+      "url": "https://www.cna.com.tw/news/aipl/202612270069.aspx",
+      "date": "2026-12-27"
+    },
+    {
+      "n": 5,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "國安局會同NCC與警方 拆除全台47處私設衛星基準站",
+      "title_en": "Security bureau, NCC and police remove 47 privately installed satellite base stations",
+      "url": "https://udn.com/news/story/7314/9964515",
+      "date": "2026-12-27"
+    },
+    {
+      "n": 6,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "外交部：台灣管轄東部海域逾70年　中國破壞區域安全",
+      "title_en": "Foreign ministry: Taiwan has administered eastern waters for over 70 years; China undermines regional security",
+      "url": "https://www.cna.com.tw/news/aipl/202612270072.aspx",
+      "date": "2026-12-27"
+    },
+    {
+      "n": 7,
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "國防院分析共機擾台量減質變 進東部空域架次增37%",
+      "title_en": "Think tank: fewer Chinese military flights but more in eastern airspace",
+      "url": "https://news.pts.org.tw/article/841782",
+      "date": "2026-12-26"
+    },
+    {
+      "n": 8,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "澎湖驚見「中國水下無人載具」　王定宇示警：恐涉及蒐集情報需提高警覺",
+      "title_en": "Chinese underwater drone found in Penghu; Wang Ting-yu warns of intelligence gathering",
+      "url": "https://www.setn.com/news/1962415",
+      "date": "2026-12-27"
+    },
+    {
+      "n": 9,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "澎湖驚見中國水下無人機殘骸 學者曝用途、籲採兩做法應對",
+      "title_en": "Wreck of Chinese underwater drone found in Penghu; scholar explains its use and urges two responses",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5685170",
+      "date": "2026-12-27"
+    },
+    {
+      "n": 10,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "澎湖海域發現疑似大陸水下無人載具 海巡運回調查",
+      "title_en": "Suspected mainland underwater drone found off Penghu; coast guard investigates",
+      "url": "https://udn.com/news/story/10930/9964780",
+      "date": "2026-12-27"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "海巡署",
+      "pinyin": "hǎi xún shǔ",
+      "zhuyin": "ㄏㄞˇ ㄒㄩㄣˊ ㄕㄨˇ",
+      "en": "Coast Guard Administration",
+      "note": "Taiwan's coast guard agency."
+    },
+    {
+      "zh": "水下無人載具",
+      "pinyin": "shuǐ xià wú rén zài jù",
+      "zhuyin": "ㄕㄨㄟˇ ㄒㄧㄚˋ ㄨˊ ㄖㄣˊ ㄗㄞˋ ㄐㄩˋ",
+      "en": "unmanned underwater vehicle",
+      "note": "An underwater drone; literally 'underwater unmanned carrier'."
+    },
+    {
+      "zh": "天和防務",
+      "pinyin": "tiān hé fáng wù",
+      "zhuyin": "ㄊㄧㄢ ㄏㄜˊ ㄈㄤˊ ㄨˋ",
+      "en": "Tianhe Defense",
+      "note": "Xi'an Tianhe Defense Technology, a listed Chinese defense electronics company whose name was on the device."
+    },
+    {
+      "zh": "國安局",
+      "pinyin": "guó ān jú",
+      "zhuyin": "ㄍㄨㄛˊ ㄢ ㄐㄩˊ",
+      "en": "National Security Bureau",
+      "note": "Taiwan's main intelligence agency."
+    },
+    {
+      "zh": "衛星定位",
+      "pinyin": "wèi xīng dìng wèi",
+      "zhuyin": "ㄨㄟˋ ㄒㄧㄥ ㄉㄧㄥˋ ㄨㄟˋ",
+      "en": "satellite positioning",
+      "note": "Finding a location using navigation satellites such as GPS or BeiDou."
+    },
+    {
+      "zh": "北斗",
+      "pinyin": "běi dǒu",
+      "zhuyin": "ㄅㄟˇ ㄉㄡˇ",
+      "en": "BeiDou",
+      "note": "China's satellite navigation system, its counterpart to GPS."
+    },
+    {
+      "zh": "國家通訊傳播委員會",
+      "pinyin": "guó jiā tōng xùn chuán bō wěi yuán huì",
+      "zhuyin": "ㄍㄨㄛˊ ㄐㄧㄚ ㄊㄨㄥ ㄒㄩㄣˋ ㄔㄨㄢˊ ㄅㄛ ㄨㄟˇ ㄩㄢˊ ㄏㄨㄟˋ",
+      "en": "National Communications Commission",
+      "note": "Regulator of telecommunications and broadcasting, usually called the NCC."
+    },
+    {
+      "zh": "調查局",
+      "pinyin": "diào chá jú",
+      "zhuyin": "ㄉㄧㄠˋ ㄔㄚˊ ㄐㄩˊ",
+      "en": "Investigation Bureau",
+      "note": "A national investigative agency that handles espionage and major criminal cases."
+    },
+    {
+      "zh": "外交部",
+      "pinyin": "wàijiāobù",
+      "zhuyin": "ㄨㄞˋ ㄐㄧㄠ ㄅㄨˋ",
+      "en": "Ministry of Foreign Affairs",
+      "note": "Taiwan's foreign ministry."
+    },
+    {
+      "zh": "灰色地帶",
+      "pinyin": "huī sè dì dài",
+      "zhuyin": "ㄏㄨㄟ ㄙㄜˋ ㄉㄧˋ ㄉㄞˋ",
+      "en": "gray zone",
+      "note": "Pressure short of war, such as coast guard patrols and harassment, that Taiwan accuses China of using."
+    },
+    {
+      "zh": "國防安全研究院",
+      "pinyin": "guó fáng ān quán yán jiù yuàn",
+      "zhuyin": "ㄍㄨㄛˊ ㄈㄤˊ ㄢ ㄑㄩㄢˊ ㄧㄢˊ ㄐㄧㄡˋ ㄩㄢˋ",
+      "en": "Institute for National Defense and Security Research",
+      "note": "A government-funded defense think tank in Taipei."
+    },
+    {
+      "zh": "王定宇",
+      "pinyin": "Wáng Dìngyǔ",
+      "zhuyin": "ㄨㄤˊ ㄉㄧㄥˋ ㄩˇ",
+      "en": "Wang Ting-yu",
+      "note": "Democratic Progressive Party legislator."
+    },
+    {
+      "zh": "民進黨",
+      "pinyin": "mín jìn dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ",
+      "en": "Democratic Progressive Party",
+      "note": "The governing party."
+    },
+    {
+      "zh": "海峽中線",
+      "pinyin": "hǎi xiá zhōng xiàn",
+      "zhuyin": "ㄏㄞˇ ㄒㄧㄚˊ ㄓㄨㄥ ㄒㄧㄢˋ",
+      "en": "median line of the Taiwan Strait",
+      "note": "An informal dividing line down the middle of the Taiwan Strait."
+    },
+    {
+      "zh": "蘇紫雲",
+      "pinyin": "sū zǐ yún",
+      "zhuyin": "ㄙㄨ ㄗˇ ㄩㄣˊ",
+      "en": "Su Tzu-yun",
+      "note": "Division director at the Institute for National Defense and Security Research."
+    },
+    {
+      "zh": "林穎佑",
+      "pinyin": "lín yǐng yòu",
+      "zhuyin": "ㄌㄧㄣˊ ㄧㄥˇ ㄧㄡˋ",
+      "en": "Lin Ying-yu",
+      "note": "Associate professor of strategic studies at Tamkang University."
+    }
+  ],
+  "chart": null
+}
