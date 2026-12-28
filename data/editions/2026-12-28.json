@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-28",
+  "week": "2026-12-28",
+  "written_hour": 22,
+  "sentence": "Taiwan rejects Trump's reported claim that it is part of China, prosecutors search a Kuomintang legislator's offices, Huang Kuo-chang rules himself out for 2028, and the economy's red signal lasts a 12th month.",
+  "source_count": 75,
+  "blocked": [
+    "Liberty Times (news.ltn.com.tw, ec.ltn.com.tw) - HTTP 403 to direct requests; articles read only through a summarizing fetch tool",
+    "Taipei Times - front page listing read through the fetch tool; no article on the day's lead stories found",
+    "Reuters, AP, BBC and The Guardian - Guardian refused the fetch tool; searches found no Reuters, AP or BBC report on the day's stories; Nikkei Asia's Taiwan page had no item on them",
+    "TaiwanPlus - HTTP 403 (Access Denied)",
+    "SETN - category page returned no article links to the fetcher; FTV, Storm Media, The Reporter and CommonWealth not checked in this run"
+  ],
+  "audit": {
+    "checked": 152,
+    "corrected": 9,
+    "removed": 6
+  },
+  "stories": [
+    {
+      "id": "trump-texts-taiwan-is-china-chip-law",
+      "beat": "world",
+      "headline": "Taiwan rejects Trump's reported claim that it is part of China as he lets chip export curbs become law",
+      "headline_zh": "川普稱台灣是中國 外交部：錯誤言論無助台美確保AI領先地位",
+      "context": "Congress passed the Export Controls Modernization Act this month to curb advanced AI chip sales to China; President Trump has met Xi Jinping four times this year.",
+      "camps": [
+        "blue",
+        "independent",
+        "green"
+      ]
+    },
+    {
+      "id": "prosecutors-search-kmt-legislator-cheng-offices",
+      "beat": "politics",
+      "headline": "Prosecutors search a Kuomintang legislator's offices as the opposition accuses investigators of targeting it",
+      "headline_zh": "藍委鄭正鈐國會辦公室遭搜索　新北檢指揮偵辦",
+      "context": "Under law and past practice, prosecutors notify the Legislative Yuan before searching a lawmaker's office there, and details of investigations are kept confidential.",
+      "camps": [
+        "independent",
+        "blue",
+        "green"
+      ]
+    },
+    {
+      "id": "huang-kuo-chang-says-he-will-not-run-2028",
+      "beat": "politics",
+      "headline": "Huang Kuo-chang says he will not be on the 2028 ballot and presses the Kuomintang to name a candidate by March",
+      "headline_zh": "黃國昌：籲藍白明年3月推最強總統人選　我不會在選票上",
+      "context": "The Kuomintang and the Taiwan People's Party cooperate in the legislature, but disputes over local council speakerships have strained talks on a joint 2028 presidential ticket.",
+      "camps": [
+        "independent",
+        "blue",
+        "green"
+      ]
+    },
+    {
+      "id": "business-signal-red-12th-month-confidence-falls",
+      "beat": "economy",
+      "headline": "Taiwan's business-cycle signal stays red for a record 12th month as consumer confidence falls again",
+      "headline_zh": "景氣燈號連12紅創紀錄　國發會估明年成長溫和穩健",
+      "context": "The National Development Council's monthly signal scores nine indicators; red, for 38 to 45 points, means the economy is booming.",
+      "camps": [
+        "independent",
+        "blue",
+        "green"
+      ]
+    }
+  ]
+}

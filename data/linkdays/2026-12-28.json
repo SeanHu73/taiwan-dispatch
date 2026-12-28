@@ -1,0 +1,686 @@
+{
+  "date": "2026-12-28",
+  "week": "2026-12-28",
+  "summaries": {
+    "all": "The day's links cover Taiwan's response to President Trump's reported claim that Taiwan is China and the U.S. chip law, a prosecutors' search of a Kuomintang legislator's offices, the opposition's 2028 manoeuvring and by-election picks, and a record business-cycle reading. They also include the Tainan solar fraud verdicts, vote-buying indictments, Jan. 1 rule changes and several cybersecurity incidents.",
+    "world": "Taiwan's rebuttal of Mr. Trump's remarks, the chip export law's path to taking effect, and a U.S. lawmaker's visit.",
+    "politics": "The search of Cheng Cheng-chien's offices, Huang Kuo-chang's 2028 pledge, by-election nominations, the solar fraud verdicts, vote-buying indictments and Ko Wen-je's appeal.",
+    "economy": "The 12th straight red business-cycle signal, falling consumer confidence, the market reaction to the chip law and a string of cybersecurity breaches.",
+    "energy": "An acquittal for a former Energy Administration official in the Tainan solar case.",
+    "society": "Rules taking effect on Jan. 1, the Liuying derailment's unanswered emergency call and hospital working conditions.",
+    "cross-strait": "U.S. opposition to China's maritime operation east of Taiwan, removal of BeiDou-capable stations and a military reshuffle.",
+    "culture": "A Taipei Fine Arts Museum loan to Tate in 2027."
+  },
+  "links": [
+    {
+      "beat": "world",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "川普簡訊直言「台灣就是中國」 警告晶片管制恐引爆第三次世界大戰",
+      "title_en": "Trump text says outright 'Taiwan is China,' warns chip controls could set off World War III",
+      "url": "https://udn.com/news/story/6809/9965433",
+      "date": "2026-12-28",
+      "note": "Source for: Taiwan rejects Trump's reported claim that it is part of China as he lets chip export curbs become law"
+    },
+    {
+      "beat": "world",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "川普簡訊內容流出！稱台灣是中國一部分 晶片法案讓北京攻台無可避免",
+      "title_en": "Trump's text leaks: calls Taiwan part of China, says chip bill makes Beijing attack inevitable",
+      "url": "https://udn.com/news/story/6809/9965440",
+      "date": "2026-12-28",
+      "note": "Source for: Taiwan rejects Trump's reported claim that it is part of China as he lets chip export curbs become law"
+    },
+    {
+      "beat": "world",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "川普不簽署也不否決　AI晶片管制法案仍將於1/2生效",
+      "title_en": "Trump neither signs nor vetoes; AI chip control bill will still take effect Jan. 2",
+      "url": "https://www.cna.com.tw/news/aopl/202612280012.aspx",
+      "date": "2026-12-28",
+      "note": "Source for: Taiwan rejects Trump's reported claim that it is part of China as he lets chip export curbs become law"
+    },
+    {
+      "beat": "world",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "川普改口拒簽晶片管制法案　稱傷美中關係與美農民",
+      "title_en": "Trump reverses, refuses to sign chip control bill, saying it hurts U.S.-China ties and farmers",
+      "url": "https://www.cna.com.tw/news/aopl/202612280009.aspx",
+      "date": "2026-12-28",
+      "note": "Source for: Taiwan rejects Trump's reported claim that it is part of China as he lets chip export curbs become law"
+    },
+    {
+      "beat": "world",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "川普稱台灣是中國 外交部：錯誤言論無助台美確保AI領先地位",
+      "title_en": "Trump says Taiwan is China; foreign ministry: erroneous remarks do not help Taiwan and U.S. secure AI lead",
+      "url": "https://udn.com/news/story/6656/9965962",
+      "date": "2026-12-28",
+      "note": "Source for: Taiwan rejects Trump's reported claim that it is part of China as he lets chip export curbs become law"
+    },
+    {
+      "beat": "world",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "川普稱台灣是中國一部分 吳釗燮：台灣就是台灣",
+      "title_en": "Trump calls Taiwan part of China; Joseph Wu: Taiwan is Taiwan",
+      "url": "https://udn.com/news/story/6656/9967100",
+      "date": "2026-12-28",
+      "note": "Source for: Taiwan rejects Trump's reported claim that it is part of China as he lets chip export curbs become law"
+    },
+    {
+      "beat": "world",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "川普稱台灣是中國 王定宇：川普搞錯了！",
+      "title_en": "Trump says Taiwan is China; Wang Ting-yu: Trump got it wrong",
+      "url": "https://udn.com/news/story/6656/9965933",
+      "date": "2026-12-28",
+      "note": "Source for: Taiwan rejects Trump's reported claim that it is part of China as he lets chip export curbs become law"
+    },
+    {
+      "beat": "world",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "傳川普稱台灣是中國的 國民黨團：釋放嚴厲訊號、外交部應盡速了解",
+      "title_en": "Trump reportedly says Taiwan is China's; KMT caucus: a stern signal, foreign ministry should find out quickly",
+      "url": "https://udn.com/news/story/6656/9966476",
+      "date": "2026-12-28",
+      "note": "Source for: Taiwan rejects Trump's reported claim that it is part of China as he lets chip export curbs become law"
+    },
+    {
+      "beat": "world",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "回應川普最新涉台發文 陸外交部：這是中國人自己的事",
+      "title_en": "Responding to Trump's latest Taiwan post, Chinese foreign ministry: this is Chinese people's own business",
+      "url": "https://udn.com/news/story/7331/9966621",
+      "date": "2026-12-28",
+      "note": "Source for: Taiwan rejects Trump's reported claim that it is part of China as he lets chip export curbs become law"
+    },
+    {
+      "beat": "world",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台積電平盤　台股下跌169.68點收37870.34點",
+      "title_en": "TSMC flat; Taiwan stocks fall 169.68 points to close at 37,870.34",
+      "url": "https://www.cna.com.tw/news/afe/202612280108.aspx",
+      "date": "2026-12-28",
+      "note": "Source for: Taiwan rejects Trump's reported claim that it is part of China as he lets chip export curbs become law"
+    },
+    {
+      "beat": "world",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "川普不簽晶片管制法案 學者：對北京有交代 「護國神山」宣傳遇土石流",
+      "title_en": "Trump won't sign chip control bill; scholar: an account to Beijing, 'sacred mountain' message hit by a landslide",
+      "url": "https://udn.com/news/story/6656/9965843",
+      "date": "2026-12-28",
+      "note": "Source for: Taiwan rejects Trump's reported claim that it is part of China as he lets chip export curbs become law"
+    },
+    {
+      "beat": "world",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "川普拋「中國台灣」論！美學者：白送習近平大禮 將刺激國會挺台",
+      "title_en": "Trump floats 'China's Taiwan'; U.S. scholars: a free gift to Xi that will spur Congress to back Taiwan",
+      "url": "https://udn.com/news/story/6809/9965946",
+      "date": "2026-12-28",
+      "note": "Source for: Taiwan rejects Trump's reported claim that it is part of China as he lets chip export curbs become law"
+    },
+    {
+      "beat": "world",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "顏擇雅勸「台派川粉」該醒了！ 稱川普兩度傷害台灣 提醒認清1事實",
+      "title_en": "Yen urges pro-Taiwan Trump fans to wake up, says Trump has twice hurt Taiwan",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5685945",
+      "date": "2026-12-28",
+      "note": "Source for: Taiwan rejects Trump's reported claim that it is part of China as he lets chip export curbs become law"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "藍委鄭正鈐國會辦公室遭搜索　新北檢指揮偵辦",
+      "title_en": "KMT legislator Cheng Cheng-chien's office searched; New Taipei prosecutors direct the investigation",
+      "url": "https://www.cna.com.tw/news/asoc/202612280036.aspx",
+      "date": "2026-12-28",
+      "note": "Source for: Prosecutors search a Kuomintang legislator's offices as the opposition accuses investigators of targeting it"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "辦公室遭檢調搜索　鄭正鈐：還不曉得狀況",
+      "title_en": "Offices searched; Cheng Cheng-chien: I don't know what it's about yet",
+      "url": "https://www.cna.com.tw/news/aipl/202612280151.aspx",
+      "date": "2026-12-28",
+      "note": "Source for: Prosecutors search a Kuomintang legislator's offices as the opposition accuses investigators of targeting it"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "鄭正鈐國會辦公室遭搜索　立法院：對案情無所悉",
+      "title_en": "Cheng's legislative office searched; Legislative Yuan: we know nothing of the case",
+      "url": "https://www.cna.com.tw/news/aipl/202612280059.aspx",
+      "date": "2026-12-28",
+      "note": "Source for: Prosecutors search a Kuomintang legislator's offices as the opposition accuses investigators of targeting it"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "談辦公室被搜索…鄭正鈐現身立院：希望司法公正 不要變成政治的工具",
+      "title_en": "On the search, Cheng appears at legislature: hope the judiciary is fair and not a political tool",
+      "url": "https://udn.com/news/story/6656/9966470",
+      "date": "2026-12-28",
+      "note": "Source for: Prosecutors search a Kuomintang legislator's offices as the opposition accuses investigators of targeting it"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "鄭正鈐新竹服務處遭搜索未帶走文件？藍營主委籲檢調說清楚",
+      "title_en": "No documents taken from Cheng's Hsinchu office? KMT chapter head urges investigators to explain",
+      "url": "https://udn.com/news/story/6656/9966354",
+      "date": "2026-12-28",
+      "note": "Source for: Prosecutors search a Kuomintang legislator's offices as the opposition accuses investigators of targeting it"
+    },
+    {
+      "beat": "politics",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "國會辦公室、服務處遭搜索 鄭正鈐：不了解狀況",
+      "title_en": "Legislative and constituency offices searched; Cheng: I don't understand the situation",
+      "url": "https://news.pts.org.tw/article/842031",
+      "date": "2026-12-28",
+      "note": "Source for: Prosecutors search a Kuomintang legislator's offices as the opposition accuses investigators of targeting it"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "柯美蘭政治獻金遭查核　柯文哲質疑監察院針對特定人士",
+      "title_en": "Ko Mei-lan's political donations audited; Ko Wen-je says Control Yuan is targeting specific people",
+      "url": "https://www.cna.com.tw/news/aipl/202612280249.aspx",
+      "date": "2026-12-28",
+      "note": "Source for: Prosecutors search a Kuomintang legislator's offices as the opposition accuses investigators of targeting it"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "遭指政治追殺柯美蘭　監院：純屬無端揣測",
+      "title_en": "Accused of a political hunt against Ko Mei-lan, Control Yuan: groundless speculation",
+      "url": "https://www.cna.com.tw/news/aipl/202612280195.aspx",
+      "date": "2026-12-28",
+      "note": "Source for: Prosecutors search a Kuomintang legislator's offices as the opposition accuses investigators of targeting it"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "【重磅快評】柯美蘭、鄭正鈐雙雙遭查 風城山雨欲來？",
+      "title_en": "Commentary: Ko Mei-lan and Cheng Cheng-chien both investigated; a storm coming in Hsinchu?",
+      "url": "https://udn.com/news/story/11091/9966988",
+      "date": "2026-12-28",
+      "note": "Source for: Prosecutors search a Kuomintang legislator's offices as the opposition accuses investigators of targeting it"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "檢調搜索鄭正鈐辦公室 藍委急退群組",
+      "title_en": "Investigators search Cheng Cheng-chien's office; KMT legislators hurriedly leave group chat",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5686107",
+      "date": "2026-12-28",
+      "note": "Source for: Prosecutors search a Kuomintang legislator's offices as the opposition accuses investigators of targeting it"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "黃國昌：籲藍白明年3月推最強總統人選　我不會在選票上",
+      "title_en": "Huang Kuo-chang urges blue and white to name strongest presidential candidates next March: I won't be on the ballot",
+      "url": "https://www.cna.com.tw/news/aipl/202612280150.aspx",
+      "date": "2026-12-28",
+      "note": "Source for: Huang Kuo-chang says he will not be on the 2028 ballot and presses the Kuomintang to name a candidate by March"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "盧秀燕拋在野聯合執政 黃國昌認同喊話國民黨明年3月共推最強總統人選",
+      "title_en": "Lu Shiow-yen floats opposition joint governance; Huang agrees, urges KMT to name strongest candidate together next March",
+      "url": "https://udn.com/news/story/125082/9966276",
+      "date": "2026-12-28",
+      "note": "Source for: Huang Kuo-chang says he will not be on the 2028 ballot and presses the Kuomintang to name a candidate by March"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "民眾黨立委補選　徵召吳皇昇選台中、賴銀柱拚彰化",
+      "title_en": "TPP by-elections: Wu Huang-sheng drafted for Taichung, Lai Yin-chu for Changhua",
+      "url": "https://www.cna.com.tw/news/aipl/202612280034.aspx",
+      "date": "2026-12-28",
+      "note": "Source for: Huang Kuo-chang says he will not be on the 2028 ballot and presses the Kuomintang to name a candidate by March"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "國民黨團民調：42.6%支持2028換黨做　35%盼綠續執政",
+      "title_en": "KMT caucus poll: 42.6% back a change of party in 2028, 35% want DPP to stay",
+      "url": "https://www.cna.com.tw/news/aipl/202612280095.aspx",
+      "date": "2026-12-28",
+      "note": "Source for: Huang Kuo-chang says he will not be on the 2028 ballot and presses the Kuomintang to name a candidate by March"
+    },
+    {
+      "beat": "politics",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "指全民對死刑爭議憤怒 盧秀燕：2028擬再提反廢死公投",
+      "title_en": "Saying the public is angry over death penalty dispute, Lu Shiow-yen plans new anti-abolition referendum in 2028",
+      "url": "https://news.pts.org.tw/article/842025",
+      "date": "2026-12-28",
+      "note": "Source for: Huang Kuo-chang says he will not be on the 2028 ballot and presses the Kuomintang to name a candidate by March"
+    },
+    {
+      "beat": "politics",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "黃國昌喊話藍別僥倖！選2028「趨近0」不是零：我們一定有人",
+      "title_en": "Huang tells KMT not to count on luck: chance of running in 2028 'approaching zero' but not zero",
+      "url": "https://news.tvbs.com.tw/politics/4069539",
+      "date": "2026-12-23",
+      "note": "Source for: Huang Kuo-chang says he will not be on the 2028 ballot and presses the Kuomintang to name a candidate by March"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "2028「願意禮讓」侯友宜韓國瑜？盧秀燕：陳學聖意見不代表我",
+      "title_en": "Willing to yield to Hou Yu-ih and Han Kuo-yu in 2028? Lu Shiow-yen: Chen Hsueh-sheng's view is not mine",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5686180",
+      "date": "2026-12-28",
+      "note": "Source for: Huang Kuo-chang says he will not be on the 2028 ballot and presses the Kuomintang to name a candidate by March"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "黃國昌拋2028總統大選藍白比民調　白挑戰綠現任區域立委",
+      "title_en": "Huang proposes blue-white poll to pick 2028 presidential candidate; TPP to challenge DPP district incumbents",
+      "url": "https://cna.com.tw/news/aipl/202612070149.aspx",
+      "date": "2026-12-07",
+      "note": "Source for: Huang Kuo-chang says he will not be on the 2028 ballot and presses the Kuomintang to name a candidate by March"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "景氣燈號連12紅創紀錄　國發會估明年成長溫和穩健",
+      "title_en": "Business signal red for record 12th month; NDC expects moderate, steady growth next year",
+      "url": "https://www.cna.com.tw/news/afe/202612280232.aspx",
+      "date": "2026-12-28",
+      "note": "Source for: Taiwan's business-cycle signal stays red for a record 12th month as consumer confidence falls again"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "11月景氣燈號連12紅　持續刷新史上最長紅燈紀錄",
+      "title_en": "November signal red for 12th straight month, extending longest red-light record",
+      "url": "https://www.cna.com.tw/news/afe/202612280167.aspx",
+      "date": "2026-12-28",
+      "note": "Source for: Taiwan's business-cycle signal stays red for a record 12th month as consumer confidence falls again"
+    },
+    {
+      "beat": "economy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "續破紀錄！景氣燈號連12紅 國發會估明年出口雙位數成長",
+      "title_en": "Another record: signal red 12 months running; NDC expects double-digit export growth next year",
+      "url": "https://udn.com/news/story/7238/9966711",
+      "date": "2026-12-28",
+      "note": "Source for: Taiwan's business-cycle signal stays red for a record 12th month as consumer confidence falls again"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "國發會：景氣燈號連12紅 國發會看好明年出口雙位數成長",
+      "title_en": "NDC: signal red 12 months in a row; NDC upbeat on double-digit export growth next year",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686242",
+      "date": "2026-12-28",
+      "note": "Source for: Taiwan's business-cycle signal stays red for a record 12th month as consumer confidence falls again"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "股災拖累消費者信心指數連3降　學者揭明年AI出口2變數",
+      "title_en": "Stock slump drags consumer confidence down for third month; scholar names two risks to AI exports next year",
+      "url": "https://www.cna.com.tw/news/afe/202612280100.aspx",
+      "date": "2026-12-28",
+      "note": "Source for: Taiwan's business-cycle signal stays red for a record 12th month as consumer confidence falls again"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "台經中心示警：美國晶片法案上路 恐衝擊我對東南亞出口",
+      "title_en": "Research center warns U.S. chip law could hit Taiwan's exports to Southeast Asia",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686286",
+      "date": "2026-12-28",
+      "note": "Source for: Taiwan's business-cycle signal stays red for a record 12th month as consumer confidence falls again"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台南小二甲光電弊案　前經發局長陳凱凌一審判5年10月",
+      "title_en": "Tainan 'small two-hectare' solar fraud case: former economic development director Chen Kai-ling sentenced to 5 years 10 months at first trial",
+      "url": "https://www.cna.com.tw/news/asoc/202612280244.aspx",
+      "date": "2026-12-28",
+      "note": "The Tainan District Court convicted 13 people over 74 solar sites approved with backdated land consents."
+    },
+    {
+      "beat": "energy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "光電弊案前能源局官員一審無罪　經濟部：相信司法",
+      "title_en": "Former Energy Administration official acquitted at first trial in solar case; Economics Ministry: we trust the judiciary",
+      "url": "https://www.cna.com.tw/news/afe/202612280275.aspx",
+      "date": "2026-12-28",
+      "note": "The former ministry division head was acquitted for lack of evidence in the same solar case."
+    },
+    {
+      "beat": "politics",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "陳凱凌涉光電弊案判5年10月 力暘總裁古盛煇4年6月",
+      "title_en": "Chen Kai-ling sentenced to 5 years 10 months in solar case; Li Yang group chairman Ku Sheng-hui 4 years 6 months",
+      "url": "https://news.pts.org.tw/article/842021",
+      "date": "2026-12-28",
+      "note": "Public broadcaster's account of the solar verdict, with the Tainan city government's response."
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "2027元旦新制一次看　育兒留停放寬、最低工資調漲至3萬900元",
+      "title_en": "New rules from New Year's Day 2027: looser parental leave, minimum wage raised to NT$30,900",
+      "url": "https://www.cna.com.tw/news/ahel/202612285002.aspx",
+      "date": "2026-12-28",
+      "note": "Roundup of rules taking effect on Jan. 1, from wages to leave and welfare."
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "衛福元旦新制　兒少成長津貼撥專戶、3次免費心理諮商下修至12歲",
+      "title_en": "Health and welfare rules from New Year's Day: child growth allowance paid to dedicated accounts, free counseling extended down to age 12",
+      "url": "https://www.cna.com.tw/news/ahel/202612280088.aspx",
+      "date": "2026-12-28",
+      "note": "Health ministry changes taking effect on Jan. 1."
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "元旦新制　放寬血癌、糖尿病「瘦瘦針」等用藥給付",
+      "title_en": "From New Year's Day, insurance covers more leukemia and diabetes drugs, including weight-loss injections",
+      "url": "https://www.cna.com.tw/news/ahel/202612280158.aspx",
+      "date": "2026-12-28",
+      "note": "National Health Insurance drug coverage changes from Jan. 1."
+    },
+    {
+      "beat": "world",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "美眾議員金映玉訪台　將接受總統頒授大綬景星勳章",
+      "title_en": "U.S. Representative Young Kim visits Taiwan, to receive Order of Brilliant Star with Grand Cordon from the president",
+      "url": "https://www.cna.com.tw/news/aipl/202612280229.aspx",
+      "date": "2026-12-28",
+      "note": "The chair of a House Asia subcommittee arrives for a visit and a presidential decoration."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "金門2議員當選人涉每票5000元賄選　金檢起訴提當選無效",
+      "title_en": "Two Kinmen councilors-elect accused of buying votes at NT$5,000 each; prosecutors indict and seek to void their election",
+      "url": "https://www.cna.com.tw/news/asoc/202612280251.aspx",
+      "date": "2026-12-28",
+      "note": "Kinmen prosecutors indict two newly elected councilors for vote buying."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "宜縣議員當選人黃士駿涉買票  遭羈押後起訴、15萬元交保",
+      "title_en": "Yilan councilor-elect Huang Shih-chun, detained over vote buying, indicted and released on NT$150,000 bail",
+      "url": "https://www.cna.com.tw/news/asoc/202612280226.aspx",
+      "date": "2026-12-28",
+      "note": "A Yilan councilor-elect who missed his swearing-in is indicted and bailed."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "民進黨立委補選協調小組29日再開會　30日中執會提名",
+      "title_en": "DPP by-election coordination group meets again on the 29th; Central Executive Committee to nominate on the 30th",
+      "url": "https://www.cna.com.tw/news/aipl/202612280269.aspx",
+      "date": "2026-12-28",
+      "note": "The governing party's timetable for naming by-election candidates."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "彰化立委補選　國民黨4人先民調再協調",
+      "title_en": "Changhua legislative by-election: KMT to poll four hopefuls, then negotiate",
+      "url": "https://www.cna.com.tw/news/aipl/202612280164.aspx",
+      "date": "2026-12-28",
+      "note": "The Kuomintang's method for choosing its Changhua by-election candidate."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "嘉義縣立委補選　蔡易餘、陳冠廷籲民進黨徵召翁章梁",
+      "title_en": "Chiayi County by-election: Tsai Yi-yu and Chen Kuan-ting urge DPP to draft Weng Chang-liang",
+      "url": "https://www.cna.com.tw/news/aipl/202612280139.aspx",
+      "date": "2026-12-28",
+      "note": "Democratic Progressive Party figures back a candidate for the Chiayi County seat."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "京華城等案二審　柯文哲請求解除科技監控",
+      "title_en": "Core Pacific City appeal: Ko Wen-je asks court to lift electronic monitoring",
+      "url": "https://www.cna.com.tw/news/asoc/202612280240.aspx",
+      "date": "2026-12-28",
+      "note": "Ko Wen-je's High Court hearing on his bail conditions."
+    },
+    {
+      "beat": "politics",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "高院今傳訊柯文哲 審酌是否將延長監控",
+      "title_en": "High Court questions Ko Wen-je on whether to extend monitoring",
+      "url": "https://news.pts.org.tw/article/842030",
+      "date": "2026-12-28",
+      "note": "Public broadcaster on the same hearing and co-defendant Ying Hsiao-wei's defense."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "謝啟大指法官收錢　法官協會籲提事證勿中傷司法",
+      "title_en": "Hsieh Chi-ta says judges took money; judges' association urges her to produce evidence and not smear the judiciary",
+      "url": "https://www.cna.com.tw/news/asoc/202612280255.aspx",
+      "date": "2026-12-28",
+      "note": "A former legislator's remark at a legislative hearing draws a rebuke from judges."
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台鐵：1933正常　車廂緊急通話未接通原因待查",
+      "title_en": "Taiwan Railways: 1933 hotline working normally; why the carriage emergency call went unanswered still under investigation",
+      "url": "https://www.cna.com.tw/news/ahel/202612280284.aspx",
+      "date": "2026-12-28",
+      "note": "Follow-up on the unanswered emergency call in the Dec. 26 Liuying derailment."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "美國反對中國在台灣以東海域「執法」批北京刻意脅迫",
+      "title_en": "U.S. opposes China's 'law enforcement' in waters east of Taiwan, criticizes Beijing for deliberate coercion",
+      "url": "https://www.cna.com.tw/news/aipl/202612280023.aspx",
+      "date": "2026-12-28",
+      "note": "The State Department responds to China's Dec. 23-26 maritime operation."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "國安局：部分衛星定位站鄰近軍事營區　將強化通報機制",
+      "title_en": "National Security Bureau: some satellite positioning stations were near military camps; reporting will be tightened",
+      "url": "https://www.cna.com.tw/news/aipl/202612280028.aspx",
+      "date": "2026-12-28",
+      "note": "The bureau says all 47 BeiDou-capable stations are gone and it will check near bases."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "國軍高階將領履新　顧立雄勉訓練是部隊核心任務",
+      "title_en": "Senior military commanders take up new posts; Wellington Koo says training is the core task of the forces",
+      "url": "https://www.cna.com.tw/news/aipl/202612280260.aspx",
+      "date": "2026-12-28",
+      "note": "The defense minister presides over a reshuffle of senior commanders."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "港澳生評點制留台核准率逾93%　陸委會：5年新高",
+      "title_en": "Approval rate for Hong Kong and Macau students staying in Taiwan under points system tops 93%; MAC: five-year high",
+      "url": "https://www.cna.com.tw/news/acn/202612280276.aspx",
+      "date": "2026-12-28",
+      "note": "Mainland Affairs Council figures on Hong Kong and Macau graduates."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "封關倒數成交量急凍　新台幣小升收33.031元",
+      "title_en": "Trading volume freezes as year-end nears; Taiwan dollar edges up to close at 33.031",
+      "url": "https://www.cna.com.tw/news/afe/202612280236.aspx",
+      "date": "2026-12-28",
+      "note": "Currency and market close on Monday."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "Megaspeed在新加坡遭控2罪　涉轉移逾53億元伺服器",
+      "title_en": "Megaspeed charged on two counts in Singapore over transfer of more than NT$5.3 billion in servers",
+      "url": "https://www.cna.com.tw/news/aopl/202612280068.aspx",
+      "date": "2026-12-28",
+      "note": "Singapore prosecution tied to AI servers that included Taiwanese-made equipment."
+    },
+    {
+      "beat": "economy",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "一週5科技廠發生資安事件 數發部：各事件是否相關待調查",
+      "title_en": "Five tech companies hit by cybersecurity incidents in a week; digital ministry: whether they are linked is under investigation",
+      "url": "https://news.pts.org.tw/article/842026",
+      "date": "2026-12-28",
+      "note": "A run of breaches at Taiwanese technology firms."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "政府網路攻防演練揪出近400個弱點　資安署揭5大風險",
+      "title_en": "Government cyber drill finds nearly 400 weaknesses; cybersecurity agency lists five major risks",
+      "url": "https://www.cna.com.tw/news/afe/202612280287.aspx",
+      "date": "2026-12-28",
+      "note": "Results of a national red-team exercise."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "經部布局矽光子關鍵技術　目標2031年市占率提升至5成",
+      "title_en": "Economics ministry lays out silicon photonics plan, aiming for 50% market share by 2031",
+      "url": "https://www.cna.com.tw/news/afe/202612280092.aspx",
+      "date": "2026-12-28",
+      "note": "Industrial policy for the next generation of chip interconnects."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "預售屋解約壓力浮現　台中七期近500件居重劃區之冠",
+      "title_en": "Pre-sale home cancellations mount; Taichung's 7th redevelopment zone leads with nearly 500",
+      "url": "https://www.cna.com.tw/news/afe/202612280298.aspx",
+      "date": "2026-12-28",
+      "note": "Signs of strain in the presale housing market."
+    },
+    {
+      "beat": "world",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "早安世界》台灣超越中國成美國第3大進口來源　近一年達9.7兆元",
+      "title_en": "Morning world: Taiwan overtakes China as third-largest source of U.S. imports, NT$9.7 trillion over the past year",
+      "url": "https://www.cna.com.tw/news/ahel/202612285001.aspx",
+      "date": "2026-12-28",
+      "note": "Trade figures showing Taiwan's rise among U.S. suppliers."
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "長榮航空年終獎金6個月  工會：失望",
+      "title_en": "EVA Air pays six months' year-end bonus; union: disappointed",
+      "url": "https://www.cna.com.tw/news/ahel/202612280259.aspx",
+      "date": "2026-12-28",
+      "note": "Airline bonus dispute."
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台大年輕醫師不幸事件　院長院內信籲主管多一分理解",
+      "title_en": "Death of a young National Taiwan University Hospital doctor: superintendent's letter urges supervisors to show more understanding",
+      "url": "https://www.cna.com.tw/news/ahel/202612280162.aspx",
+      "date": "2026-12-28",
+      "note": "Hospital response to a young doctor's death and working conditions."
+    },
+    {
+      "beat": "culture",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "北美館藏齊白石、劉國松等作  2027赴英國泰德美術館展出",
+      "title_en": "Taipei Fine Arts Museum works by Qi Baishi, Liu Kuo-sung and others to be shown at Tate in 2027",
+      "url": "https://www.cna.com.tw/news/acul/202612280186.aspx",
+      "date": "2026-12-28",
+      "note": "A loan exhibition from the Taipei museum to Britain."
+    }
+  ]
+}

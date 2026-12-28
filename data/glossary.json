@@ -63,7 +63,8 @@
       "stories": [
         "2026-11-27--china-interference-warnings-election-eve",
         "2026-12-19--trump-calls-taiwan-chips-made-in-china",
-        "2026-12-26--china-ends-second-east-taiwan-operation"
+        "2026-12-26--china-ends-second-east-taiwan-operation",
+        "2026-12-28--trump-texts-taiwan-is-china-chip-law"
       ]
     },
     "中宣部": {
@@ -178,7 +179,10 @@
         "2026-12-25--lu-shiow-yen-booed-at-taichung-handover",
         "2026-12-26--chiang-rules-out-2028-run-kmt-urged-to-name-nominee",
         "2026-12-27--by-election-lineups-lu-floats-coalition",
-        "2026-12-27--kinmen-health-chief-chinese-degrees"
+        "2026-12-27--kinmen-health-chief-chinese-degrees",
+        "2026-12-28--huang-kuo-chang-says-he-will-not-run-2028",
+        "2026-12-28--prosecutors-search-kmt-legislator-cheng-offices",
+        "2026-12-28--trump-texts-taiwan-is-china-chip-law"
       ]
     },
     "傅崐萁": {
@@ -358,7 +362,8 @@
       "note": "National Development Council, the cabinet planning agency.",
       "first_seen": "2026-11-27",
       "stories": [
-        "2026-11-27--dgbas-raises-2026-growth-forecast"
+        "2026-11-27--dgbas-raises-2026-growth-forecast",
+        "2026-12-28--business-signal-red-12th-month-confidence-falls"
       ]
     },
     "上修": {
@@ -440,7 +445,8 @@
       "note": "The National Development Council's monthly color-coded indicator; red means booming.",
       "first_seen": "2026-11-27",
       "stories": [
-        "2026-11-27--dgbas-raises-2026-growth-forecast"
+        "2026-11-27--dgbas-raises-2026-growth-forecast",
+        "2026-12-28--business-signal-red-12th-month-confidence-falls"
       ]
     },
     "普發現金": {
@@ -522,7 +528,10 @@
         "2026-12-27--by-election-lineups-lu-floats-coalition",
         "2026-12-27--kinmen-health-chief-chinese-degrees",
         "2026-12-27--liuying-derailment-drag-marks",
-        "2026-12-27--penghu-underwater-drone-beidou-antennas"
+        "2026-12-27--penghu-underwater-drone-beidou-antennas",
+        "2026-12-28--huang-kuo-chang-says-he-will-not-run-2028",
+        "2026-12-28--prosecutors-search-kmt-legislator-cheng-offices",
+        "2026-12-28--trump-texts-taiwan-is-china-chip-law"
       ]
     },
     "蔣萬安": {
@@ -596,7 +605,8 @@
         "2026-12-23--kmt-councilors-reject-sharing-taipei-speakership",
         "2026-12-25--lu-shiow-yen-booed-at-taichung-handover",
         "2026-12-26--chiang-rules-out-2028-run-kmt-urged-to-name-nominee",
-        "2026-12-27--by-election-lineups-lu-floats-coalition"
+        "2026-12-27--by-election-lineups-lu-floats-coalition",
+        "2026-12-28--huang-kuo-chang-says-he-will-not-run-2028"
       ]
     },
     "朱立倫": {
@@ -655,7 +665,9 @@
         "2026-12-25--kmt-wins-most-speakerships-but-loses-keelung",
         "2026-12-26--chiang-rules-out-2028-run-kmt-urged-to-name-nominee",
         "2026-12-27--by-election-lineups-lu-floats-coalition",
-        "2026-12-27--liuying-derailment-drag-marks"
+        "2026-12-27--liuying-derailment-drag-marks",
+        "2026-12-28--huang-kuo-chang-says-he-will-not-run-2028",
+        "2026-12-28--prosecutors-search-kmt-legislator-cheng-offices"
       ]
     },
     "鄭麗文": {
@@ -686,7 +698,8 @@
         "2026-12-16--kmt-caucus-march-deadline-2028-nominee",
         "2026-12-21--keelung-councilors-quit-kmt-speaker-votes",
         "2026-12-21--prosecutors-appeal-tainan-police-killer-life-term",
-        "2026-12-26--chiang-rules-out-2028-run-kmt-urged-to-name-nominee"
+        "2026-12-26--chiang-rules-out-2028-run-kmt-urged-to-name-nominee",
+        "2026-12-28--huang-kuo-chang-says-he-will-not-run-2028"
       ]
     },
     "賴清德": {
@@ -1209,7 +1222,8 @@
         "2026-12-16--electricity-prices-unchanged-taipower-subsidy",
         "2026-12-17--ma-de-espionage-case-detention-court-clash",
         "2026-12-18--legislature-clears-early-funding-cash-handout",
-        "2026-12-22--lawmakers-agree-penalty-for-troops-pledging-loyalty-to-enemy"
+        "2026-12-22--lawmakers-agree-penalty-for-troops-pledging-loyalty-to-enemy",
+        "2026-12-28--prosecutors-search-kmt-legislator-cheng-offices"
       ]
     },
     "全國廢核行動平台": {
@@ -1710,7 +1724,8 @@
         "2026-12-13--xi-heads-to-miami-taiwan-arms-package",
         "2026-12-16--taipei-rejects-xinhua-trump-xi-account",
         "2026-12-18--us-disputes-beijing-account-trump-taiwan-remarks",
-        "2026-12-19--trump-calls-taiwan-chips-made-in-china"
+        "2026-12-19--trump-calls-taiwan-chips-made-in-china",
+        "2026-12-28--trump-texts-taiwan-is-china-chip-law"
       ]
     },
     "王智盛": {
@@ -1744,7 +1759,8 @@
       "note": "Professor of diplomacy at National Chengchi University.",
       "first_seen": "2026-11-28",
       "stories": [
-        "2026-11-28--china-weibo-limits-taiwan-election-talk"
+        "2026-11-28--china-weibo-limits-taiwan-election-talk",
+        "2026-12-28--trump-texts-taiwan-is-china-chip-law"
       ]
     },
     "政治大學": {
@@ -1754,7 +1770,8 @@
       "note": "National Chengchi University, in Taipei.",
       "first_seen": "2026-11-28",
       "stories": [
-        "2026-11-28--china-weibo-limits-taiwan-election-talk"
+        "2026-11-28--china-weibo-limits-taiwan-election-talk",
+        "2026-12-28--trump-texts-taiwan-is-china-chip-law"
       ]
     },
     "限流": {
@@ -2239,7 +2256,8 @@
         "2026-12-23--opposition-vigil-sets-lai-deadline-on-death-penalty",
         "2026-12-24--tpp-backs-kmt-speaker-but-runs-own-deputy-in-taipei",
         "2026-12-27--by-election-lineups-lu-floats-coalition",
-        "2026-12-27--liuying-derailment-drag-marks"
+        "2026-12-27--liuying-derailment-drag-marks",
+        "2026-12-28--huang-kuo-chang-says-he-will-not-run-2028"
       ]
     },
     "法務部": {
@@ -2298,7 +2316,8 @@
         "2026-12-16--kmt-caucus-march-deadline-2028-nominee",
         "2026-12-18--legislature-clears-early-funding-cash-handout",
         "2026-12-26--chiang-rules-out-2028-run-kmt-urged-to-name-nominee",
-        "2026-12-27--by-election-lineups-lu-floats-coalition"
+        "2026-12-27--by-election-lineups-lu-floats-coalition",
+        "2026-12-28--huang-kuo-chang-says-he-will-not-run-2028"
       ]
     },
     "議員席次": {
@@ -2579,7 +2598,8 @@
         "2026-12-07--huang-kuo-chang-poll-plan-2028",
         "2026-12-13--parties-regroup-after-local-elections",
         "2026-12-19--tpp-secretary-general-new-taipei-deputy-mayor",
-        "2026-12-27--by-election-lineups-lu-floats-coalition"
+        "2026-12-27--by-election-lineups-lu-floats-coalition",
+        "2026-12-28--prosecutors-search-kmt-legislator-cheng-offices"
       ]
     },
     "戴錫欽": {
@@ -2808,7 +2828,8 @@
         "2026-12-04--taiex-falls-record-november-outflows",
         "2026-12-05--nvidia-reexamines-taiwan-shipments",
         "2026-12-05--tsmc-arizona-fifth-fab-trump-figure",
-        "2026-12-10--nvidia-filing-taiwan-customer-review"
+        "2026-12-10--nvidia-filing-taiwan-customer-review",
+        "2026-12-28--business-signal-red-12th-month-confidence-falls"
       ]
     },
     "聽證會": {
@@ -3056,7 +3077,8 @@
         "2026-12-24--tpp-backs-kmt-speaker-but-runs-own-deputy-in-taipei",
         "2026-12-25--kmt-wins-most-speakerships-but-loses-keelung",
         "2026-12-26--chiang-rules-out-2028-run-kmt-urged-to-name-nominee",
-        "2026-12-27--by-election-lineups-lu-floats-coalition"
+        "2026-12-27--by-election-lineups-lu-floats-coalition",
+        "2026-12-28--huang-kuo-chang-says-he-will-not-run-2028"
       ]
     },
     "核三廠": {
@@ -4068,7 +4090,8 @@
         "2026-12-11--taiex-sixth-largest-drop-ai-financing",
         "2026-12-22--us-chip-export-bill-hits-taiwan-stocks",
         "2026-12-23--taiwan-stocks-drop-as-trump-questions-chip-bill",
-        "2026-12-24--taiwan-stocks-rebound-as-us-china-truce-extended"
+        "2026-12-24--taiwan-stocks-rebound-as-us-china-truce-extended",
+        "2026-12-28--business-signal-red-12th-month-confidence-falls"
       ]
     },
     "台積電": {
@@ -4131,7 +4154,8 @@
         "2026-12-10--nvidia-filing-taiwan-customer-review",
         "2026-12-17--taiwan-to-widen-chip-export-controls-smuggling-claims",
         "2026-12-19--us-blacklists-ten-taiwan-firms-chip-diversion",
-        "2026-12-25--trump-to-sign-chip-export-bill-beijing-threatens-response"
+        "2026-12-25--trump-to-sign-chip-export-bill-beijing-threatens-response",
+        "2026-12-28--business-signal-red-12th-month-confidence-falls"
       ]
     },
     "楊金龍": {
@@ -4690,7 +4714,9 @@
         "2026-12-16--kmt-caucus-march-deadline-2028-nominee",
         "2026-12-17--us-congress-passes-porcupine-act-f16v-arrivals",
         "2026-12-18--legislature-clears-early-funding-cash-handout",
-        "2026-12-20--tpp-taipei-deputy-speaker-bid-chiang-cabinet"
+        "2026-12-20--tpp-taipei-deputy-speaker-bid-chiang-cabinet",
+        "2026-12-28--prosecutors-search-kmt-legislator-cheng-offices",
+        "2026-12-28--trump-texts-taiwan-is-china-chip-law"
       ]
     },
     "朱鳳蓮": {
@@ -4797,7 +4823,8 @@
         "2026-12-18--legislature-clears-early-funding-cash-handout",
         "2026-12-21--prosecutors-appeal-tainan-police-killer-life-term",
         "2026-12-22--lawmakers-agree-penalty-for-troops-pledging-loyalty-to-enemy",
-        "2026-12-22--parties-weigh-life-without-parole-after-police-killings-ruling"
+        "2026-12-22--parties-weigh-life-without-parole-after-police-killings-ruling",
+        "2026-12-28--prosecutors-search-kmt-legislator-cheng-offices"
       ]
     },
     "蔡明芳": {
@@ -5328,7 +5355,8 @@
         "2026-12-16--taiwan-japan-economic-framework-arrangement",
         "2026-12-19--trump-calls-taiwan-chips-made-in-china",
         "2026-12-25--honduras-finishes-review-of-restoring-taiwan-ties",
-        "2026-12-27--penghu-underwater-drone-beidou-antennas"
+        "2026-12-27--penghu-underwater-drone-beidou-antennas",
+        "2026-12-28--trump-texts-taiwan-is-china-chip-law"
       ]
     },
     "黃帝穎": {
@@ -5353,7 +5381,8 @@
         "2026-12-14--kmt-nomination-timing-feud",
         "2026-12-22--parties-weigh-life-without-parole-after-police-killings-ruling",
         "2026-12-27--kinmen-health-chief-chinese-degrees",
-        "2026-12-27--penghu-underwater-drone-beidou-antennas"
+        "2026-12-27--penghu-underwater-drone-beidou-antennas",
+        "2026-12-28--trump-texts-taiwan-is-china-chip-law"
       ]
     },
     "副署": {
@@ -5683,7 +5712,8 @@
       "first_seen": "2026-12-05",
       "stories": [
         "2026-12-05--nvidia-reexamines-taiwan-shipments",
-        "2026-12-09--south-africa-lithuania-office-pressure"
+        "2026-12-09--south-africa-lithuania-office-pressure",
+        "2026-12-28--trump-texts-taiwan-is-china-chip-law"
       ]
     },
     "劉佩真": {
@@ -5975,7 +6005,8 @@
       "first_seen": "2026-12-06",
       "stories": [
         "2026-12-06--moea-weighs-wider-chip-export-controls",
-        "2026-12-15--growth-forecast-rate-rise-expected-stocks-fall"
+        "2026-12-15--growth-forecast-rate-rise-expected-stocks-fall",
+        "2026-12-28--trump-texts-taiwan-is-china-chip-law"
       ]
     },
     "實體清單": {
@@ -6589,7 +6620,8 @@
         "2026-12-09--kmt-tpp-2028-plans-by-election-rules",
         "2026-12-13--parties-regroup-after-local-elections",
         "2026-12-16--kmt-caucus-march-deadline-2028-nominee",
-        "2026-12-27--by-election-lineups-lu-floats-coalition"
+        "2026-12-27--by-election-lineups-lu-floats-coalition",
+        "2026-12-28--huang-kuo-chang-says-he-will-not-run-2028"
       ]
     },
     "徐國勇": {
@@ -7835,7 +7867,8 @@
       "stories": [
         "2026-12-13--xi-heads-to-miami-taiwan-arms-package",
         "2026-12-18--us-disputes-beijing-account-trump-taiwan-remarks",
-        "2026-12-25--trump-to-sign-chip-export-bill-beijing-threatens-response"
+        "2026-12-25--trump-to-sign-chip-export-bill-beijing-threatens-response",
+        "2026-12-28--trump-texts-taiwan-is-china-chip-law"
       ]
     },
     "謝鋒": {
@@ -9592,7 +9625,8 @@
       "note": "Taiwan government formula that the Republic of China (Taiwan) and the People's Republic of China are not part of each other.",
       "first_seen": "2026-12-19",
       "stories": [
-        "2026-12-19--trump-calls-taiwan-chips-made-in-china"
+        "2026-12-19--trump-calls-taiwan-chips-made-in-china",
+        "2026-12-28--trump-texts-taiwan-is-china-chip-law"
       ]
     },
     "台灣製造": {
@@ -10297,7 +10331,8 @@
       "note": "Kuomintang legislator.",
       "first_seen": "2026-12-21",
       "stories": [
-        "2026-12-21--prosecutors-appeal-tainan-police-killer-life-term"
+        "2026-12-21--prosecutors-appeal-tainan-police-killer-life-term",
+        "2026-12-28--huang-kuo-chang-says-he-will-not-run-2028"
       ]
     },
     "教化可能性": {
@@ -10500,7 +10535,8 @@
       "note": "Orders Taiwanese firms take from foreign buyers, reported monthly by the economics ministry.",
       "first_seen": "2026-12-22",
       "stories": [
-        "2026-12-22--us-chip-export-bill-hits-taiwan-stocks"
+        "2026-12-22--us-chip-export-bill-hits-taiwan-stocks",
+        "2026-12-28--business-signal-red-12th-month-confidence-falls"
       ]
     },
     "台指期": {
@@ -11308,7 +11344,8 @@
       "note": "Secretary-general of the National Security Council, a former foreign minister.",
       "first_seen": "2026-12-26",
       "stories": [
-        "2026-12-26--china-ends-second-east-taiwan-operation"
+        "2026-12-26--china-ends-second-east-taiwan-operation",
+        "2026-12-28--trump-texts-taiwan-is-china-chip-law"
       ]
     },
     "陳冠豪": {
@@ -11679,7 +11716,8 @@
       "note": "Deputy chairman of the Taiwan People's Party's Changhua branch.",
       "first_seen": "2026-12-27",
       "stories": [
-        "2026-12-27--by-election-lineups-lu-floats-coalition"
+        "2026-12-27--by-election-lineups-lu-floats-coalition",
+        "2026-12-28--huang-kuo-chang-says-he-will-not-run-2028"
       ]
     },
     "吳皇昇": {
@@ -11689,7 +11727,8 @@
       "note": "Policy chief of the Taiwan People's Party and former Taichung press chief.",
       "first_seen": "2026-12-27",
       "stories": [
-        "2026-12-27--by-election-lineups-lu-floats-coalition"
+        "2026-12-27--by-election-lineups-lu-floats-coalition",
+        "2026-12-28--huang-kuo-chang-says-he-will-not-run-2028"
       ]
     },
     "聯合執政": {
@@ -11699,7 +11738,8 @@
       "note": "Governing in coalition; floated for a Kuomintang–Taiwan People's Party government.",
       "first_seen": "2026-12-27",
       "stories": [
-        "2026-12-27--by-election-lineups-lu-floats-coalition"
+        "2026-12-27--by-election-lineups-lu-floats-coalition",
+        "2026-12-28--huang-kuo-chang-says-he-will-not-run-2028"
       ]
     },
     "情勒": {
@@ -11899,7 +11939,8 @@
       "note": "A national investigative agency that handles espionage and major criminal cases.",
       "first_seen": "2026-12-27",
       "stories": [
-        "2026-12-27--penghu-underwater-drone-beidou-antennas"
+        "2026-12-27--penghu-underwater-drone-beidou-antennas",
+        "2026-12-28--prosecutors-search-kmt-legislator-cheng-offices"
       ]
     },
     "灰色地帶": {
@@ -11940,6 +11981,256 @@
       "first_seen": "2026-12-27",
       "stories": [
         "2026-12-27--penghu-underwater-drone-beidou-antennas"
+      ]
+    },
+    "紅燈": {
+      "pinyin": "hóng dēng",
+      "zhuyin": "ㄏㄨㄥˊ ㄉㄥ",
+      "en": "red light",
+      "note": "The top reading of the business-cycle signal, meaning the economy is booming.",
+      "first_seen": "2026-12-28",
+      "stories": [
+        "2026-12-28--business-signal-red-12th-month-confidence-falls"
+      ]
+    },
+    "領先指標": {
+      "pinyin": "lǐng xiān zhǐ biāo",
+      "zhuyin": "ㄌㄧㄥˇ ㄒㄧㄢ ㄓˇ ㄅㄧㄠ",
+      "en": "leading indicators",
+      "note": "Measures meant to signal where the economy is heading in coming months.",
+      "first_seen": "2026-12-28",
+      "stories": [
+        "2026-12-28--business-signal-red-12th-month-confidence-falls"
+      ]
+    },
+    "陳美菊": {
+      "pinyin": "chén měi jú",
+      "zhuyin": "ㄔㄣˊ ㄇㄟˇ ㄐㄩˊ",
+      "en": "Chen Mei-chu",
+      "note": "Head of the National Development Council's economic development department.",
+      "first_seen": "2026-12-28",
+      "stories": [
+        "2026-12-28--business-signal-red-12th-month-confidence-falls"
+      ]
+    },
+    "資料中心": {
+      "pinyin": "zī liào zhōng xīn",
+      "zhuyin": "ㄗ ㄌㄧㄠˋ ㄓㄨㄥ ㄒㄧㄣ",
+      "en": "data center",
+      "note": "A facility full of servers; demand for them drives Taiwan's AI exports.",
+      "first_seen": "2026-12-28",
+      "stories": [
+        "2026-12-28--business-signal-red-12th-month-confidence-falls"
+      ]
+    },
+    "消費者信心指數": {
+      "pinyin": "xiāo fèi zhě xìn xīn zhǐ shù",
+      "zhuyin": "ㄒㄧㄠ ㄈㄟˋ ㄓㄜˇ ㄒㄧㄣˋ ㄒㄧㄣ ㄓˇ ㄕㄨˋ",
+      "en": "consumer confidence index",
+      "note": "A monthly survey of households' outlook, published by National Central University.",
+      "first_seen": "2026-12-28",
+      "stories": [
+        "2026-12-28--business-signal-red-12th-month-confidence-falls"
+      ]
+    },
+    "台經中心": {
+      "pinyin": "tái jīng zhōng xīn",
+      "zhuyin": "ㄊㄞˊ ㄐㄧㄥ ㄓㄨㄥ ㄒㄧㄣ",
+      "en": "Taiwan Economic Development Research Center",
+      "note": "National Central University's economic research center, not to be confused with the Taiwan Institute of Economic Research.",
+      "first_seen": "2026-12-28",
+      "stories": [
+        "2026-12-28--business-signal-red-12th-month-confidence-falls"
+      ]
+    },
+    "中央大學": {
+      "pinyin": "zhōng yāng dà xué",
+      "zhuyin": "ㄓㄨㄥ ㄧㄤ ㄉㄚˋ ㄒㄩㄝˊ",
+      "en": "National Central University",
+      "note": "A national university in Taoyuan.",
+      "first_seen": "2026-12-28",
+      "stories": [
+        "2026-12-28--business-signal-red-12th-month-confidence-falls"
+      ]
+    },
+    "吳大任": {
+      "pinyin": "wú dà rèn",
+      "zhuyin": "ㄨˊ ㄉㄚˋ ㄖㄣˋ",
+      "en": "Wu Ta-jen",
+      "note": "Economist and chief executive of the Taiwan Economic Development Research Center.",
+      "first_seen": "2026-12-28",
+      "stories": [
+        "2026-12-28--business-signal-red-12th-month-confidence-falls"
+      ]
+    },
+    "股災": {
+      "pinyin": "gǔ zāi",
+      "zhuyin": "ㄍㄨˇ ㄗㄞ",
+      "en": "stock market crash",
+      "note": "Literally 'stock disaster', the press term for a steep market fall.",
+      "first_seen": "2026-12-28",
+      "stories": [
+        "2026-12-28--business-signal-red-12th-month-confidence-falls"
+      ]
+    },
+    "選票": {
+      "pinyin": "xuǎn piào",
+      "zhuyin": "ㄒㄩㄢˇ ㄆㄧㄠˋ",
+      "en": "ballot",
+      "note": "The ballot paper; 'on the ballot' means being a candidate.",
+      "first_seen": "2026-12-28",
+      "stories": [
+        "2026-12-28--huang-kuo-chang-says-he-will-not-run-2028"
+      ]
+    },
+    "艾普羅": {
+      "pinyin": "ài pǔ luó",
+      "zhuyin": "ㄞˋ ㄆㄨˇ ㄌㄨㄛˊ",
+      "en": "Apollo Survey and Research",
+      "note": "A Taiwanese polling company.",
+      "first_seen": "2026-12-28",
+      "stories": [
+        "2026-12-28--huang-kuo-chang-says-he-will-not-run-2028"
+      ]
+    },
+    "鄭正鈐": {
+      "pinyin": "zhèng zhèng qián",
+      "zhuyin": "ㄓㄥˋ ㄓㄥˋ ㄑㄧㄢˊ",
+      "en": "Cheng Cheng-chien",
+      "note": "Kuomintang legislator for Hsinchu City.",
+      "first_seen": "2026-12-28",
+      "stories": [
+        "2026-12-28--prosecutors-search-kmt-legislator-cheng-offices"
+      ]
+    },
+    "新北地檢署": {
+      "pinyin": "xīn běi dì jiǎn shǔ",
+      "zhuyin": "ㄒㄧㄣ ㄅㄟˇ ㄉㄧˋ ㄐㄧㄢˇ ㄕㄨˇ",
+      "en": "New Taipei District Prosecutors Office",
+      "note": "Prosecutors' office for New Taipei City.",
+      "first_seen": "2026-12-28",
+      "stories": [
+        "2026-12-28--prosecutors-search-kmt-legislator-cheng-offices"
+      ]
+    },
+    "國會辦公室": {
+      "pinyin": "guó huì bàn gōng shì",
+      "zhuyin": "ㄍㄨㄛˊ ㄏㄨㄟˋ ㄅㄢˋ ㄍㄨㄥ ㄕˋ",
+      "en": "legislative office",
+      "note": "A legislator's office at the Legislative Yuan in Taipei.",
+      "first_seen": "2026-12-28",
+      "stories": [
+        "2026-12-28--prosecutors-search-kmt-legislator-cheng-offices"
+      ]
+    },
+    "服務處": {
+      "pinyin": "fú wù chù",
+      "zhuyin": "ㄈㄨˊ ㄨˋ ㄔㄨˋ",
+      "en": "constituency office",
+      "note": "A politician's local office for meeting voters.",
+      "first_seen": "2026-12-28",
+      "stories": [
+        "2026-12-28--prosecutors-search-kmt-legislator-cheng-offices"
+      ]
+    },
+    "偵查不公開": {
+      "pinyin": "zhēn chá bù gōng kāi",
+      "zhuyin": "ㄓㄣ ㄔㄚˊ ㄅㄨˋ ㄍㄨㄥ ㄎㄞ",
+      "en": "investigations are not public",
+      "note": "The legal rule that keeps details of criminal investigations confidential.",
+      "first_seen": "2026-12-28",
+      "stories": [
+        "2026-12-28--prosecutors-search-kmt-legislator-cheng-offices"
+      ]
+    },
+    "監察院": {
+      "pinyin": "jiān chá yuàn",
+      "zhuyin": "ㄐㄧㄢ ㄔㄚˊ ㄩㄢˋ",
+      "en": "Control Yuan",
+      "note": "The watchdog branch of government; it audits political donation accounts.",
+      "first_seen": "2026-12-28",
+      "stories": [
+        "2026-12-28--prosecutors-search-kmt-legislator-cheng-offices"
+      ]
+    },
+    "柯美蘭": {
+      "pinyin": "kē měi lán",
+      "zhuyin": "ㄎㄜ ㄇㄟˇ ㄌㄢˊ",
+      "en": "Ko Mei-lan",
+      "note": "Ko Wen-je's sister, a doctor who ran for the legislature in 2024.",
+      "first_seen": "2026-12-28",
+      "stories": [
+        "2026-12-28--prosecutors-search-kmt-legislator-cheng-offices"
+      ]
+    },
+    "政治獻金": {
+      "pinyin": "zhèng zhì xiàn jīn",
+      "zhuyin": "ㄓㄥˋ ㄓˋ ㄒㄧㄢˋ ㄐㄧㄣ",
+      "en": "political donations",
+      "note": "Campaign contributions, which candidates must report to the Control Yuan.",
+      "first_seen": "2026-12-28",
+      "stories": [
+        "2026-12-28--prosecutors-search-kmt-legislator-cheng-offices"
+      ]
+    },
+    "科技監控": {
+      "pinyin": "kē jì jiān kòng",
+      "zhuyin": "ㄎㄜ ㄐㄧˋ ㄐㄧㄢ ㄎㄨㄥˋ",
+      "en": "electronic monitoring",
+      "note": "Court-ordered tracking, such as an ankle monitor, for defendants on bail.",
+      "first_seen": "2026-12-28",
+      "stories": [
+        "2026-12-28--prosecutors-search-kmt-legislator-cheng-offices"
+      ]
+    },
+    "選擇性辦案": {
+      "pinyin": "xuǎn zé xìng bàn àn",
+      "zhuyin": "ㄒㄩㄢˇ ㄗㄜˊ ㄒㄧㄥˋ ㄅㄢˋ ㄢˋ",
+      "en": "selective prosecution",
+      "note": "The charge that investigators pursue one camp's cases and not the other's.",
+      "first_seen": "2026-12-28",
+      "stories": [
+        "2026-12-28--prosecutors-search-kmt-legislator-cheng-offices"
+      ]
+    },
+    "晶片": {
+      "pinyin": "jīng piàn",
+      "zhuyin": "ㄐㄧㄥ ㄆㄧㄢˋ",
+      "en": "chip",
+      "note": "Taiwan's usual word for a semiconductor chip.",
+      "first_seen": "2026-12-28",
+      "stories": [
+        "2026-12-28--trump-texts-taiwan-is-china-chip-law"
+      ]
+    },
+    "第三次世界大戰": {
+      "pinyin": "dì sān cì shì jiè dà zhàn",
+      "zhuyin": "ㄉㄧˋ ㄙㄢ ㄘˋ ㄕˋ ㄐㄧㄝˋ ㄉㄚˋ ㄓㄢˋ",
+      "en": "World War III",
+      "note": "Literally 'the third world war'.",
+      "first_seen": "2026-12-28",
+      "stories": [
+        "2026-12-28--trump-texts-taiwan-is-china-chip-law"
+      ]
+    },
+    "民主供應鏈": {
+      "pinyin": "mín zhǔ gōng yìng liàn",
+      "zhuyin": "ㄇㄧㄣˊ ㄓㄨˇ ㄍㄨㄥ ㄧㄥˋ ㄌㄧㄢˋ",
+      "en": "democratic supply chain",
+      "note": "Government phrase for chip and tech supply chains run among democracies, excluding China.",
+      "first_seen": "2026-12-28",
+      "stories": [
+        "2026-12-28--trump-texts-taiwan-is-china-chip-law"
+      ]
+    },
+    "護國神山": {
+      "pinyin": "hù guó shén shān",
+      "zhuyin": "ㄏㄨˋ ㄍㄨㄛˊ ㄕㄣˊ ㄕㄢ",
+      "en": "sacred mountain protecting the nation",
+      "note": "Popular name for TSMC and the chip industry as a shield for Taiwan's security.",
+      "first_seen": "2026-12-28",
+      "stories": [
+        "2026-12-28--trump-texts-taiwan-is-china-chip-law"
       ]
     }
   }

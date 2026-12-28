@@ -1,0 +1,276 @@
+{
+  "id": "prosecutors-search-kmt-legislator-cheng-offices",
+  "date": "2026-12-28",
+  "beat": "politics",
+  "headline": "Prosecutors search a Kuomintang legislator's offices as the opposition accuses investigators of targeting it",
+  "headline_zh": "藍委鄭正鈐國會辦公室遭搜索　新北檢指揮偵辦",
+  "context": "Under law and past practice, prosecutors notify the Legislative Yuan before searching a lawmaker's office there, and details of investigations are kept confidential.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Investigators on Monday searched the legislative office and the Hsinchu constituency office of 鄭正鈐 (Cheng Cheng-chien), a 國民黨 (Kuomintang) legislator for Hsinchu City, in a case directed by the 新北地檢署 (New Taipei District Prosecutors Office). [1][2] The prosecutors confirmed they were in charge but said they could not disclose details while the operation was under way. [1]",
+        "The search of Mr. Cheng's office (國會辦公室) at the 立法院 (Legislative Yuan) began at about 9 a.m., and investigators left at about 11:30 a.m. with a box of evidence, the Central News Agency reported; United Daily News put the search at more than three hours. [2][4] Officers from the 調查局 (Investigation Bureau) also went through files at his constituency office (服務處) in Hsinchu, where an aide told United Daily News that no documents were taken. [5] The Legislative Yuan said prosecutors had notified it in advance and that staff accompanied the search, but that it knew nothing of the case because investigations are not made public (偵查不公開). [3]",
+        "Mr. Cheng told reporters at the Legislative Yuan that he did not yet know what the case was about, and that he hoped the judiciary would be fair and \"not become a political tool\" (translated). [2] Asked whether the case concerned a complaint that he had received NT$2 million from a defense contractor, or a land deal dispute that might involve money laundering, he said only that he would report to an Investigation Bureau office to give an account, the Public Television Service reported. [6]",
+        "Kuomintang caucus secretary-general 許宇甄 (Hsu Yu-chen) said prosecutors moved at \"light speed\" on opposition candidates and at a \"turtle's pace\" on those of the governing party (translated). [3] 莊瑞雄 (Chuang Jui-hsiung), the 民進黨 (Democratic Progressive Party) caucus whip, said his caucus applied the same standard to every party and respected the investigators' room to work. [6]",
+        "On the same day, 柯文哲 (Ko Wen-je), the former chairman of the 民眾黨 (Taiwan People's Party), said the 監察院 (Control Yuan) was singling out his sister, 柯美蘭 (Ko Mei-lan), by asking her to produce, within 10 days, receipts for spending in her 2024 legislative campaign. \"The judiciary must not become a political tool. This is too much,\" he said (translated). [7] The Control Yuan said its audit of political donations (政治獻金) from that election followed an order set in April 2025, that it had audited 150 cases so far and that talk of a \"political hunt\" was groundless speculation (translated). [8]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "Mr. Cheng and Ms. Ko are both seen as possible opposition candidates in Hsinchu for the 2028 legislative election, United Daily News wrote in a commentary. [9] Ms. Ko recently announced that she would leave medicine for politics. [9] Mr. Ko, who was sentenced to 17 years in the first trial of the Core Pacific City case, appeared at the High Court on Monday on whether to extend his electronic monitoring (科技監控). [7]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "The United Daily News commentary said the timing, soon after the local elections and as parties plan for 2028, invited suspicion, and that prosecutors should explain the direction of the case at an appropriate time to avoid charges of selective prosecution (選擇性辦案). [9] The Kuomintang's Hsinchu City chapter chairman said the search had already hurt Mr. Cheng's public image before anything was known, and accused investigators of pursuing the blue and white camps but not the green. [5]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Prosecutors have not said what Mr. Cheng is suspected of. The defense-contractor payment and the land dispute were raised in reporters' questions and in press reports, not by prosecutors. [6][10] The Liberty Times reported that the search was linked to an executive director of his office, which has not been confirmed by prosecutors. [10]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "blue",
+      "outlets": "United Daily News",
+      "text": "Gave prominence to Kuomintang complaints that the timing was political, the aide's account that nothing was taken in Hsinchu, and a commentary linking the case to the investigation of Ms. Ko."
+    },
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Reported the allegation of a NT$2 million payment from a defense contractor, a link to Mr. Cheng's office director, and that Kuomintang legislators left a group chat after the search."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, PTS",
+      "text": "Reported the search, the Legislative Yuan's statement and both caucuses' responses; PTS put the reported allegations to Mr. Cheng as questions."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "藍委鄭正鈐國會辦公室遭搜索　新北檢指揮偵辦",
+      "title_en": "KMT legislator Cheng Cheng-chien's office searched; New Taipei prosecutors direct the investigation",
+      "url": "https://www.cna.com.tw/news/asoc/202612280036.aspx",
+      "date": "2026-12-28"
+    },
+    {
+      "n": 2,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "辦公室遭檢調搜索　鄭正鈐：還不曉得狀況",
+      "title_en": "Offices searched; Cheng Cheng-chien: I don't know what it's about yet",
+      "url": "https://www.cna.com.tw/news/aipl/202612280151.aspx",
+      "date": "2026-12-28"
+    },
+    {
+      "n": 3,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "鄭正鈐國會辦公室遭搜索　立法院：對案情無所悉",
+      "title_en": "Cheng's legislative office searched; Legislative Yuan: we know nothing of the case",
+      "url": "https://www.cna.com.tw/news/aipl/202612280059.aspx",
+      "date": "2026-12-28"
+    },
+    {
+      "n": 4,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "談辦公室被搜索…鄭正鈐現身立院：希望司法公正 不要變成政治的工具",
+      "title_en": "On the search, Cheng appears at legislature: hope the judiciary is fair and not a political tool",
+      "url": "https://udn.com/news/story/6656/9966470",
+      "date": "2026-12-28"
+    },
+    {
+      "n": 5,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "鄭正鈐新竹服務處遭搜索未帶走文件？藍營主委籲檢調說清楚",
+      "title_en": "No documents taken from Cheng's Hsinchu office? KMT chapter head urges investigators to explain",
+      "url": "https://udn.com/news/story/6656/9966354",
+      "date": "2026-12-28"
+    },
+    {
+      "n": 6,
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "國會辦公室、服務處遭搜索 鄭正鈐：不了解狀況",
+      "title_en": "Legislative and constituency offices searched; Cheng: I don't understand the situation",
+      "url": "https://news.pts.org.tw/article/842031",
+      "date": "2026-12-28"
+    },
+    {
+      "n": 7,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "柯美蘭政治獻金遭查核　柯文哲質疑監察院針對特定人士",
+      "title_en": "Ko Mei-lan's political donations audited; Ko Wen-je says Control Yuan is targeting specific people",
+      "url": "https://www.cna.com.tw/news/aipl/202612280249.aspx",
+      "date": "2026-12-28"
+    },
+    {
+      "n": 8,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "遭指政治追殺柯美蘭　監院：純屬無端揣測",
+      "title_en": "Accused of a political hunt against Ko Mei-lan, Control Yuan: groundless speculation",
+      "url": "https://www.cna.com.tw/news/aipl/202612280195.aspx",
+      "date": "2026-12-28"
+    },
+    {
+      "n": 9,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "【重磅快評】柯美蘭、鄭正鈐雙雙遭查 風城山雨欲來？",
+      "title_en": "Commentary: Ko Mei-lan and Cheng Cheng-chien both investigated; a storm coming in Hsinchu?",
+      "url": "https://udn.com/news/story/11091/9966988",
+      "date": "2026-12-28"
+    },
+    {
+      "n": 10,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "檢調搜索鄭正鈐辦公室 藍委急退群組",
+      "title_en": "Investigators search Cheng Cheng-chien's office; KMT legislators hurriedly leave group chat",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5686107",
+      "date": "2026-12-28"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "鄭正鈐",
+      "pinyin": "zhèng zhèng qián",
+      "zhuyin": "ㄓㄥˋ ㄓㄥˋ ㄑㄧㄢˊ",
+      "en": "Cheng Cheng-chien",
+      "note": "Kuomintang legislator for Hsinchu City."
+    },
+    {
+      "zh": "國民黨",
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "The main opposition party."
+    },
+    {
+      "zh": "新北地檢署",
+      "pinyin": "xīn běi dì jiǎn shǔ",
+      "zhuyin": "ㄒㄧㄣ ㄅㄟˇ ㄉㄧˋ ㄐㄧㄢˇ ㄕㄨˇ",
+      "en": "New Taipei District Prosecutors Office",
+      "note": "Prosecutors' office for New Taipei City."
+    },
+    {
+      "zh": "國會辦公室",
+      "pinyin": "guó huì bàn gōng shì",
+      "zhuyin": "ㄍㄨㄛˊ ㄏㄨㄟˋ ㄅㄢˋ ㄍㄨㄥ ㄕˋ",
+      "en": "legislative office",
+      "note": "A legislator's office at the Legislative Yuan in Taipei."
+    },
+    {
+      "zh": "立法院",
+      "pinyin": "lì fǎ yuàn",
+      "zhuyin": "ㄌㄧˋ ㄈㄚˇ ㄩㄢˋ",
+      "en": "Legislative Yuan",
+      "note": "Taiwan's legislature."
+    },
+    {
+      "zh": "調查局",
+      "pinyin": "diào chá jú",
+      "zhuyin": "ㄉㄧㄠˋ ㄔㄚˊ ㄐㄩˊ",
+      "en": "Investigation Bureau",
+      "note": "The Justice Ministry's investigation agency, which works under prosecutors' direction."
+    },
+    {
+      "zh": "服務處",
+      "pinyin": "fú wù chù",
+      "zhuyin": "ㄈㄨˊ ㄨˋ ㄔㄨˋ",
+      "en": "constituency office",
+      "note": "A politician's local office for meeting voters."
+    },
+    {
+      "zh": "偵查不公開",
+      "pinyin": "zhēn chá bù gōng kāi",
+      "zhuyin": "ㄓㄣ ㄔㄚˊ ㄅㄨˋ ㄍㄨㄥ ㄎㄞ",
+      "en": "investigations are not public",
+      "note": "The legal rule that keeps details of criminal investigations confidential."
+    },
+    {
+      "zh": "許宇甄",
+      "pinyin": "Xǔ Yǔzhēn",
+      "zhuyin": "ㄒㄩˇ ㄩˇ ㄓㄣ",
+      "en": "Hsu Yu-chen",
+      "note": "Kuomintang legislator and caucus secretary-general."
+    },
+    {
+      "zh": "莊瑞雄",
+      "pinyin": "zhuāng ruì xióng",
+      "zhuyin": "ㄓㄨㄤ ㄖㄨㄟˋ ㄒㄩㄥˊ",
+      "en": "Chuang Jui-hsiung",
+      "note": "Democratic Progressive Party legislator and caucus leader."
+    },
+    {
+      "zh": "民進黨",
+      "pinyin": "mín jìn dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ",
+      "en": "Democratic Progressive Party",
+      "note": "The governing party."
+    },
+    {
+      "zh": "柯文哲",
+      "pinyin": "kē wén zhé",
+      "zhuyin": "ㄎㄜ ㄨㄣˊ ㄓㄜˊ",
+      "en": "Ko Wen-je",
+      "note": "Founder and former chairman of the Taiwan People's Party; former Taipei mayor."
+    },
+    {
+      "zh": "民眾黨",
+      "pinyin": "mín zhòng dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄓㄨㄥˋ ㄉㄤˇ",
+      "en": "Taiwan People's Party",
+      "note": "The smaller opposition party."
+    },
+    {
+      "zh": "監察院",
+      "pinyin": "jiān chá yuàn",
+      "zhuyin": "ㄐㄧㄢ ㄔㄚˊ ㄩㄢˋ",
+      "en": "Control Yuan",
+      "note": "The watchdog branch of government; it audits political donation accounts."
+    },
+    {
+      "zh": "柯美蘭",
+      "pinyin": "kē měi lán",
+      "zhuyin": "ㄎㄜ ㄇㄟˇ ㄌㄢˊ",
+      "en": "Ko Mei-lan",
+      "note": "Ko Wen-je's sister, a doctor who ran for the legislature in 2024."
+    },
+    {
+      "zh": "政治獻金",
+      "pinyin": "zhèng zhì xiàn jīn",
+      "zhuyin": "ㄓㄥˋ ㄓˋ ㄒㄧㄢˋ ㄐㄧㄣ",
+      "en": "political donations",
+      "note": "Campaign contributions, which candidates must report to the Control Yuan."
+    },
+    {
+      "zh": "科技監控",
+      "pinyin": "kē jì jiān kòng",
+      "zhuyin": "ㄎㄜ ㄐㄧˋ ㄐㄧㄢ ㄎㄨㄥˋ",
+      "en": "electronic monitoring",
+      "note": "Court-ordered tracking, such as an ankle monitor, for defendants on bail."
+    },
+    {
+      "zh": "選擇性辦案",
+      "pinyin": "xuǎn zé xìng bàn àn",
+      "zhuyin": "ㄒㄩㄢˇ ㄗㄜˊ ㄒㄧㄥˋ ㄅㄢˋ ㄢˋ",
+      "en": "selective prosecution",
+      "note": "The charge that investigators pursue one camp's cases and not the other's."
+    }
+  ],
+  "chart": null
+}

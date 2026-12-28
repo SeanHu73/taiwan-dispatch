@@ -6,11 +6,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "economy",
-      "latest": "Trump said on Dec. 24 he would sign the Export Controls Modernization Act; Beijing threatened to counter, and Taiwanese suppliers expect slower, costlier compliance checks.",
+      "latest": "Trump said on Dec. 27 he would not sign the Export Controls Modernization Act but would let it take effect on Jan. 2; a reported message in his name called Taiwan part of China.",
       "name": "AI supply chain and U.S. export controls",
       "priority": false,
       "status": "heating",
-      "updated": "2026-12-25",
+      "updated": "2026-12-28",
       "why": "AI server and chip exports are driving double-digit growth, and the statistics agency names new U.S. licensing rules as the main risk to its 2027 forecast."
     },
     {
@@ -45,11 +45,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "cross-strait",
-      "latest": "The foreign ministry condemned China's Dec. 23-26 operation east of Taiwan, a suspected Chinese underwater drone was found on a Penghu beach, and 47 BeiDou-linked antennas were removed.",
+      "latest": "The U.S. State Department said it opposed China's maritime 'law enforcement' east of Taiwan as deliberate coercion; the security bureau said some removed BeiDou stations were near military camps.",
       "name": "Chinese pressure around the elections and PLA patrols",
       "priority": false,
       "status": "heating",
-      "updated": "2026-12-27",
+      "updated": "2026-12-28",
       "why": "Officials report state media campaigns against a Taipei candidate, and joint combat readiness patrols were reported twice in one week."
     },
     {
@@ -110,11 +110,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "politics",
-      "latest": "The DPP will approve candidates on Dec. 30 and the TPP's central committee meets Dec. 28 to draft Lai Yin-chu and Wu Huang-sheng; registration runs Jan. 4 to 8 for the March 13 vote.",
+      "latest": "The TPP drafted Wu Huang-sheng for Taichung's seventh district and Lai Yin-chu for Changhua's fourth on Dec. 28; the DPP nominates on Dec. 30 and registration opens Jan. 4.",
       "name": "Legislative by-elections after the local vote",
       "priority": false,
       "status": "heating",
-      "updated": "2026-12-27",
+      "updated": "2026-12-28",
       "why": "Eight district legislators won local posts, so by-elections are due within three months of the Dec. 25 inauguration and will test both parties' leadership before 2028."
     },
     {
@@ -253,11 +253,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "politics",
-      "latest": "Lu Shiow-yen said on Dec. 27 that nominations should come as early as possible and that joint governance with the TPP was worth considering; Lee Shu-chuan said an early pick was useless without unity.",
+      "latest": "Huang Kuo-chang pledged on Dec. 28 not to be on the 2028 ballot and urged the Kuomintang to name its candidate in March; a KMT caucus poll found 42.6% want a change of ruling party.",
       "name": "Kuomintang 2028 presidential nomination",
       "priority": false,
       "status": "heating",
-      "updated": "2026-12-27",
+      "updated": "2026-12-28",
       "why": "The Kuomintang caucus wants a nominee by mid-March 2027, and the choice will shape talks with the Taiwan People's Party before the 2028 election."
     },
     {
@@ -279,23 +279,23 @@
       "added_by": "claude",
       "ask": false,
       "beat": "economy",
-      "latest": "The Overseas Community Affairs Council, Elite Semiconductor and Lion Travel disclosed breaches on Dec. 26; regulators plan to retire text-message passwords for some transfers by the end of March.",
+      "latest": "The digital ministry said on Dec. 28 it was investigating whether breaches at five technology companies in one week were linked.",
       "name": "Cyberattacks on banks and insurers",
       "priority": false,
       "status": "heating",
-      "updated": "2026-12-26",
+      "updated": "2026-12-28",
       "why": "The financial regulator has logged dozens of serious cybersecurity incidents since October, and a major bank was hit on Dec. 20."
     },
     {
       "id": "migrant-caregiver-pay-and-leave",
       "active": true,
       "added_by": "claude",
-      "ask": false,
+      "ask": true,
       "beat": "society",
       "latest": "The cabinet secretary-general said on Dec. 23 that amendments to shorten the 30-day gap in caregiver cover would be proposed in about a month.",
       "name": "Migrant caregivers' pay and days off",
       "priority": false,
-      "status": "steady",
+      "status": "cooling",
       "updated": "2026-12-23",
       "why": "Caregivers and employing families staged rival rallies, and the labor ministry has promised a draft change on care gaps by mid-January."
     },
@@ -305,11 +305,11 @@
       "added_by": "claude",
       "ask": false,
       "beat": "politics",
-      "latest": "KMT legislator Hung Meng-kai urged the party's 2028 candidate to pledge to carry out final death sentences within a month of taking office.",
+      "latest": "Lu Shiow-yen said on Dec. 28 the Kuomintang might again propose a referendum against abolishing the death penalty in 2028.",
       "name": "Death penalty and the Tainan police killing appeal",
       "priority": false,
       "status": "heating",
-      "updated": "2026-12-26",
+      "updated": "2026-12-28",
       "why": "Prosecutors have taken the life sentence for a man who killed two officers to the Supreme Court, and the parties are fighting over whether executions will resume."
     },
     {
@@ -357,12 +357,25 @@
       "added_by": "claude",
       "ask": false,
       "beat": "society",
-      "latest": "The safety board found the derailed car's bogie twisted and apparent drag marks on the track from Linfengying to Liuying, and will examine the unanswered emergency call.",
+      "latest": "Taiwan Railways said on Dec. 28 its 1933 hotline was working normally; why the carriage emergency call went unanswered is still under investigation.",
       "name": "Taiwan Railways safety and the Liuying derailment",
       "priority": false,
-      "status": "new",
-      "updated": "2026-12-27",
+      "status": "steady",
+      "updated": "2026-12-28",
       "why": "The safety board is investigating the Dec. 26 derailment of the railway's newest train, its eighth derailment this year, and the cause and crew response are still unexplained."
+    },
+    {
+      "id": "cheng-cheng-chien-investigation",
+      "active": true,
+      "added_by": "claude",
+      "ask": false,
+      "beat": "politics",
+      "latest": "New Taipei prosecutors directed searches of Mr. Cheng's legislative and Hsinchu offices on Dec. 28; press reports raised a NT$2 million defense-contractor allegation.",
+      "name": "Investigation of legislator Cheng Cheng-chien",
+      "priority": false,
+      "status": "new",
+      "updated": "2026-12-28",
+      "why": "Prosecutors searched the Kuomintang legislator's offices without saying why, and the opposition accuses investigators of targeting it before the 2028 races."
     }
   ]
 }

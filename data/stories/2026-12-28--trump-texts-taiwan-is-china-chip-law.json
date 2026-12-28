@@ -1,0 +1,306 @@
+{
+  "id": "trump-texts-taiwan-is-china-chip-law",
+  "date": "2026-12-28",
+  "beat": "world",
+  "headline": "Taiwan rejects Trump's reported claim that it is part of China as he lets chip export curbs become law",
+  "headline_zh": "川普稱台灣是中國 外交部：錯誤言論無助台美確保AI領先地位",
+  "context": "Congress passed the Export Controls Modernization Act this month to curb advanced AI chip sales to China; President Trump has met Xi Jinping four times this year.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Taiwan's 外交部 (Ministry of Foreign Affairs) on Monday rejected remarks attributed to President Trump that Taiwan is part of China, after U.S. news reports said a message sent in his name to Republican lawmakers warned that a new chip export control bill would make a Chinese attack on Taiwan \"inevitable.\" [1][4]",
+        "The Wall Street Journal and Axios reported that a personal aide to Mr. Trump sent the message over the Christmas holiday to some members of Congress and cabinet officials, according to United Daily News. [1] In the text as reported, Mr. Trump wrote that Taiwan, which makes almost all of the world's chips (晶片), \"is China,\" and warned that a conflict with China could turn into a third world war (第三次世界大戰). [1][4]",
+        "On Sunday, U.S. time, Mr. Trump wrote on Truth Social that he would not sign the Export Controls Modernization Act, which he said would seriously damage relations with China, but would let it take effect without his signature. [3] The Central News Agency reported that the law is expected to take effect on Jan. 2, 2027. [3] It writes into law a ban on exporting the most advanced AI chips to China and other adversaries and bars sales of chipmaking equipment to companies there, the agency reported. [4] The House passed the bill 331 to 0 and the Senate by unanimous consent, according to United Daily News. [1]",
+        "The foreign ministry said the Republic of China (Taiwan) and the People's Republic of China are not subordinate to each other (互不隸屬), that the People's Republic has never ruled Taiwan and that \"Made in Taiwan\" means made in Taiwan. It said the \"erroneous remarks\" did not help Taiwan and the United States keep the democratic supply chain (民主供應鏈) for AI in the global lead (translated). [5] 吳釗燮 (Joseph Wu), secretary-general of the 國安會 (National Security Council), wrote on X, without naming the reports, that \"Taiwan is Taiwan\" and a democracy committed to its own defense (translated). [6]",
+        "王定宇 (Wang Ting-yu), a legislator of the governing 民進黨 (Democratic Progressive Party), said the bill itself showed that Taiwan was not part of China. [7] 許宇甄 (Hsu Yu-chen), secretary-general of the 國民黨 (Kuomintang) legislative caucus, said Mr. Trump's repeated remarks were \"not a simple slip of the tongue\" but a stern signal, and urged the foreign ministry to find out what he meant (translated). [8]",
+        "In Beijing, 毛寧 (Mao Ning), a spokeswoman for the 中國外交部 (Chinese Foreign Ministry), said Taiwan is part of China and that how to resolve the Taiwan question is \"Chinese people's own business\" (translated).",
+        "Taiwan stocks (台股) swung 1,012.55 points during Monday's session before the Taiex closed down 169.68 points at 37,870.34, the Central News Agency reported. [10]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The United States formally recognizes Beijing as China's sole legal government and acknowledges, without accepting, Beijing's claim to Taiwan, United Daily News noted; the Wall Street Journal said Mr. Trump's message departed from that long-standing policy. [1]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "黃奎博 (Huang Kuei-po), a professor of diplomacy at 政治大學 (National Chengchi University), told United Daily News that by refusing to sign, Mr. Trump was showing 習近平 (Xi Jinping) the law was not his idea and placing responsibility for any economic fallout on others. He said the recent turns were not just turbulence but a \"landslide\" for the argument that the chip industry is Taiwan's \"sacred mountain protecting the nation\" (護國神山) (translated). [11] David Sacks of the Council on Foreign Relations wrote that Beijing would be pleased, but that the remarks would likely push a Congress already inclined to back Taiwan to do more, United Daily News reported. [12]",
+        "A commentary carried by the Liberty Times argued that Mr. Trump's influence had weakened since the U.S. midterm elections, that Taiwan should accept that he is \"very unfriendly to Taiwan\" and that Mr. Trump is not the same as the United States (translated). [13]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The text of the message is known only through Axios and the Wall Street Journal as reported by Taiwanese outlets; a White House official told Axios that the bill largely wrote Mr. Trump's existing policies into law. [2] The State Department had not responded to the remarks when United Daily News reported the scholars' reactions. [12] China's Commerce Ministry has threatened countermeasures, and Beijing is reported to be weighing wider rare-earth export limits; what it will do is not yet clear. [3]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "blue",
+      "outlets": "United Daily News",
+      "text": "Ran the fullest accounts of the leaked text and gave space to a Kuomintang caucus call for the foreign ministry to explain the remarks, and to scholars who said the episode damaged the 'sacred mountain' argument for Taiwan's chip industry."
+    },
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "In the coverage read, stressed that Mr. Trump does not equal the United States, praised the foreign ministry's rebuttal and argued his influence was waning."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency",
+      "text": "Focused on the law's mechanics and timing and on the market reaction, carrying wire reports from Washington."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "川普簡訊直言「台灣就是中國」 警告晶片管制恐引爆第三次世界大戰",
+      "title_en": "Trump text says outright 'Taiwan is China,' warns chip controls could set off World War III",
+      "url": "https://udn.com/news/story/6809/9965433",
+      "date": "2026-12-28"
+    },
+    {
+      "n": 2,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "川普簡訊內容流出！稱台灣是中國一部分 晶片法案讓北京攻台無可避免",
+      "title_en": "Trump's text leaks: calls Taiwan part of China, says chip bill makes Beijing attack inevitable",
+      "url": "https://udn.com/news/story/6809/9965440",
+      "date": "2026-12-28"
+    },
+    {
+      "n": 3,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "川普不簽署也不否決　AI晶片管制法案仍將於1/2生效",
+      "title_en": "Trump neither signs nor vetoes; AI chip control bill will still take effect Jan. 2",
+      "url": "https://www.cna.com.tw/news/aopl/202612280012.aspx",
+      "date": "2026-12-28"
+    },
+    {
+      "n": 4,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "川普改口拒簽晶片管制法案　稱傷美中關係與美農民",
+      "title_en": "Trump reverses, refuses to sign chip control bill, saying it hurts U.S.-China ties and farmers",
+      "url": "https://www.cna.com.tw/news/aopl/202612280009.aspx",
+      "date": "2026-12-28"
+    },
+    {
+      "n": 5,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "川普稱台灣是中國 外交部：錯誤言論無助台美確保AI領先地位",
+      "title_en": "Trump says Taiwan is China; foreign ministry: erroneous remarks do not help Taiwan and U.S. secure AI lead",
+      "url": "https://udn.com/news/story/6656/9965962",
+      "date": "2026-12-28"
+    },
+    {
+      "n": 6,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "川普稱台灣是中國一部分 吳釗燮：台灣就是台灣",
+      "title_en": "Trump calls Taiwan part of China; Joseph Wu: Taiwan is Taiwan",
+      "url": "https://udn.com/news/story/6656/9967100",
+      "date": "2026-12-28"
+    },
+    {
+      "n": 7,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "川普稱台灣是中國 王定宇：川普搞錯了！",
+      "title_en": "Trump says Taiwan is China; Wang Ting-yu: Trump got it wrong",
+      "url": "https://udn.com/news/story/6656/9965933",
+      "date": "2026-12-28"
+    },
+    {
+      "n": 8,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "傳川普稱台灣是中國的 國民黨團：釋放嚴厲訊號、外交部應盡速了解",
+      "title_en": "Trump reportedly says Taiwan is China's; KMT caucus: a stern signal, foreign ministry should find out quickly",
+      "url": "https://udn.com/news/story/6656/9966476",
+      "date": "2026-12-28"
+    },
+    {
+      "n": 9,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "回應川普最新涉台發文 陸外交部：這是中國人自己的事",
+      "title_en": "Responding to Trump's latest Taiwan post, Chinese foreign ministry: this is Chinese people's own business",
+      "url": "https://udn.com/news/story/7331/9966621",
+      "date": "2026-12-28"
+    },
+    {
+      "n": 10,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台積電平盤　台股下跌169.68點收37870.34點",
+      "title_en": "TSMC flat; Taiwan stocks fall 169.68 points to close at 37,870.34",
+      "url": "https://www.cna.com.tw/news/afe/202612280108.aspx",
+      "date": "2026-12-28"
+    },
+    {
+      "n": 11,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "川普不簽晶片管制法案 學者：對北京有交代 「護國神山」宣傳遇土石流",
+      "title_en": "Trump won't sign chip control bill; scholar: an account to Beijing, 'sacred mountain' message hit by a landslide",
+      "url": "https://udn.com/news/story/6656/9965843",
+      "date": "2026-12-28"
+    },
+    {
+      "n": 12,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "川普拋「中國台灣」論！美學者：白送習近平大禮 將刺激國會挺台",
+      "title_en": "Trump floats 'China's Taiwan'; U.S. scholars: a free gift to Xi that will spur Congress to back Taiwan",
+      "url": "https://udn.com/news/story/6809/9965946",
+      "date": "2026-12-28"
+    },
+    {
+      "n": 13,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "顏擇雅勸「台派川粉」該醒了！ 稱川普兩度傷害台灣 提醒認清1事實",
+      "title_en": "Yen urges pro-Taiwan Trump fans to wake up, says Trump has twice hurt Taiwan",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5685945",
+      "date": "2026-12-28"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "外交部",
+      "pinyin": "wàijiāobù",
+      "zhuyin": "ㄨㄞˋ ㄐㄧㄠ ㄅㄨˋ",
+      "en": "Ministry of Foreign Affairs",
+      "note": "Taiwan's foreign ministry."
+    },
+    {
+      "zh": "晶片",
+      "pinyin": "jīng piàn",
+      "zhuyin": "ㄐㄧㄥ ㄆㄧㄢˋ",
+      "en": "chip",
+      "note": "Taiwan's usual word for a semiconductor chip."
+    },
+    {
+      "zh": "第三次世界大戰",
+      "pinyin": "dì sān cì shì jiè dà zhàn",
+      "zhuyin": "ㄉㄧˋ ㄙㄢ ㄘˋ ㄕˋ ㄐㄧㄝˋ ㄉㄚˋ ㄓㄢˋ",
+      "en": "World War III",
+      "note": "Literally 'the third world war'."
+    },
+    {
+      "zh": "互不隸屬",
+      "pinyin": "hù bù lì shǔ",
+      "zhuyin": "ㄏㄨˋ ㄅㄨˋ ㄌㄧˋ ㄕㄨˇ",
+      "en": "not subordinate to each other",
+      "note": "The government's formula for the relationship between the Republic of China (Taiwan) and the People's Republic of China."
+    },
+    {
+      "zh": "民主供應鏈",
+      "pinyin": "mín zhǔ gōng yìng liàn",
+      "zhuyin": "ㄇㄧㄣˊ ㄓㄨˇ ㄍㄨㄥ ㄧㄥˋ ㄌㄧㄢˋ",
+      "en": "democratic supply chain",
+      "note": "Government phrase for chip and tech supply chains run among democracies, excluding China."
+    },
+    {
+      "zh": "吳釗燮",
+      "pinyin": "Wú Zhāoxiè",
+      "zhuyin": "ㄨˊ ㄓㄠ ㄒㄧㄝˋ",
+      "en": "Joseph Wu",
+      "note": "Secretary-general of the National Security Council."
+    },
+    {
+      "zh": "國安會",
+      "pinyin": "guó ān huì",
+      "zhuyin": "ㄍㄨㄛˊ ㄢ ㄏㄨㄟˋ",
+      "en": "National Security Council",
+      "note": "The president's national security advisory body."
+    },
+    {
+      "zh": "王定宇",
+      "pinyin": "Wáng Dìngyǔ",
+      "zhuyin": "ㄨㄤˊ ㄉㄧㄥˋ ㄩˇ",
+      "en": "Wang Ting-yu",
+      "note": "Democratic Progressive Party legislator."
+    },
+    {
+      "zh": "民進黨",
+      "pinyin": "mín jìn dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ",
+      "en": "Democratic Progressive Party",
+      "note": "The governing party."
+    },
+    {
+      "zh": "許宇甄",
+      "pinyin": "Xǔ Yǔzhēn",
+      "zhuyin": "ㄒㄩˇ ㄩˇ ㄓㄣ",
+      "en": "Hsu Yu-chen",
+      "note": "Kuomintang legislator and caucus secretary-general."
+    },
+    {
+      "zh": "國民黨",
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "The main opposition party."
+    },
+    {
+      "zh": "毛寧",
+      "pinyin": "máo níng",
+      "zhuyin": "ㄇㄠˊ ㄋㄧㄥˊ",
+      "en": "Mao Ning",
+      "note": "Spokeswoman for China's foreign ministry."
+    },
+    {
+      "zh": "中國外交部",
+      "pinyin": "zhōng guó wài jiāo bù",
+      "zhuyin": "ㄓㄨㄥ ㄍㄨㄛˊ ㄨㄞˋ ㄐㄧㄠ ㄅㄨˋ",
+      "en": "Chinese Foreign Ministry",
+      "note": "China's foreign ministry; Taiwanese media often call it 陸外交部."
+    },
+    {
+      "zh": "台股",
+      "pinyin": "tái gǔ",
+      "zhuyin": "ㄊㄞˊ ㄍㄨˇ",
+      "en": "Taiwan stocks",
+      "note": "Shorthand for the Taiwan stock market."
+    },
+    {
+      "zh": "黃奎博",
+      "pinyin": "huáng kuí bó",
+      "zhuyin": "ㄏㄨㄤˊ ㄎㄨㄟˊ ㄅㄛˊ",
+      "en": "Huang Kuei-po",
+      "note": "Professor of diplomacy at National Chengchi University."
+    },
+    {
+      "zh": "政治大學",
+      "pinyin": "zhèng zhì dà xué",
+      "zhuyin": "ㄓㄥˋ ㄓˋ ㄉㄚˋ ㄒㄩㄝˊ",
+      "en": "National Chengchi University",
+      "note": "National Chengchi University, in Taipei."
+    },
+    {
+      "zh": "習近平",
+      "pinyin": "xí jìn píng",
+      "zhuyin": "ㄒㄧˊ ㄐㄧㄣˋ ㄆㄧㄥˊ",
+      "en": "Xi Jinping",
+      "note": "President of China and leader of the Chinese Communist Party."
+    },
+    {
+      "zh": "護國神山",
+      "pinyin": "hù guó shén shān",
+      "zhuyin": "ㄏㄨˋ ㄍㄨㄛˊ ㄕㄣˊ ㄕㄢ",
+      "en": "sacred mountain protecting the nation",
+      "note": "Popular name for TSMC and the chip industry as a shield for Taiwan's security."
+    }
+  ],
+  "chart": null
+}

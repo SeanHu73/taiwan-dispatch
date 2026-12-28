@@ -1,0 +1,228 @@
+{
+  "id": "business-signal-red-12th-month-confidence-falls",
+  "date": "2026-12-28",
+  "beat": "economy",
+  "headline": "Taiwan's business-cycle signal stays red for a record 12th month as consumer confidence falls again",
+  "headline_zh": "景氣燈號連12紅創紀錄　國發會估明年成長溫和穩健",
+  "context": "The National Development Council's monthly signal scores nine indicators; red, for 38 to 45 points, means the economy is booming.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Taiwan's business-cycle signal (景氣燈號) showed red, meaning \"booming,\" for November, the 12th month in a row and the longest run of red lights (紅燈) on record, the 國發會 (National Development Council) said on Monday. [1][2] But the council's leading indicators (領先指標) fell for a second month, and consumer confidence slipped for a third month as the stock market slump weighed on households. [3][5]",
+        "The composite score was 39 points, down one from October. [1] Of the nine components, only the M1B money supply changed, falling from green to yellow-blue as its growth rate slowed from 7 percent to 4.8 percent; the other eight were unchanged. [1][3] The growth rate of the stock price index fell from 74.1 percent to 48.8 percent, the Liberty Times reported. [4]",
+        "陳美菊 (Chen Mei-chu), head of the council's economic development department, said a sell-off in global technology shares after the U.S. midterm elections, uncertainty over AI regulation and chip export controls, and events surrounding 黃仁勳 (Jensen Huang), the chief executive of 輝達 (Nvidia), had hit Taiwan's market, as foreign investors (外資) kept selling. [1] The leading index fell 0.07 percent in October and 0.18 percent in November, while the coincident index rose 1.02 percent, United Daily News reported. [3] Export orders (外銷訂單) still topped US$130 billion in November, Ms. Chen said. [3]",
+        "Ms. Chen said the new U.S. chip law could raise companies' compliance costs and delay data center (資料中心) construction, but that exports were still expected to grow by double digits next year. [1] She cited a TrendForce forecast that cut major cloud companies' 2027 capital spending from US$1.5 trillion to about US$1.46 trillion, and said she expected growth to ease from this year's strong pace to a moderate one. [1][3]",
+        "The 消費者信心指數 (consumer confidence index) compiled by the 台經中心 (Taiwan Economic Development Research Center) at 中央大學 (National Central University) fell 0.78 points to 65.13 in December, the Central News Agency reported. [5] The outlook for jobs over the next six months fell most, by 5.43 points to 72.46. [5] 吳大任 (Wu Ta-jen), the center's chief executive, linked the decline to the stock market; the Taiex, which at one point neared 50,000 points, has swung sharply since mid- to late October and now trades in the 30,000s, a slide the press calls a stock market crash (股災). [5] On Monday it closed at 37,870.34. [7]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The council said the leading indicators fell mainly because of financial measures such as share prices and M1B, while real-economy measures held up. [1][3] It expects the financial components of the signal to be held back by high comparison bases from the second quarter of 2027 and the real-economy components to slow from the third quarter. [1]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Mr. Wu said Taiwan's AI hardware exports face two risks next year: tighter U.S. environmental rules on data centers as the Democratic Party's political influence grows, and U.S. controls on data centers in four Southeast Asian countries, where he said about 60 percent of computing power is rented to Chinese companies. [5] He told the Liberty Times that shipments of servers and related goods to Southeast Asia could shrink next year, calling the prospect \"very worrying\" (translated). [6] He said the chance that the chip law would lead to war, as Mr. Trump was reported to have warned, was low. [5] Ms. Chen said a recovery in financial markets would depend on AI applications turning into real revenue, which will take time. [1]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "How quickly the chip law will be enforced, and how much it will slow orders, is not yet known; the council said real orders had not yet been clearly affected. [1][3]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency",
+      "text": "Paired the record red light with the falling leading indicators and consumer confidence, and quoted the council on the chip law's channels of impact."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News",
+      "text": "Stressed the council's forecast of double-digit export growth and the strength of export orders, with detailed indicator figures."
+    },
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Reported the record and the financial drag in similar terms, and separately carried the research center's warning about exports to Southeast Asia."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "景氣燈號連12紅創紀錄　國發會估明年成長溫和穩健",
+      "title_en": "Business signal red for record 12th month; NDC expects moderate, steady growth next year",
+      "url": "https://www.cna.com.tw/news/afe/202612280232.aspx",
+      "date": "2026-12-28"
+    },
+    {
+      "n": 2,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "11月景氣燈號連12紅　持續刷新史上最長紅燈紀錄",
+      "title_en": "November signal red for 12th straight month, extending longest red-light record",
+      "url": "https://www.cna.com.tw/news/afe/202612280167.aspx",
+      "date": "2026-12-28"
+    },
+    {
+      "n": 3,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "續破紀錄！景氣燈號連12紅 國發會估明年出口雙位數成長",
+      "title_en": "Another record: signal red 12 months running; NDC expects double-digit export growth next year",
+      "url": "https://udn.com/news/story/7238/9966711",
+      "date": "2026-12-28"
+    },
+    {
+      "n": 4,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "國發會：景氣燈號連12紅 國發會看好明年出口雙位數成長",
+      "title_en": "NDC: signal red 12 months in a row; NDC upbeat on double-digit export growth next year",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686242",
+      "date": "2026-12-28"
+    },
+    {
+      "n": 5,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "股災拖累消費者信心指數連3降　學者揭明年AI出口2變數",
+      "title_en": "Stock slump drags consumer confidence down for third month; scholar names two risks to AI exports next year",
+      "url": "https://www.cna.com.tw/news/afe/202612280100.aspx",
+      "date": "2026-12-28"
+    },
+    {
+      "n": 6,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "台經中心示警：美國晶片法案上路 恐衝擊我對東南亞出口",
+      "title_en": "Research center warns U.S. chip law could hit Taiwan's exports to Southeast Asia",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686286",
+      "date": "2026-12-28"
+    },
+    {
+      "n": 7,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台積電平盤　台股下跌169.68點收37870.34點",
+      "title_en": "TSMC flat; Taiwan stocks fall 169.68 points to close at 37,870.34",
+      "url": "https://www.cna.com.tw/news/afe/202612280108.aspx",
+      "date": "2026-12-28"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "景氣燈號",
+      "pinyin": "jǐng qì dēng hào",
+      "zhuyin": "ㄐㄧㄥˇ ㄑㄧˋ ㄉㄥ ㄏㄠˋ",
+      "en": "business-cycle signal",
+      "note": "The National Development Council's monthly traffic-light reading of the economy."
+    },
+    {
+      "zh": "紅燈",
+      "pinyin": "hóng dēng",
+      "zhuyin": "ㄏㄨㄥˊ ㄉㄥ",
+      "en": "red light",
+      "note": "The top reading of the business-cycle signal, meaning the economy is booming."
+    },
+    {
+      "zh": "國發會",
+      "pinyin": "guó fā huì",
+      "zhuyin": "ㄍㄨㄛˊ ㄈㄚ ㄏㄨㄟˋ",
+      "en": "National Development Council",
+      "note": "National Development Council, the cabinet planning agency."
+    },
+    {
+      "zh": "領先指標",
+      "pinyin": "lǐng xiān zhǐ biāo",
+      "zhuyin": "ㄌㄧㄥˇ ㄒㄧㄢ ㄓˇ ㄅㄧㄠ",
+      "en": "leading indicators",
+      "note": "Measures meant to signal where the economy is heading in coming months."
+    },
+    {
+      "zh": "陳美菊",
+      "pinyin": "chén měi jú",
+      "zhuyin": "ㄔㄣˊ ㄇㄟˇ ㄐㄩˊ",
+      "en": "Chen Mei-chu",
+      "note": "Head of the National Development Council's economic development department."
+    },
+    {
+      "zh": "黃仁勳",
+      "pinyin": "Huáng Rénxūn",
+      "zhuyin": "ㄏㄨㄤˊ ㄖㄣˊ ㄒㄩㄣ",
+      "en": "Jensen Huang",
+      "note": "Taiwan-born chief executive of Nvidia."
+    },
+    {
+      "zh": "輝達",
+      "pinyin": "huī dá",
+      "zhuyin": "ㄏㄨㄟ ㄉㄚˊ",
+      "en": "Nvidia",
+      "note": "The U.S. AI chip designer, Taiwan's name for it."
+    },
+    {
+      "zh": "外資",
+      "pinyin": "wài zī",
+      "zhuyin": "ㄨㄞˋ ㄗ",
+      "en": "foreign investors",
+      "note": "Foreign institutional investors in Taiwan's stock market."
+    },
+    {
+      "zh": "外銷訂單",
+      "pinyin": "wài xiāo dìng dān",
+      "zhuyin": "ㄨㄞˋ ㄒㄧㄠ ㄉㄧㄥˋ ㄉㄢ",
+      "en": "export orders",
+      "note": "Orders received by Taiwanese companies from abroad, a guide to future exports."
+    },
+    {
+      "zh": "資料中心",
+      "pinyin": "zī liào zhōng xīn",
+      "zhuyin": "ㄗ ㄌㄧㄠˋ ㄓㄨㄥ ㄒㄧㄣ",
+      "en": "data center",
+      "note": "A facility full of servers; demand for them drives Taiwan's AI exports."
+    },
+    {
+      "zh": "消費者信心指數",
+      "pinyin": "xiāo fèi zhě xìn xīn zhǐ shù",
+      "zhuyin": "ㄒㄧㄠ ㄈㄟˋ ㄓㄜˇ ㄒㄧㄣˋ ㄒㄧㄣ ㄓˇ ㄕㄨˋ",
+      "en": "consumer confidence index",
+      "note": "A monthly survey of households' outlook, published by National Central University."
+    },
+    {
+      "zh": "台經中心",
+      "pinyin": "tái jīng zhōng xīn",
+      "zhuyin": "ㄊㄞˊ ㄐㄧㄥ ㄓㄨㄥ ㄒㄧㄣ",
+      "en": "Taiwan Economic Development Research Center",
+      "note": "National Central University's economic research center, not to be confused with the Taiwan Institute of Economic Research."
+    },
+    {
+      "zh": "中央大學",
+      "pinyin": "zhōng yāng dà xué",
+      "zhuyin": "ㄓㄨㄥ ㄧㄤ ㄉㄚˋ ㄒㄩㄝˊ",
+      "en": "National Central University",
+      "note": "A national university in Taoyuan."
+    },
+    {
+      "zh": "吳大任",
+      "pinyin": "wú dà rèn",
+      "zhuyin": "ㄨˊ ㄉㄚˋ ㄖㄣˋ",
+      "en": "Wu Ta-jen",
+      "note": "Economist and chief executive of the Taiwan Economic Development Research Center."
+    },
+    {
+      "zh": "股災",
+      "pinyin": "gǔ zāi",
+      "zhuyin": "ㄍㄨˇ ㄗㄞ",
+      "en": "stock market crash",
+      "note": "Literally 'stock disaster', the press term for a steep market fall."
+    }
+  ],
+  "chart": null
+}
