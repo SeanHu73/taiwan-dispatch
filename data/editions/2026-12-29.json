@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-29",
+  "week": "2026-12-28",
+  "written_hour": 22,
+  "sentence": "Taiwan answers Trump's \"Taiwan is China\" with \"Taiwan is Taiwan,\" hackers pull data on 459,000 households from a state portal, the governing party drafts an anchor, and Academia Sinica forecasts 13.62 percent growth.",
+  "source_count": 69,
+  "blocked": [
+    "Liberty Times (news.ltn.com.tw, ec.ltn.com.tw) and Taipei Times - HTTP 403 to direct requests; read only through a summarizing fetch tool",
+    "FTV (ftvnews.com.tw) - HTTP 403",
+    "Reuters, AP, BBC, The Guardian - not reachable by the search tool's crawler; an AP story carried by local10.com loaded no article text; no Nikkei Asia, Bloomberg, NHK or Diplomat report on the day's stories was found",
+    "The Reporter, CommonWealth and The News Lens - not checked in this run"
+  ],
+  "audit": {
+    "checked": 182,
+    "corrected": 8,
+    "removed": 10
+  },
+  "stories": [
+    {
+      "id": "lai-taiwan-is-taiwan-young-kim-honored",
+      "beat": "world",
+      "headline": "Lai answers Trump with 'Taiwan is Taiwan' as a departing U.S. lawmaker says ties rest on law, not rhetoric",
+      "headline_zh": "川普稱台灣是中國 美眾議員反駁 賴總統：台灣就是台灣",
+      "context": "Reports say President Trump texted Republican lawmakers over Christmas that Taiwan \"is China\"; Washington officially only acknowledges Beijing's claim to the island.",
+      "camps": [
+        "independent",
+        "blue",
+        "green"
+      ]
+    },
+    {
+      "id": "mydata-breach-household-records",
+      "beat": "society",
+      "headline": "Hackers used AI tools to pull household registration data on about 459,000 households through a government portal",
+      "headline_zh": "MyData爆資安事件　數發部：45萬戶籍資料恐被不當下載",
+      "context": "MyData is a government portal that lets people, after verifying their identity, fetch their own records held by agencies to apply for services.",
+      "camps": [
+        "independent",
+        "blue",
+        "green"
+      ]
+    },
+    {
+      "id": "dpp-names-by-election-slate-anchor-taichung",
+      "beat": "politics",
+      "headline": "Governing party drafts a television anchor in Taichung as it names candidates for seven of eight legislative by-elections",
+      "headline_zh": "立委補選　民進黨協調小組建議徵召劉方慈、王義川等7人",
+      "context": "Eight district seats in the Legislative Yuan fell vacant when lawmakers won local offices in November; the by-elections are on March 13.",
+      "camps": [
+        "independent",
+        "green",
+        "blue"
+      ]
+    },
+    {
+      "id": "academia-sinica-raises-growth-forecast-13-62",
+      "beat": "economy",
+      "headline": "Academia Sinica raises its forecast for 2026 growth to 13.62 percent and expects 7.16 percent next year",
+      "headline_zh": "中研院估今年GDP成長13.62％、明年7.16％ 國內智庫最樂觀",
+      "context": "Taiwan's economy grew 14.36 percent in the first three quarters of 2026 on AI server and chip exports; forecasters have repeatedly raised their estimates.",
+      "camps": [
+        "independent",
+        "blue",
+        "green"
+      ]
+    }
+  ]
+}

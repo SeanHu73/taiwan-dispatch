@@ -1,0 +1,241 @@
+{
+  "id": "academia-sinica-raises-growth-forecast-13-62",
+  "date": "2026-12-29",
+  "beat": "economy",
+  "headline": "Academia Sinica raises its forecast for 2026 growth to 13.62 percent and expects 7.16 percent next year",
+  "headline_zh": "中研院估今年GDP成長13.62％、明年7.16％ 國內智庫最樂觀",
+  "context": "Taiwan's economy grew 14.36 percent in the first three quarters of 2026 on AI server and chip exports; forecasters have repeatedly raised their estimates.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "The Institute of Economics at 中研院 (Academia Sinica) raised its forecast for Taiwan's economic growth rate (經濟成長率) this year to 13.62 percent on Tuesday, up 3.46 percentage points from its July estimate of 10.16 percent, and projected growth of 7.16 percent in 2027, the most optimistic figure among the main domestic forecasters. [1][2][6]",
+        "Demand for artificial intelligence and high-performance computing drove exports and private investment (民間投資) this year, and strong corporate earnings and a buoyant stock market supported consumer spending, the institute said. [1] The economy grew 14.36 percent in the first three quarters, and the institute estimated fourth-quarter growth at 11.66 percent. [1] Its 2026 figure is above the 中央銀行 (Central Bank)'s 13.50 percent, which had been the highest among domestic institutions, Focus Taiwan reported; SETN reported that among all forecasters it trails only the 13.8 percent of the Japanese bank Nomura. [1][3] For 2027, the central bank expects 7.08 percent and the 主計總處 (Directorate-General of Budget, Accounting and Statistics) 6.51 percent. [1]",
+        "林常青 (Lin Chang-ching), a research fellow at the institute, said orders from major foreign cloud service providers (雲端服務業者) for the first half of 2027 were largely settled and that 台積電 (Taiwan Semiconductor Manufacturing Co.) was expected to run at 97 percent of capacity, United Daily News reported. [2] He said capital spending by the world's five largest cloud providers was expected to rise by more than 40 percent next year. [1] The institute projects quarterly growth in 2027 of 10.15, 7.33, 5.68 and 5.82 percent. [1]",
+        "It forecast real private investment growth of 6.75 percent and export growth of 13.25 percent next year, and private consumption growth of 3.06 percent, helped by a higher minimum wage and pay raises for public employees. [2] It expects consumer price index (消費者物價指數) inflation of 2.07 percent this year and 2.04 percent in 2027, and the unemployment rate (失業率) to fall from 3.30 percent to 3.15 percent. [1] Taiwan shares closed up 2.39 percent at 38,774.44 on Tuesday. [8]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The institute publishes forecasts twice a year; in July it became the first major domestic think tank to forecast double-digit growth for 2026, United Daily News reported. [7] The new forecast comes days before the U.S. Export Controls Modernization Act, which tightens sales of advanced chips to China, is due to become law; the 經濟部 (Ministry of Economic Affairs) said on Dec. 24 that, based on feedback from companies, the initial estimate was that its effect on Taiwan's AI supply chain exports and 2027 growth would be limited, United Daily News reported. [9]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "The institute summed up 2027 as \"the tide still strong; watch its waves\" (translated). Mr. Lin said the second half of the phrase stressed that the new U.S. export law was expected to affect Taiwan's AI industry, the Commercial Times reported. [4] He told United Daily News the law could raise tracking costs or lead some emerging cloud customers to delay, cut or move orders, but that cloud giants designing their own chips could support demand for Taiwan's advanced chipmaking and packaging. [2]",
+        "China Times reported that Mr. Lin expects the real test for the AI industry to come between the second half of 2027 and 2028, because large cloud companies have negative free cash flow and must raise money to build data centers as planned. [5] \"Even if demand for AI continues to grow, hardware investment may not increase in tandem,\" he said, according to Focus Taiwan. [1]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The forecast depends on whether AI investment holds up; the institute listed financing pressure, infrastructure bottlenecks, cybersecurity threats, monetary tightening, U.S. tariff and technology controls, geopolitics and extreme weather as risks. [4] Whether some of TSMC's plants in China qualify for exemptions under the U.S. law will depend partly on implementing rules from Washington, United Daily News reported. [9]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, Commercial Times, China Times",
+      "text": "Gave the forecast prominent business coverage and dwelt on the risks, including the U.S. chip law and a possible AI test in 2027-28."
+    },
+    {
+      "camp": "green",
+      "outlets": "SETN, Liberty Times",
+      "text": "Coverage was similar, leading on the record-high figures; SETN noted the forecast trails only Nomura's and flagged inflation above 2 percent."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Focus Taiwan",
+      "text": "Reported the figures and the institute's caution that hardware investment may not keep pace with AI demand."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Academia Sinica raises Taiwan's 2026 GDP growth forecast to 13.62%",
+      "title_en": "Academia Sinica raises Taiwan's 2026 GDP growth forecast to 13.62%",
+      "url": "https://focustaiwan.tw/business/202612290010",
+      "date": "2026-12-29"
+    },
+    {
+      "n": 2,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "主要預測機構中最樂觀！ 中研院估明年經濟成長7.16%",
+      "title_en": "Most optimistic of the main forecasters: Academia Sinica sees 7.16% growth next year",
+      "url": "https://udn.com/news/story/7238/9968254",
+      "date": "2026-12-29"
+    },
+    {
+      "n": 3,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "GDP衝13.62%！中研院定調潮勢猶強　明年估7.16%",
+      "title_en": "GDP to hit 13.62%: Academia Sinica says the tide is still strong, sees 7.16% next year",
+      "url": "https://www.setn.com/news/1963290",
+      "date": "2026-12-29"
+    },
+    {
+      "n": 4,
+      "outlet": "Commercial Times",
+      "lean": "blue",
+      "title": "最高預測值 中研院經濟所估明年經濟成長率7.16％、CPI 2.04％",
+      "title_en": "Highest forecast: Academia Sinica's economics institute sees 7.16% growth, 2.04% CPI next year",
+      "url": "https://www.ctee.com.tw/news/20261229701054-430102",
+      "date": "2026-12-29"
+    },
+    {
+      "n": 5,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "目前最樂觀預測！中研院預估：2027年GDP有望衝7.16％",
+      "title_en": "Most optimistic forecast yet: Academia Sinica says 2027 GDP could reach 7.16%",
+      "url": "https://www.chinatimes.com/realtimenews/20261229002731-260410",
+      "date": "2026-12-29"
+    },
+    {
+      "n": 6,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "中研院估今年GDP成長13.62％、明年7.16％ 國內智庫最樂觀",
+      "title_en": "Academia Sinica sees 13.62% GDP growth this year, 7.16% next; most optimistic domestic think tank",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686779",
+      "date": "2026-12-29"
+    },
+    {
+      "n": 7,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "受惠AI熱潮 中研院估上修經濟成長！明年AI投資動能市場焦點",
+      "title_en": "Riding the AI boom, Academia Sinica expected to raise growth forecast; AI investment momentum in focus",
+      "url": "https://udn.com/news/story/7238/9963889",
+      "date": "2026-12-27"
+    },
+    {
+      "n": 8,
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Taiwan shares close up 2.39%",
+      "title_en": "Taiwan shares close up 2.39%",
+      "url": "https://focustaiwan.tw/business/202612290008",
+      "date": "2026-12-29"
+    },
+    {
+      "n": 9,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "整理包／美晶片管制法將生效！台積電衝擊程度曝光 一表掌握對台影響",
+      "title_en": "Explainer: U.S. chip control law about to take effect; how much it hits TSMC and Taiwan, in one table",
+      "url": "https://udn.com/news/story/6811/9969114",
+      "date": "2026-12-29"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "中研院",
+      "pinyin": "zhōng yán yuàn",
+      "zhuyin": "ㄓㄨㄥ ㄧㄢˊ ㄩㄢˋ",
+      "en": "Academia Sinica",
+      "note": "Academia Sinica, Taiwan's national research academy."
+    },
+    {
+      "zh": "經濟成長率",
+      "pinyin": "jīng jì chéng zhǎng lǜ",
+      "zhuyin": "ㄐㄧㄥ ㄐㄧˋ ㄔㄥˊ ㄓㄤˇ ㄌㄩˋ",
+      "en": "economic growth rate",
+      "note": "The annual rate of GDP growth."
+    },
+    {
+      "zh": "民間投資",
+      "pinyin": "mín jiān tóu zī",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄢ ㄊㄡˊ ㄗ",
+      "en": "private investment",
+      "note": "Investment by businesses rather than government."
+    },
+    {
+      "zh": "中央銀行",
+      "pinyin": "zhōng yāng yín háng",
+      "zhuyin": "ㄓㄨㄥ ㄧㄤ ㄧㄣˊ ㄏㄤˊ",
+      "en": "Central Bank",
+      "note": "Taiwan's central bank, usually shortened to 央行."
+    },
+    {
+      "zh": "主計總處",
+      "pinyin": "zhǔ jì zǒng chù",
+      "zhuyin": "ㄓㄨˇ ㄐㄧˋ ㄗㄨㄥˇ ㄔㄨˋ",
+      "en": "Directorate-General of Budget, Accounting and Statistics",
+      "note": "Directorate-General of Budget, Accounting and Statistics (DGBAS), the cabinet statistics agency."
+    },
+    {
+      "zh": "台積電",
+      "pinyin": "tái jī diàn",
+      "zhuyin": "ㄊㄞˊ ㄐㄧ ㄉㄧㄢˋ",
+      "en": "Taiwan Semiconductor Manufacturing Co.",
+      "note": "The world's largest contract chipmaker and the biggest stock on Taiwan's market."
+    },
+    {
+      "zh": "消費者物價指數",
+      "pinyin": "xiāo fèi zhě wù jià zhǐ shù",
+      "zhuyin": "ㄒㄧㄠ ㄈㄟˋ ㄓㄜˇ ㄨˋ ㄐㄧㄚˋ ㄓˇ ㄕㄨˋ",
+      "en": "consumer price index",
+      "note": "The main measure of inflation, usually shortened to CPI."
+    },
+    {
+      "zh": "經濟部",
+      "pinyin": "jīng jì bù",
+      "zhuyin": "ㄐㄧㄥ ㄐㄧˋ ㄅㄨˋ",
+      "en": "Ministry of Economic Affairs",
+      "note": "Ministry of Economic Affairs."
+    },
+    {
+      "zh": "林常青",
+      "pinyin": "lín cháng qīng",
+      "zhuyin": "ㄌㄧㄣˊ ㄔㄤˊ ㄑㄧㄥ",
+      "en": "Lin Chang-ching",
+      "note": "Research fellow at Academia Sinica's Institute of Economics who presents its forecasts."
+    },
+    {
+      "zh": "雲端服務業者",
+      "pinyin": "yún duān fú wù yè zhě",
+      "zhuyin": "ㄩㄣˊ ㄉㄨㄢ ㄈㄨˊ ㄨˋ ㄧㄝˋ ㄓㄜˇ",
+      "en": "cloud service providers",
+      "note": "Companies such as the big U.S. cloud firms whose data-center spending drives Taiwan's AI server exports."
+    },
+    {
+      "zh": "失業率",
+      "pinyin": "shī yè lǜ",
+      "zhuyin": "ㄕ ㄧㄝˋ ㄌㄩˋ",
+      "en": "unemployment rate",
+      "note": "The share of the labor force without work."
+    }
+  ],
+  "chart": {
+    "title": "Academia Sinica's 2027 forecast is the highest of the main domestic forecasters",
+    "subtitle": "Forecast real GDP growth for 2027, percent, latest estimates as of Dec. 29, 2026",
+    "type": "bar",
+    "rows": [
+      {
+        "label": "Academia Sinica",
+        "value": 7.16,
+        "party": null
+      },
+      {
+        "label": "Central Bank",
+        "value": 7.08,
+        "party": null
+      },
+      {
+        "label": "DGBAS",
+        "value": 6.51,
+        "party": null
+      }
+    ],
+    "source": "Academia Sinica, Central Bank and DGBAS forecasts as reported by Focus Taiwan",
+    "source_url": "https://focustaiwan.tw/business/202612290010"
+  }
+}

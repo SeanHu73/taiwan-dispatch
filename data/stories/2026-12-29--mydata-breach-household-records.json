@@ -1,0 +1,277 @@
+{
+  "id": "mydata-breach-household-records",
+  "date": "2026-12-29",
+  "beat": "society",
+  "headline": "Hackers used AI tools to pull household registration data on about 459,000 households through a government portal",
+  "headline_zh": "MyData爆資安事件　數發部：45萬戶籍資料恐被不當下載",
+  "context": "MyData is a government portal that lets people, after verifying their identity, fetch their own records held by agencies to apply for services.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Taiwan's 數位發展部 (Ministry of Digital Affairs) said on Tuesday that hackers had used artificial intelligence tools to get around an identity check on its MyData portal and may have downloaded or read the household registration (戶籍) data of 458,986 households, about 4.6 percent of the national total. [1][2] The ministry apologized and said people could check from 10 a.m. Wednesday whether their data were affected. [1][4][6][7]",
+        "The ministry noticed an unusual surge in traffic on the system on Dec. 16 and, within an hour, reported a level 3 cybersecurity incident (資通安全事件) to the 資安署 (Administration for Cyber Security) and the 行政院 (cabinet), the Central News Agency and the Public Television Service reported. [1][4] The director of the ministry's data innovation department said the intruders had been reading data several times a day in small amounts since early November to avoid detection. [1][4]",
+        "The data exposed were the fields of a household registration transcript (戶籍謄本), such as national identity card numbers (身分證字號), the Public Television Service and China Times reported, citing the ministry. They did not include credit card or bank account details, phone numbers, email addresses or social media accounts. [4][10] The ministry said the hackers used an internet address in San Jose, California, as a relay and drew data through the programming interface that links MyData with the 內政部 (Ministry of the Interior) household registration database; they did not break into either system directly. [1][9]",
+        "The identity-check program was developed by one domestic contractor, run by another and went live in July. Code checks before launch and security and penetration tests commissioned in September and November, including AI-assisted code scans, did not find the flaw; a different AI tool used after the breach flagged it as high risk, the ministry said. [1][2] It said it would seek damages if the contractors had failed in their contractual security duties, and had asked the 調查局 (Investigation Bureau) to open a case under the Criminal Code and the Personal Data Protection Act (個人資料保護法). [1][4] Because the leaked data contain no phone numbers or email addresses, the ministry said it would not contact people by text message, email or messaging apps, and warned of scams (詐騙). [1][4]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The breach follows a run of incidents. Government agencies and other bodies covered by the cybersecurity law reported 241 incidents from Dec. 1 to 28, 204 of them illegal intrusions, and 24 listed companies disclosed incidents in the two weeks from Dec. 14 to 27, United Daily News reported, citing the ministry. [2] The Public Television Service reported recent leaks of passport photos at the 領務局 (Bureau of Consular Affairs), caused by a contractor's configuration error, and of scholarship applications from more than 5,000 overseas compatriot students handled by the 僑委會 (Overseas Community Affairs Council). [5]",
+        "A deputy digital affairs minister told the broadcaster that attackers use AI programs to keep probing for weaknesses, leaving defenders \"in a relatively passive position\" (translated). [5]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "The opposition 國民黨 (Kuomintang) cast the breach as a national security question. 許宇甄 (Hsu Yu-chen), secretary-general of the party's legislative caucus, said the leak could feed fraud and create security risks, and demanded that the cabinet investigate the hackers' identity and motive, where the data went and whether hostile foreign forces or state-backed hackers were involved, United Daily News reported. [3] She accused the governing 民進黨 (Democratic Progressive Party) of invoking national security only against its rivals. [3]",
+        "The ministry said the case showed that AI security tools have limits and must be used together, and that it would work with the Interior Ministry on \"zero trust\" (零信任) checks for data passed between agencies. [1] Before the New Year and Lunar New Year holidays, the cyber security agency advised agencies and companies to consider suspending nonessential online services and to patch major flaws. [2]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The ministry, CNA and the Public Television Service gave the figure as 458,986 households, while United Daily News and TVBS described it as 458,986 records (筆). [1][2][4][8] The ministry has not said who the attackers were or whether the data have been sold or used; the case is with the Investigation Bureau. [1]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "SETN, Liberty Times",
+      "text": "Gave a straight account of the ministry's briefing, emphasizing the lookup service and the warning against scam messages."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, TVBS, China Times",
+      "text": "Carried the same facts; United Daily News framed it as another in a string of attacks and ran the Kuomintang caucus's charge that the government's security 'radar' had failed."
+    },
+    {
+      "camp": "independent",
+      "outlets": "CNA, PTS, Storm Media",
+      "text": "Gave the detailed timeline and the contractor issue; PTS set the breach among other recent public-sector leaks."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "MyData爆資安事件　數發部：45萬戶籍資料恐被不當下載",
+      "title_en": "MyData security incident: ministry says 450,000 household records may have been improperly downloaded",
+      "url": "https://www.cna.com.tw/news/afe/202612290251.aspx",
+      "date": "2026-12-29"
+    },
+    {
+      "n": 2,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "又傳資安攻擊！數發部運營MyData洩近46萬戶個資 數發部致歉",
+      "title_en": "Another cyberattack: MyData, run by the digital ministry, leaks data on nearly 460,000 households; ministry apologizes",
+      "url": "https://udn.com/news/story/7240/9968842",
+      "date": "2026-12-29"
+    },
+    {
+      "n": 3,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "近46萬戶籍資料疑外流 許宇甄轟：民進黨國安雷達失靈了？",
+      "title_en": "Nearly 460,000 household records suspected leaked; Hsu Yu-chen: has the DPP's national security radar failed?",
+      "url": "https://udn.com/news/story/7240/9969144",
+      "date": "2026-12-29"
+    },
+    {
+      "n": 4,
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "數發部MyData平台遭入侵 全台逾45萬戶個資疑似外洩",
+      "title_en": "Digital ministry's MyData platform breached; personal data of over 450,000 households suspected leaked",
+      "url": "https://news.pts.org.tw/article/842169",
+      "date": "2026-12-29"
+    },
+    {
+      "n": 5,
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "平台遭駭釀45萬筆戶籍資料外流 數發部致歉30日開放民眾查詢",
+      "title_en": "Platform hack leaks 450,000 household records; ministry apologizes, opens lookup on the 30th",
+      "url": "https://news.pts.org.tw/article/842221",
+      "date": "2026-12-29"
+    },
+    {
+      "n": 6,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "數發部證實45.8萬戶戶籍資料疑外洩！官方：明早10時開放查詢",
+      "title_en": "Ministry confirms 458,000 households' registration data suspected leaked; lookup opens at 10 a.m. tomorrow",
+      "url": "https://www.setn.com/news/1963526",
+      "date": "2026-12-29"
+    },
+    {
+      "n": 7,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "MyData逾45萬戶戶籍資料疑外洩 數發部致歉、明起開放查詢",
+      "title_en": "MyData: registration data of over 450,000 households suspected leaked; ministry apologizes, lookup from tomorrow",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5687024",
+      "date": "2026-12-29"
+    },
+    {
+      "n": 8,
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "MyData「近46萬筆個資」外洩！數發部致歉：明10時起開放查詢",
+      "title_en": "MyData leaks 'nearly 460,000 personal records'; ministry apologizes, lookup from 10 a.m. tomorrow",
+      "url": "https://news.tvbs.com.tw/life/4072361",
+      "date": "2026-12-29"
+    },
+    {
+      "n": 9,
+      "outlet": "Storm Media",
+      "lean": "independent",
+      "title": "MyData遭駭！45.8萬戶戶籍資料疑外流　數發部致歉：30日上午10時開放查詢",
+      "title_en": "MyData hacked: 458,000 households' registration data suspected leaked; lookup opens 10 a.m. on the 30th",
+      "url": "https://www.storm.mg/article/11195685",
+      "date": "2026-12-29"
+    },
+    {
+      "n": 10,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "45.8萬戶籍謄本資訊外洩！數發部道歉了 明上午起開放查詢",
+      "title_en": "Household transcript data of 458,000 leaked; ministry apologizes, lookup from tomorrow morning",
+      "url": "https://www.chinatimes.com/realtimenews/20261229003890-260405",
+      "date": "2026-12-29"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "數位發展部",
+      "pinyin": "shù wèi fā zhǎn bù",
+      "zhuyin": "ㄕㄨˋ ㄨㄟˋ ㄈㄚ ㄓㄢˇ ㄅㄨˋ",
+      "en": "Ministry of Digital Affairs",
+      "note": "The ministry in charge of digital policy and cybersecurity, often shortened to 數位部."
+    },
+    {
+      "zh": "資安署",
+      "pinyin": "zī ān shǔ",
+      "zhuyin": "ㄗ ㄢ ㄕㄨˇ",
+      "en": "Administration for Cyber Security",
+      "note": "Agency under the Ministry of Digital Affairs that handles national cybersecurity."
+    },
+    {
+      "zh": "行政院",
+      "pinyin": "xíng zhèng yuàn",
+      "zhuyin": "ㄒㄧㄥˊ ㄓㄥˋ ㄩㄢˋ",
+      "en": "cabinet",
+      "note": "Executive Yuan, Taiwan's cabinet, headed by the premier."
+    },
+    {
+      "zh": "內政部",
+      "pinyin": "nèizhèngbù",
+      "zhuyin": "ㄋㄟˋ ㄓㄥˋ ㄅㄨˋ",
+      "en": "Ministry of the Interior",
+      "note": "The ministry in charge of police, household registration and election law."
+    },
+    {
+      "zh": "調查局",
+      "pinyin": "diào chá jú",
+      "zhuyin": "ㄉㄧㄠˋ ㄔㄚˊ ㄐㄩˊ",
+      "en": "Investigation Bureau",
+      "note": "A national investigative agency that handles espionage and major criminal cases."
+    },
+    {
+      "zh": "詐騙",
+      "pinyin": "zhà piàn",
+      "zhuyin": "ㄓㄚˋ ㄆㄧㄢˋ",
+      "en": "fraud; scam",
+      "note": "Phone and online scams are a major social problem in Taiwan; 165 is the anti-fraud hotline."
+    },
+    {
+      "zh": "國民黨",
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "Kuomintang (KMT), the main opposition party (blue camp)."
+    },
+    {
+      "zh": "許宇甄",
+      "pinyin": "Xǔ Yǔzhēn",
+      "zhuyin": "ㄒㄩˇ ㄩˇ ㄓㄣ",
+      "en": "Hsu Yu-chen",
+      "note": "Kuomintang legislator and secretary-general of the party's legislative caucus."
+    },
+    {
+      "zh": "民進黨",
+      "pinyin": "mín jìn dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ",
+      "en": "Democratic Progressive Party",
+      "note": "Democratic Progressive Party, Taiwan's governing party (green camp)."
+    },
+    {
+      "zh": "僑委會",
+      "pinyin": "qiáo wěi huì",
+      "zhuyin": "ㄑㄧㄠˊ ㄨㄟˇ ㄏㄨㄟˋ",
+      "en": "Overseas Community Affairs Council",
+      "note": "The cabinet agency for overseas compatriot affairs, which runs scholarships for overseas students."
+    },
+    {
+      "zh": "戶籍",
+      "pinyin": "hù jí",
+      "zhuyin": "ㄏㄨˋ ㄐㄧˊ",
+      "en": "household registration",
+      "note": "The official record of where and with whom each person is registered as living."
+    },
+    {
+      "zh": "戶籍謄本",
+      "pinyin": "hù jí téng běn",
+      "zhuyin": "ㄏㄨˋ ㄐㄧˊ ㄊㄥˊ ㄅㄣˇ",
+      "en": "household registration transcript",
+      "note": "A certified copy of a household's registration, used for many applications."
+    },
+    {
+      "zh": "身分證字號",
+      "pinyin": "shēn fèn zhèng zì hào",
+      "zhuyin": "ㄕㄣ ㄈㄣˋ ㄓㄥˋ ㄗˋ ㄏㄠˋ",
+      "en": "national ID number",
+      "note": "The number on the national identity card, used widely to identify people."
+    },
+    {
+      "zh": "資通安全事件",
+      "pinyin": "zī tōng ān quán shì jiàn",
+      "zhuyin": "ㄗ ㄊㄨㄥ ㄢ ㄑㄩㄢˊ ㄕˋ ㄐㄧㄢˋ",
+      "en": "cybersecurity incident",
+      "note": "The legal term for an incident under the cybersecurity law, graded by level."
+    },
+    {
+      "zh": "個人資料保護法",
+      "pinyin": "gè rén zī liào bǎo hù fǎ",
+      "zhuyin": "ㄍㄜˋ ㄖㄣˊ ㄗ ㄌㄧㄠˋ ㄅㄠˇ ㄏㄨˋ ㄈㄚˇ",
+      "en": "Personal Data Protection Act",
+      "note": "Taiwan's main data-privacy law."
+    },
+    {
+      "zh": "筆",
+      "pinyin": "bǐ",
+      "zhuyin": "ㄅㄧˇ",
+      "en": "(measure word for records)",
+      "note": "Counts entries or items of data; news reports use it for numbers of records."
+    },
+    {
+      "zh": "領務局",
+      "pinyin": "lǐng wù jú",
+      "zhuyin": "ㄌㄧㄥˇ ㄨˋ ㄐㄩˊ",
+      "en": "Bureau of Consular Affairs",
+      "note": "The foreign ministry agency that issues passports."
+    },
+    {
+      "zh": "零信任",
+      "pinyin": "líng xìn rèn",
+      "zhuyin": "ㄌㄧㄥˊ ㄒㄧㄣˋ ㄖㄣˋ",
+      "en": "zero trust",
+      "note": "A security approach that checks every request instead of trusting connections by default."
+    }
+  ],
+  "chart": null
+}

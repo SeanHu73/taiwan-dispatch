@@ -1,0 +1,675 @@
+{
+  "date": "2026-12-29",
+  "week": "2026-12-28",
+  "summaries": {
+    "all": "The day's links cover Taiwan's reply to President Trump's remark that it is China, a government data breach, the governing party's by-election slate and a record growth forecast, plus a severe flu season, a lawmaker's bribery case and cross-strait tariff and coast guard news.",
+    "world": "Statements by the president, premier and foreign ministry on Mr. Trump's remarks, Representative Young Kim's visit, and a Honduran delegation's planned trip.",
+    "society": "The MyData breach, the worst flu season in nearly a decade, a train derailment review and a Taichung bus crash.",
+    "politics": "The Democratic Progressive Party's by-election drafts, Kuomintang legislator Cheng Cheng-chien's release on bail, and party discipline after a speakership vote.",
+    "economy": "Academia Sinica's forecasts, the Taiex and NT dollar, a Singapore chip-diversion case touching Asus, and an ETF that shrank after listing.",
+    "cross-strait": "Chinese coast guard ships near Kinmen, China's decision to keep ECFA tariff cuts in 2027, and a China Times editorial on Taiwan's status.",
+    "culture": "Rule changes for the Traditional Arts Golden Melody Awards and a baseball scout's departure."
+  },
+  "links": [
+    {
+      "beat": "world",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "'Taiwan is Taiwan,' Lai, Cho reiterate after Trump says it is part of China",
+      "title_en": "'Taiwan is Taiwan,' Lai, Cho reiterate after Trump says it is part of China",
+      "url": "https://focustaiwan.tw/politics/202612290005",
+      "date": "2026-12-29",
+      "note": "Source for: Lai answers Trump with 'Taiwan is Taiwan' as a departing U.S. lawmaker says ties rest on law, not rhetoric"
+    },
+    {
+      "beat": "world",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "President Lai confers Order of Brilliant Star on U.S. Rep. Young Kim",
+      "title_en": "President Lai confers Order of Brilliant Star on U.S. Rep. Young Kim",
+      "url": "https://focustaiwan.tw/politics/202612290011",
+      "date": "2026-12-29",
+      "note": "Source for: Lai answers Trump with 'Taiwan is Taiwan' as a departing U.S. lawmaker says ties rest on law, not rhetoric"
+    },
+    {
+      "beat": "world",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "川普稱台灣是中國 美眾議員反駁 賴總統：台灣就是台灣",
+      "title_en": "Trump says Taiwan is China; U.S. congresswoman rebuts; President Lai: Taiwan is Taiwan",
+      "url": "https://udn.com/news/story/7238/9968392",
+      "date": "2026-12-29",
+      "note": "Source for: Lai answers Trump with 'Taiwan is Taiwan' as a departing U.S. lawmaker says ties rest on law, not rhetoric"
+    },
+    {
+      "beat": "world",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "外交部：台灣就是台灣　與美保持溝通",
+      "title_en": "Foreign ministry: Taiwan is Taiwan, staying in communication with the U.S.",
+      "url": "https://www.cna.com.tw/news/aipl/202612290153.aspx",
+      "date": "2026-12-29",
+      "note": "Source for: Lai answers Trump with 'Taiwan is Taiwan' as a departing U.S. lawmaker says ties rest on law, not rhetoric"
+    },
+    {
+      "beat": "world",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "美眾議員金映玉：美國對台政策不變 台灣是重要夥伴",
+      "title_en": "U.S. Rep. Young Kim: U.S. Taiwan policy unchanged, Taiwan an important partner",
+      "url": "https://udn.com/news/story/6656/9969487",
+      "date": "2026-12-29",
+      "note": "Source for: Lai answers Trump with 'Taiwan is Taiwan' as a departing U.S. lawmaker says ties rest on law, not rhetoric"
+    },
+    {
+      "beat": "world",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Congresswoman Young Kim visits Taiwan to receive presidential honor",
+      "title_en": "Congresswoman Young Kim visits Taiwan to receive presidential honor",
+      "url": "https://focustaiwan.tw/politics/202612280020",
+      "date": "2026-12-28",
+      "note": "Source for: Lai answers Trump with 'Taiwan is Taiwan' as a departing U.S. lawmaker says ties rest on law, not rhetoric"
+    },
+    {
+      "beat": "world",
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "Lai says 'Taiwan is Taiwan' after Trump claims",
+      "title_en": "Lai says 'Taiwan is Taiwan' after Trump claims",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/29/2003870285",
+      "date": "2026-12-29",
+      "note": "Source for: Lai answers Trump with 'Taiwan is Taiwan' as a departing U.S. lawmaker says ties rest on law, not rhetoric"
+    },
+    {
+      "beat": "world",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "美國商會：台灣對美經濟具戰略重要性　呼籲維護台海和平",
+      "title_en": "AmCham: Taiwan strategically important to U.S. economy, urges peace in the Taiwan Strait",
+      "url": "https://www.cna.com.tw/news/afe/202612290271.aspx",
+      "date": "2026-12-29",
+      "note": "Source for: Lai answers Trump with 'Taiwan is Taiwan' as a departing U.S. lawmaker says ties rest on law, not rhetoric"
+    },
+    {
+      "beat": "world",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "川普稱台灣屬中國！他示警「台灣要有心理準備」：140億軍售恐胎死腹中",
+      "title_en": "Trump says Taiwan belongs to China; scholar warns Taiwan must be prepared as US$14 billion arms sale may be stillborn",
+      "url": "https://www.setn.com/news/1963199",
+      "date": "2026-12-29",
+      "note": "Source for: Lai answers Trump with 'Taiwan is Taiwan' as a departing U.S. lawmaker says ties rest on law, not rhetoric"
+    },
+    {
+      "beat": "world",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "川普稱台灣是中國一部分 侯漢廷：民進黨外交挫敗！",
+      "title_en": "Trump calls Taiwan part of China; Hou Han-ting: a DPP diplomatic setback",
+      "url": "https://www.chinatimes.com/realtimenews/20261229004294-260407",
+      "date": "2026-12-29",
+      "note": "Source for: Lai answers Trump with 'Taiwan is Taiwan' as a departing U.S. lawmaker says ties rest on law, not rhetoric"
+    },
+    {
+      "beat": "world",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "川普讓賴清德「面子裡子大輸」 沈富雄：若負責應即做2事",
+      "title_en": "Trump leaves Lai losing face and substance; Shen Fu-hsiung: if responsible, he should do two things now",
+      "url": "https://www.chinatimes.com/realtimenews/20261229004448-260407",
+      "date": "2026-12-29",
+      "note": "Source for: Lai answers Trump with 'Taiwan is Taiwan' as a departing U.S. lawmaker says ties rest on law, not rhetoric"
+    },
+    {
+      "beat": "world",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "川普稱台灣是中國一部分 美眾議員金映玉：台美關係非任何發言能改變",
+      "title_en": "Trump calls Taiwan part of China; Rep. Young Kim: no remark can change Taiwan-U.S. ties",
+      "url": "https://udn.com/news/story/6656/9968215",
+      "date": "2026-12-29",
+      "note": "Source for: Lai answers Trump with 'Taiwan is Taiwan' as a departing U.S. lawmaker says ties rest on law, not rhetoric"
+    },
+    {
+      "beat": "society",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "MyData爆資安事件　數發部：45萬戶籍資料恐被不當下載",
+      "title_en": "MyData security incident: ministry says 450,000 household records may have been improperly downloaded",
+      "url": "https://www.cna.com.tw/news/afe/202612290251.aspx",
+      "date": "2026-12-29",
+      "note": "Source for: Hackers used AI tools to pull household registration data on about 459,000 households through a government portal"
+    },
+    {
+      "beat": "society",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "又傳資安攻擊！數發部運營MyData洩近46萬戶個資 數發部致歉",
+      "title_en": "Another cyberattack: MyData, run by the digital ministry, leaks data on nearly 460,000 households; ministry apologizes",
+      "url": "https://udn.com/news/story/7240/9968842",
+      "date": "2026-12-29",
+      "note": "Source for: Hackers used AI tools to pull household registration data on about 459,000 households through a government portal"
+    },
+    {
+      "beat": "society",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "近46萬戶籍資料疑外流 許宇甄轟：民進黨國安雷達失靈了？",
+      "title_en": "Nearly 460,000 household records suspected leaked; Hsu Yu-chen: has the DPP's national security radar failed?",
+      "url": "https://udn.com/news/story/7240/9969144",
+      "date": "2026-12-29",
+      "note": "Source for: Hackers used AI tools to pull household registration data on about 459,000 households through a government portal"
+    },
+    {
+      "beat": "society",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "數發部MyData平台遭入侵 全台逾45萬戶個資疑似外洩",
+      "title_en": "Digital ministry's MyData platform breached; personal data of over 450,000 households suspected leaked",
+      "url": "https://news.pts.org.tw/article/842169",
+      "date": "2026-12-29",
+      "note": "Source for: Hackers used AI tools to pull household registration data on about 459,000 households through a government portal"
+    },
+    {
+      "beat": "society",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "平台遭駭釀45萬筆戶籍資料外流 數發部致歉30日開放民眾查詢",
+      "title_en": "Platform hack leaks 450,000 household records; ministry apologizes, opens lookup on the 30th",
+      "url": "https://news.pts.org.tw/article/842221",
+      "date": "2026-12-29",
+      "note": "Source for: Hackers used AI tools to pull household registration data on about 459,000 households through a government portal"
+    },
+    {
+      "beat": "society",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "數發部證實45.8萬戶戶籍資料疑外洩！官方：明早10時開放查詢",
+      "title_en": "Ministry confirms 458,000 households' registration data suspected leaked; lookup opens at 10 a.m. tomorrow",
+      "url": "https://www.setn.com/news/1963526",
+      "date": "2026-12-29",
+      "note": "Source for: Hackers used AI tools to pull household registration data on about 459,000 households through a government portal"
+    },
+    {
+      "beat": "society",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "MyData逾45萬戶戶籍資料疑外洩 數發部致歉、明起開放查詢",
+      "title_en": "MyData: registration data of over 450,000 households suspected leaked; ministry apologizes, lookup from tomorrow",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5687024",
+      "date": "2026-12-29",
+      "note": "Source for: Hackers used AI tools to pull household registration data on about 459,000 households through a government portal"
+    },
+    {
+      "beat": "society",
+      "outlet": "TVBS",
+      "lean": "blue",
+      "title": "MyData「近46萬筆個資」外洩！數發部致歉：明10時起開放查詢",
+      "title_en": "MyData leaks 'nearly 460,000 personal records'; ministry apologizes, lookup from 10 a.m. tomorrow",
+      "url": "https://news.tvbs.com.tw/life/4072361",
+      "date": "2026-12-29",
+      "note": "Source for: Hackers used AI tools to pull household registration data on about 459,000 households through a government portal"
+    },
+    {
+      "beat": "society",
+      "outlet": "Storm Media",
+      "lean": "independent",
+      "title": "MyData遭駭！45.8萬戶戶籍資料疑外流　數發部致歉：30日上午10時開放查詢",
+      "title_en": "MyData hacked: 458,000 households' registration data suspected leaked; lookup opens 10 a.m. on the 30th",
+      "url": "https://www.storm.mg/article/11195685",
+      "date": "2026-12-29",
+      "note": "Source for: Hackers used AI tools to pull household registration data on about 459,000 households through a government portal"
+    },
+    {
+      "beat": "society",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "45.8萬戶籍謄本資訊外洩！數發部道歉了 明上午起開放查詢",
+      "title_en": "Household transcript data of 458,000 leaked; ministry apologizes, lookup from tomorrow morning",
+      "url": "https://www.chinatimes.com/realtimenews/20261229003890-260405",
+      "date": "2026-12-29",
+      "note": "Source for: Hackers used AI tools to pull household registration data on about 459,000 households through a government portal"
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "立委補選　民進黨協調小組建議徵召劉方慈、王義川等7人",
+      "title_en": "By-elections: DPP coordinating group recommends drafting Liu Fang-tzu, Wang Yi-chuan and five others",
+      "url": "https://www.cna.com.tw/news/aipl/202612290244.aspx",
+      "date": "2026-12-29",
+      "note": "Source for: Governing party drafts a television anchor in Taichung as it names candidates for seven of eight legislative by-elections"
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "劉方慈獲綠徵召補選立委　徵詢何欣純意見、賴清德拍板",
+      "title_en": "Liu Fang-tzu drafted by DPP for by-election after Ho Hsin-chun consulted and Lai decides",
+      "url": "https://www.cna.com.tw/news/aipl/202612290265.aspx",
+      "date": "2026-12-29",
+      "note": "Source for: Governing party drafts a television anchor in Taichung as it names candidates for seven of eight legislative by-elections"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "何欣純背書！賴清德拍板徵召劉方慈 綠營7席立委補選定案",
+      "title_en": "Backed by Ho Hsin-chun, Lai settles on drafting Liu Fang-tzu; DPP's seven by-election picks set",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5687053",
+      "date": "2026-12-29",
+      "note": "Source for: Governing party drafts a television anchor in Taichung as it names candidates for seven of eight legislative by-elections"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "徵召劉方慈參選中市大里太平立委補選 綠基層允全力輔選、也有抱怨不認識",
+      "title_en": "Liu Fang-tzu drafted for Taichung's Dali-Taiping by-election; DPP grassroots pledge support, some complain they don't know her",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5687139",
+      "date": "2026-12-29",
+      "note": "Source for: Governing party drafts a television anchor in Taichung as it names candidates for seven of eight legislative by-elections"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "綠擬提名劉方慈補選立委 正國會有意見：突然丟個媒體人就要選立委",
+      "title_en": "DPP plans to nominate Liu Fang-tzu; faction objects to a media figure suddenly being put up",
+      "url": "https://udn.com/news/story/125103/9968992",
+      "date": "2026-12-29",
+      "note": "Source for: Governing party drafts a television anchor in Taichung as it names candidates for seven of eight legislative by-elections"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "女主播劉方慈參加台中立委補選 白營吳皇昇：希望來場君子之爭",
+      "title_en": "Anchor Liu Fang-tzu to run in Taichung by-election; TPP's Wu Huang-sheng hopes for a gentlemen's contest",
+      "url": "https://udn.com/news/story/125103/9969352",
+      "date": "2026-12-29",
+      "note": "Source for: Governing party drafts a television anchor in Taichung as it names candidates for seven of eight legislative by-elections"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "確定了！高閔琳將投入高雄立委補選 對手鄭光峰：成功不必在我",
+      "title_en": "Confirmed: Kao Min-lin to run in Kaohsiung by-election; rival councilor says success need not be his",
+      "url": "https://udn.com/news/story/125103/9969102",
+      "date": "2026-12-29",
+      "note": "Source for: Governing party drafts a television anchor in Taichung as it names candidates for seven of eight legislative by-elections"
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "獲提名出戰台南市立委補選 王義川回應了",
+      "title_en": "Nominated for Tainan by-election, Wang Yi-chuan responds",
+      "url": "https://www.chinatimes.com/realtimenews/20261229004226-260407",
+      "date": "2026-12-29",
+      "note": "Source for: Governing party drafts a television anchor in Taichung as it names candidates for seven of eight legislative by-elections"
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "綠營亮牌7席補選、藍白仍卡！陳學聖批藍營沒大人？曝鄭麗文盤算",
+      "title_en": "Green camp unveils seven by-election picks while blue and white are stuck; Chen Hsueh-sheng asks if the KMT has no adults",
+      "url": "https://www.setn.com/news/1963641",
+      "date": "2026-12-29",
+      "note": "Source for: Governing party drafts a television anchor in Taichung as it names candidates for seven of eight legislative by-elections"
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "嘉義立委補選綠營派翁章梁！鄭麗文喊話她：療傷止痛一下下能太久",
+      "title_en": "DPP sends Weng Chang-liang to Chiayi by-election; Cheng Li-wun tells defeated candidate not to grieve too long",
+      "url": "https://www.setn.com/news/1963651",
+      "date": "2026-12-29",
+      "note": "Source for: Governing party drafts a television anchor in Taichung as it names candidates for seven of eight legislative by-elections"
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "金門立委補選　無黨籍學者梁文韜表態參選",
+      "title_en": "Kinmen legislative by-election: independent scholar declares candidacy",
+      "url": "https://www.cna.com.tw/news/aipl/202612290112.aspx",
+      "date": "2026-12-29",
+      "note": "Source for: Governing party drafts a television anchor in Taichung as it names candidates for seven of eight legislative by-elections"
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "盧秀燕建議再推反廢死公投　國民黨團力挺：會再提出",
+      "title_en": "Lu Shiow-yen suggests another anti-abolition referendum; KMT caucus says it will propose one",
+      "url": "https://www.cna.com.tw/news/aipl/202612290113.aspx",
+      "date": "2026-12-29",
+      "note": "Source for: Governing party drafts a television anchor in Taichung as it names candidates for seven of eight legislative by-elections"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Academia Sinica raises Taiwan's 2026 GDP growth forecast to 13.62%",
+      "title_en": "Academia Sinica raises Taiwan's 2026 GDP growth forecast to 13.62%",
+      "url": "https://focustaiwan.tw/business/202612290010",
+      "date": "2026-12-29",
+      "note": "Source for: Academia Sinica raises its forecast for 2026 growth to 13.62 percent and expects 7.16 percent next year"
+    },
+    {
+      "beat": "economy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "主要預測機構中最樂觀！ 中研院估明年經濟成長7.16%",
+      "title_en": "Most optimistic of the main forecasters: Academia Sinica sees 7.16% growth next year",
+      "url": "https://udn.com/news/story/7238/9968254",
+      "date": "2026-12-29",
+      "note": "Source for: Academia Sinica raises its forecast for 2026 growth to 13.62 percent and expects 7.16 percent next year"
+    },
+    {
+      "beat": "economy",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "GDP衝13.62%！中研院定調潮勢猶強　明年估7.16%",
+      "title_en": "GDP to hit 13.62%: Academia Sinica says the tide is still strong, sees 7.16% next year",
+      "url": "https://www.setn.com/news/1963290",
+      "date": "2026-12-29",
+      "note": "Source for: Academia Sinica raises its forecast for 2026 growth to 13.62 percent and expects 7.16 percent next year"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Commercial Times",
+      "lean": "blue",
+      "title": "最高預測值 中研院經濟所估明年經濟成長率7.16％、CPI 2.04％",
+      "title_en": "Highest forecast: Academia Sinica's economics institute sees 7.16% growth, 2.04% CPI next year",
+      "url": "https://www.ctee.com.tw/news/20261229701054-430102",
+      "date": "2026-12-29",
+      "note": "Source for: Academia Sinica raises its forecast for 2026 growth to 13.62 percent and expects 7.16 percent next year"
+    },
+    {
+      "beat": "economy",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "目前最樂觀預測！中研院預估：2027年GDP有望衝7.16％",
+      "title_en": "Most optimistic forecast yet: Academia Sinica says 2027 GDP could reach 7.16%",
+      "url": "https://www.chinatimes.com/realtimenews/20261229002731-260410",
+      "date": "2026-12-29",
+      "note": "Source for: Academia Sinica raises its forecast for 2026 growth to 13.62 percent and expects 7.16 percent next year"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "中研院估今年GDP成長13.62％、明年7.16％ 國內智庫最樂觀",
+      "title_en": "Academia Sinica sees 13.62% GDP growth this year, 7.16% next; most optimistic domestic think tank",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686779",
+      "date": "2026-12-29",
+      "note": "Source for: Academia Sinica raises its forecast for 2026 growth to 13.62 percent and expects 7.16 percent next year"
+    },
+    {
+      "beat": "economy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "受惠AI熱潮 中研院估上修經濟成長！明年AI投資動能市場焦點",
+      "title_en": "Riding the AI boom, Academia Sinica expected to raise growth forecast; AI investment momentum in focus",
+      "url": "https://udn.com/news/story/7238/9963889",
+      "date": "2026-12-27",
+      "note": "Source for: Academia Sinica raises its forecast for 2026 growth to 13.62 percent and expects 7.16 percent next year"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Taiwan shares close up 2.39%",
+      "title_en": "Taiwan shares close up 2.39%",
+      "url": "https://focustaiwan.tw/business/202612290008",
+      "date": "2026-12-29",
+      "note": "Source for: Academia Sinica raises its forecast for 2026 growth to 13.62 percent and expects 7.16 percent next year"
+    },
+    {
+      "beat": "economy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "整理包／美晶片管制法將生效！台積電衝擊程度曝光 一表掌握對台影響",
+      "title_en": "Explainer: U.S. chip control law about to take effect; how much it hits TSMC and Taiwan, in one table",
+      "url": "https://udn.com/news/story/6811/9969114",
+      "date": "2026-12-29",
+      "note": "Source for: Academia Sinica raises its forecast for 2026 growth to 13.62 percent and expects 7.16 percent next year"
+    },
+    {
+      "beat": "society",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "流感重症3個月破千例近10年最嚴峻　估跨年後疫情再升",
+      "title_en": "Severe flu cases top 1,000 in three months, worst in nearly a decade; outbreak expected to rise after New Year",
+      "url": "https://www.cna.com.tw/news/ahel/202612290174.aspx",
+      "date": "2026-12-29",
+      "note": "The CDC counts 1,125 severe cases and 281 deaths since Oct. 1 and opens enhanced shots to all over-65s from Jan. 5."
+    },
+    {
+      "beat": "society",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Over 1,100 severe flu cases since Oct. 1: CDC",
+      "title_en": "Over 1,100 severe flu cases since Oct. 1: CDC",
+      "url": "https://focustaiwan.tw/society/202612290017",
+      "date": "2026-12-29",
+      "note": "English report on the flu season, with A(H1N1) accounting for 97.3 percent of cases."
+    },
+    {
+      "beat": "society",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "流感重症3個月破千例近10年最嚴峻 估跨年後疫情再升",
+      "title_en": "Severe flu cases top 1,000 in three months, worst in nearly a decade",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5686929",
+      "date": "2026-12-29",
+      "note": "Carries the CDC briefing and a case of a man in his 30s who died of flu complications."
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "鄭正鈐涉收賄遭約談　新北檢從百萬元降為28萬元交保",
+      "title_en": "KMT legislator Cheng Cheng-chien questioned in bribery case; bail cut from NT$1 million to NT$280,000",
+      "url": "https://www.cna.com.tw/news/asoc/202612290047.aspx",
+      "date": "2026-12-29",
+      "note": "Prosecutors allege meals, a NT$2 million interest-free loan and NT$1 million in improper benefits from military-procurement contractors in 2021-22."
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "鄭正鈐涉貪降保至28萬！律師曝「1現況」：對他來說是壞消息",
+      "title_en": "Cheng Cheng-chien's bail cut to NT$280,000; lawyer says the contractors' detention is bad news for him",
+      "url": "https://www.setn.com/news/1963637",
+      "date": "2026-12-29",
+      "note": "A lawyer on SETN's talk show says three contractors are detained incommunicado; Mr. Cheng denies wrongdoing."
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "副議長選舉跑票　國民黨竹市黨部決議開除林慈愛",
+      "title_en": "KMT Hsinchu branch votes to expel councilor who broke ranks in deputy speaker vote",
+      "url": "https://www.cna.com.tw/news/aipl/202612290127.aspx",
+      "date": "2026-12-29",
+      "note": "The defection cost the KMT's candidate the Hsinchu City deputy speakership by one vote."
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "藍委：2028藍白合不悲觀　盼整合時間別拖太久",
+      "title_en": "KMT lawmaker not pessimistic about 2028 KMT-TPP cooperation, hopes talks will not drag on",
+      "url": "https://www.cna.com.tw/news/aipl/202612290093.aspx",
+      "date": "2026-12-29",
+      "note": "KMT legislator Wu Tsung-hsien on Lu Shiow-yen's joint-governance idea and TPP cooperation."
+    },
+    {
+      "beat": "world",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "宏都拉斯國會友台小組擬明年訪台　外交部：誠摯歡迎",
+      "title_en": "Honduran congressional friendship group plans visit next year; foreign ministry welcomes it",
+      "url": "https://www.cna.com.tw/news/aipl/202612290193.aspx",
+      "date": "2026-12-29",
+      "note": "Follows reports that Honduras's foreign ministry finished assessing a restoration of ties with Taiwan."
+    },
+    {
+      "beat": "world",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "美軍攻擊古巴　外交部發布紅色旅遊警示籲避免前往",
+      "title_en": "After U.S. strikes on Cuba, foreign ministry issues red travel alert",
+      "url": "https://www.cna.com.tw/news/aipl/202612290115.aspx",
+      "date": "2026-12-29",
+      "note": "The ministry says no Taiwanese nationals are known to be in Cuba."
+    },
+    {
+      "beat": "world",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "賴總統：台灣是美國主導AI產業的重要支柱",
+      "title_en": "President Lai: Taiwan is a key pillar of U.S. leadership in AI",
+      "url": "https://udn.com/news/story/7240/9968473",
+      "date": "2026-12-29",
+      "note": "Mr. Lai cites the PORCUPINE Act and says Taiwan is now the fourth-largest U.S. trading partner."
+    },
+    {
+      "beat": "world",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "川普稱台灣屬大陸 卓榮泰：沒必要用地理位置來決定台灣命運",
+      "title_en": "Trump calls Taiwan part of the mainland; Cho: no need for geography to decide Taiwan's fate",
+      "url": "https://udn.com/news/story/6656/9967859",
+      "date": "2026-12-29",
+      "note": "The premier's remarks on 'non-red' democratic supply chains."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "中國海警侵擾金門　海巡署：增添兩岸紛擾、破壞區域和平穩定",
+      "title_en": "Chinese coast guard ships intrude near Kinmen; Taiwan's coast guard says it harms regional stability",
+      "url": "https://www.cna.com.tw/news/acn/202612290266.aspx",
+      "date": "2026-12-29",
+      "note": "Four Chinese coast guard ships entered Kinmen's restricted waters from 3 p.m. to 5:03 p.m."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "中國公布關稅調整方案　2027年ECFA繼續實施",
+      "title_en": "China publishes 2027 tariff plan; ECFA stays in effect",
+      "url": "https://www.cna.com.tw/news/acn/202612290069.aspx",
+      "date": "2026-12-29",
+      "note": "About 393 early-harvest items from Taiwan keep zero tariffs; the MAC says ECFA goods' share of exports to China has fallen to 13.1 percent."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "港澳生評點制留台核准率逾93%　陸委會：5年新高",
+      "title_en": "Approval rate for Hong Kong and Macau graduates staying in Taiwan tops 93%, a five-year high",
+      "url": "https://www.cna.com.tw/news/acn/202612280276.aspx",
+      "date": "2026-12-28",
+      "note": "MAC figures on Hong Kong and Macau students staying in Taiwan under the points system."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "中時社論》迎接2028大選系列一：台灣為什麼是中國",
+      "title_en": "China Times editorial: Toward the 2028 election, part one: why Taiwan is China",
+      "url": "https://www.chinatimes.com/opinion/20261229004422-262101",
+      "date": "2026-12-29",
+      "note": "Argues on constitutional, historical and cultural grounds that Taiwanese are Chinese under the Republic of China."
+    },
+    {
+      "beat": "economy",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "Megaspeed遭起訴涉華碩伺服器　華碩聲明：依法執行審查",
+      "title_en": "Megaspeed charged in Singapore over Asus servers; Asus says it followed review rules",
+      "url": "https://www.cna.com.tw/news/afe/202612290246.aspx",
+      "date": "2026-12-29",
+      "note": "Singapore prosecutors allege 576 servers worth US$161.8 million were diverted; one charge involves Asus servers with Nvidia H800 chips."
+    },
+    {
+      "beat": "economy",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "009836掛牌3天規模近腰斬　金管會促證交所完整調查",
+      "title_en": "ETF 009836 nearly halves in size three days after listing; regulator orders exchange review",
+      "url": "https://www.cna.com.tw/news/afe/202612290308.aspx",
+      "date": "2026-12-29",
+      "note": "Fund size fell from NT$833 million to NT$444 million after its Dec. 23 listing."
+    },
+    {
+      "beat": "economy",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "新台幣連4升收33.025元　匯市成交量創今年新低",
+      "title_en": "NT dollar rises a fourth day to 33.025; turnover at year low",
+      "url": "https://www.cna.com.tw/news/afe/202612290274.aspx",
+      "date": "2026-12-29",
+      "note": "Holiday-thin trading as U.S. strikes on Cuba lift the U.S. dollar index."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "High costs, low wages deter Taiwanese from having children: Surveys",
+      "title_en": "High costs, low wages deter Taiwanese from having children: Surveys",
+      "url": "https://focustaiwan.tw/business/202612290016",
+      "date": "2026-12-29",
+      "note": "Academia Sinica surveys: 85.13 percent of those unwilling to have children cite costs or low pay."
+    },
+    {
+      "beat": "society",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "台鐵新自強號出軌　陳世凱：交通部擬成立小組檢討改善",
+      "title_en": "After express train derailment, transport minister says a review team will be formed",
+      "url": "https://www.cna.com.tw/news/ahel/202612290270.aspx",
+      "date": "2026-12-29",
+      "note": "A waste-water tank fell from the EMU3000 train at Liuying station; the cause is under investigation."
+    },
+    {
+      "beat": "society",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "台中324路公車自撞護欄釀22傷　疑進站未抓準車距",
+      "title_en": "Taichung bus hits guardrail, injuring 22",
+      "url": "https://www.cna.com.tw/news/asoc/202612290223.aspx",
+      "date": "2026-12-29",
+      "note": "Police said the driver was not impaired; the cause is under investigation."
+    },
+    {
+      "beat": "culture",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "傳藝金曲獎「音樂類」取消最佳影音出版獎  新增評審團獎",
+      "title_en": "Traditional Arts Golden Melody Awards drop best audiovisual release prize, add jury award",
+      "url": "https://www.cna.com.tw/news/acul/202612290301.aspx",
+      "date": "2026-12-29",
+      "note": "Entries for the 38th awards open on Jan. 1."
+    },
+    {
+      "beat": "culture",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "葉詠捷告別雄鷹　熱愛棒球不變",
+      "title_en": "Yeh Yung-chieh leaves the TSG Hawks",
+      "url": "https://www.cna.com.tw/news/aspt/202612293006.aspx",
+      "date": "2026-12-29",
+      "note": "The scout for the CPBL club says his time with the team is ending."
+    }
+  ]
+}

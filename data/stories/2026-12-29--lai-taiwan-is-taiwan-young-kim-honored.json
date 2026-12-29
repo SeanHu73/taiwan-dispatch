@@ -1,0 +1,295 @@
+{
+  "id": "lai-taiwan-is-taiwan-young-kim-honored",
+  "date": "2026-12-29",
+  "beat": "world",
+  "headline": "Lai answers Trump with 'Taiwan is Taiwan' as a departing U.S. lawmaker says ties rest on law, not rhetoric",
+  "headline_zh": "川普稱台灣是中國 美眾議員反駁 賴總統：台灣就是台灣",
+  "context": "Reports say President Trump texted Republican lawmakers over Christmas that Taiwan \"is China\"; Washington officially only acknowledges Beijing's claim to the island.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "President 賴清德 (Lai Ching-te) said on Tuesday that \"Taiwan is Taiwan\" (台灣就是台灣), answering reports that President Trump had told Republican members of Congress that Taiwan is China, as he gave a presidential honor to a departing American lawmaker who said the relationship rests on law and not on \"statements, comments, or rhetoric.\" [1][2]",
+        "Mr. Lai spoke at the 總統府 (Presidential Office) as he conferred the Order of Brilliant Star with Grand Cordon (大綬景星勳章) on Representative Young Kim, a Republican who chairs the House Foreign Affairs subcommittee on East Asia and the Pacific. [2] \"Taiwan is Taiwan. It is clear that a free and democratic Taiwan is an important precondition for the stable development of global advanced technology and AI,\" he said, according to Focus Taiwan, the Central News Agency's English service. [1] He said Taiwan would keep raising its defense budget and would strive to maintain the status quo. [1][3]",
+        "Premier 卓榮泰 (Cho Jung-tai) said there was \"no need to decide Taiwan's fate based on its geographic location\" and that the \"Made in Taiwan\" label was one of a kind. [1] Vice President 蕭美琴 (Hsiao Bi-khim) wrote on social media that Taiwan had the right to decide its future and was determined to stay free (translated), United Daily News reported. [3] At the 外交部 (Ministry of Foreign Affairs) regular briefing, spokesman 蕭光偉 (Hsiao Kuang-wei) repeated that the Republic of China and the People's Republic of China are not subordinate to each other (互不隸屬). Asked about formal contacts, he said Taiwan's offices in Taipei and Washington were in communication with the American side. [4]",
+        "Ms. Kim said that \"administrations and members of Congress come and go, but America's commitment to our friends must endure, grounded in nearly five decades of bipartisan support,\" and that the relationship \"is grounded in the TRA (the Taiwan Relations Act), the Three Communiqués, and Six Assurances.\" [2] At a dinner given by Deputy Foreign Minister 陳明祺 (Chen Ming-chi), she said U.S. policy toward Taiwan had not changed, United Daily News reported. [5] Ms. Kim leaves the House on Jan. 3 after losing a race against a fellow Republican in November's midterm elections that followed redistricting. [2][6]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "According to Axios, as cited by the Central News Agency, Mr. Trump texted Republican lawmakers over Christmas warning that a bill restricting chip (晶片) exports to China could trigger a third world war and make a Chinese attack on Taiwan \"inevitable.\" \"Remember, Taiwan, which makes virtually all Chips, Worldwide, is China,\" he wrote, according to Axios. [1] On Monday he wrote on social media: \"Remember, almost all Chips are made in China (Taiwan!).\" [1] The United States recognizes Beijing as the sole legal government of China but only acknowledges, rather than endorses, Beijing's claim that Taiwan is part of China, the agency noted. [1] The Taipei Times reported the remarks the same way. [7]",
+        "The 台灣美國商會 (American Chamber of Commerce in Taiwan) urged policymakers to preserve \"stability, policy consistency and mutual trust\" in the relationship and to consult substantively before major decisions (translated). [8]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Readings of what the remarks mean split along camp lines. A scholar writing on Facebook, quoted by the green-leaning SETN, said Taiwan should be prepared for Mr. Trump to approve no more arms sales (軍售) in his term, which would leave a US$14 billion package approved by Congress in doubt, and urged Taipei to work more closely with members of Congress. [9]",
+        "In the blue-leaning China Times, 侯漢廷 (Hou Han-ting), a Taipei city councilor of the 新黨 (New Party), called the remarks a diplomatic setback for the governing 民進黨 (Democratic Progressive Party) and asked, \"If this is not abandoning Taiwan, what is?\" (translated) [10] 沈富雄 (Shen Fu-hsiung), a former legislator, said on a talk show that Mr. Lai should convene a national security meeting and ask the director of the 美國在台協會 (American Institute in Taiwan) to explain the American position. [11]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "No clarification from Washington of the latest remarks was reported on Tuesday; the foreign ministry said only that the two sides were in communication. [4] United Daily News described the text as sent by an aide to Mr. Trump in one report and by the White House on his behalf in another, citing U.S. media. [3][12]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Taipei Times, SETN",
+      "text": "Led with Mr. Lai's 'Taiwan is Taiwan' and the one-China policy gap; SETN gave space to a scholar warning that arms sales could stall under Mr. Trump."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, China Times",
+      "text": "United Daily News stressed Ms. Kim's rebuttal; China Times ran commentary calling the episode a failure of the governing party's diplomacy."
+    },
+    {
+      "camp": "independent",
+      "outlets": "CNA, Focus Taiwan",
+      "text": "Gave a straight account of the statements by Mr. Lai, Mr. Cho and the foreign ministry, quoted Axios's text and explained U.S. policy."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "'Taiwan is Taiwan,' Lai, Cho reiterate after Trump says it is part of China",
+      "title_en": "'Taiwan is Taiwan,' Lai, Cho reiterate after Trump says it is part of China",
+      "url": "https://focustaiwan.tw/politics/202612290005",
+      "date": "2026-12-29"
+    },
+    {
+      "n": 2,
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "President Lai confers Order of Brilliant Star on U.S. Rep. Young Kim",
+      "title_en": "President Lai confers Order of Brilliant Star on U.S. Rep. Young Kim",
+      "url": "https://focustaiwan.tw/politics/202612290011",
+      "date": "2026-12-29"
+    },
+    {
+      "n": 3,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "川普稱台灣是中國 美眾議員反駁 賴總統：台灣就是台灣",
+      "title_en": "Trump says Taiwan is China; U.S. congresswoman rebuts; President Lai: Taiwan is Taiwan",
+      "url": "https://udn.com/news/story/7238/9968392",
+      "date": "2026-12-29"
+    },
+    {
+      "n": 4,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "外交部：台灣就是台灣　與美保持溝通",
+      "title_en": "Foreign ministry: Taiwan is Taiwan, staying in communication with the U.S.",
+      "url": "https://www.cna.com.tw/news/aipl/202612290153.aspx",
+      "date": "2026-12-29"
+    },
+    {
+      "n": 5,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "美眾議員金映玉：美國對台政策不變 台灣是重要夥伴",
+      "title_en": "U.S. Rep. Young Kim: U.S. Taiwan policy unchanged, Taiwan an important partner",
+      "url": "https://udn.com/news/story/6656/9969487",
+      "date": "2026-12-29"
+    },
+    {
+      "n": 6,
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "Congresswoman Young Kim visits Taiwan to receive presidential honor",
+      "title_en": "Congresswoman Young Kim visits Taiwan to receive presidential honor",
+      "url": "https://focustaiwan.tw/politics/202612280020",
+      "date": "2026-12-28"
+    },
+    {
+      "n": 7,
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "Lai says 'Taiwan is Taiwan' after Trump claims",
+      "title_en": "Lai says 'Taiwan is Taiwan' after Trump claims",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/29/2003870285",
+      "date": "2026-12-29"
+    },
+    {
+      "n": 8,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "美國商會：台灣對美經濟具戰略重要性　呼籲維護台海和平",
+      "title_en": "AmCham: Taiwan strategically important to U.S. economy, urges peace in the Taiwan Strait",
+      "url": "https://www.cna.com.tw/news/afe/202612290271.aspx",
+      "date": "2026-12-29"
+    },
+    {
+      "n": 9,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "川普稱台灣屬中國！他示警「台灣要有心理準備」：140億軍售恐胎死腹中",
+      "title_en": "Trump says Taiwan belongs to China; scholar warns Taiwan must be prepared as US$14 billion arms sale may be stillborn",
+      "url": "https://www.setn.com/news/1963199",
+      "date": "2026-12-29"
+    },
+    {
+      "n": 10,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "川普稱台灣是中國一部分 侯漢廷：民進黨外交挫敗！",
+      "title_en": "Trump calls Taiwan part of China; Hou Han-ting: a DPP diplomatic setback",
+      "url": "https://www.chinatimes.com/realtimenews/20261229004294-260407",
+      "date": "2026-12-29"
+    },
+    {
+      "n": 11,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "川普讓賴清德「面子裡子大輸」 沈富雄：若負責應即做2事",
+      "title_en": "Trump leaves Lai losing face and substance; Shen Fu-hsiung: if responsible, he should do two things now",
+      "url": "https://www.chinatimes.com/realtimenews/20261229004448-260407",
+      "date": "2026-12-29"
+    },
+    {
+      "n": 12,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "川普稱台灣是中國一部分 美眾議員金映玉：台美關係非任何發言能改變",
+      "title_en": "Trump calls Taiwan part of China; Rep. Young Kim: no remark can change Taiwan-U.S. ties",
+      "url": "https://udn.com/news/story/6656/9968215",
+      "date": "2026-12-29"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "賴清德",
+      "pinyin": "lài qīng dé",
+      "zhuyin": "ㄌㄞˋ ㄑㄧㄥ ㄉㄜˊ",
+      "en": "Lai Ching-te",
+      "note": "President of Taiwan and chairman of the Democratic Progressive Party."
+    },
+    {
+      "zh": "總統府",
+      "pinyin": "zǒng tǒng fǔ",
+      "zhuyin": "ㄗㄨㄥˇ ㄊㄨㄥˇ ㄈㄨˇ",
+      "en": "Presidential Office",
+      "note": "The office of Taiwan's president, also the name of the building in Taipei."
+    },
+    {
+      "zh": "卓榮泰",
+      "pinyin": "zhuó róng tài",
+      "zhuyin": "ㄓㄨㄛˊ ㄖㄨㄥˊ ㄊㄞˋ",
+      "en": "Cho Jung-tai",
+      "note": "Premier of Taiwan, Democratic Progressive Party."
+    },
+    {
+      "zh": "外交部",
+      "pinyin": "wàijiāobù",
+      "zhuyin": "ㄨㄞˋ ㄐㄧㄠ ㄅㄨˋ",
+      "en": "Ministry of Foreign Affairs",
+      "note": "Taiwan's foreign ministry."
+    },
+    {
+      "zh": "蕭光偉",
+      "pinyin": "xiāo guāng wěi",
+      "zhuyin": "ㄒㄧㄠ ㄍㄨㄤ ㄨㄟˇ",
+      "en": "Hsiao Kuang-wei",
+      "note": "Spokesman of Taiwan's Ministry of Foreign Affairs."
+    },
+    {
+      "zh": "互不隸屬",
+      "pinyin": "hù bù lì shǔ",
+      "zhuyin": "ㄏㄨˋ ㄅㄨˋ ㄌㄧˋ ㄕㄨˇ",
+      "en": "not subordinate to each other",
+      "note": "Taiwan government formula that the Republic of China (Taiwan) and the People's Republic of China are not part of each other."
+    },
+    {
+      "zh": "晶片",
+      "pinyin": "jīng piàn",
+      "zhuyin": "ㄐㄧㄥ ㄆㄧㄢˋ",
+      "en": "chip",
+      "note": "Taiwan's usual word for a semiconductor chip."
+    },
+    {
+      "zh": "軍售",
+      "pinyin": "jūn shòu",
+      "zhuyin": "ㄐㄩㄣ ㄕㄡˋ",
+      "en": "arms sale",
+      "note": "Sales of U.S. weapons to Taiwan, which Washington approves package by package."
+    },
+    {
+      "zh": "民進黨",
+      "pinyin": "mín jìn dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ",
+      "en": "Democratic Progressive Party",
+      "note": "Democratic Progressive Party, Taiwan's governing party (green camp)."
+    },
+    {
+      "zh": "美國在台協會",
+      "pinyin": "Měi guó Zài Tái Xié huì",
+      "zhuyin": "ㄇㄟˇ ㄍㄨㄛˊ ㄗㄞˋ ㄊㄞˊ ㄒㄧㄝˊ ㄏㄨㄟˋ",
+      "en": "American Institute in Taiwan",
+      "note": "The U.S. office in Taiwan, known by its initials AIT."
+    },
+    {
+      "zh": "台灣就是台灣",
+      "pinyin": "tái wān jiù shì tái wān",
+      "zhuyin": "ㄊㄞˊ ㄨㄢ ㄐㄧㄡˋ ㄕˋ ㄊㄞˊ ㄨㄢ",
+      "en": "Taiwan is Taiwan",
+      "note": "The government's stock reply when Taiwan is described as part of China."
+    },
+    {
+      "zh": "大綬景星勳章",
+      "pinyin": "dà shòu jǐng xīng xūn zhāng",
+      "zhuyin": "ㄉㄚˋ ㄕㄡˋ ㄐㄧㄥˇ ㄒㄧㄥ ㄒㄩㄣ ㄓㄤ",
+      "en": "Order of Brilliant Star with Grand Cordon",
+      "note": "A high state decoration the president gives, often to foreign dignitaries."
+    },
+    {
+      "zh": "蕭美琴",
+      "pinyin": "xiāo měi qín",
+      "zhuyin": "ㄒㄧㄠ ㄇㄟˇ ㄑㄧㄣˊ",
+      "en": "Hsiao Bi-khim",
+      "note": "Vice President of Taiwan, Democratic Progressive Party."
+    },
+    {
+      "zh": "陳明祺",
+      "pinyin": "chén míng qí",
+      "zhuyin": "ㄔㄣˊ ㄇㄧㄥˊ ㄑㄧˊ",
+      "en": "Chen Ming-chi",
+      "note": "Deputy foreign minister."
+    },
+    {
+      "zh": "侯漢廷",
+      "pinyin": "hóu hàn tíng",
+      "zhuyin": "ㄏㄡˊ ㄏㄢˋ ㄊㄧㄥˊ",
+      "en": "Hou Han-ting",
+      "note": "Taipei city councilor, New Party."
+    },
+    {
+      "zh": "沈富雄",
+      "pinyin": "shěn fù xióng",
+      "zhuyin": "ㄕㄣˇ ㄈㄨˋ ㄒㄩㄥˊ",
+      "en": "Shen Fu-hsiung",
+      "note": "Former legislator and political commentator."
+    },
+    {
+      "zh": "新黨",
+      "pinyin": "xīn dǎng",
+      "zhuyin": "ㄒㄧㄣ ㄉㄤˇ",
+      "en": "New Party",
+      "note": "A small pro-unification party."
+    },
+    {
+      "zh": "台灣美國商會",
+      "pinyin": "tái wān měi guó shāng huì",
+      "zhuyin": "ㄊㄞˊ ㄨㄢ ㄇㄟˇ ㄍㄨㄛˊ ㄕㄤ ㄏㄨㄟˋ",
+      "en": "American Chamber of Commerce in Taiwan",
+      "note": "The main business group for American companies in Taiwan."
+    }
+  ],
+  "chart": null
+}
