@@ -1,0 +1,656 @@
+{
+  "date": "2026-12-30",
+  "week": "2026-12-28",
+  "summaries": {
+    "all": "The day's links cover a DPP lawmaker's open-mic remarks, the by-election slates, Chinese coast guard activity east of Taiwan and at Pratas, and the Taoyuan airport baggage delays, plus follow-ups on the MyData data leak, year-end markets and culture news.",
+    "politics": "The open-mic controversy over Lin I-chin, the DPP's seven by-election candidates, KMT and TPP moves, a TVBS poll on President Lai and parole bills.",
+    "cross-strait": "Chinese coast guard patrols east of Taiwan and at Pratas, the Pentagon's China report, the Taiwan Affairs Office, ECFA trade figures and cross-strait flights.",
+    "society": "Taoyuan airport baggage delays, remedies after the MyData leak, the Liuying derailment inquiry, social housing demand and the holiday weather.",
+    "economy": "Year-end currency and stock flows, Nvidia's Taiwan investment and Chinese talk of targeting TSMC.",
+    "energy": "Air-quality trends and incinerator fees in Keelung.",
+    "culture": "The Gwangju Biennale Taiwan pavilion dispute, an IU concert, a long-shelved Chang Ta-chun novel and the culture budget.",
+    "world": "Taiwan-France aid to Ukraine and an honor for U.S. Rep. Young Kim."
+  },
+  "links": [
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "林宜瑾忘了關麥指在總統府談官司 徐巧芯質疑「賴醫師是誰？」",
+      "title_en": "Lin I-chin forgets to switch off microphone, says case discussed at Presidential Office; Hsu Chiao-hsin asks 'Who is Dr. Lai?'",
+      "url": "https://udn.com/news/story/6656/9971777",
+      "date": "2026-12-30",
+      "note": "Source for: An open microphone catches a convicted DPP lawmaker saying President Lai asked about her case"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "林宜瑾助理費案 段宜康證實曾和賴總統談過林是否1月請辭",
+      "title_en": "Lin I-chin assistant-fee case: Tuan Yi-kang confirms he discussed with President Lai whether she should resign in January",
+      "url": "https://udn.com/news/story/6656/9971732",
+      "date": "2026-12-30",
+      "note": "Source for: An open microphone catches a convicted DPP lawmaker saying President Lai asked about her case"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "忘了關麥遭徐巧芯質疑喬官司 林宜瑾回擊含沙射影、官司會好好思考",
+      "title_en": "Questioned by Hsu over open-mic remarks, Lin I-chin hits back at 'insinuation', says she will think carefully about her case",
+      "url": "https://udn.com/news/story/6656/9971812",
+      "date": "2026-12-30",
+      "note": "Source for: An open microphone catches a convicted DPP lawmaker saying President Lai asked about her case"
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "林宜瑾忘關麥爆「賴醫師喬官司」疑雲 段宜康發聲還原過程",
+      "title_en": "Lin I-chin's open mic raises 'Dr. Lai fixing lawsuit' questions; Tuan Yi-kang explains what happened",
+      "url": "https://www.chinatimes.com/realtimenews/20261230004479-260407",
+      "date": "2026-12-30",
+      "note": "Source for: An open microphone catches a convicted DPP lawmaker saying President Lai asked about her case"
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "麥克風沒關！林宜瑾自爆「總統府賴醫師要我別辭」　段宜康曝真相",
+      "title_en": "Microphone left on: Lin I-chin says 'Dr. Lai at the Presidential Office told me not to resign'; Tuan Yi-kang gives his account",
+      "url": "https://www.setn.com/news/1964246",
+      "date": "2026-12-30",
+      "note": "Source for: An open microphone catches a convicted DPP lawmaker saying President Lai asked about her case"
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "沒關麥爆「賴醫師談官司」徐巧芯質疑關說　林宜瑾反擊：惡意剪輯亂影射",
+      "title_en": "Hsu alleges lobbying over open-mic 'Dr. Lai' remarks; Lin I-chin hits back: malicious editing",
+      "url": "https://www.setn.com/news/1964263",
+      "date": "2026-12-30",
+      "note": "Source for: An open microphone catches a convicted DPP lawmaker saying President Lai asked about her case"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times (read through a summarizing fetch tool)",
+      "lean": "green",
+      "title": "林宜瑾沒關麥爆「賴醫師」談官司 段宜康：我建議她明年1月辭立委",
+      "title_en": "Lin I-chin's open mic reveals 'Dr. Lai' talk about case; Tuan Yi-kang: I suggested she resign in January",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5688381",
+      "date": "2026-12-30",
+      "note": "Source for: An open microphone catches a convicted DPP lawmaker saying President Lai asked about her case"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Taipei Times (read through a summarizing fetch tool)",
+      "lean": "green",
+      "title": "DPP lawmaker sentenced to seven years for subsidy fraud",
+      "title_en": "DPP lawmaker sentenced to seven years for subsidy fraud",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/07/03/2003860162",
+      "date": "2026-07-03",
+      "note": "Source for: An open microphone catches a convicted DPP lawmaker saying President Lai asked about her case"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "DPP lawmaker sentenced to 7 years for NT$14 million assistant subsidy fraud",
+      "title_en": "DPP lawmaker sentenced to 7 years for NT$14 million assistant subsidy fraud",
+      "url": "https://focustaiwan.tw/society/202607020027",
+      "date": "2026-07-02",
+      "note": "Source for: An open microphone catches a convicted DPP lawmaker saying President Lai asked about her case"
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "徵召劉方慈等7人補選立委　賴清德：勝選是唯一目標",
+      "title_en": "DPP drafts Liu Fang-tzu and six others for by-elections; Lai: winning is the only goal",
+      "url": "https://www.cna.com.tw/news/aipl/202612300203.aspx",
+      "date": "2026-12-30",
+      "note": "Source for: DPP confirms seven by-election candidates; the TPP names two and the KMT may sit out Taichung"
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "立委補選　劉方慈稱可立即上工、蘇治芬允一年後交棒",
+      "title_en": "By-elections: Liu Fang-tzu says she can start right away; Su Chih-fen promises to hand over after a year",
+      "url": "https://www.cna.com.tw/news/aipl/202612300248.aspx",
+      "date": "2026-12-30",
+      "note": "Source for: DPP confirms seven by-election candidates; the TPP names two and the KMT may sit out Taichung"
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "黃國昌：台南嘉義立委補選有人爭取提名　民眾黨持續評估",
+      "title_en": "Huang Kuo-chang: members seek nominations in Tainan and Chiayi; TPP still assessing",
+      "url": "https://www.cna.com.tw/news/aipl/202612300220.aspx",
+      "date": "2026-12-30",
+      "note": "Source for: DPP confirms seven by-election candidates; the TPP names two and the KMT may sit out Taichung"
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "鄭麗文：立委補選名單加速作業中　鼓勵黃敏惠、吳品叡參選",
+      "title_en": "Cheng Li-wun: by-election slate being finalized; she encourages Huang Min-hui and Wu Pin-jui to run",
+      "url": "https://www.cna.com.tw/news/aipl/202612300178.aspx",
+      "date": "2026-12-30",
+      "note": "Source for: DPP confirms seven by-election candidates; the TPP names two and the KMT may sit out Taichung"
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "台中立委補選禮讓白營？國民黨地方主委鬆口：可能不提名",
+      "title_en": "KMT to make way for TPP in Taichung by-election? Local chapter head: may not nominate",
+      "url": "https://www.setn.com/news/1964229",
+      "date": "2026-12-30",
+      "note": "Source for: DPP confirms seven by-election candidates; the TPP names two and the KMT may sit out Taichung"
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "雲林立委補選國民黨祭出「美女刺客」　本人親自證實了",
+      "title_en": "KMT turns to a young newcomer for the Yunlin by-election; she confirms it",
+      "url": "https://www.setn.com/news/1964254",
+      "date": "2026-12-30",
+      "note": "Source for: DPP confirms seven by-election candidates; the TPP names two and the KMT may sit out Taichung"
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "313立委補選綠營拍板7戰將！黃暐瀚點名「這4區」非贏不可",
+      "title_en": "DPP settles seven candidates for March 13 by-elections; Huang Wei-han names four must-win districts",
+      "url": "https://www.setn.com/news/1964250",
+      "date": "2026-12-30",
+      "note": "Source for: DPP confirms seven by-election candidates; the TPP names two and the KMT may sit out Taichung"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "【重磅快評】民進黨「刺客任務」 台中搖擺州再成勝負關鍵",
+      "title_en": "Commentary: the DPP's 'assassin mission' makes swing-state Taichung decisive again",
+      "url": "https://udn.com/news/story/125103/9971653",
+      "date": "2026-12-30",
+      "note": "Source for: DPP confirms seven by-election candidates; the TPP names two and the KMT may sit out Taichung"
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "民眾黨徵召2人投入立委補選：至今未接獲國民黨任何訊息",
+      "title_en": "TPP drafts two for by-elections, says it has heard nothing from the KMT",
+      "url": "https://www.chinatimes.com/realtimenews/20261230004123-260407",
+      "date": "2026-12-30",
+      "note": "Source for: DPP confirms seven by-election candidates; the TPP names two and the KMT may sit out Taichung"
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "吳音寧向行政院提出請辭　全心投入彰化立委補選",
+      "title_en": "Wu Yin-ning resigns Executive Yuan post to run in Changhua by-election",
+      "url": "https://www.cna.com.tw/news/aloc/202612300283.aspx",
+      "date": "2026-12-30",
+      "note": "Source for: DPP confirms seven by-election candidates; the TPP names two and the KMT may sit out Taichung"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "中國海警稱東部海域常態執法　海巡署：全程對應監控",
+      "title_en": "China's coast guard claims regular enforcement in eastern waters; Taiwan's coast guard monitors throughout",
+      "url": "https://www.cna.com.tw/news/asoc/202612300308.aspx",
+      "date": "2026-12-30",
+      "note": "Source for: China's coast guard announces a fourth monthly patrol east of Taiwan as its ships also confront Taiwan's off Pratas"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "中國海警連4月宣稱台灣東部執法 海巡籲船舶別回應",
+      "title_en": "China's coast guard claims enforcement east of Taiwan for a fourth month; Taiwan tells ships not to respond",
+      "url": "https://udn.com/news/story/10930/9971713",
+      "date": "2026-12-30",
+      "note": "Source for: China's coast guard announces a fourth monthly patrol east of Taiwan as its ships also confront Taiwan's off Pratas"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "跨年前夕大陸海警侵擾東沙 我海巡併航距僅1.5浬持續對峙",
+      "title_en": "On New Year's eve, Chinese coast guard intrudes at Pratas; Taiwan's coast guard shadows at 1.5 nautical miles in a standoff",
+      "url": "https://udn.com/news/story/10930/9971415",
+      "date": "2026-12-30",
+      "note": "Source for: China's coast guard announces a fourth monthly patrol east of Taiwan as its ships also confront Taiwan's off Pratas"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "China Times (Want Daily)",
+      "lean": "blue",
+      "title": "二度台灣以東海域執法、海警4進金門 國台辦：正義之舉",
+      "title_en": "Second enforcement operation east of Taiwan, fourth coast guard entry at Kinmen: Taiwan Affairs Office calls it a just act",
+      "url": "https://www.chinatimes.com/realtimenews/20261230002422-260409",
+      "date": "2026-12-30",
+      "note": "Source for: China's coast guard announces a fourth monthly patrol east of Taiwan as its ships also confront Taiwan's off Pratas"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Liberty Times (read through a summarizing fetch tool)",
+      "lean": "green",
+      "title": "美國最新「 中國軍力報告」提台大減 學者：中國擴張海權不只針對台灣",
+      "title_en": "Latest U.S. China military power report mentions Taiwan far less; scholars: China's sea-power expansion is not aimed only at Taiwan",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5688394",
+      "date": "2026-12-30",
+      "note": "Source for: China's coast guard announces a fourth monthly patrol east of Taiwan as its ships also confront Taiwan's off Pratas"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "美國防部指共軍續推動武統三大軍事戰力 肯定台提高國防支出",
+      "title_en": "Pentagon says PLA keeps developing three military options for forced unification, credits Taiwan for raising defense spending",
+      "url": "https://udn.com/news/story/10930/9970852",
+      "date": "2026-12-30",
+      "note": "Source for: China's coast guard announces a fourth monthly patrol east of Taiwan as its ships also confront Taiwan's off Pratas"
+    },
+    {
+      "beat": "society",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "陳世凱視察桃機行李作業　要求航勤建立跨公司支援調度機制",
+      "title_en": "Chen Shih-kai inspects Taoyuan airport baggage handling, orders cross-company staff support among handlers",
+      "url": "https://www.cna.com.tw/news/ahel/202612300256.aspx",
+      "date": "2026-12-30",
+      "note": "Source for: Baggage waits of up to two and a half hours at Taoyuan airport put a shortage of ground staff in the spotlight"
+    },
+    {
+      "beat": "society",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "澄清低薪傳聞　桃園航勤：一職等員工月均薪逾7.4萬",
+      "title_en": "Rebutting low-pay claims, Taoyuan International Airport Services says lowest-grade staff average over NT$74,000 a month",
+      "url": "https://www.cna.com.tw/news/ahel/202612300304.aspx",
+      "date": "2026-12-30",
+      "note": "Source for: Baggage waits of up to two and a half hours at Taoyuan airport put a shortage of ground staff in the spotlight"
+    },
+    {
+      "beat": "society",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "入境旅客怨桃機行李提領延誤 桃勤：遇員工A流請假缺勤34人",
+      "title_en": "Arriving passengers complain of baggage delays at Taoyuan; handler says 34 staff were off with influenza A",
+      "url": "https://news.pts.org.tw/article/842423",
+      "date": "2026-12-30",
+      "note": "Source for: Baggage waits of up to two and a half hours at Taoyuan airport put a shortage of ground staff in the spotlight"
+    },
+    {
+      "beat": "society",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "桃機行李大延遲惹民怨…工會痛批：環境差、薪資少 人力難補足",
+      "title_en": "Taoyuan baggage delays anger passengers; union: poor conditions and low pay leave staffing short",
+      "url": "https://udn.com/news/story/7266/9971703",
+      "date": "2026-12-30",
+      "note": "Source for: Baggage waits of up to two and a half hours at Taoyuan airport put a shortage of ground staff in the spotlight"
+    },
+    {
+      "beat": "society",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "桃機缺地勤行李塞車 工會憂「系統性崩潰」恐重演",
+      "title_en": "Ground-staff shortage jams Taoyuan baggage; union fears a repeat 'systemic collapse'",
+      "url": "https://www.chinatimes.com/realtimenews/20261230004671-260405",
+      "date": "2026-12-30",
+      "note": "Source for: Baggage waits of up to two and a half hours at Taoyuan airport put a shortage of ground staff in the spotlight"
+    },
+    {
+      "beat": "society",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "行李等2.5小時怪「34人請假」？桃勤還扯全勤獎金　陳世凱看不下去開轟",
+      "title_en": "Blaming '34 absences' for 2.5-hour baggage waits? Minister Chen rebukes handler over attendance-bonus excuse",
+      "url": "https://www.setn.com/news/1964113",
+      "date": "2026-12-30",
+      "note": "Source for: Baggage waits of up to two and a half hours at Taoyuan airport put a shortage of ground staff in the spotlight"
+    },
+    {
+      "beat": "society",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "桃機行李延誤2小時！人力短缺？桃勤曝平均月薪破7萬　工會指加班到病倒",
+      "title_en": "Two-hour baggage delays at Taoyuan: handler says average pay over NT$70,000; union says staff work overtime until they fall ill",
+      "url": "https://www.setn.com/news/1964255",
+      "date": "2026-12-30",
+      "note": "Source for: Baggage waits of up to two and a half hours at Taoyuan airport put a shortage of ground staff in the spotlight"
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "國民黨雲林縣長選舉敗選　鄭麗文：危機意識不夠",
+      "title_en": "KMT lost Yunlin magistrate race; Cheng Li-wun: not enough sense of crisis",
+      "url": "https://www.cna.com.tw/news/aipl/202612300209.aspx",
+      "date": "2026-12-30",
+      "note": "KMT chair Cheng Li-wun reviews the party's Yunlin defeat and says the Yunlin by-election pick is nearly ready."
+    },
+    {
+      "beat": "politics",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "縣市長宣誓就職民進黨當然中常委、執委　綠盼持續打拚",
+      "title_en": "Newly sworn-in DPP county and city leaders become ex officio members of party committees",
+      "url": "https://www.cna.com.tw/news/aipl/202612300255.aspx",
+      "date": "2026-12-30",
+      "note": "New DPP local leaders join the party's standing and executive committees."
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "TVBS民調／九合一選後民調出爐！賴清德信任度43%、滿意度穩定上升",
+      "title_en": "TVBS poll after local elections: Lai's trust rating at 43%, satisfaction rising",
+      "url": "https://www.setn.com/news/1964171",
+      "date": "2026-12-30",
+      "note": "TVBS poll (Dec. 21-24 and 28, 1,106 adults): 40% satisfied and 46% dissatisfied with President Lai; 43% trust him."
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "九合一綠席次翻倍「不滿意度卻暴增」 賴清德最新民調出爐",
+      "title_en": "DPP doubles local seats but dissatisfaction with Lai jumps: latest poll",
+      "url": "https://www.chinatimes.com/realtimenews/20261230004018-260407",
+      "date": "2026-12-30",
+      "note": "China Times reading of the same TVBS poll, stressing the rise in dissatisfaction to 46%."
+    },
+    {
+      "beat": "politics",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "立院擬修法提高重罪假釋門檻 朝野版本聚焦「不得假釋」對象",
+      "title_en": "Legislature plans to raise parole threshold for serious crimes; party versions focus on who cannot be paroled",
+      "url": "https://news.pts.org.tw/article/842281",
+      "date": "2026-12-30",
+      "note": "Rival bills to tighten parole for serious offenders."
+    },
+    {
+      "beat": "society",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "MyData個資外洩怎補救？ 內政部：可免費變更身分證字號",
+      "title_en": "MyData leak: interior ministry says people can change ID numbers free of charge",
+      "url": "https://www.chinatimes.com/realtimenews/20261230004163-260407",
+      "date": "2026-12-30",
+      "note": "Remedies for households whose records leaked through the MyData portal."
+    },
+    {
+      "beat": "society",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "MyData洩漏近46萬戶個資隔13天才公布 數發部說明原因了",
+      "title_en": "Why MyData leak of nearly 460,000 households was disclosed after 13 days: digital ministry explains",
+      "url": "https://www.chinatimes.com/realtimenews/20261230004327-260407",
+      "date": "2026-12-30",
+      "note": "Digital ministry's timeline: abnormal traffic found Dec. 16, reported as a level-3 incident within an hour."
+    },
+    {
+      "beat": "society",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "MyData遭駭民眾個資外洩 內政部：免費換身分證、戶口簿",
+      "title_en": "MyData hack leaks personal data; interior ministry offers free new ID cards and household registers",
+      "url": "https://news.pts.org.tw/article/842420",
+      "date": "2026-12-30",
+      "note": "Follow-up on the MyData breach and what affected people can do."
+    },
+    {
+      "beat": "society",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "MyData爆資安漏洞！45萬戶個資外洩　內政部：可免費換身分證字號",
+      "title_en": "MyData security flaw leaks data on 450,000 households; interior ministry: ID numbers can be changed free",
+      "url": "https://www.setn.com/news/1964139",
+      "date": "2026-12-30",
+      "note": "Green-camp coverage of the MyData remedies."
+    },
+    {
+      "beat": "society",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "MyData資安事件　衛福部：暫不受影響、醫療不中斷",
+      "title_en": "MyData incident: health ministry says its services unaffected for now, medical care uninterrupted",
+      "url": "https://www.cna.com.tw/news/ahel/202612300236.aspx",
+      "date": "2026-12-30",
+      "note": "Health ministry on the MyData breach."
+    },
+    {
+      "beat": "society",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "交通部擬專案調查台鐵柳營站出軌　卓榮泰支持盼釐清原因",
+      "title_en": "Transport ministry plans special investigation of Liuying derailment; Premier Cho supports it",
+      "url": "https://www.cna.com.tw/news/aipl/202612300228.aspx",
+      "date": "2026-12-30",
+      "note": "Inquiry into the Taiwan Railway derailment at Liuying station."
+    },
+    {
+      "beat": "society",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "跨年夜冷空氣來襲　元旦起連2波冷氣團低溫探12度",
+      "title_en": "Cold air on New Year's Eve; two cold air masses from New Year's Day with lows near 12C",
+      "url": "https://www.cna.com.tw/news/ahel/202612300270.aspx",
+      "date": "2026-12-30",
+      "note": "Weather outlook for the holiday."
+    },
+    {
+      "beat": "society",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "醫院受僱醫師加班費免稅　公會肯定助留才",
+      "title_en": "Overtime pay for salaried hospital doctors made tax-free; association says it will help retain staff",
+      "url": "https://www.cna.com.tw/news/ahel/202612300288.aspx",
+      "date": "2026-12-30",
+      "note": "Tax change for hospital doctors' overtime."
+    },
+    {
+      "beat": "society",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "第4季中央社宅招租截止　1672戶受理8704件申請",
+      "title_en": "Fourth-quarter central social housing applications close: 8,704 applications for 1,672 units",
+      "url": "https://www.cna.com.tw/news/aipl/202612300276.aspx",
+      "date": "2026-12-30",
+      "note": "Demand for public rental housing."
+    },
+    {
+      "beat": "economy",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "封關前夕外資轉賣超　新台幣終止連4升收33.05元",
+      "title_en": "Foreign investors turn sellers before year-end close; NT dollar ends four-day rise at 33.05",
+      "url": "https://www.cna.com.tw/news/afe/202612300249.aspx",
+      "date": "2026-12-30",
+      "note": "Currency market on the second-to-last trading day of 2026."
+    },
+    {
+      "beat": "economy",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "經部：核准輝達增資台灣15億開發商辦　鴻海布局美國越南",
+      "title_en": "Economy ministry approves Nvidia's NT$1.5 billion capital increase in Taiwan to develop offices; Foxconn invests in U.S. and Vietnam",
+      "url": "https://www.cna.com.tw/news/afe/202612300269.aspx",
+      "date": "2026-12-30",
+      "note": "Investment approvals, including Nvidia's Taiwan unit."
+    },
+    {
+      "beat": "economy",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "外資賣超台股164億元終止連4買　減碼ETF金融股",
+      "title_en": "Foreign investors net sell NT$16.4 billion of Taiwan shares, ending four days of buying",
+      "url": "https://www.cna.com.tw/news/afe/202612300244.aspx",
+      "date": "2026-12-30",
+      "note": "Stock market flows."
+    },
+    {
+      "beat": "economy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "中國反制美晶片管制 有人提議拿台積開刀",
+      "title_en": "As China counters U.S. chip controls, some propose targeting TSMC",
+      "url": "https://udn.com/news/story/6811/9971816",
+      "date": "2026-12-30",
+      "note": "Chinese commentary on retaliating against U.S. export controls."
+    },
+    {
+      "beat": "energy",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "空品監測PM2.5改善、臭氧上升 專家：仍有健康風險",
+      "title_en": "Air monitoring shows PM2.5 improving and ozone rising; experts say health risks remain",
+      "url": "https://news.pts.org.tw/article/842280",
+      "date": "2026-12-30",
+      "note": "Air-quality trends."
+    },
+    {
+      "beat": "energy",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "基隆公辦民營天外天焚化廠 擬明年調漲處理費20%",
+      "title_en": "Keelung's privately run Tianwaitian incinerator plans 20% fee rise next year",
+      "url": "https://news.pts.org.tw/article/842427",
+      "date": "2026-12-30",
+      "note": "Waste-treatment costs in Keelung."
+    },
+    {
+      "beat": "culture",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "台灣館事件延燒　光州雙年展代表理事遭解職稱成代罪羔羊",
+      "title_en": "Taiwan pavilion row escalates: Gwangju Biennale president dismissed, says he is a scapegoat",
+      "url": "https://www.cna.com.tw/news/aipl/202612300279.aspx",
+      "date": "2026-12-30",
+      "note": "Fallout in South Korea from the dispute over the Taiwan pavilion at the Gwangju Biennale."
+    },
+    {
+      "beat": "culture",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "IU攻台北大巨蛋　2027年4月開唱2天「全場實名制」",
+      "title_en": "IU to play Taipei Dome for two days in April 2027 with real-name ticketing",
+      "url": "https://www.cna.com.tw/news/amov/202612300245.aspx",
+      "date": "2026-12-30",
+      "note": "Concert announcement."
+    },
+    {
+      "beat": "culture",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "張大春塵封40年長篇小說　「刺馬」集結成書問市",
+      "title_en": "Chang Ta-chun's novel shelved for 40 years published as a book",
+      "url": "https://www.cna.com.tw/news/acul/202612300261.aspx",
+      "date": "2026-12-30",
+      "note": "Literary publishing news."
+    },
+    {
+      "beat": "culture",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "文化部116年度預算案初審通過　李遠感謝立委",
+      "title_en": "Culture ministry's 2027 budget passes first review; Minister Li Yuan thanks lawmakers",
+      "url": "https://www.cna.com.tw/news/acul/202612300218.aspx",
+      "date": "2026-12-30",
+      "note": "Culture budget in the Legislature."
+    },
+    {
+      "beat": "world",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "台法簽署人道援助烏克蘭合作意向 推動能源援助",
+      "title_en": "Taiwan and France sign letter of intent on humanitarian aid to Ukraine, focusing on energy",
+      "url": "https://udn.com/news/story/7314/9971815",
+      "date": "2026-12-30",
+      "note": "Taiwan-France cooperation on aid to Ukraine."
+    },
+    {
+      "beat": "world",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "賴清德授金映玉「大綬景星勳章」 林佳龍感謝長期挺台：盼深化台美關係",
+      "title_en": "Lai awards Young Kim the Order of Brilliant Star with Grand Cordon; Lin Chia-lung hopes to deepen Taiwan-U.S. ties",
+      "url": "https://www.setn.com/news/1964239",
+      "date": "2026-12-30",
+      "note": "Honor for a departing U.S. congresswoman."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "統促黨辦「一國兩制」論壇　陸委會：幫派化運作盼解散案早日審結",
+      "title_en": "CUPP holds 'one country, two systems' forum; MAC says gang-like operation shows dissolution case should be decided soon",
+      "url": "https://www.cna.com.tw/news/acn/202612300290.aspx",
+      "date": "2026-12-30",
+      "note": "Mainland Affairs Council on the China Unification Promotion Party."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "China Times (Want Daily)",
+      "lean": "blue",
+      "title": "武漢、台南停飛10年今復航 國台辦曝1航線有望春節前後恢復",
+      "title_en": "Wuhan-Tainan flights resume after 10 years; TAO says another route may return around Lunar New Year",
+      "url": "https://www.chinatimes.com/realtimenews/20261230002111-260409",
+      "date": "2026-12-30",
+      "note": "Cross-strait air links."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "China Times (Want Daily)",
+      "lean": "blue",
+      "title": "川普稱「台灣屬中國」我方反駁 國台辦批：蚍蜉撼樹",
+      "title_en": "Taiwan rebuts Trump's 'Taiwan belongs to China'; TAO derides it",
+      "url": "https://www.chinatimes.com/realtimenews/20261230002284-260409",
+      "date": "2026-12-30",
+      "note": "Taiwan Affairs Office reaction to Taipei's response to President Trump."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "陸委會：ECFA早收貨品占台灣對陸出口比重降至11.7%",
+      "title_en": "MAC: ECFA early-harvest goods' share of Taiwan's exports to China falls to 11.7%",
+      "url": "https://www.cna.com.tw/news/acn/202612300274.aspx",
+      "date": "2026-12-30",
+      "note": "Mainland Affairs Council figures for January to September."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "元旦升旗融入國防元素　總統府秀自主研發成果",
+      "title_en": "New Year's flag-raising to feature defense elements and Taiwan-developed equipment",
+      "url": "https://www.cna.com.tw/news/aipl/202612300266.aspx",
+      "date": "2026-12-30",
+      "note": "Presidential Office plans for Jan. 1."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "駐美F-16戰機碰撞人員均安 前飛官：空防、人力影響不大",
+      "title_en": "F-16s collide in the U.S., crew safe; former pilot says little effect on air defense",
+      "url": "https://news.pts.org.tw/article/842285",
+      "date": "2026-12-30",
+      "note": "Taiwanese F-16s in training in the United States."
+    }
+  ]
+}

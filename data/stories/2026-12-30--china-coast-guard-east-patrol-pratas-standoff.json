@@ -1,0 +1,219 @@
+{
+  "id": "china-coast-guard-east-patrol-pratas-standoff",
+  "beat": "cross-strait",
+  "headline": "China's coast guard announces a fourth monthly patrol east of Taiwan as its ships also confront Taiwan's off Pratas",
+  "headline_zh": "中國海警稱東部海域常態執法　海巡署：全程對應監控",
+  "context": "China's coast guard has repeatedly announced patrols in waters east of Taiwan, which Taipei says it has administered for more than 70 years.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Taiwan's 海巡署 (Coast Guard Administration) said on Wednesday evening that it had sent cutters to shadow a 中國海警 (China Coast Guard) formation that Beijing said was carrying out regular (常態化) law-enforcement patrols in waters east of Taiwan, the Central News Agency reported. It was Beijing's fourth such announcement in four months. [1][2]",
+        "Taiwan's coast guard said it detected two Chinese coast guard ships leaving the port of Zhoushan and sailing south at about 8 a.m. on Tuesday, and that at about 9 a.m. on Wednesday, 37 nautical miles east of Hualien port, they handed over to two other Chinese ships, which the cutters Taoyuan and Taitung were following. [1] The Chinese coast guard said it was acting under its own coast guard law and broadcast safety reminders to passing ships, which Taiwan's agency called an attempt to create an appearance of jurisdiction (管轄權). [1][2] It made similar announcements on Sept. 29, Oct. 31 and Nov. 30, United Daily News reported. [2]",
+        "Taiwan's coast guard said Taiwan had administered the waters peacefully for more than 70 years and, under the 聯合國海洋法公約 (United Nations Convention on the Law of the Sea), held sovereign rights and jurisdiction in its eastern exclusive economic zone (專屬經濟海域). It called the patrols \"fake law enforcement, real harassment\" and cognitive warfare (認知作戰), and told merchant ships and fishing boats to ignore Chinese broadcasts (translated). [1]",
+        "Separately, a Chinese coast guard ship appeared northwest of 東沙 (Pratas) early on Wednesday, and a Taiwanese patrol vessel sailed alongside it at a distance of 1.5 nautical miles, United Daily News reported. The Chinese ship broadcast that \"both sides of the strait belong to one China\"; the Taiwanese crew answered that Taiwan and the People's Republic were not subordinate to each other and told it to leave (translated). The standoff was continuing on Wednesday. Taiwan's coast guard said it had driven Chinese coast guard ships from Pratas waters 15 times, involving 18 ships, this year. [3]",
+        "In Beijing, 朱鳳蓮 (Zhu Fenglian), a spokeswoman for the 國台辦 (Taiwan Affairs Office), called maritime enforcement in the \"relevant waters\" a \"just act\" defending sovereignty and maritime rights (translated), China Times reported. She said the Dec. 23 to 26 operation east of Taiwan by China's transport ministry was a necessary response to Japan and the Philippines starting talks on maritime boundaries in the area. [4] China Times also reported that Chinese coast guard ships entered Kinmen's restricted waters (限制水域) on Dec. 29 for the fourth time this month. [4]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The U.S. Defense Department released its annual report on China's military on Dec. 29. The Liberty Times reported that it found no sign that Beijing would substantially change its approach to the possible use of force against Taiwan, and that it did not repeat the earlier expectation that China would be able to invade and win by the end of 2027. [5] United Daily News reported that the report said the People's Liberation Army kept refining three options against Taiwan: joint firepower strikes, a joint blockade and a joint island landing. [6] It said Beijing aims by 2027 to be able to win a conflict at acceptable cost even if the United States intervenes. [5][6]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "蘇紫雲 (Su Tzu-yun), a director at the 國防安全研究院 (Institute for National Defense and Security Research), told the Liberty Times that the report mentions Taiwan 88 times, against 243 last year, which he read as reflecting China's shift toward sea power, with Taiwan one obstacle on the way. He said Beijing has \"no timetable, but a rhythm\" (translated), building up its forces while using gray-zone (灰色地帶) harassment to make Taiwan yield without a fight. [5] His colleague 舒孝煌 (Shu Hsiao-huang) said Washington appeared to be playing down the significance of 2027. [5]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Taiwan's coast guard did not say when the Chinese formation east of Taiwan would leave."
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "independent",
+      "outlets": "CNA",
+      "text": "Carried the coast guard's statement and ship movements in detail."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, China Times",
+      "text": "Also covered the patrols closely, with the Pratas standoff and the U.S. report's invasion options; China Times carried the Taiwan Affairs Office's justification at length."
+    },
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Gave weight to scholars who said the U.S. report shows China's ambitions reach beyond Taiwan and that its wording on U.N. Resolution 2758 contradicts President Trump's recent remark that Taiwan is China."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "中國海警稱東部海域常態執法　海巡署：全程對應監控",
+      "title_en": "China's coast guard claims regular enforcement in eastern waters; Taiwan's coast guard monitors throughout",
+      "url": "https://www.cna.com.tw/news/asoc/202612300308.aspx",
+      "date": "2026-12-30"
+    },
+    {
+      "n": 2,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "中國海警連4月宣稱台灣東部執法 海巡籲船舶別回應",
+      "title_en": "China's coast guard claims enforcement east of Taiwan for a fourth month; Taiwan tells ships not to respond",
+      "url": "https://udn.com/news/story/10930/9971713",
+      "date": "2026-12-30"
+    },
+    {
+      "n": 3,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "跨年前夕大陸海警侵擾東沙 我海巡併航距僅1.5浬持續對峙",
+      "title_en": "On New Year's eve, Chinese coast guard intrudes at Pratas; Taiwan's coast guard shadows at 1.5 nautical miles in a standoff",
+      "url": "https://udn.com/news/story/10930/9971415",
+      "date": "2026-12-30"
+    },
+    {
+      "n": 4,
+      "outlet": "China Times (Want Daily)",
+      "lean": "blue",
+      "title": "二度台灣以東海域執法、海警4進金門 國台辦：正義之舉",
+      "title_en": "Second enforcement operation east of Taiwan, fourth coast guard entry at Kinmen: Taiwan Affairs Office calls it a just act",
+      "url": "https://www.chinatimes.com/realtimenews/20261230002422-260409",
+      "date": "2026-12-30"
+    },
+    {
+      "n": 5,
+      "outlet": "Liberty Times (read through a summarizing fetch tool)",
+      "lean": "green",
+      "title": "美國最新「 中國軍力報告」提台大減 學者：中國擴張海權不只針對台灣",
+      "title_en": "Latest U.S. China military power report mentions Taiwan far less; scholars: China's sea-power expansion is not aimed only at Taiwan",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5688394",
+      "date": "2026-12-30"
+    },
+    {
+      "n": 6,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "美國防部指共軍續推動武統三大軍事戰力 肯定台提高國防支出",
+      "title_en": "Pentagon says PLA keeps developing three military options for forced unification, credits Taiwan for raising defense spending",
+      "url": "https://udn.com/news/story/10930/9970852",
+      "date": "2026-12-30"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "海巡署",
+      "pinyin": "hǎi xún shǔ",
+      "zhuyin": "ㄏㄞˇ ㄒㄩㄣˊ ㄕㄨˇ",
+      "en": "Coast Guard Administration",
+      "note": "Taiwan's coast guard."
+    },
+    {
+      "zh": "中國海警",
+      "pinyin": "zhōng guó hǎi jǐng",
+      "zhuyin": "ㄓㄨㄥ ㄍㄨㄛˊ ㄏㄞˇ ㄐㄧㄥˇ",
+      "en": "China Coast Guard",
+      "note": "China's maritime law enforcement force; Taiwan's blue-leaning press often writes 大陸海警."
+    },
+    {
+      "zh": "常態化",
+      "pinyin": "cháng tài huà",
+      "zhuyin": "ㄔㄤˊ ㄊㄞˋ ㄏㄨㄚˋ",
+      "en": "made regular, normalized",
+      "note": "Used by Beijing for patrols it intends to repeat routinely, and by Taipei to describe rising pressure."
+    },
+    {
+      "zh": "管轄權",
+      "pinyin": "guǎn xiá quán",
+      "zhuyin": "ㄍㄨㄢˇ ㄒㄧㄚˊ ㄑㄩㄢˊ",
+      "en": "jurisdiction",
+      "note": "The legal authority to enforce laws in an area; at the heart of disputes over the waters around Taiwan."
+    },
+    {
+      "zh": "聯合國海洋法公約",
+      "pinyin": "lián hé guó hǎi yáng fǎ gōng yuē",
+      "zhuyin": "ㄌㄧㄢˊ ㄏㄜˊ ㄍㄨㄛˊ ㄏㄞˇ ㄧㄤˊ ㄈㄚˇ ㄍㄨㄥ ㄩㄝ",
+      "en": "United Nations Convention on the Law of the Sea",
+      "note": "The treaty that sets out territorial seas, economic zones and freedom of navigation."
+    },
+    {
+      "zh": "專屬經濟海域",
+      "pinyin": "zhuān shǔ jīng jì hǎi yù",
+      "zhuyin": "ㄓㄨㄢ ㄕㄨˇ ㄐㄧㄥ ㄐㄧˋ ㄏㄞˇ ㄩˋ",
+      "en": "exclusive economic zone",
+      "note": "The sea area out to 200 nautical miles where a state holds rights to resources; Taiwan's term in disputes with Chinese ships."
+    },
+    {
+      "zh": "認知作戰",
+      "pinyin": "rèn zhī zuò zhàn",
+      "zhuyin": "ㄖㄣˋ ㄓ ㄗㄨㄛˋ ㄓㄢˋ",
+      "en": "cognitive warfare",
+      "note": "Efforts to shape public perception, often used for Chinese disinformation."
+    },
+    {
+      "zh": "東沙",
+      "pinyin": "dōng shā",
+      "zhuyin": "ㄉㄨㄥ ㄕㄚ",
+      "en": "Pratas",
+      "note": "The Pratas (Dongsha) Islands, administered by Taiwan."
+    },
+    {
+      "zh": "朱鳳蓮",
+      "pinyin": "zhū fèng lián",
+      "zhuyin": "ㄓㄨ ㄈㄥˋ ㄌㄧㄢˊ",
+      "en": "Zhu Fenglian",
+      "note": "Spokeswoman of China's Taiwan Affairs Office."
+    },
+    {
+      "zh": "國台辦",
+      "pinyin": "guó tái bàn",
+      "zhuyin": "ㄍㄨㄛˊ ㄊㄞˊ ㄅㄢˋ",
+      "en": "Taiwan Affairs Office",
+      "note": "Taiwan Affairs Office, Beijing's agency for Taiwan policy."
+    },
+    {
+      "zh": "限制水域",
+      "pinyin": "xiàn zhì shuǐ yù",
+      "zhuyin": "ㄒㄧㄢˋ ㄓˋ ㄕㄨㄟˇ ㄩˋ",
+      "en": "restricted waters",
+      "note": "Waters around Kinmen and Matsu that Taiwan bars Chinese vessels from entering without permission."
+    },
+    {
+      "zh": "蘇紫雲",
+      "pinyin": "sū zǐ yún",
+      "zhuyin": "ㄙㄨ ㄗˇ ㄩㄣˊ",
+      "en": "Su Tzu-yun",
+      "note": "Division director at the Institute for National Defense and Security Research."
+    },
+    {
+      "zh": "國防安全研究院",
+      "pinyin": "guó fáng ān quán yán jiù yuàn",
+      "zhuyin": "ㄍㄨㄛˊ ㄈㄤˊ ㄢ ㄑㄩㄢˊ ㄧㄢˊ ㄐㄧㄡˋ ㄩㄢˋ",
+      "en": "Institute for National Defense and Security Research",
+      "note": "A think tank affiliated with the Ministry of National Defense."
+    },
+    {
+      "zh": "灰色地帶",
+      "pinyin": "huī sè dì dài",
+      "zhuyin": "ㄏㄨㄟ ㄙㄜˋ ㄉㄧˋ ㄉㄞˋ",
+      "en": "gray zone",
+      "note": "Pressure short of war, such as coast guard patrols and harassment, that Taiwan accuses China of using."
+    },
+    {
+      "zh": "舒孝煌",
+      "pinyin": "shū xiào huáng",
+      "zhuyin": "ㄕㄨ ㄒㄧㄠˋ ㄏㄨㄤˊ",
+      "en": "Shu Hsiao-huang",
+      "note": "Associate research fellow at the Institute for National Defense and Security Research."
+    }
+  ],
+  "chart": null,
+  "date": "2026-12-30"
+}

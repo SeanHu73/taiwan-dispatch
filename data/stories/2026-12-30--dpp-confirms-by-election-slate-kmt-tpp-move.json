@@ -1,0 +1,319 @@
+{
+  "id": "dpp-confirms-by-election-slate-kmt-tpp-move",
+  "beat": "politics",
+  "headline": "DPP confirms seven by-election candidates; the TPP names two and the KMT may sit out Taichung",
+  "headline_zh": "徵召劉方慈等7人補選立委　賴清德：勝選是唯一目標",
+  "context": "Eight district seats in the Legislative Yuan fell vacant when lawmakers won local offices in November; the by-elections are on March 13.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "The 民進黨 (Democratic Progressive Party)'s 中執會 (Central Executive Committee) approved seven candidates for the March 13 legislative by-elections (補選) on Wednesday, and President 賴清德 (Lai Ching-te), the party's chairman, told them that winning was \"the only goal\" (translated), the Central News Agency reported. [1]",
+        "The party drafted (徵召) 劉方慈 (Liu Fang-tzu), a 民視 (Formosa TV) news anchor, in Taichung; 吳音寧 (Wu Yin-ning), a deputy executive director of the 行政院 (Executive Yuan)'s central Taiwan service center, in Changhua County; the former Yunlin magistrate 蘇治芬 (Su Chih-fen); the former Chiayi County magistrate 翁章梁 (Weng Chang-liang); a lawyer in Chiayi City; the legislator-at-large 王義川 (Wang Yi-chuan) in Tainan; and 高閔琳 (Kao Min-lin), a former director of Kaohsiung's tourism bureau. [1] It left the Kinmen seat open, United Daily News reported. [8]",
+        "Ms. Liu said she was new to politics but could \"start work immediately\" (translated), and acknowledged that she lacked experience. Ms. Su said she would hand the seat to a younger generation after a year. [2] Ms. Wu resigned her Executive Yuan post on Wednesday evening, after the 民眾黨 (Taiwan People's Party) candidate in her district said she should, the Central News Agency reported. [10]",
+        "The People's Party chairman, 黃國昌 (Huang Kuo-chang), presented its two candidates, for Taichung's seventh district and Changhua's fourth, and said its Central Committee would decide on Jan. 6 whether to name more; supporters and members had sought nominations in Tainan and Chiayi City. He said the party had heard nothing from the 國民黨 (Kuomintang)'s headquarters about the by-elections and that the two parties' cooperation agreement had run its course after the 2026 local elections. [3][9]",
+        "The Kuomintang chairwoman, 鄭麗文 (Cheng Li-wun), said the party would consider candidates from the People's Party and independents and would name its picks soon; she urged 黃敏惠 (Huang Min-hui), a former Chiayi mayor, to run. [4] The head of the Kuomintang's Taichung chapter said the party might field no candidate there and leave the race to the People's Party nominee, pending talks, SETN reported. [5] In Yunlin, the 31-year-old daughter of a former county councilor confirmed that the party had approached her to run against Ms. Su, SETN reported, citing the Liberty Times. [6]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The Democratic Progressive Party rose from five to 10 county and city leaders in the Nov. 28 local elections, and seven of the 10 were sitting legislators, Mr. Lai said. [1] Candidates register from Jan. 4 to Jan. 8. [4] Ms. Cheng also told the Kuomintang's 中常會 (Central Standing Committee) that the party counted about 340,000 members a year ago but may have only about 200,000 effective members, and that it was rechecking its rolls. [4]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "A United Daily News commentary called the by-elections a prelude to the 2028 presidential election. It noted that the Kuomintang caucus and the independent 高金素梅 (Kao Chin Su-mei) hold 53 seats and would cross the 57-seat majority (過半) alone by winning four more, while the governing party, even winning all seven, would only keep its seats but could claim a fresh mandate. It called Taichung the most strategic district and warned that Ms. Liu, though well known, had not built a local political base, so high expectations could turn into high risk. [8]",
+        "On a SETN talk show, the commentator 黃暐瀚 (Huang Wei-han) called Chiayi County, Yunlin, Kaohsiung and Tainan must-wins for the governing party, and said a three-way race (三腳督) in Taichung could lift Ms. Liu's chances above 50 percent. [7]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Whether the Kuomintang and the People's Party will agree on joint candidates (藍白合) is open; Mr. Huang said any future cooperation would follow the 2026 model of agreeing on values first and then signing an agreement. [3] The Kuomintang has not announced its nominees. [4]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "independent",
+      "outlets": "CNA",
+      "text": "Reported each party's announcements in turn, with the candidates' own statements."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, China Times",
+      "text": "Stressed the stakes for an opposition majority and urged the Kuomintang and the People's Party to unite; China Times led on the People's Party hearing nothing from the Kuomintang."
+    },
+    {
+      "camp": "green",
+      "outlets": "SETN",
+      "text": "Stressed the governing party's must-win districts and reported the Kuomintang's possible withdrawal in Taichung."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "徵召劉方慈等7人補選立委　賴清德：勝選是唯一目標",
+      "title_en": "DPP drafts Liu Fang-tzu and six others for by-elections; Lai: winning is the only goal",
+      "url": "https://www.cna.com.tw/news/aipl/202612300203.aspx",
+      "date": "2026-12-30"
+    },
+    {
+      "n": 2,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "立委補選　劉方慈稱可立即上工、蘇治芬允一年後交棒",
+      "title_en": "By-elections: Liu Fang-tzu says she can start right away; Su Chih-fen promises to hand over after a year",
+      "url": "https://www.cna.com.tw/news/aipl/202612300248.aspx",
+      "date": "2026-12-30"
+    },
+    {
+      "n": 3,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "黃國昌：台南嘉義立委補選有人爭取提名　民眾黨持續評估",
+      "title_en": "Huang Kuo-chang: members seek nominations in Tainan and Chiayi; TPP still assessing",
+      "url": "https://www.cna.com.tw/news/aipl/202612300220.aspx",
+      "date": "2026-12-30"
+    },
+    {
+      "n": 4,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "鄭麗文：立委補選名單加速作業中　鼓勵黃敏惠、吳品叡參選",
+      "title_en": "Cheng Li-wun: by-election slate being finalized; she encourages Huang Min-hui and Wu Pin-jui to run",
+      "url": "https://www.cna.com.tw/news/aipl/202612300178.aspx",
+      "date": "2026-12-30"
+    },
+    {
+      "n": 5,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "台中立委補選禮讓白營？國民黨地方主委鬆口：可能不提名",
+      "title_en": "KMT to make way for TPP in Taichung by-election? Local chapter head: may not nominate",
+      "url": "https://www.setn.com/news/1964229",
+      "date": "2026-12-30"
+    },
+    {
+      "n": 6,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "雲林立委補選國民黨祭出「美女刺客」　本人親自證實了",
+      "title_en": "KMT turns to a young newcomer for the Yunlin by-election; she confirms it",
+      "url": "https://www.setn.com/news/1964254",
+      "date": "2026-12-30"
+    },
+    {
+      "n": 7,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "313立委補選綠營拍板7戰將！黃暐瀚點名「這4區」非贏不可",
+      "title_en": "DPP settles seven candidates for March 13 by-elections; Huang Wei-han names four must-win districts",
+      "url": "https://www.setn.com/news/1964250",
+      "date": "2026-12-30"
+    },
+    {
+      "n": 8,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "【重磅快評】民進黨「刺客任務」 台中搖擺州再成勝負關鍵",
+      "title_en": "Commentary: the DPP's 'assassin mission' makes swing-state Taichung decisive again",
+      "url": "https://udn.com/news/story/125103/9971653",
+      "date": "2026-12-30"
+    },
+    {
+      "n": 9,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "民眾黨徵召2人投入立委補選：至今未接獲國民黨任何訊息",
+      "title_en": "TPP drafts two for by-elections, says it has heard nothing from the KMT",
+      "url": "https://www.chinatimes.com/realtimenews/20261230004123-260407",
+      "date": "2026-12-30"
+    },
+    {
+      "n": 10,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "吳音寧向行政院提出請辭　全心投入彰化立委補選",
+      "title_en": "Wu Yin-ning resigns Executive Yuan post to run in Changhua by-election",
+      "url": "https://www.cna.com.tw/news/aloc/202612300283.aspx",
+      "date": "2026-12-30"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "民進黨",
+      "pinyin": "mín jìn dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ",
+      "en": "Democratic Progressive Party",
+      "note": "Democratic Progressive Party, Taiwan's governing party (green camp)."
+    },
+    {
+      "zh": "中執會",
+      "pinyin": "zhōng zhí huì",
+      "zhuyin": "ㄓㄨㄥ ㄓˊ ㄏㄨㄟˋ",
+      "en": "Central Executive Committee",
+      "note": "The DPP's main elected leadership body."
+    },
+    {
+      "zh": "補選",
+      "pinyin": "bǔ xuǎn",
+      "zhuyin": "ㄅㄨˇ ㄒㄩㄢˇ",
+      "en": "by-election",
+      "note": "An election to fill a vacant seat."
+    },
+    {
+      "zh": "賴清德",
+      "pinyin": "lài qīng dé",
+      "zhuyin": "ㄌㄞˋ ㄑㄧㄥ ㄉㄜˊ",
+      "en": "Lai Ching-te",
+      "note": "President of Taiwan and chairman of the Democratic Progressive Party."
+    },
+    {
+      "zh": "徵召",
+      "pinyin": "zhēng zhào",
+      "zhuyin": "ㄓㄥ ㄓㄠˋ",
+      "en": "to draft (a candidate)",
+      "note": "Nomination by party headquarters instead of a primary."
+    },
+    {
+      "zh": "劉方慈",
+      "pinyin": "liú fāng cí",
+      "zhuyin": "ㄌㄧㄡˊ ㄈㄤ ㄘˊ",
+      "en": "Liu Fang-tzu",
+      "note": "Formosa Television news anchor drafted by the Democratic Progressive Party for a Taichung by-election."
+    },
+    {
+      "zh": "民視",
+      "pinyin": "mín shì",
+      "zhuyin": "ㄇㄧㄣˊ ㄕˋ",
+      "en": "Formosa Television",
+      "note": "A television network, often shortened to FTV."
+    },
+    {
+      "zh": "吳音寧",
+      "pinyin": "wú yīn níng",
+      "zhuyin": "ㄨˊ ㄧㄣ ㄋㄧㄥˊ",
+      "en": "Wu Yin-ning",
+      "note": "Deputy executive director of the cabinet's central Taiwan service center, Democratic Progressive Party."
+    },
+    {
+      "zh": "行政院",
+      "pinyin": "xíng zhèng yuàn",
+      "zhuyin": "ㄒㄧㄥˊ ㄓㄥˋ ㄩㄢˋ",
+      "en": "cabinet",
+      "note": "Executive Yuan, Taiwan's cabinet, headed by the premier."
+    },
+    {
+      "zh": "蘇治芬",
+      "pinyin": "sū zhì fēn",
+      "zhuyin": "ㄙㄨ ㄓˋ ㄈㄣ",
+      "en": "Su Chih-fen",
+      "note": "Former Yunlin County magistrate, Democratic Progressive Party."
+    },
+    {
+      "zh": "翁章梁",
+      "pinyin": "wēng zhāng liáng",
+      "zhuyin": "ㄨㄥ ㄓㄤ ㄌㄧㄤˊ",
+      "en": "Weng Chang-liang",
+      "note": "Former Chiayi County magistrate, Democratic Progressive Party."
+    },
+    {
+      "zh": "王義川",
+      "pinyin": "wáng yì chuān",
+      "zhuyin": "ㄨㄤˊ ㄧˋ ㄔㄨㄢ",
+      "en": "Wang Yi-chuan",
+      "note": "Democratic Progressive Party legislator."
+    },
+    {
+      "zh": "高閔琳",
+      "pinyin": "gāo mǐn lín",
+      "zhuyin": "ㄍㄠ ㄇㄧㄣˇ ㄌㄧㄣˊ",
+      "en": "Kao Min-lin",
+      "note": "Former Kaohsiung tourism bureau director, Democratic Progressive Party."
+    },
+    {
+      "zh": "民眾黨",
+      "pinyin": "mín zhòng dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄓㄨㄥˋ ㄉㄤˇ",
+      "en": "Taiwan People's Party",
+      "note": "Taiwan People's Party (TPP), the smaller opposition party (white camp)."
+    },
+    {
+      "zh": "黃國昌",
+      "pinyin": "huáng guó chāng",
+      "zhuyin": "ㄏㄨㄤˊ ㄍㄨㄛˊ ㄔㄤ",
+      "en": "Huang Kuo-chang",
+      "note": "Chairman of the Taiwan People's Party."
+    },
+    {
+      "zh": "國民黨",
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "Kuomintang (KMT), the main opposition party (blue camp)."
+    },
+    {
+      "zh": "鄭麗文",
+      "pinyin": "zhèng lì wén",
+      "zhuyin": "ㄓㄥˋ ㄌㄧˋ ㄨㄣˊ",
+      "en": "Cheng Li-wun",
+      "note": "Chairwoman of the Kuomintang."
+    },
+    {
+      "zh": "黃敏惠",
+      "pinyin": "huáng mǐn huì",
+      "zhuyin": "ㄏㄨㄤˊ ㄇㄧㄣˇ ㄏㄨㄟˋ",
+      "en": "Huang Min-hui",
+      "note": "Outgoing Kuomintang mayor of Chiayi City."
+    },
+    {
+      "zh": "中常會",
+      "pinyin": "zhōng cháng huì",
+      "zhuyin": "ㄓㄨㄥ ㄔㄤˊ ㄏㄨㄟˋ",
+      "en": "Central Standing Committee",
+      "note": "The Kuomintang's main decision-making body, which meets weekly."
+    },
+    {
+      "zh": "高金素梅",
+      "pinyin": "gāo jīn sù méi",
+      "zhuyin": "ㄍㄠ ㄐㄧㄣ ㄙㄨˋ ㄇㄟˊ",
+      "en": "Kao Chin Su-mei",
+      "note": "Independent legislator."
+    },
+    {
+      "zh": "過半",
+      "pinyin": "guò bàn",
+      "zhuyin": "ㄍㄨㄛˋ ㄅㄢˋ",
+      "en": "majority (more than half)",
+      "note": "Holding more than half the seats; in the Legislative Yuan that means 57."
+    },
+    {
+      "zh": "黃暐瀚",
+      "pinyin": "Huáng Wěihàn",
+      "zhuyin": "ㄏㄨㄤˊ ㄨㄟˇ ㄏㄢˋ",
+      "en": "Huang Wei-han",
+      "note": "Political commentator."
+    },
+    {
+      "zh": "三腳督",
+      "pinyin": "sān jiǎo dū",
+      "zhuyin": "ㄙㄢ ㄐㄧㄠˇ ㄉㄨ",
+      "en": "three-way race",
+      "note": "A Taiwanese expression for a race with three main candidates, which can split one camp's vote."
+    },
+    {
+      "zh": "藍白合",
+      "pinyin": "lán bái hé",
+      "zhuyin": "ㄌㄢˊ ㄅㄞˊ ㄏㄜˊ",
+      "en": "blue-white cooperation",
+      "note": "Alliance of the Kuomintang (blue) and the Taiwan People's Party (white)."
+    }
+  ],
+  "chart": null,
+  "date": "2026-12-30"
+}

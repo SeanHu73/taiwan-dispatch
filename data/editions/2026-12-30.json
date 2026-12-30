@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-30",
+  "week": "2026-12-28",
+  "written_hour": 22,
+  "sentence": "A DPP lawmaker's open microphone draws President Lai into talk of her resignation, parties set by-election slates, China's coast guard patrols east of Taiwan again, and Taoyuan airport baggage stalls.",
+  "source_count": 71,
+  "blocked": [
+    "Liberty Times (news.ltn.com.tw) and Taipei Times - HTTP 403 to direct requests; read only through a summarizing fetch tool",
+    "Focus Taiwan - HTTP 403 to direct requests; read through a summarizing fetch tool, and the July 2 story showed only its lead (rest behind a CNA subscription)",
+    "FTV (ftvnews.com.tw) - HTTP 403",
+    "No Reuters, AP, BBC, Nikkei Asia, NHK, Guardian or Diplomat report on the day's stories was found; the search tool found no international coverage of the Dec. 30 coast guard patrols",
+    "The Reporter, CommonWealth, The News Lens, Storm Media and TVBS article pages - not checked in this run"
+  ],
+  "audit": {
+    "checked": 178,
+    "corrected": 13,
+    "removed": 5
+  },
+  "stories": [
+    {
+      "id": "lin-i-chin-open-mic-lai",
+      "beat": "politics",
+      "headline": "An open microphone catches a convicted DPP lawmaker saying President Lai asked about her case",
+      "headline_zh": "林宜瑾忘了關麥指在總統府談官司 徐巧芯質疑「賴醫師是誰？」",
+      "context": "Lin I-chin, a Tainan legislator, was sentenced in July to seven years for fraudulently claiming more than NT$14 million in assistant pay; she has appealed.",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ]
+    },
+    {
+      "id": "dpp-confirms-by-election-slate-kmt-tpp-move",
+      "beat": "politics",
+      "headline": "DPP confirms seven by-election candidates; the TPP names two and the KMT may sit out Taichung",
+      "headline_zh": "徵召劉方慈等7人補選立委　賴清德：勝選是唯一目標",
+      "context": "Eight district seats in the Legislative Yuan fell vacant when lawmakers won local offices in November; the by-elections are on March 13.",
+      "camps": [
+        "independent",
+        "green",
+        "blue"
+      ]
+    },
+    {
+      "id": "china-coast-guard-east-patrol-pratas-standoff",
+      "beat": "cross-strait",
+      "headline": "China's coast guard announces a fourth monthly patrol east of Taiwan as its ships also confront Taiwan's off Pratas",
+      "headline_zh": "中國海警稱東部海域常態執法　海巡署：全程對應監控",
+      "context": "China's coast guard has repeatedly announced patrols in waters east of Taiwan, which Taipei says it has administered for more than 70 years.",
+      "camps": [
+        "independent",
+        "blue",
+        "green"
+      ]
+    },
+    {
+      "id": "taoyuan-airport-baggage-delays-ground-staff",
+      "beat": "society",
+      "headline": "Baggage waits of up to two and a half hours at Taoyuan airport put a shortage of ground staff in the spotlight",
+      "headline_zh": "陳世凱視察桃機行李作業　要求航勤建立跨公司支援調度機制",
+      "context": "Taoyuan is Taiwan's main international airport; three companies load and unload aircraft there, and one handles about 70 percent of the work.",
+      "camps": [
+        "independent",
+        "blue",
+        "green"
+      ]
+    }
+  ]
+}

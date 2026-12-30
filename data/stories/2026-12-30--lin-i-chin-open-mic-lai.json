@@ -1,0 +1,229 @@
+{
+  "id": "lin-i-chin-open-mic-lai",
+  "beat": "politics",
+  "headline": "An open microphone catches a convicted DPP lawmaker saying President Lai asked about her case",
+  "headline_zh": "林宜瑾忘了關麥指在總統府談官司 徐巧芯質疑「賴醫師是誰？」",
+  "context": "Lin I-chin, a Tainan legislator, was sentenced in July to seven years for fraudulently claiming more than NT$14 million in assistant pay; she has appealed.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "A private conversation between two 民進黨 (Democratic Progressive Party) legislators went out on the Legislature's live broadcast on Wednesday after one of them apparently left her microphone on. In it, 林宜瑾 (Lin I-chin), who was sentenced in July to seven years, said that \"Dr. Lai\" had asked about her lawsuit when she went to the 總統府 (Presidential Office), United Daily News reported. [1][5]",
+        "Ms. Lin was speaking to 吳思瑤 (Wu Szu-yao), a fellow party legislator, at a committee meeting. \"At first Dr. Lai was concerned about my lawsuit. I went to the Presidential Office! He was concerned about my lawsuit,\" she said (translated). She also said, \"Dr. Lai didn't dare tell me, so he had Little Tuan come and tell me, to discuss resigning,\" and recounted being told that she did not need a by-election (補選) and could serve \"as long as you can\" (translated); Ms. Hsu read that remark as coming from \"Dr. Lai.\" [1][5][7]",
+        "徐巧芯 (Hsu Chiao-hsin), a 國民黨 (Kuomintang) legislator, posted the clip on Threads and asked who \"Dr. Lai\" was, reading the by-election remark as his. She said it was improper for a defendant to discuss her case in the Presidential Office and that, judging from Ms. Lin's words, \"Dr. Lai\" might have violated Article 172-3 of the Criminal Code, which SETN described as an offence of improper lobbying (關說). [1][5][6][7]",
+        "On Facebook on Wednesday evening, Ms. Lin accused Ms. Hsu of \"malicious editing\" and of insinuating that the president had interfered with the judiciary (translated). She said she had recently taken constituents from Tainan to the Presidential Office, where President 賴清德 (Lai Ching-te) asked how she was and about the progress of her case, and that she used the visit to press for rail projects in Tainan. She said she would not seek re-election and would think carefully about advice on her case and her district. [3][6]",
+        "段宜康 (Tuan Yi-kang), a former legislator and strategist of the party's 新潮流 (New Tide) faction, said he was the person she meant. He wrote that he had raised her case with Mr. Lai after the November elections: her lawyer expected a ruling soon, and if she were found guilty again and lost her seat after Feb. 1, no by-election could be held. He said he suggested she resign in January. \"President Lai's answer was that I should give my opinion directly to Lin I-chin,\" he wrote (translated). [2][4][5]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The 台南地院 (Tainan District Court) convicted Ms. Lin in July of six counts under the 貪污治罪條例 (Anti-Corruption Act) for falsifying salary and overtime claims for assistants from 2009 to August 2024 as a Tainan city councilor and legislator. She was ordered to forfeit NT$14.12 million and stripped of her civil rights (褫奪公權) for four years. She admitted the charges and returned the money during the investigation, the Taipei Times reported, and she has appealed. [5][8][9]",
+        "She keeps her seat unless a final verdict strips her of civil rights. [8] The election law provides that no by-election is held for a district seat when less than a year of the term remains, the Liberty Times reported. [7]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Ms. Lin did not say whether she would resign in January. The reports read for this edition quote only excerpts of the recording, and none carried a statement from the Presidential Office. [3][4]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, China Times",
+      "text": "Led with Ms. Hsu's question \"Who is Dr. Lai?\" and the criminal provision she cited, and quoted the recording at length before Mr. Tuan's account."
+    },
+    {
+      "camp": "green",
+      "outlets": "SETN, Liberty Times",
+      "text": "Gave prominent space to Ms. Lin's rebuttal and Mr. Tuan's explanation; the Liberty Times set out the by-election deadline under the election law."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "林宜瑾忘了關麥指在總統府談官司 徐巧芯質疑「賴醫師是誰？」",
+      "title_en": "Lin I-chin forgets to switch off microphone, says case discussed at Presidential Office; Hsu Chiao-hsin asks 'Who is Dr. Lai?'",
+      "url": "https://udn.com/news/story/6656/9971777",
+      "date": "2026-12-30"
+    },
+    {
+      "n": 2,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "林宜瑾助理費案 段宜康證實曾和賴總統談過林是否1月請辭",
+      "title_en": "Lin I-chin assistant-fee case: Tuan Yi-kang confirms he discussed with President Lai whether she should resign in January",
+      "url": "https://udn.com/news/story/6656/9971732",
+      "date": "2026-12-30"
+    },
+    {
+      "n": 3,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "忘了關麥遭徐巧芯質疑喬官司 林宜瑾回擊含沙射影、官司會好好思考",
+      "title_en": "Questioned by Hsu over open-mic remarks, Lin I-chin hits back at 'insinuation', says she will think carefully about her case",
+      "url": "https://udn.com/news/story/6656/9971812",
+      "date": "2026-12-30"
+    },
+    {
+      "n": 4,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "林宜瑾忘關麥爆「賴醫師喬官司」疑雲 段宜康發聲還原過程",
+      "title_en": "Lin I-chin's open mic raises 'Dr. Lai fixing lawsuit' questions; Tuan Yi-kang explains what happened",
+      "url": "https://www.chinatimes.com/realtimenews/20261230004479-260407",
+      "date": "2026-12-30"
+    },
+    {
+      "n": 5,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "麥克風沒關！林宜瑾自爆「總統府賴醫師要我別辭」　段宜康曝真相",
+      "title_en": "Microphone left on: Lin I-chin says 'Dr. Lai at the Presidential Office told me not to resign'; Tuan Yi-kang gives his account",
+      "url": "https://www.setn.com/news/1964246",
+      "date": "2026-12-30"
+    },
+    {
+      "n": 6,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "沒關麥爆「賴醫師談官司」徐巧芯質疑關說　林宜瑾反擊：惡意剪輯亂影射",
+      "title_en": "Hsu alleges lobbying over open-mic 'Dr. Lai' remarks; Lin I-chin hits back: malicious editing",
+      "url": "https://www.setn.com/news/1964263",
+      "date": "2026-12-30"
+    },
+    {
+      "n": 7,
+      "outlet": "Liberty Times (read through a summarizing fetch tool)",
+      "lean": "green",
+      "title": "林宜瑾沒關麥爆「賴醫師」談官司 段宜康：我建議她明年1月辭立委",
+      "title_en": "Lin I-chin's open mic reveals 'Dr. Lai' talk about case; Tuan Yi-kang: I suggested she resign in January",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5688381",
+      "date": "2026-12-30"
+    },
+    {
+      "n": 8,
+      "outlet": "Taipei Times (read through a summarizing fetch tool)",
+      "lean": "green",
+      "title": "DPP lawmaker sentenced to seven years for subsidy fraud",
+      "title_en": "DPP lawmaker sentenced to seven years for subsidy fraud",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/07/03/2003860162",
+      "date": "2026-07-03"
+    },
+    {
+      "n": 9,
+      "outlet": "Focus Taiwan (CNA)",
+      "lean": "independent",
+      "title": "DPP lawmaker sentenced to 7 years for NT$14 million assistant subsidy fraud",
+      "title_en": "DPP lawmaker sentenced to 7 years for NT$14 million assistant subsidy fraud",
+      "url": "https://focustaiwan.tw/society/202607020027",
+      "date": "2026-07-02"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "民進黨",
+      "pinyin": "mín jìn dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ",
+      "en": "Democratic Progressive Party",
+      "note": "Democratic Progressive Party, Taiwan's governing party (green camp)."
+    },
+    {
+      "zh": "林宜瑾",
+      "pinyin": "lín yí jǐn",
+      "zhuyin": "ㄌㄧㄣˊ ㄧˊ ㄐㄧㄣˇ",
+      "en": "Lin I-chin",
+      "note": "Democratic Progressive Party legislator for Tainan, convicted at first instance in an assistant-pay fraud case."
+    },
+    {
+      "zh": "總統府",
+      "pinyin": "zǒng tǒng fǔ",
+      "zhuyin": "ㄗㄨㄥˇ ㄊㄨㄥˇ ㄈㄨˇ",
+      "en": "Presidential Office",
+      "note": "The office of Taiwan's president, also the name of the building in Taipei."
+    },
+    {
+      "zh": "吳思瑤",
+      "pinyin": "wú sī yáo",
+      "zhuyin": "ㄨˊ ㄙ ㄧㄠˊ",
+      "en": "Wu Szu-yao",
+      "note": "Democratic Progressive Party legislator."
+    },
+    {
+      "zh": "補選",
+      "pinyin": "bǔ xuǎn",
+      "zhuyin": "ㄅㄨˇ ㄒㄩㄢˇ",
+      "en": "by-election",
+      "note": "An election to fill a vacant seat."
+    },
+    {
+      "zh": "徐巧芯",
+      "pinyin": "xú qiǎo xīn",
+      "zhuyin": "ㄒㄩˊ ㄑㄧㄠˇ ㄒㄧㄣ",
+      "en": "Hsu Chiao-hsin",
+      "note": "Kuomintang legislator from Taipei."
+    },
+    {
+      "zh": "國民黨",
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "Kuomintang (KMT), the main opposition party (blue camp)."
+    },
+    {
+      "zh": "關說",
+      "pinyin": "guān shuō",
+      "zhuyin": "ㄍㄨㄢ ㄕㄨㄛ",
+      "en": "improper lobbying",
+      "note": "Intervening on someone's behalf with officials or judges, a frequent accusation in Taiwan's politics."
+    },
+    {
+      "zh": "賴清德",
+      "pinyin": "lài qīng dé",
+      "zhuyin": "ㄌㄞˋ ㄑㄧㄥ ㄉㄜˊ",
+      "en": "Lai Ching-te",
+      "note": "President of Taiwan and chairman of the Democratic Progressive Party."
+    },
+    {
+      "zh": "段宜康",
+      "pinyin": "duàn yí kāng",
+      "zhuyin": "ㄉㄨㄢˋ ㄧˊ ㄎㄤ",
+      "en": "Tuan Yi-kang",
+      "note": "Former Democratic Progressive Party legislator and New Tide faction strategist."
+    },
+    {
+      "zh": "新潮流",
+      "pinyin": "xīn cháo liú",
+      "zhuyin": "ㄒㄧㄣ ㄔㄠˊ ㄌㄧㄡˊ",
+      "en": "New Tide",
+      "note": "The largest faction within the Democratic Progressive Party."
+    },
+    {
+      "zh": "台南地院",
+      "pinyin": "tái nán dì yuàn",
+      "zhuyin": "ㄊㄞˊ ㄋㄢˊ ㄉㄧˋ ㄩㄢˋ",
+      "en": "Tainan District Court",
+      "note": "The first-instance court for Tainan; the short form used in news reports."
+    },
+    {
+      "zh": "貪污治罪條例",
+      "pinyin": "tān wū zhì zuì tiáo lì",
+      "zhuyin": "ㄊㄢ ㄨ ㄓˋ ㄗㄨㄟˋ ㄊㄧㄠˊ ㄌㄧˋ",
+      "en": "Anti-Corruption Act",
+      "note": "The law under which officials are charged with bribery and profiteering."
+    },
+    {
+      "zh": "褫奪公權",
+      "pinyin": "chǐ duó gōng quán",
+      "zhuyin": "ㄔˇ ㄉㄨㄛˊ ㄍㄨㄥ ㄑㄩㄢˊ",
+      "en": "deprivation of civil rights",
+      "note": "A sentence that bars a person from holding public office or standing for election for a set period."
+    }
+  ],
+  "chart": null,
+  "date": "2026-12-30"
+}

@@ -1,5 +1,6 @@
 {
   "editions": [
+    "2026-12-30",
     "2026-12-29",
     "2026-12-28",
     "2026-12-27",
@@ -35,6 +36,7 @@
     "2026-11-27"
   ],
   "linkdays": [
+    "2026-12-30",
     "2026-12-29",
     "2026-12-28",
     "2026-12-27",
@@ -274,6 +276,12 @@
       "mydata-breach-household-records",
       "dpp-names-by-election-slate-anchor-taichung",
       "academia-sinica-raises-growth-forecast-13-62"
+    ],
+    "2026-12-30": [
+      "lin-i-chin-open-mic-lai",
+      "dpp-confirms-by-election-slate-kmt-tpp-move",
+      "china-coast-guard-east-patrol-pratas-standoff",
+      "taoyuan-airport-baggage-delays-ground-staff"
     ]
   },
   "context": [

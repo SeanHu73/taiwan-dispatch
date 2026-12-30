@@ -1,0 +1,209 @@
+{
+  "id": "taoyuan-airport-baggage-delays-ground-staff",
+  "beat": "society",
+  "headline": "Baggage waits of up to two and a half hours at Taoyuan airport put a shortage of ground staff in the spotlight",
+  "headline_zh": "陳世凱視察桃機行李作業　要求航勤建立跨公司支援調度機制",
+  "context": "Taoyuan is Taiwan's main international airport; three companies load and unload aircraft there, and one handles about 70 percent of the work.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Transport Minister 陳世凱 (Chen Shih-kai) told the main ground-handling company at 桃園國際機場 (Taoyuan International Airport) on Wednesday to take better care of its workers, and ordered the airport's three ground-handling (地勤) companies to set up a way to lend one another staff, after some arriving passengers waited two to two and a half hours for their baggage (行李) on Tuesday night. [1][6]",
+        "The airport company said the baggage carousels and conveyors had worked normally and the cause was a shortage of ground-handling staff at Terminals 1 and 2. [3][7] The handler, 桃園航勤 (Taoyuan International Airport Services), said 34 workers were absent from its afternoon and evening shifts, because of influenza A (流感) and other unplanned leave, while bad weather, 18 late passenger flights and 11 cargo flights overwhelmed the staff it had scheduled, the Public Television Service and SETN reported. [3][6] The company also cited a 2026 labor ministry ruling that perfect-attendance bonuses (全勤獎金) may be cut only in proportion to sick leave taken, not withheld in full, and said unplanned leave had risen since. [3]",
+        "Mr. Chen said sick leave was a basic right and could not be an excuse for the company's weak response. \"Caring for employees and serving passengers are not an either-or choice; both must be done well at the same time, and that is the responsibility of Taoyuan International Airport Services' management,\" he said (translated). [1] Because the company handles about 70 percent of the airport's passenger and cargo work, he asked a deputy minister to set up staff-sharing among it, 長榮航勤 (Evergreen Airline Services) and the ground-handling arm of 星宇 (Starlux), and said the ministry would consider whether the industry should be recognized as short of workers (缺工) by the 勞動部 (Ministry of Labor). [1]",
+        "The 台灣機場地勤產業工會 (an industrial union of airport ground workers) noted that the delays came on the day Mr. Chen celebrated the airport passing 50 million passengers this year. It said passenger traffic (旅運量) was expected to reach 51 million in 2026, 4.7 percent above 2019, and cargo reached 2.5 million tonnes last year, 14.6 percent above the pre-pandemic level, while Taoyuan International Airport Services still has about 2,500 workers and Evergreen's handler has fallen from about 2,500 to about 2,000. Reliance on overtime (加班) left workers too exhausted and ill to work more, it said, and with starting pay of NT$30,000 to NT$40,000 a month, firms could not hire or keep staff; it warned of a \"systemic collapse\" (translated). [4][5]",
+        "Taoyuan International Airport Services said that 2,436 of its 2,590 employees, or 94 percent, are permanent staff, and that the lowest grade earns NT$44,000 to NT$47,000 a month, or more than NT$74,000 on average when the 2025 year-end bonus of five months' base pay plus NT$200,000 is included; only 277 workers are in that grade. [2]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Reported waits differ: Mr. Chen said two to two and a half hours, United Daily News and China Times reported nearly three hours, and a passenger quoted by SETN waited more than two hours. [4][5][6][7] The union's figure for starting pay and the company's figure for the lowest grade's monthly pay also differ. [2][5]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "independent",
+      "outlets": "CNA, PTS",
+      "text": "Reported the minister's instructions and the company's explanation and pay figures in detail."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, China Times",
+      "text": "Led with the union's criticism that the ministry celebrated record traffic while ignoring chronic understaffing."
+    },
+    {
+      "camp": "green",
+      "outlets": "SETN",
+      "text": "Headlined the minister's rebuke of the company for blaming 34 absences and the attendance-bonus rule."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "陳世凱視察桃機行李作業　要求航勤建立跨公司支援調度機制",
+      "title_en": "Chen Shih-kai inspects Taoyuan airport baggage handling, orders cross-company staff support among handlers",
+      "url": "https://www.cna.com.tw/news/ahel/202612300256.aspx",
+      "date": "2026-12-30"
+    },
+    {
+      "n": 2,
+      "outlet": "CNA",
+      "lean": "independent",
+      "title": "澄清低薪傳聞　桃園航勤：一職等員工月均薪逾7.4萬",
+      "title_en": "Rebutting low-pay claims, Taoyuan International Airport Services says lowest-grade staff average over NT$74,000 a month",
+      "url": "https://www.cna.com.tw/news/ahel/202612300304.aspx",
+      "date": "2026-12-30"
+    },
+    {
+      "n": 3,
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "入境旅客怨桃機行李提領延誤 桃勤：遇員工A流請假缺勤34人",
+      "title_en": "Arriving passengers complain of baggage delays at Taoyuan; handler says 34 staff were off with influenza A",
+      "url": "https://news.pts.org.tw/article/842423",
+      "date": "2026-12-30"
+    },
+    {
+      "n": 4,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "桃機行李大延遲惹民怨…工會痛批：環境差、薪資少 人力難補足",
+      "title_en": "Taoyuan baggage delays anger passengers; union: poor conditions and low pay leave staffing short",
+      "url": "https://udn.com/news/story/7266/9971703",
+      "date": "2026-12-30"
+    },
+    {
+      "n": 5,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "桃機缺地勤行李塞車 工會憂「系統性崩潰」恐重演",
+      "title_en": "Ground-staff shortage jams Taoyuan baggage; union fears a repeat 'systemic collapse'",
+      "url": "https://www.chinatimes.com/realtimenews/20261230004671-260405",
+      "date": "2026-12-30"
+    },
+    {
+      "n": 6,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "行李等2.5小時怪「34人請假」？桃勤還扯全勤獎金　陳世凱看不下去開轟",
+      "title_en": "Blaming '34 absences' for 2.5-hour baggage waits? Minister Chen rebukes handler over attendance-bonus excuse",
+      "url": "https://www.setn.com/news/1964113",
+      "date": "2026-12-30"
+    },
+    {
+      "n": 7,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "桃機行李延誤2小時！人力短缺？桃勤曝平均月薪破7萬　工會指加班到病倒",
+      "title_en": "Two-hour baggage delays at Taoyuan: handler says average pay over NT$70,000; union says staff work overtime until they fall ill",
+      "url": "https://www.setn.com/news/1964255",
+      "date": "2026-12-30"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "陳世凱",
+      "pinyin": "chén shì kǎi",
+      "zhuyin": "ㄔㄣˊ ㄕˋ ㄎㄞˇ",
+      "en": "Chen Shih-kai",
+      "note": "Minister of Transportation and Communications."
+    },
+    {
+      "zh": "桃園國際機場",
+      "pinyin": "táo yuán guó jì jī chǎng",
+      "zhuyin": "ㄊㄠˊ ㄩㄢˊ ㄍㄨㄛˊ ㄐㄧˋ ㄐㄧ ㄔㄤˇ",
+      "en": "Taoyuan International Airport",
+      "note": "Taiwan's main international airport; often shortened to 桃機."
+    },
+    {
+      "zh": "地勤",
+      "pinyin": "dì qín",
+      "zhuyin": "ㄉㄧˋ ㄑㄧㄣˊ",
+      "en": "ground handling",
+      "note": "Airport work on the ground, such as loading baggage and cargo."
+    },
+    {
+      "zh": "行李",
+      "pinyin": "xíng lǐ",
+      "zhuyin": "ㄒㄧㄥˊ ㄌㄧˇ",
+      "en": "baggage",
+      "note": "Luggage."
+    },
+    {
+      "zh": "桃園航勤",
+      "pinyin": "táo yuán háng qín",
+      "zhuyin": "ㄊㄠˊ ㄩㄢˊ ㄏㄤˊ ㄑㄧㄣˊ",
+      "en": "Taoyuan International Airport Services",
+      "note": "The largest ground-handling company at Taoyuan airport, often shortened to 桃勤."
+    },
+    {
+      "zh": "流感",
+      "pinyin": "liú gǎn",
+      "zhuyin": "ㄌㄧㄡˊ ㄍㄢˇ",
+      "en": "influenza",
+      "note": "Short for 流行性感冒, the flu."
+    },
+    {
+      "zh": "全勤獎金",
+      "pinyin": "quán qín jiǎng jīn",
+      "zhuyin": "ㄑㄩㄢˊ ㄑㄧㄣˊ ㄐㄧㄤˇ ㄐㄧㄣ",
+      "en": "perfect-attendance bonus",
+      "note": "A monthly bonus many Taiwanese employers pay to workers who take no leave."
+    },
+    {
+      "zh": "長榮航勤",
+      "pinyin": "cháng róng háng qín",
+      "zhuyin": "ㄔㄤˊ ㄖㄨㄥˊ ㄏㄤˊ ㄑㄧㄣˊ",
+      "en": "Evergreen Airline Services",
+      "note": "Ground-handling company in the Evergreen group."
+    },
+    {
+      "zh": "星宇",
+      "pinyin": "xīng yǔ",
+      "zhuyin": "ㄒㄧㄥ ㄩˇ",
+      "en": "Starlux",
+      "note": "Short for 星宇航空, Starlux Airlines."
+    },
+    {
+      "zh": "缺工",
+      "pinyin": "quē gōng",
+      "zhuyin": "ㄑㄩㄝ ㄍㄨㄥ",
+      "en": "labor shortage",
+      "note": "A shortage of workers, a recurring issue in Taiwan's economy."
+    },
+    {
+      "zh": "勞動部",
+      "pinyin": "láo dòng bù",
+      "zhuyin": "ㄌㄠˊ ㄉㄨㄥˋ ㄅㄨˋ",
+      "en": "Ministry of Labor",
+      "note": "Cabinet ministry in charge of labor law and migrant worker policy."
+    },
+    {
+      "zh": "台灣機場地勤產業工會",
+      "pinyin": "tái wān jī chǎng dì qín chǎn yè gōng huì",
+      "zhuyin": "ㄊㄞˊ ㄨㄢ ㄐㄧ ㄔㄤˇ ㄉㄧˋ ㄑㄧㄣˊ ㄔㄢˇ ㄧㄝˋ ㄍㄨㄥ ㄏㄨㄟˋ",
+      "en": "airport ground-staff industrial union",
+      "note": "A union of workers at airport ground-handling companies."
+    },
+    {
+      "zh": "旅運量",
+      "pinyin": "lǚ yùn liàng",
+      "zhuyin": "ㄌㄩˇ ㄩㄣˋ ㄌㄧㄤˋ",
+      "en": "passenger traffic",
+      "note": "The number of passenger trips through an airport or transport system."
+    },
+    {
+      "zh": "加班",
+      "pinyin": "jiā bān",
+      "zhuyin": "ㄐㄧㄚ ㄅㄢ",
+      "en": "overtime",
+      "note": "Working beyond regular hours."
+    }
+  ],
+  "chart": null,
+  "date": "2026-12-30"
+}
