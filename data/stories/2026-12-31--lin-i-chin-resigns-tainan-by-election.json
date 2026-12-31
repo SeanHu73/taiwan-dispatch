@@ -1,0 +1,340 @@
+{
+  "id": "lin-i-chin-resigns-tainan-by-election",
+  "beat": "politics",
+  "headline": "Lin I-chin resigns from the Legislature a day after her open-mic remarks, setting up a Tainan by-election",
+  "headline_zh": "林宜瑾宣布辭立委：好好面對官司並尊重最終判決",
+  "context": "Ms. Lin, a DPP legislator from Tainan, was sentenced in July to seven years for fraudulently claiming assistant pay and has appealed.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "林宜瑾 (Lin I-chin), a 民進黨 (Democratic Progressive Party) legislator from Tainan who is appealing a seven-year sentence for fraudulently claiming assistant pay (助理費), said on Thursday that she had resigned (辭職) from the 立法院 (Legislative Yuan), a day after an open microphone caught her saying President 賴清德 (Lai Ching-te) had asked about her case. [1][4] The Legislature said it had received her letter and that the resignation takes effect on Jan. 1. [4][5]",
+        "In a Facebook post, Ms. Lin, who has held elected office for nearly 30 years, said she would \"face the lawsuit properly and respect the final ruling\" (translated) after leaving the Legislature. [1]",
+        "The 中選會 (Central Election Commission) said the election law requires a by-election (補選) within three months when a district legislator resigns, unless less than a year of the term remains, and that its commissioners would set the date. [2]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The 台南地方法院 (Tainan District Court) sentenced Ms. Lin in July to seven years in prison and four years' deprivation of civil rights (褫奪公權) for claiming more than NT$14.12 million in assistant pay through proxy employees. [1][4] During a committee break on Wednesday, a live broadcast caught her saying \"Dr. Lai\" had shown concern about her case when she went to the 總統府 (Presidential Office), and that he \"didn't dare tell me, so he had Little Tuan tell me\" (translated), United Daily News reported. [1][6] 段宜康 (Tuan Yi-kang), a former DPP legislator, wrote that he had told Mr. Lai after the November local elections that Ms. Lin should resign in January so her district could hold a by-election, and that Mr. Lai's answer was that he should raise it with her directly. [4][6] Ms. Lin had said she met Mr. Lai while accompanying constituents on a visit to the Presidential Office. [4]",
+        "Her departure leaves the DPP with 43 seats, down from 51, because seven other DPP legislators won mayoral and county posts in November, the Central News Agency reported. [3] 莊瑞雄 (Chuang Jui-hsiung), the DPP caucus whip, called the loss of eight seats \"a big challenge\" and said: \"The seats are temporarily fewer, but the responsibility is not one bit less\" (translated). [3]"
+      ]
+    },
+    {
+      "label": "Reactions and candidates",
+      "paragraphs": [
+        "Opposition parties said the resignation did not settle questions about the president. The whip of the 民眾黨 (Taiwan People's Party) caucus said \"the most effective tool for making a DPP legislator take political responsibility turned out to be a microphone someone forgot to turn off\" (translated). [7] 羅廷瑋 (Lo Ting-wei), a 國民黨 (Kuomintang) legislator, told TVBS that the clip had not been edited at all, rejecting Ms. Lin's complaint that it had been maliciously cut. [12] A DPP official responded by listing 11 opposition legislators, most from the Kuomintang, who face criminal cases but have not resigned, SETN reported. [10]",
+        "Former Tainan mayor 黃偉哲 (Huang Wei-che) is widely seen as the DPP's likeliest pick; he said he had not yet thought seriously about it. [8][9] 謝龍介 (Hsieh Lung-chieh), the Kuomintang's Tainan chairman, said his party would not sit out the race, and the TPP's Tainan branch recommended 許忠信 (Hsu Chung-hsin), a TPP legislator-at-large. [8][11]",
+        "Separately, the Kuomintang's Taichung branch decided not to field a candidate in the March 13 by-election in Taichung's seventh district and to back a joint candidate with the TPP under 藍白合 (blue-white cooperation). [13]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "A United Daily News commentary said Tainan will now hold two by-elections, the other for the seat 陳亭妃 (Chen Ting-fei) gave up to become mayor, and that because the DPP has agreed to give by-election winners priority in 2028 nominations, the races could turn into a contest among factions in Mr. Lai's home base. [14] The Liberty Times said whether the opposition can field a strong candidate and repeat Kuomintang-TPP cooperation would shape the race. [9] The TPP whip said the public's questions about the DPP's standards of integrity and the president's respect for judicial boundaries were \"only now beginning\" (translated). [7]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The commission has not set the Tainan by-election date, no party has named a candidate, and Ms. Lin has not said when she met Mr. Lai at the Presidential Office. [2][4]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, China Times",
+      "text": "Stressed the opposition's charge that the president had involved himself in a pending case, and the DPP's factional contest for the seat."
+    },
+    {
+      "camp": "green",
+      "outlets": "Liberty Times, SETN",
+      "text": "Concentrated on the race to succeed her and gave space to the DPP's counter-list of opposition legislators facing charges."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Focus Taiwan",
+      "text": "Reported her statement, the election law and the DPP's loss of seats, and set out the open-mic remarks and Mr. Tuan's account in detail."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "林宜瑾宣布辭立委：好好面對官司並尊重最終判決",
+      "title_en": "Lin I-chin announces resignation: will face the case and respect the final ruling",
+      "url": "https://www.cna.com.tw/news/aipl/202612310246.aspx",
+      "date": "2026-12-31"
+    },
+    {
+      "n": 2,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "林宜瑾辭立委　中選會：召開委員會決定補選日期",
+      "title_en": "Lin resigns; election commission says it will meet to set by-election date",
+      "url": "https://www.cna.com.tw/news/aipl/202612310297.aspx",
+      "date": "2026-12-31"
+    },
+    {
+      "n": 3,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "林宜瑾辭立委　綠營短時間少8席將強化內部動員",
+      "title_en": "With Lin's resignation the DPP is eight seats short for now and will step up internal mobilization",
+      "url": "https://www.cna.com.tw/news/aipl/202612310290.aspx",
+      "date": "2026-12-31"
+    },
+    {
+      "n": 4,
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "DPP lawmaker resigns after open-mic remarks, triggering by-election",
+      "title_en": "DPP lawmaker resigns after open-mic remarks, triggering by-election",
+      "url": "https://focustaiwan.tw/politics/202612310022",
+      "date": "2026-12-31"
+    },
+    {
+      "n": 5,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "林宜瑾辭立委1月1日生效 中選會：補選日期將開委員會決定",
+      "title_en": "Lin's resignation takes effect Jan. 1; election commission to set by-election date",
+      "url": "https://udn.com/news/story/6656/9973777",
+      "date": "2026-12-31"
+    },
+    {
+      "n": 6,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "曾和「賴醫師」聊官司 林宜瑾今宣布請辭立委",
+      "title_en": "Lin, who discussed her case with 'Dr. Lai', announces resignation",
+      "url": "https://udn.com/news/story/6656/9973575",
+      "date": "2026-12-31"
+    },
+    {
+      "n": 7,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "白委酸林宜瑾請辭負起政治責任 「最有效工具是一支忘了關的麥克風」",
+      "title_en": "TPP legislator mocks Lin's resignation: 'the most effective tool is a microphone left on'",
+      "url": "https://udn.com/news/story/6656/9973775",
+      "date": "2026-12-31"
+    },
+    {
+      "n": 8,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "林宜瑾請辭 謝龍介轟派系凌駕台南利益…立委補選黃偉哲列熱門人選",
+      "title_en": "Hsieh Lung-chieh says factions put above Tainan's interests; Huang Wei-che a favored by-election pick",
+      "url": "https://udn.com/news/story/125103/9973781",
+      "date": "2026-12-31"
+    },
+    {
+      "n": 9,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "林宜瑾請辭立委》台南第4選區補選提前開打 綠營這2人被點名",
+      "title_en": "Lin resigns: Tainan 4th district by-election race starts early, two DPP names floated",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5689238",
+      "date": "2026-12-31"
+    },
+    {
+      "n": 10,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "藍打林宜瑾案　他列「藍白涉案11位立委」反擊：靠延會保護傘躲拘留審問",
+      "title_en": "As the KMT attacks over Lin, DPP official lists 11 opposition legislators facing cases",
+      "url": "https://www.setn.com/news/1964838",
+      "date": "2026-12-31"
+    },
+    {
+      "n": 11,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "林宜瑾提早辭立委 補選可能披掛人選反應曝",
+      "title_en": "Lin resigns early; possible by-election candidates respond",
+      "url": "https://udn.com/news/story/6656/9973700",
+      "date": "2026-12-31"
+    },
+    {
+      "n": 12,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "林宜瑾沒關麥自爆「賴醫師關心官司」今請辭 羅廷瑋揭細節",
+      "title_en": "Lin resigns after open mic revealed 'Dr. Lai cared about the case'; Lo Ting-wei gives details",
+      "url": "https://www.chinatimes.com/realtimenews/20261231004433-260407",
+      "date": "2026-12-31"
+    },
+    {
+      "n": 13,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台中第7選區立委補選　國民黨中市黨部決議不推人選",
+      "title_en": "KMT Taichung branch decides not to field candidate in 7th district by-election",
+      "url": "https://www.cna.com.tw/news/aipl/202612310216.aspx",
+      "date": "2026-12-31"
+    },
+    {
+      "n": 14,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "【重磅快評】林宜瑾請辭 台南「西瓜內戰」提前開打",
+      "title_en": "Commentary: Lin's resignation starts Tainan's 'watermelon civil war' early",
+      "url": "https://udn.com/news/story/11091/9973774",
+      "date": "2026-12-31"
+    }
+  ],
+  "chart": null,
+  "date": "2026-12-31",
+  "terms": [
+    {
+      "zh": "林宜瑾",
+      "pinyin": "lín yí jǐn",
+      "zhuyin": "ㄌㄧㄣˊ ㄧˊ ㄐㄧㄣˇ",
+      "en": "Lin I-chin",
+      "note": "Democratic Progressive Party legislator for Tainan, convicted at first instance in an assistant-pay fraud case."
+    },
+    {
+      "zh": "民進黨",
+      "pinyin": "mín jìn dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ",
+      "en": "Democratic Progressive Party",
+      "note": "Democratic Progressive Party, Taiwan's governing party (green camp)."
+    },
+    {
+      "zh": "助理費",
+      "pinyin": "zhù lǐ fèi",
+      "zhuyin": "ㄓㄨˋ ㄌㄧˇ ㄈㄟˋ",
+      "en": "assistant pay",
+      "note": "Public money for legislators' and councilors' staff; claiming it for fake assistants is a common corruption charge."
+    },
+    {
+      "zh": "辭職",
+      "pinyin": "cí zhí",
+      "zhuyin": "ㄘˊ ㄓˊ",
+      "en": "to resign",
+      "note": "To quit an office or job; 請辭 means to tender a resignation."
+    },
+    {
+      "zh": "立法院",
+      "pinyin": "lì fǎ yuàn",
+      "zhuyin": "ㄌㄧˋ ㄈㄚˇ ㄩㄢˋ",
+      "en": "Legislative Yuan",
+      "note": "Legislative Yuan, Taiwan's parliament."
+    },
+    {
+      "zh": "賴清德",
+      "pinyin": "lài qīng dé",
+      "zhuyin": "ㄌㄞˋ ㄑㄧㄥ ㄉㄜˊ",
+      "en": "Lai Ching-te",
+      "note": "President of Taiwan and chairman of the Democratic Progressive Party."
+    },
+    {
+      "zh": "中選會",
+      "pinyin": "zhōng xuǎn huì",
+      "zhuyin": "ㄓㄨㄥ ㄒㄩㄢˇ ㄏㄨㄟˋ",
+      "en": "Central Election Commission",
+      "note": "Central Election Commission, which runs and certifies elections and referendums."
+    },
+    {
+      "zh": "補選",
+      "pinyin": "bǔ xuǎn",
+      "zhuyin": "ㄅㄨˇ ㄒㄩㄢˇ",
+      "en": "by-election",
+      "note": "An election to fill a vacant seat."
+    },
+    {
+      "zh": "台南地方法院",
+      "pinyin": "tái nán dì fāng fǎ yuàn",
+      "zhuyin": "ㄊㄞˊ ㄋㄢˊ ㄉㄧˋ ㄈㄤ ㄈㄚˇ ㄩㄢˋ",
+      "en": "Tainan District Court",
+      "note": "The court of first instance for Tainan."
+    },
+    {
+      "zh": "褫奪公權",
+      "pinyin": "chǐ duó gōng quán",
+      "zhuyin": "ㄔˇ ㄉㄨㄛˊ ㄍㄨㄥ ㄑㄩㄢˊ",
+      "en": "deprivation of civil rights",
+      "note": "A sentence that bars a person from holding public office or standing for election for a set period."
+    },
+    {
+      "zh": "總統府",
+      "pinyin": "zǒng tǒng fǔ",
+      "zhuyin": "ㄗㄨㄥˇ ㄊㄨㄥˇ ㄈㄨˇ",
+      "en": "Presidential Office",
+      "note": "The office of Taiwan's president, also the name of the building in Taipei."
+    },
+    {
+      "zh": "段宜康",
+      "pinyin": "duàn yí kāng",
+      "zhuyin": "ㄉㄨㄢˋ ㄧˊ ㄎㄤ",
+      "en": "Tuan Yi-kang",
+      "note": "Former Democratic Progressive Party legislator and New Tide faction strategist."
+    },
+    {
+      "zh": "莊瑞雄",
+      "pinyin": "zhuāng ruì xióng",
+      "zhuyin": "ㄓㄨㄤ ㄖㄨㄟˋ ㄒㄩㄥˊ",
+      "en": "Chuang Jui-hsiung",
+      "note": "Democratic Progressive Party legislator and caucus leader."
+    },
+    {
+      "zh": "民眾黨",
+      "pinyin": "mín zhòng dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄓㄨㄥˋ ㄉㄤˇ",
+      "en": "Taiwan People's Party",
+      "note": "Taiwan People's Party (TPP), the smaller opposition party (white camp)."
+    },
+    {
+      "zh": "羅廷瑋",
+      "pinyin": "luó tíng wěi",
+      "zhuyin": "ㄌㄨㄛˊ ㄊㄧㄥˊ ㄨㄟˇ",
+      "en": "Lo Ting-wei",
+      "note": "Kuomintang legislator."
+    },
+    {
+      "zh": "國民黨",
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "Kuomintang (KMT), the main opposition party (blue camp)."
+    },
+    {
+      "zh": "黃偉哲",
+      "pinyin": "huáng wěi zhé",
+      "zhuyin": "ㄏㄨㄤˊ ㄨㄟˇ ㄓㄜˊ",
+      "en": "Huang Wei-che",
+      "note": "Mayor of Tainan until Dec. 25, 2026."
+    },
+    {
+      "zh": "謝龍介",
+      "pinyin": "xiè lóng jiè",
+      "zhuyin": "ㄒㄧㄝˋ ㄌㄨㄥˊ ㄐㄧㄝˋ",
+      "en": "Hsieh Lung-chieh",
+      "note": "Kuomintang legislator and chairman of the party's Tainan branch."
+    },
+    {
+      "zh": "許忠信",
+      "pinyin": "xǔ zhōng xìn",
+      "zhuyin": "ㄒㄩˇ ㄓㄨㄥ ㄒㄧㄣˋ",
+      "en": "Hsu Chung-hsin",
+      "note": "Taiwan People's Party legislator-at-large from Tainan."
+    },
+    {
+      "zh": "藍白合",
+      "pinyin": "lán bái hé",
+      "zhuyin": "ㄌㄢˊ ㄅㄞˊ ㄏㄜˊ",
+      "en": "blue-white cooperation",
+      "note": "Alliance of the Kuomintang (blue) and the Taiwan People's Party (white)."
+    },
+    {
+      "zh": "陳亭妃",
+      "pinyin": "chén tíng fēi",
+      "zhuyin": "ㄔㄣˊ ㄊㄧㄥˊ ㄈㄟ",
+      "en": "Chen Ting-fei",
+      "note": "Democratic Progressive Party politician elected mayor of Tainan in 2026."
+    }
+  ]
+}

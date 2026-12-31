@@ -1,0 +1,238 @@
+{
+  "id": "taiex-ends-2026-with-record-point-gain",
+  "beat": "economy",
+  "headline": "Taiwan's stock market ends 2026 up 34 percent, a record point gain, even as foreign investors sold a record NT$3.5 trillion",
+  "headline_zh": "台股封關全年大漲34%　金管會2027年推3項新制",
+  "context": "Taiwan's main index is dominated by chip and AI suppliers such as TSMC, and has risen more than 20 percent a year since 2023.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Taiwan's main stock index, the 加權指數 (Taiex), closed the year's last trading session (封關) on Thursday at 38,835.27, down 240.64 points, or 0.62 percent, on turnover of about NT$535.7 billion. [1][2] For 2026 it gained 9,871.67 points, or 34.1 percent, the largest annual point gain on record and the third record in a row, after rises of 5,104.29 points in 2024 and 5,928.50 points in 2025, the Central News Agency reported. [1]",
+        "It was the fourth straight year in which the index rose more than 20 percent, the Central News Agency said; the Liberty Times, citing investment trust data, put the annual gains since 2023 at 26.83, 28.47, 25.74 and 34.08 percent. [1][5] The market value (市值) of listed companies reached a record NT$127.37 trillion, about NT$33 trillion more than a year earlier, Focus Taiwan reported. [2]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The rally was driven by the global boom in artificial intelligence investment, which lifted makers of advanced chips, memory, substrates and cooling parts. [2] The index passed 30,000 for the first time on Jan. 5 and reached an intraday high of 49,968.92 on Oct. 6, Focus Taiwan reported. [2] It also had its largest one-day fall, 2,953.71 points on July 17, and its largest one-day rise, 3,310.46 points on Nov. 24. [2] Shares of 台積電 (Taiwan Semiconductor Manufacturing Co.) rose 38.71 percent to NT$2,150. [2]",
+        "Foreign investors (外資), however, were net sellers (賣超) of a record NT$3.5 trillion of shares over the year, United Daily News and Focus Taiwan reported, and 60.8 percent of that selling came in the fourth quarter. [2][3] TSMC was the stock they sold most. [3] On the currency market Thursday, the U.S. dollar rose NT$0.038 to close at NT$33.088. [7]",
+        "Taiwan's gain led the major Asian markets, ahead of South Korea's 22.87 percent and Japan's 21.30 percent, while Shanghai fell 9.02 percent and Hong Kong 11.15 percent, according to figures from the 金管會 (Financial Supervisory Commission) reported by the Commercial Times. [6] The Liberty Times, citing investment trusts, ranked Taiwan fourth among world markets, behind Venezuela, Peru and Hungary. [5]",
+        "The commission said that from April 1 investors who default on settlement (違約交割) for the first time will have to prepay for trades for 10 days after making up the shortfall, and 30 days after a second default. [1][4] From July 5, intraday odd-lot (零股) orders will be matched every second instead of every five seconds, and the minimum price step for shares above NT$1,000 will fall to NT$1 from NT$5. [1][4]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Fund managers quoted by Focus Taiwan expect a slower market in 2027. 廖婉婷 (Tina Liao), president of President Capital Management, said the key word would be \"slow\" and called 2027 a transitional year for AI, with a likely peak in the fourth quarter. [2] 呂仁傑 (Jerry Lu), chairman of Hua Nan Securities Investment Management, forecast a shift from a \"fast bull\" to a \"slow bull\" market and said the index could challenge 55,000 in the fourth quarter if earnings stay strong and U.S. interest rates begin to fall. [2]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Outlets counted the commission's 2027 changes differently: the Central News Agency described three new measures, while United Daily News and the Commercial Times described two, grouping the odd-lot and price-step changes together. [1][4][6]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Focus Taiwan",
+      "text": "Stressed the records set during the year, its sharp swings and the regulator's new rules."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, Commercial Times",
+      "text": "Gave more weight to the record foreign selling, and the Commercial Times noted that Taiwan was the weakest open Asian market on the final day."
+    },
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Emphasized that Taiwan's gain led Asia and beat Shanghai and Hong Kong by wide margins."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台股封關全年大漲34%　金管會2027年推3項新制",
+      "title_en": "Taiwan stocks close the year up 34%; FSC to introduce three new rules in 2027",
+      "url": "https://www.cna.com.tw/news/afe/202612310286.aspx",
+      "date": "2026-12-31"
+    },
+    {
+      "n": 2,
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Taiwan stocks end 2026 with record gains",
+      "title_en": "Taiwan stocks end 2026 with record gains",
+      "url": "https://focustaiwan.tw/business/202612310021",
+      "date": "2026-12-31"
+    },
+    {
+      "n": 3,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "台股封關 外資全年賣超3.5兆、賣超台積電125.46萬張最多",
+      "title_en": "Foreign investors net sold NT$3.5 trillion in 2026, most of all TSMC",
+      "url": "https://udn.com/news/story/7251/9973697",
+      "date": "2026-12-31"
+    },
+    {
+      "n": 4,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "台股封關全年仍大漲34% 2027年推兩項新制",
+      "title_en": "Taiwan stocks still up 34% for the year; two new rules in 2027",
+      "url": "https://udn.com/news/story/7251/9973935",
+      "date": "2026-12-31"
+    },
+    {
+      "n": 5,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "台股2026全年漲34.08％衝亞洲第一 大贏上海、香港股市",
+      "title_en": "Taiwan stocks rise 34.08% in 2026, first in Asia, far ahead of Shanghai and Hong Kong",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5689344",
+      "date": "2026-12-31"
+    },
+    {
+      "n": 6,
+      "outlet": "Commercial Times",
+      "lean": "blue",
+      "title": "封關日亞股最弱又怎樣？台股2026年狂飆34％傲視亞洲",
+      "title_en": "Weakest in Asia on the last day, but Taiwan stocks soared 34% in 2026",
+      "url": "https://www.chinatimes.com/realtimenews/20261231004460-260410",
+      "date": "2026-12-31"
+    },
+    {
+      "n": 7,
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "U.S. dollar closes higher on Taipei forex market",
+      "title_en": "U.S. dollar closes higher on Taipei forex market",
+      "url": "https://focustaiwan.tw/business/202612310014",
+      "date": "2026-12-31"
+    }
+  ],
+  "chart": {
+    "title": "Taiwan's market led the major Asian markets in 2026",
+    "subtitle": "Change in main stock index over 2026, percent",
+    "type": "bar",
+    "rows": [
+      {
+        "label": "Taiwan",
+        "value": 34.08,
+        "party": null
+      },
+      {
+        "label": "South Korea",
+        "value": 22.87,
+        "party": null
+      },
+      {
+        "label": "Japan",
+        "value": 21.3,
+        "party": null
+      },
+      {
+        "label": "Singapore",
+        "value": 4.31,
+        "party": null
+      },
+      {
+        "label": "Shanghai",
+        "value": -9.02,
+        "party": null
+      },
+      {
+        "label": "Hong Kong",
+        "value": -11.15,
+        "party": null
+      }
+    ],
+    "source": "Financial Supervisory Commission, as reported by the Commercial Times",
+    "source_url": "https://www.chinatimes.com/realtimenews/20261231004460-260410"
+  },
+  "date": "2026-12-31",
+  "terms": [
+    {
+      "zh": "加權指數",
+      "pinyin": "jiā quán zhǐ shù",
+      "zhuyin": "ㄐㄧㄚ ㄑㄩㄢˊ ㄓˇ ㄕㄨˋ",
+      "en": "Taiex",
+      "note": "The Taiwan Stock Exchange's main index, literally 'weighted index'."
+    },
+    {
+      "zh": "封關",
+      "pinyin": "fēng guān",
+      "zhuyin": "ㄈㄥ ㄍㄨㄢ",
+      "en": "year's last trading day",
+      "note": "The final trading session of the year on the stock market."
+    },
+    {
+      "zh": "市值",
+      "pinyin": "shì zhí",
+      "zhuyin": "ㄕˋ ㄓˊ",
+      "en": "market value",
+      "note": "Market capitalization: the total value of a company's or a market's shares."
+    },
+    {
+      "zh": "台積電",
+      "pinyin": "tái jī diàn",
+      "zhuyin": "ㄊㄞˊ ㄐㄧ ㄉㄧㄢˋ",
+      "en": "Taiwan Semiconductor Manufacturing Co.",
+      "note": "The world's largest contract chipmaker and the biggest stock on Taiwan's market."
+    },
+    {
+      "zh": "外資",
+      "pinyin": "wài zī",
+      "zhuyin": "ㄨㄞˋ ㄗ",
+      "en": "foreign investors",
+      "note": "Foreign institutional investors, whose buying and selling moves Taiwan's stock market."
+    },
+    {
+      "zh": "賣超",
+      "pinyin": "mài chāo",
+      "zhuyin": "ㄇㄞˋ ㄔㄠ",
+      "en": "net selling",
+      "note": "When an investor group sells more shares than it buys in a session."
+    },
+    {
+      "zh": "金管會",
+      "pinyin": "jīn guǎn huì",
+      "zhuyin": "ㄐㄧㄣ ㄍㄨㄢˇ ㄏㄨㄟˋ",
+      "en": "Financial Supervisory Commission",
+      "note": "Taiwan's financial regulator."
+    },
+    {
+      "zh": "違約交割",
+      "pinyin": "wéi yuē jiāo gē",
+      "zhuyin": "ㄨㄟˊ ㄩㄝ ㄐㄧㄠ ㄍㄜ",
+      "en": "settlement default",
+      "note": "When an investor fails to pay for shares bought."
+    },
+    {
+      "zh": "零股",
+      "pinyin": "líng gǔ",
+      "zhuyin": "ㄌㄧㄥˊ ㄍㄨˇ",
+      "en": "odd lot",
+      "note": "Shares traded in amounts smaller than a board lot of 1,000."
+    },
+    {
+      "zh": "廖婉婷",
+      "pinyin": "liào wǎn tíng",
+      "zhuyin": "ㄌㄧㄠˋ ㄨㄢˇ ㄊㄧㄥˊ",
+      "en": "Tina Liao",
+      "note": "President of President Capital Management Corp."
+    },
+    {
+      "zh": "呂仁傑",
+      "pinyin": "lǚ rén jié",
+      "zhuyin": "ㄌㄩˇ ㄖㄣˊ ㄐㄧㄝˊ",
+      "en": "Jerry Lu",
+      "note": "Chairman of Hua Nan Securities Investment Management Co."
+    }
+  ]
+}

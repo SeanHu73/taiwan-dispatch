@@ -1,0 +1,336 @@
+{
+  "id": "porcupine-act-signed-trump-remarks-xi-message",
+  "beat": "world",
+  "headline": "Trump signs a law to speed arms sales to Taiwan as Taipei plays down his remarks calling the island part of China",
+  "headline_zh": "川普簽署豪豬法案　行政院：與民主友盟確保區域和平",
+  "context": "A US$14 billion U.S. arms package for Taiwan, first reported in February, still awaits President Trump's approval; after meeting Xi Jinping in May he called it a negotiating chip.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "President Trump has signed into law the PORCUPINE Act, known in Taiwan as the 豪豬法案 (Porcupine Act), which shortens the U.S. Congress's review of qualifying arms sales (軍售) to Taiwan to 15 days from 30, the same as for NATO members and other close allies, the White House said on Wednesday. [1][8] The law also lets other countries transfer American-made weapons to Taiwan without first getting the U.S. president's consent, subject to other requirements, and asks the State Department to study faster approval of such transfers from NATO members, Japan, Australia, South Korea, New Zealand and Israel. [1]",
+        "The bill passed the Senate by unanimous consent in December 2025 and the House on Dec. 16; the White House listed it among 103 bills Mr. Trump signed. [1][8] Taiwan's 外交部 (Ministry of Foreign Affairs) thanked the administration and Congress, and 吳釗燮 (Joseph Wu), the secretary-general of the 國安會 (National Security Council), wrote on X that the law, if carried out, would help Taiwan deter aggression. [4]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "The signing came after Mr. Trump conflated Taiwan with China at least three times in two weeks, Focus Taiwan reported: he called Taiwan-made chips \"made in China\" on Dec. 18, according to AFP; in a text to Republican lawmakers he warned that a bill restricting chip exports to China would make a Chinese attack on Taiwan \"inevitable\" and said Taiwan \"is considered by everyone to be a part of China, whether you like it or not,\" according to Axios; and he later posted that \"almost all Chips are made in China (Taiwan!).\" [3] SETN reported that he wrote on Dec. 27 that he would not sign the chip bill. [9]",
+        "李慧芝 (Michelle Lee), the 行政院 (cabinet) spokeswoman, said on Thursday that the US$14 billion package had been \"discussed in detail by Taiwan and the United States\" and \"will go ahead.\" [3] Maj. Gen. 翁予恒 (Weng Yu-heng) of the 國防部 (Ministry of National Defense) said the ministry was \"optimistic.\" [3] Asked about Mr. Trump's words, 梁文傑 (Liang Wen-chieh) of the 陸委會 (Mainland Affairs Council) said Mr. Trump \"has his own style of language\" and need not be parsed word by word, and that the Republic of China and the People's Republic of China are not subordinate to each other (互不隸屬) (translated). [10]"
+      ]
+    },
+    {
+      "label": "Beijing's response",
+      "paragraphs": [
+        "China's defense ministry spokesman, 張曉剛 (Zhang Xiaogang), urged Washington to abide by the 一個中國原則 (one-China principle), to stop all official exchanges and military contact with Taiwan and to \"stop arming Taiwan,\" and said \"any provocation that crosses the line on the Taiwan question will meet a resolute response\" (translated). [4][5]",
+        "In his New Year message (新年賀詞) on Thursday evening, Chinese leader 習近平 (Xi Jinping) said he hoped \"more Taiwan compatriots will take part in the peaceful development of cross-strait relations and the great cause of the reunification of the motherland (祖國統一)\" (translated). [6][11][14] United Daily News noted that, unlike his messages of recent years, this one did not describe unification as inevitable or unstoppable. [6] He also said the Communist Party would hold its 21st congress in 2027, the year of the army's centenary. [11]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Analysts quoted by United Daily News said the law would move Taiwan up the delivery queue for future sales but would do little for the stalled US$14 billion package. 揭仲 (Chieh Chung), a military analyst, said that depended on Mr. Trump's approval and on pressure from the new Congress that convenes on Jan. 3, and that Patriot and NASAMS production was stretched by the U.S.-Iran war. [2] 林穎佑 (Lin Ying-yu) of Tamkang University warned against reading Congress's support as the administration's. [2] The Kuomintang caucus said faster delivery of weapons Taiwan has already paid for mattered more. [7] On SETN, the commentator 黃暐瀚 (Huang Wei-han) said the text message broke with four decades of U.S. policy and urged Taiwanese to prepare to defend themselves. [12]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The US$14 billion package still awaits Mr. Trump's approval and has not been formally notified to Congress. [3] Reports differed on the chip export bill: SETN reported that Mr. Trump said he would not sign it, while the Central News Agency, citing Reuters, described the new controls as about to take effect. [9][13]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "SETN, Liberty Times",
+      "text": "Welcomed the signing as good news and gave prominence to commentary warning that Mr. Trump's remarks departed from long-standing U.S. policy."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News",
+      "text": "Emphasized experts' and the Kuomintang's doubts that the law would speed up the stalled package or weapons deliveries."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, Focus Taiwan",
+      "text": "Explained the law's provisions and set Taipei's statements beside Mr. Trump's remarks and Beijing's response."
+    },
+    {
+      "camp": "prc",
+      "outlets": "China's defense ministry (as reported by CNA and UDN)",
+      "text": "Repeated opposition to U.S.-Taiwan military ties and warned of a resolute response."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Trump signs law to streamline arms sales to Taiwan",
+      "title_en": "Trump signs law to streamline arms sales to Taiwan",
+      "url": "https://focustaiwan.tw/politics/202612310005",
+      "date": "2026-12-31"
+    },
+    {
+      "n": 2,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "川普簽署「豪豬法案」 專家：對140億美元軍售案助益有限",
+      "title_en": "Trump signs Porcupine Act; experts say limited help for US$14 billion arms package",
+      "url": "https://udn.com/news/story/10930/9973818",
+      "date": "2026-12-31"
+    },
+    {
+      "n": 3,
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Taiwan says US$14B arms package on track despite Trump's China remarks",
+      "title_en": "Taiwan says US$14B arms package on track despite Trump's China remarks",
+      "url": "https://focustaiwan.tw/politics/202612310016",
+      "date": "2026-12-31"
+    },
+    {
+      "n": 4,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "川普簽署豪豬法案　北京重彈舊調反對美台軍事聯繫",
+      "title_en": "After Trump signs Porcupine Act, Beijing repeats opposition to U.S.-Taiwan military ties",
+      "url": "https://www.cna.com.tw/news/acn/202612310248.aspx",
+      "date": "2026-12-31"
+    },
+    {
+      "n": 5,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "美國會通過「豪豬法案」 陸國防部稱若遇「此事」將堅決回應",
+      "title_en": "On Porcupine Act, China's defense ministry vows resolute response to provocations",
+      "url": "https://udn.com/news/story/7331/9973466",
+      "date": "2026-12-31"
+    },
+    {
+      "n": 6,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "習近平新年賀詞 喊話台灣同胞參與兩岸和平發展和祖國統一大業",
+      "title_en": "In New Year message, Xi calls on Taiwan compatriots to join peaceful development and reunification",
+      "url": "https://udn.com/news/story/7331/9973797",
+      "date": "2026-12-31"
+    },
+    {
+      "n": 7,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "川普簽豪豬法案 藍黨團：能否加速軍事武器交付才是重點",
+      "title_en": "KMT caucus: what matters is whether weapons deliveries speed up",
+      "url": "https://udn.com/news/story/10930/9973240",
+      "date": "2026-12-31"
+    },
+    {
+      "n": 8,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "好消息！川普簽署「豪豬法案」了　加速對台灣軍售、審查期縮至15天",
+      "title_en": "Good news: Trump signs Porcupine Act, review period cut to 15 days",
+      "url": "https://www.setn.com/news/1964346",
+      "date": "2026-12-31"
+    },
+    {
+      "n": 9,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "拒簽晶片法憂引爆大戰！川普脫口「台灣屬中國」 專家揭斷鏈危機",
+      "title_en": "Trump refuses to sign chip bill, says Taiwan belongs to China; analyst warns of supply-chain risk",
+      "url": "https://www.setn.com/news/1964329",
+      "date": "2026-12-31"
+    },
+    {
+      "n": 10,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "陸委會：政府兩岸政策一貫  持續與友盟國家加強溝通合作",
+      "title_en": "MAC: cross-strait policy unchanged, will keep working with partners",
+      "url": "https://www.cna.com.tw/news/acn/202612310242.aspx",
+      "date": "2026-12-31"
+    },
+    {
+      "n": 11,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "習近平新年賀辭稱中國經濟頂壓前行  對台重彈統一舊調",
+      "title_en": "Xi's New Year message says economy pressed ahead; repeats unification line on Taiwan",
+      "url": "https://www.cna.com.tw/news/acn/202612310294.aspx",
+      "date": "2026-12-31"
+    },
+    {
+      "n": 12,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "美40年對台政策破功？川普被追問秒轉身 黃暐瀚曝1致命關鍵",
+      "title_en": "Has 40 years of U.S. Taiwan policy broken? Huang Wei-han on Trump's remarks",
+      "url": "https://www.setn.com/news/1964331",
+      "date": "2026-12-31"
+    },
+    {
+      "n": 13,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "美晶片管制法將上路　路透揭中國晶片廠仰賴外國設備面臨挑戰",
+      "title_en": "As U.S. chip-control law nears, Reuters finds Chinese chipmakers depend on foreign equipment",
+      "url": "https://www.cna.com.tw/news/aopl/202612310225.aspx",
+      "date": "2026-12-31"
+    },
+    {
+      "n": 14,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "習近平新春賀辭 重彈「祖國統一」老調",
+      "title_en": "Xi's New Year message repeats the old 'reunification' line",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5689362",
+      "date": "2026-12-31"
+    }
+  ],
+  "chart": null,
+  "date": "2026-12-31",
+  "terms": [
+    {
+      "zh": "豪豬法案",
+      "pinyin": "háo zhū fǎ àn",
+      "zhuyin": "ㄏㄠˊ ㄓㄨ ㄈㄚˇ ㄢˋ",
+      "en": "Porcupine Act",
+      "note": "Taiwan's name for the U.S. PORCUPINE Act; 豪豬 means porcupine."
+    },
+    {
+      "zh": "軍售",
+      "pinyin": "jūn shòu",
+      "zhuyin": "ㄐㄩㄣ ㄕㄡˋ",
+      "en": "arms sale",
+      "note": "Sales of U.S. weapons to Taiwan, which Washington approves package by package."
+    },
+    {
+      "zh": "外交部",
+      "pinyin": "wàijiāobù",
+      "zhuyin": "ㄨㄞˋ ㄐㄧㄠ ㄅㄨˋ",
+      "en": "Ministry of Foreign Affairs",
+      "note": "Taiwan's foreign ministry."
+    },
+    {
+      "zh": "吳釗燮",
+      "pinyin": "Wú Zhāoxiè",
+      "zhuyin": "ㄨˊ ㄓㄠ ㄒㄧㄝˋ",
+      "en": "Joseph Wu",
+      "note": "Secretary-general of the National Security Council, a former foreign minister."
+    },
+    {
+      "zh": "國安會",
+      "pinyin": "guó ān huì",
+      "zhuyin": "ㄍㄨㄛˊ ㄢ ㄏㄨㄟˋ",
+      "en": "National Security Council",
+      "note": "National Security Council, which advises Taiwan's president."
+    },
+    {
+      "zh": "李慧芝",
+      "pinyin": "lǐ huì zhī",
+      "zhuyin": "ㄌㄧˇ ㄏㄨㄟˋ ㄓ",
+      "en": "Michelle Lee",
+      "note": "Spokeswoman for the Executive Yuan (cabinet)."
+    },
+    {
+      "zh": "行政院",
+      "pinyin": "xíng zhèng yuàn",
+      "zhuyin": "ㄒㄧㄥˊ ㄓㄥˋ ㄩㄢˋ",
+      "en": "cabinet",
+      "note": "Executive Yuan, Taiwan's cabinet, headed by the premier."
+    },
+    {
+      "zh": "翁予恒",
+      "pinyin": "wēng yǔ héng",
+      "zhuyin": "ㄨㄥ ㄩˇ ㄏㄥˊ",
+      "en": "Weng Yu-heng",
+      "note": "Major general in the defense ministry's Department of Strategic Planning."
+    },
+    {
+      "zh": "國防部",
+      "pinyin": "guó fáng bù",
+      "zhuyin": "ㄍㄨㄛˊ ㄈㄤˊ ㄅㄨˋ",
+      "en": "Ministry of National Defense",
+      "note": "Taiwan's Ministry of National Defense."
+    },
+    {
+      "zh": "梁文傑",
+      "pinyin": "Liáng Wénjié",
+      "zhuyin": "ㄌㄧㄤˊ ㄨㄣˊ ㄐㄧㄝˊ",
+      "en": "Liang Wen-chieh",
+      "note": "Deputy head and spokesman of the Mainland Affairs Council."
+    },
+    {
+      "zh": "陸委會",
+      "pinyin": "lù wěi huì",
+      "zhuyin": "ㄌㄨˋ ㄨㄟˇ ㄏㄨㄟˋ",
+      "en": "Mainland Affairs Council",
+      "note": "Mainland Affairs Council, the cabinet agency for China policy."
+    },
+    {
+      "zh": "互不隸屬",
+      "pinyin": "hù bù lì shǔ",
+      "zhuyin": "ㄏㄨˋ ㄅㄨˋ ㄌㄧˋ ㄕㄨˇ",
+      "en": "not subordinate to each other",
+      "note": "Taiwan government formula that the Republic of China (Taiwan) and the People's Republic of China are not part of each other."
+    },
+    {
+      "zh": "張曉剛",
+      "pinyin": "zhāng xiǎo gāng",
+      "zhuyin": "ㄓㄤ ㄒㄧㄠˇ ㄍㄤ",
+      "en": "Zhang Xiaogang",
+      "note": "Spokesman for China's Ministry of National Defense."
+    },
+    {
+      "zh": "一個中國原則",
+      "pinyin": "yī gè zhōng guó yuán zé",
+      "zhuyin": "ㄧ ㄍㄜˋ ㄓㄨㄥ ㄍㄨㄛˊ ㄩㄢˊ ㄗㄜˊ",
+      "en": "one-China principle",
+      "note": "Beijing's position that Taiwan is part of China, which it asks other governments to accept."
+    },
+    {
+      "zh": "新年賀詞",
+      "pinyin": "xīn nián hè cí",
+      "zhuyin": "ㄒㄧㄣ ㄋㄧㄢˊ ㄏㄜˋ ㄘˊ",
+      "en": "New Year message",
+      "note": "The address Chinese and Taiwanese leaders give at the turn of the year."
+    },
+    {
+      "zh": "習近平",
+      "pinyin": "xí jìn píng",
+      "zhuyin": "ㄒㄧˊ ㄐㄧㄣˋ ㄆㄧㄥˊ",
+      "en": "Xi Jinping",
+      "note": "Leader of China and the Chinese Communist Party."
+    },
+    {
+      "zh": "祖國統一",
+      "pinyin": "zǔ guó tǒng yī",
+      "zhuyin": "ㄗㄨˇ ㄍㄨㄛˊ ㄊㄨㄥˇ ㄧ",
+      "en": "reunification of the motherland",
+      "note": "Beijing's phrase for bringing Taiwan under its rule."
+    },
+    {
+      "zh": "揭仲",
+      "pinyin": "jiē zhòng",
+      "zhuyin": "ㄐㄧㄝ ㄓㄨㄥˋ",
+      "en": "Chieh Chung",
+      "note": "Military analyst often quoted in Taiwan's press."
+    },
+    {
+      "zh": "林穎佑",
+      "pinyin": "lín yǐng yòu",
+      "zhuyin": "ㄌㄧㄣˊ ㄧㄥˇ ㄧㄡˋ",
+      "en": "Lin Ying-yu",
+      "note": "Associate professor of strategic studies at Tamkang University."
+    },
+    {
+      "zh": "黃暐瀚",
+      "pinyin": "Huáng Wěihàn",
+      "zhuyin": "ㄏㄨㄤˊ ㄨㄟˇ ㄏㄢˋ",
+      "en": "Huang Wei-han",
+      "note": "Political commentator."
+    }
+  ]
+}

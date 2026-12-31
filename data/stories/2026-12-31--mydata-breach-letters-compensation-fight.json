@@ -1,0 +1,293 @@
+{
+  "id": "mydata-breach-letters-compensation-fight",
+  "beat": "society",
+  "headline": "Taiwan will mail letters to 458,986 households hit by the MyData breach as parties fight over compensation",
+  "headline_zh": "MyData事件波及45.8萬戶　數發部：寄紙本通知當事人",
+  "context": "Hackers used AI tools to get around an identity check on MyData, a government data portal, and read household registration records; the breach was disclosed on Dec. 29.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Premier 卓榮泰 (Cho Jung-tai) ordered on Thursday that everyone whose household registration (戶籍) data may have leaked through the government's MyData portal be notified individually, and asked the national security agencies to help investigate the breach. [1][2] 林宜敬 (Lin Yi-jing), the minister of digital affairs, said his ministry would send paper letters with the 內政部 (Ministry of the Interior). [1][2]",
+        "The 數位發展部 (Ministry of Digital Affairs) said on Dec. 29 that the records of 458,986 households, about 4.6 percent of the national total, may have been downloaded or read. [12] It said the intruders used AI tools and an internet address in San Jose, Calif., to get around an identity-check program that one contractor built and another ran from July, and had been taking data in small amounts several times a day since early November. [12]"
+      ]
+    },
+    {
+      "label": "The ministry's account",
+      "paragraphs": [
+        "Mr. Lin said the ministry could not notify people by text or email because the leaked transcripts held no phone numbers or email addresses. [1] Asked why the ministry waited from Dec. 16, when it noticed abnormal traffic, until Dec. 29 to disclose the breach, he said it first had to block the attack and test a fix, because announcing an unpatched flaw could invite other hackers. [1]",
+        "He said the ministry had obtained four American AI models for security scans from Anthropic, OpenAI, Google and Microsoft, United Daily News reported; one of them had scanned the system before the attack without finding the flaw, and another flagged it as high risk afterward. [1][2] Hundreds of government agencies are now scheduled for scans, he said, but the order will not be published, to avoid drawing attacks. [7]",
+        "On compensation (賠償), Mr. Lin said Article 28 of the 個人資料保護法 (Personal Data Protection Act) makes a public agency liable when it has violated the act. \"If we did something wrong, we will compensate according to the law,\" he said (translated), adding that the ministry would find other ways to respond if it had not broken the law. [1]"
+      ]
+    },
+    {
+      "label": "Reactions",
+      "paragraphs": [
+        "The 國民黨 (Kuomintang) caucus said it would move to amend the act and raise its NT$200 million cap on total damages. 許宇甄 (Hsu Yu-chen), the caucus secretary-general, said that paying even NT$500 to one person per household would cost more than NT$229 million. [3] 陳清龍 (Chen Ching-lung), the convener of the 民眾黨 (Taiwan People's Party) caucus, asked, \"Does Lin Yi-jing still not know when to step back?\" (translated) [4] Vice Speaker 江啟臣 (Chiang Chi-chen) said the 13 days between detection and disclosure showed \"a serious administrative failure and a crisis of trust\" (translated). [8][9]",
+        "The governing 民進黨 (Democratic Progressive Party) caucus asked for a one-stop service for people who change their national ID number (身分證字號) and must then update banks and insurers. [5] The 金管會 (Financial Supervisory Commission) said no bank system had been breached and that it would ask the 聯徵中心 (Joint Credit Information Center) to add a flag that people can request so lenders check identity more carefully. [6] The digital ministry denied an online rumor that it had asked civil servants for their data, and said it would not send notices by text or email. [11]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Whether victims are paid turns on how Article 28 is read: Mr. Lin said liability depends on whether the agency broke the law, while the Kuomintang wants a system under which the government compensates victims of major data leaks on its own initiative, a deadline for notifying people and a higher cap. [1][3] At a Kuomintang news conference, a lawyer explained that people seeking state compensation (國家賠償) must first file a written claim with the ministry and can go to court only if talks fail. [10] Mr. Chiang said ID numbers, unlike credit cards, cannot easily be cancelled, leaving people exposed to impersonation and fraud for a long time. [8]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The ministry has asked the Investigation Bureau to open a case, and no date has been given for the letters. [12] Reports differ on when the AI scan that missed the flaw took place: United Daily News quoted Mr. Lin as saying November of last year, while the ministry said on Dec. 29 that scans in September and November of this year found nothing. [2][12]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "blue",
+      "outlets": "United Daily News",
+      "text": "Led with opposition demands for accountability and compensation, including a Kuomintang guide to filing state compensation claims."
+    },
+    {
+      "camp": "green",
+      "outlets": "Liberty Times, SETN",
+      "text": "Reported Mr. Chiang's criticism but also stressed the ministry's rebuttal of rumors and its warnings about scams using the breach."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency",
+      "text": "Carried each party caucus's statement and gave the most detail on the ministry's and regulators' explanations."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "MyData事件波及45.8萬戶　數發部：寄紙本通知當事人",
+      "title_en": "MyData breach affects 458,000 households; ministry to mail notices",
+      "url": "https://www.cna.com.tw/news/aipl/202612310160.aspx",
+      "date": "2026-12-31"
+    },
+    {
+      "n": 2,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "卓揆請國安調查MyData洩資案 數發部將寄信通知當事人",
+      "title_en": "Premier asks security agencies to investigate MyData leak; ministry to send letters",
+      "url": "https://udn.com/news/story/7240/9973079",
+      "date": "2026-12-31"
+    },
+    {
+      "n": 3,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "MyData資安事件　國民黨團擬修法提高賠償上限",
+      "title_en": "KMT caucus plans amendment to raise compensation cap after MyData breach",
+      "url": "https://www.cna.com.tw/news/aipl/202612310173.aspx",
+      "date": "2026-12-31"
+    },
+    {
+      "n": 4,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "MyData資安事件　民眾黨團要林宜敬知所進退",
+      "title_en": "TPP caucus tells Lin Yi-jing to consider stepping down",
+      "url": "https://www.cna.com.tw/news/aipl/202612310218.aspx",
+      "date": "2026-12-31"
+    },
+    {
+      "n": 5,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "MyData資安事件 綠籲行政院建一站式服務協助受害者",
+      "title_en": "DPP urges cabinet to set up one-stop service for victims",
+      "url": "https://www.cna.com.tw/news/aipl/202612310273.aspx",
+      "date": "2026-12-31"
+    },
+    {
+      "n": 6,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "個資外洩頻傳　金管會：聯徵擬增註記民眾可要求金融機構加強查核",
+      "title_en": "FSC: credit bureau to add flag so people can ask lenders for extra checks",
+      "url": "https://www.cna.com.tw/news/afe/202612310278.aspx",
+      "date": "2026-12-31"
+    },
+    {
+      "n": 7,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "資安威脅不斷　數發部：將體檢掃描數百政府機關",
+      "title_en": "Ministry to scan hundreds of government agencies for security flaws",
+      "url": "https://www.cna.com.tw/news/aipl/202612310161.aspx",
+      "date": "2026-12-31"
+    },
+    {
+      "n": 8,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "MyData爆45.8萬戶個資恐外洩 江啟臣批行政失能、信任危機籲賠償",
+      "title_en": "Chiang Chi-chen calls MyData leak administrative failure, urges compensation",
+      "url": "https://udn.com/news/story/6656/9973660",
+      "date": "2026-12-31"
+    },
+    {
+      "n": 9,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "MyData驚爆45.8萬戶個資外洩 江啟臣促行政院徹底究責",
+      "title_en": "Chiang Chi-chen urges cabinet to hold those responsible to account",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5689195",
+      "date": "2026-12-31"
+    },
+    {
+      "n": 10,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "數發部爆46萬戶個資外洩 國民黨教戰受害者書面求償國賠",
+      "title_en": "KMT explains how victims can file written state compensation claims",
+      "url": "https://udn.com/news/story/6656/9973446",
+      "date": "2026-12-31"
+    },
+    {
+      "n": 11,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "MyData近46萬戶個資出事！傳數發部發公文查外洩　官方急澄清",
+      "title_en": "Ministry denies rumor it sent documents to survey leaked data",
+      "url": "https://www.setn.com/news/1964822",
+      "date": "2026-12-31"
+    },
+    {
+      "n": 12,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "MyData爆資安事件　數發部：45萬戶籍資料恐被不當下載",
+      "title_en": "Ministry: 450,000 households' registration data may have been downloaded",
+      "url": "https://www.cna.com.tw/news/afe/202612290251.aspx",
+      "date": "2026-12-29"
+    }
+  ],
+  "chart": null,
+  "date": "2026-12-31",
+  "terms": [
+    {
+      "zh": "卓榮泰",
+      "pinyin": "zhuó róng tài",
+      "zhuyin": "ㄓㄨㄛˊ ㄖㄨㄥˊ ㄊㄞˋ",
+      "en": "Cho Jung-tai",
+      "note": "Premier of Taiwan, Democratic Progressive Party."
+    },
+    {
+      "zh": "戶籍",
+      "pinyin": "hù jí",
+      "zhuyin": "ㄏㄨˋ ㄐㄧˊ",
+      "en": "household registration",
+      "note": "The official record of where and with whom each person is registered as living."
+    },
+    {
+      "zh": "林宜敬",
+      "pinyin": "lín yí jìng",
+      "zhuyin": "ㄌㄧㄣˊ ㄧˊ ㄐㄧㄥˋ",
+      "en": "Lin Yi-jing",
+      "note": "Minister of digital affairs."
+    },
+    {
+      "zh": "內政部",
+      "pinyin": "nèizhèngbù",
+      "zhuyin": "ㄋㄟˋ ㄓㄥˋ ㄅㄨˋ",
+      "en": "Ministry of the Interior",
+      "note": "The ministry in charge of police, household registration and election law."
+    },
+    {
+      "zh": "數位發展部",
+      "pinyin": "shù wèi fā zhǎn bù",
+      "zhuyin": "ㄕㄨˋ ㄨㄟˋ ㄈㄚ ㄓㄢˇ ㄅㄨˋ",
+      "en": "Ministry of Digital Affairs",
+      "note": "The ministry in charge of digital policy and cybersecurity, often shortened to 數位部."
+    },
+    {
+      "zh": "賠償",
+      "pinyin": "péi cháng",
+      "zhuyin": "ㄆㄟˊ ㄔㄤˊ",
+      "en": "compensation",
+      "note": "Payment for damage or loss; 求償 means to seek compensation."
+    },
+    {
+      "zh": "個人資料保護法",
+      "pinyin": "gè rén zī liào bǎo hù fǎ",
+      "zhuyin": "ㄍㄜˋ ㄖㄣˊ ㄗ ㄌㄧㄠˋ ㄅㄠˇ ㄏㄨˋ ㄈㄚˇ",
+      "en": "Personal Data Protection Act",
+      "note": "Taiwan's main data-privacy law."
+    },
+    {
+      "zh": "國民黨",
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "Kuomintang (KMT), the main opposition party (blue camp)."
+    },
+    {
+      "zh": "許宇甄",
+      "pinyin": "Xǔ Yǔzhēn",
+      "zhuyin": "ㄒㄩˇ ㄩˇ ㄓㄣ",
+      "en": "Hsu Yu-chen",
+      "note": "Kuomintang legislator and secretary-general of the party's legislative caucus."
+    },
+    {
+      "zh": "陳清龍",
+      "pinyin": "chén qīng lóng",
+      "zhuyin": "ㄔㄣˊ ㄑㄧㄥ ㄌㄨㄥˊ",
+      "en": "Chen Ching-lung",
+      "note": "Head of the Taiwan People's Party's Taichung branch."
+    },
+    {
+      "zh": "民眾黨",
+      "pinyin": "mín zhòng dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄓㄨㄥˋ ㄉㄤˇ",
+      "en": "Taiwan People's Party",
+      "note": "Taiwan People's Party (TPP), the smaller opposition party (white camp)."
+    },
+    {
+      "zh": "江啟臣",
+      "pinyin": "jiāng qǐ chén",
+      "zhuyin": "ㄐㄧㄤ ㄑㄧˇ ㄔㄣˊ",
+      "en": "Chiang Chi-chen",
+      "note": "Kuomintang candidate for mayor of Taichung in 2026."
+    },
+    {
+      "zh": "民進黨",
+      "pinyin": "mín jìn dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ",
+      "en": "Democratic Progressive Party",
+      "note": "Democratic Progressive Party, Taiwan's governing party (green camp)."
+    },
+    {
+      "zh": "身分證字號",
+      "pinyin": "shēn fèn zhèng zì hào",
+      "zhuyin": "ㄕㄣ ㄈㄣˋ ㄓㄥˋ ㄗˋ ㄏㄠˋ",
+      "en": "national ID number",
+      "note": "The number on the national identity card, used widely to identify people."
+    },
+    {
+      "zh": "金管會",
+      "pinyin": "jīn guǎn huì",
+      "zhuyin": "ㄐㄧㄣ ㄍㄨㄢˇ ㄏㄨㄟˋ",
+      "en": "Financial Supervisory Commission",
+      "note": "Taiwan's financial regulator."
+    },
+    {
+      "zh": "聯徵中心",
+      "pinyin": "lián zhēng zhōng xīn",
+      "zhuyin": "ㄌㄧㄢˊ ㄓㄥ ㄓㄨㄥ ㄒㄧㄣ",
+      "en": "Joint Credit Information Center",
+      "note": "Taiwan's credit bureau, which banks consult before lending or opening accounts."
+    },
+    {
+      "zh": "國家賠償",
+      "pinyin": "guó jiā péi cháng",
+      "zhuyin": "ㄍㄨㄛˊ ㄐㄧㄚ ㄆㄟˊ ㄔㄤˊ",
+      "en": "state compensation",
+      "note": "Compensation the government owes for harm caused by its agencies or officials, often shortened to 國賠."
+    }
+  ]
+}

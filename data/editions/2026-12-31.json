@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-31",
+  "week": "2026-12-28",
+  "written_hour": 22,
+  "sentence": "Lin I-chin quits the Legislature after her open-mic remarks, Taiwan promises letters to MyData breach victims, Trump signs the Porcupine Act amid his China remarks, and stocks end 2026 up 34 percent.",
+  "source_count": 82,
+  "blocked": [
+    "Liberty Times (news.ltn.com.tw, ec.ltn.com.tw) - HTTP 403 to direct requests; read only through a summarizing fetch tool that would not return full text",
+    "Taipei Times, FTV (ftvnews.com.tw) and The News Lens - HTTP 403",
+    "Reuters (HTTP 401) and AP (HTTP 403) Taiwan pages; no Reuters, AP, AFP, BBC, Nikkei, NHK, Guardian or Diplomat report on the day's four stories was found, so international reporting appears only as cited by Focus Taiwan (AFP, Axios) and CNA (Reuters)",
+    "TVBS (its realtime list could not be parsed; a TVBS interview is cited as carried by China Times)",
+    "PTS, The Reporter, CommonWealth and Storm Media article pages - not checked in this run"
+  ],
+  "audit": {
+    "checked": 152,
+    "corrected": 13,
+    "removed": 3
+  },
+  "stories": [
+    {
+      "id": "lin-i-chin-resigns-tainan-by-election",
+      "beat": "politics",
+      "headline": "Lin I-chin resigns from the Legislature a day after her open-mic remarks, setting up a Tainan by-election",
+      "headline_zh": "林宜瑾宣布辭立委：好好面對官司並尊重最終判決",
+      "context": "Ms. Lin, a DPP legislator from Tainan, was sentenced in July to seven years for fraudulently claiming assistant pay and has appealed.",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ]
+    },
+    {
+      "id": "mydata-breach-letters-compensation-fight",
+      "beat": "society",
+      "headline": "Taiwan will mail letters to 458,986 households hit by the MyData breach as parties fight over compensation",
+      "headline_zh": "MyData事件波及45.8萬戶　數發部：寄紙本通知當事人",
+      "context": "Hackers used AI tools to get around an identity check on MyData, a government data portal, and read household registration records; the breach was disclosed on Dec. 29.",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ]
+    },
+    {
+      "id": "porcupine-act-signed-trump-remarks-xi-message",
+      "beat": "world",
+      "headline": "Trump signs a law to speed arms sales to Taiwan as Taipei plays down his remarks calling the island part of China",
+      "headline_zh": "川普簽署豪豬法案　行政院：與民主友盟確保區域和平",
+      "context": "A US$14 billion U.S. arms package for Taiwan, first reported in February, still awaits President Trump's approval; after meeting Xi Jinping in May he called it a negotiating chip.",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ]
+    },
+    {
+      "id": "taiex-ends-2026-with-record-point-gain",
+      "beat": "economy",
+      "headline": "Taiwan's stock market ends 2026 up 34 percent, a record point gain, even as foreign investors sold a record NT$3.5 trillion",
+      "headline_zh": "台股封關全年大漲34%　金管會2027年推3項新制",
+      "context": "Taiwan's main index is dominated by chip and AI suppliers such as TSMC, and has risen more than 20 percent a year since 2023.",
+      "camps": [
+        "blue",
+        "green",
+        "independent"
+      ]
+    }
+  ]
+}
