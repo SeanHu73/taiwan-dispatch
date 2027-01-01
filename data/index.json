@@ -1,5 +1,6 @@
 {
   "editions": [
+    "2027-01-01",
     "2026-12-31",
     "2026-12-30",
     "2026-12-29",
@@ -37,6 +38,7 @@
     "2026-11-27"
   ],
   "linkdays": [
+    "2027-01-01",
     "2026-12-31",
     "2026-12-30",
     "2026-12-29",
@@ -290,6 +292,12 @@
       "mydata-breach-letters-compensation-fight",
       "porcupine-act-signed-trump-remarks-xi-message",
       "taiex-ends-2026-with-record-point-gain"
+    ],
+    "2027-01-01": [
+      "lai-new-year-address-china-trump",
+      "lai-reservoir-solar-nuclear-review",
+      "kmt-branches-back-huang-wu-by-elections",
+      "minimum-wage-new-rules-cash-handout-dates"
     ]
   },
   "context": [

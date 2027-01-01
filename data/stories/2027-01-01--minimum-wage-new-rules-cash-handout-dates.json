@@ -1,0 +1,290 @@
+{
+  "id": "minimum-wage-new-rules-cash-handout-dates",
+  "date": "2027-01-01",
+  "beat": "society",
+  "headline": "Minimum wage passes NT$30,000 as new-year rules take effect, and the cash handout will start Jan. 26",
+  "headline_zh": "普發現金1萬　莊翠雲：領有國民年金等約458萬人1/26直接入帳",
+  "context": "The government is paying every citizen NT$10,000 from 2026's growth windfall; the 2027 central government budget has still not passed the Legislature.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "Taiwan's monthly minimum wage (最低工資) rose on Friday to NT$30,900 from NT$29,500, and the hourly minimum to NT$205 from NT$196, among dozens of rules that took effect with the new year, the Central News Agency reported. [1] The Finance Ministry said the NT$10,000 universal cash payment (普發現金) would begin reaching bank accounts on Jan. 26, before the Lunar New Year. [2]",
+        "莊翠雲 (Chuang Tsui-yun), the finance minister, said about 4.58 million people who already receive payments such as the national pension, labor insurance pensions, disability living allowances and low-income subsidies would be paid automatically on Jan. 26. Others can pre-register online for five days from Jan. 20, grouped by the last digit of their identity number, with registration open to all from Jan. 25; cash withdrawals at ATMs start Feb. 15 and at post offices Feb. 22, and the deadline is Aug. 31. [2][3] She said the handout costs NT$235.7 billion and that the 立法院 (Legislative Yuan) agreed on Dec. 18 to let the money be spent in advance (先行動支) of the full budget. [2]",
+        "Other changes include maternity leave (產假) of 14 weeks instead of eight, 14 days of paternity leave (陪產假) instead of seven, and unpaid parental leave (育兒留職停薪) for parents of children under 9 instead of under 3. The labor insurance (勞保) premium rate rose to 13 percent from 12.5 percent, the minimum pay per food-delivery order to NT$47.1 from NT$45, and the cap on patients' share of a hospital stay to NT$63,000 from NT$57,000. [1]",
+        "Applications for a new growth allowance (成長津貼) of NT$5,000 a month for every child under 18 open on Jan. 4, but payments will be made only within three months after the 2027 general budget (總預算) completes its legal process, PTS reported. [4] The 健保 (National Health Insurance) raised doctors' consultation fees (診察費) with NT$10.26 billion, lifting hospitals' inpatient consultation fees 13.2 percent and their outpatient fees 8.8 percent. [5] A full ban on feeding food waste (廚餘) to pigs also took effect; inspectors visited 37 farms on the first day and found three violations. [6]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "President 賴清德 (Lai Ching-te) said in his New Year's Day address that more than 2.61 million workers would benefit from the wage increase and that welfare spending would reach a record NT$1.34 trillion this year. [7] The 國民黨 (Kuomintang) caucus said the budget, which the government describes as involving effectively no new borrowing, still requires NT$179 billion in borrowing to repay old debt. [8] Some local governments are adding their own payments: Hsinchu's mayor, 高虹安 (Kao Hung-an), said each resident would receive a NT$6,000 voucher in the first quarter. [9]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "許舒博 (Hsu Shu-po), chairman of the 商總 (General Chamber of Commerce), told United Daily News that traditional industries cannot match the raises paid by high-tech firms, and proposed cutting employers' share of labor insurance premiums from 70 percent to 50 percent and raising the government's from 10 to 30 percent, so that employers could use the savings for raises. [10]",
+        "石崇良 (Shih Chung-liang), the health minister, told PTS the half of the growth allowance saved in accounts for children over 6 would be guaranteed at least the Bank of Taiwan's two-year deposit rate. The chief executive of a children's foundation said NT$2,500 a month in cash after age 6 was relatively limited for families with greater needs, while the head of a labor and development association called the allowance a social investment in future workers. [4]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The cabinet said it would give further details of the handout and the registration website at a news conference in early January. [2] When the growth allowance is paid depends on when the Legislature passes the 2027 budget. [4]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "SETN",
+      "text": "Reported the handout timetable, noting that the minister gave it on a Liberty Times program; coverage of the new rules was practical and similar to other camps'."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, China Times",
+      "text": "Added business complaints about labor costs and the Kuomintang's dispute over the government's no-borrowing claim."
+    },
+    {
+      "camp": "independent",
+      "outlets": "CNA, PTS",
+      "text": "Listed the new rules in full and gave space to child-welfare groups' doubts about the allowance."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "2027元旦新制一次看　育兒留停放寬、最低工資調漲至3萬900元",
+      "title_en": "New rules from Jan. 1, 2027: parental leave widened, minimum wage rises to NT$30,900",
+      "url": "https://www.cna.com.tw/news/ahel/202612285002.aspx",
+      "date": "2026-12-28"
+    },
+    {
+      "n": 2,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "普發現金1萬　莊翠雲：領有國民年金等約458萬人1/26直接入帳",
+      "title_en": "NT$10,000 handout: Chuang Tsui-yun says about 4.58 million pension recipients paid directly on Jan. 26",
+      "url": "https://www.cna.com.tw/news/afe/202701010103.aspx",
+      "date": "2027-01-01"
+    },
+    {
+      "n": 3,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "普發1萬現金最快1/26入帳！莊翠雲：1/20開放網路預登記、458萬人免登記",
+      "title_en": "NT$10,000 handout arrives from Jan. 26 at the earliest; online pre-registration opens Jan. 20, 4.58 million need not register",
+      "url": "https://www.setn.com/news/1965154",
+      "date": "2027-01-01"
+    },
+    {
+      "n": 4,
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "0至18歲津貼元旦上路 成年至少可領108萬元",
+      "title_en": "Allowance for ages 0 to 18 starts on New Year's Day; at least NT$1.08 million by adulthood",
+      "url": "https://news.pts.org.tw/article/842590",
+      "date": "2027-01-01"
+    },
+    {
+      "n": 5,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "挹注102.6億元　衛福部調升全國醫師診察費",
+      "title_en": "Health ministry adds NT$10.26 billion to raise doctors' consultation fees nationwide",
+      "url": "https://www.cna.com.tw/news/ahel/202701010154.aspx",
+      "date": "2027-01-01"
+    },
+    {
+      "n": 6,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "禁廚餘養豬新制首日　聯合稽查揪3家違規",
+      "title_en": "First day of food-waste pig-feeding ban: joint inspections find three violators",
+      "url": "https://www.cna.com.tw/news/ahel/202701010218.aspx",
+      "date": "2027-01-01"
+    },
+    {
+      "n": 7,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "賴總統：願對等尊嚴與中國交流　追求民主不應被視為挑釁【談話全文】",
+      "title_en": "Lai: willing to hold exchanges with China with parity and dignity (full text)",
+      "url": "https://www.cna.com.tw/news/aipl/202701010034.aspx",
+      "date": "2027-01-01"
+    },
+    {
+      "n": 8,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "國民黨團5點回應元旦談話 籲賴清德尊重憲政、務實避戰",
+      "title_en": "KMT caucus gives five-point response to New Year speech, urges Lai to respect the constitution and avoid war",
+      "url": "https://www.chinatimes.com/realtimenews/20270101002491-260407",
+      "date": "2027-01-01"
+    },
+    {
+      "n": 9,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "竹市元旦升旗　高虹安：6000元消費金估首季發放",
+      "title_en": "Hsinchu New Year flag-raising: Kao Hung-an says NT$6,000 vouchers expected in first quarter",
+      "url": "https://www.cna.com.tw/news/aipl/202701010163.aspx",
+      "date": "2027-01-01"
+    },
+    {
+      "n": 10,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "賴總統新年談話 商總籲政府助企業拓市場、穩能源供應、檢討勞保分擔",
+      "title_en": "On Lai's speech, commerce chamber urges help finding markets, stable power and a review of labor insurance shares",
+      "url": "https://udn.com/news/story/7238/9975176",
+      "date": "2027-01-01"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "最低工資",
+      "pinyin": "zuì dī gōng zī",
+      "zhuyin": "ㄗㄨㄟˋ ㄉㄧ ㄍㄨㄥ ㄗ",
+      "en": "minimum wage",
+      "note": "The legal wage floor; NT$30,900 a month from Jan. 1, 2027."
+    },
+    {
+      "zh": "普發現金",
+      "pinyin": "pǔ fā xiàn jīn",
+      "zhuyin": "ㄆㄨˇ ㄈㄚ ㄒㄧㄢˋ ㄐㄧㄣ",
+      "en": "universal cash payment",
+      "note": "A cash handout paid to every citizen."
+    },
+    {
+      "zh": "莊翠雲",
+      "pinyin": "zhuāng cuì yún",
+      "zhuyin": "ㄓㄨㄤ ㄘㄨㄟˋ ㄩㄣˊ",
+      "en": "Chuang Tsui-yun",
+      "note": "Minister of Finance."
+    },
+    {
+      "zh": "立法院",
+      "pinyin": "lì fǎ yuàn",
+      "zhuyin": "ㄌㄧˋ ㄈㄚˇ ㄩㄢˋ",
+      "en": "Legislative Yuan",
+      "note": "Legislative Yuan, Taiwan's parliament."
+    },
+    {
+      "zh": "先行動支",
+      "pinyin": "xiān xíng dòng zhī",
+      "zhuyin": "ㄒㄧㄢ ㄒㄧㄥˊ ㄉㄨㄥˋ ㄓ",
+      "en": "advance use (of budget funds)",
+      "note": "Permission for the government to spend part of a budget before the whole budget passes."
+    },
+    {
+      "zh": "產假",
+      "pinyin": "chǎn jià",
+      "zhuyin": "ㄔㄢˇ ㄐㄧㄚˋ",
+      "en": "maternity leave",
+      "note": "Leave for a mother around childbirth."
+    },
+    {
+      "zh": "陪產假",
+      "pinyin": "péi chǎn jià",
+      "zhuyin": "ㄆㄟˊ ㄔㄢˇ ㄐㄧㄚˋ",
+      "en": "paternity leave",
+      "note": "Leave for a spouse to accompany prenatal checks and childbirth."
+    },
+    {
+      "zh": "育兒留職停薪",
+      "pinyin": "yù ér liú zhí tíng xīn",
+      "zhuyin": "ㄩˋ ㄦˊ ㄌㄧㄡˊ ㄓˊ ㄊㄧㄥˊ ㄒㄧㄣ",
+      "en": "parental leave without pay",
+      "note": "Leave from a job, with the position kept, to raise a child; subsidised by an allowance."
+    },
+    {
+      "zh": "勞保",
+      "pinyin": "láo bǎo",
+      "zhuyin": "ㄌㄠˊ ㄅㄠˇ",
+      "en": "labor insurance",
+      "note": "Short for 勞工保險, the state insurance scheme for workers that pays pensions and benefits."
+    },
+    {
+      "zh": "成長津貼",
+      "pinyin": "chéng zhǎng jīn tiē",
+      "zhuyin": "ㄔㄥˊ ㄓㄤˇ ㄐㄧㄣ ㄊㄧㄝ",
+      "en": "growth allowance",
+      "note": "The government's monthly payment of NT$5,000 for children under 18."
+    },
+    {
+      "zh": "總預算",
+      "pinyin": "zǒng yù suàn",
+      "zhuyin": "ㄗㄨㄥˇ ㄩˋ ㄙㄨㄢˋ",
+      "en": "general budget",
+      "note": "The central government's annual budget, which the legislature must approve."
+    },
+    {
+      "zh": "健保",
+      "pinyin": "jiàn bǎo",
+      "zhuyin": "ㄐㄧㄢˋ ㄅㄠˇ",
+      "en": "national health insurance",
+      "note": "Short for Taiwan's single-payer National Health Insurance."
+    },
+    {
+      "zh": "診察費",
+      "pinyin": "zhěn chá fèi",
+      "zhuyin": "ㄓㄣˇ ㄔㄚˊ ㄈㄟˋ",
+      "en": "consultation fee",
+      "note": "The fee health insurance pays doctors for examining a patient."
+    },
+    {
+      "zh": "廚餘",
+      "pinyin": "chú yú",
+      "zhuyin": "ㄔㄨˊ ㄩˊ",
+      "en": "food waste",
+      "note": "Kitchen leftovers; feeding them to pigs was banned to guard against African swine fever."
+    },
+    {
+      "zh": "賴清德",
+      "pinyin": "lài qīng dé",
+      "zhuyin": "ㄌㄞˋ ㄑㄧㄥ ㄉㄜˊ",
+      "en": "Lai Ching-te",
+      "note": "President of Taiwan, Democratic Progressive Party."
+    },
+    {
+      "zh": "國民黨",
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "Taiwan's main opposition party."
+    },
+    {
+      "zh": "高虹安",
+      "pinyin": "gāo hóng ān",
+      "zhuyin": "ㄍㄠ ㄏㄨㄥˊ ㄢ",
+      "en": "Kao Hung-an",
+      "note": "Mayor of Hsinchu City, independent."
+    },
+    {
+      "zh": "許舒博",
+      "pinyin": "xǔ shū bó",
+      "zhuyin": "ㄒㄩˇ ㄕㄨ ㄅㄛˊ",
+      "en": "Hsu Shu-po",
+      "note": "Chairman of the General Chamber of Commerce."
+    },
+    {
+      "zh": "商總",
+      "pinyin": "shāng zǒng",
+      "zhuyin": "ㄕㄤ ㄗㄨㄥˇ",
+      "en": "General Chamber of Commerce",
+      "note": "Short for 全國商業總會, a national business lobby."
+    },
+    {
+      "zh": "石崇良",
+      "pinyin": "shí chóng liáng",
+      "zhuyin": "ㄕˊ ㄔㄨㄥˊ ㄌㄧㄤˊ",
+      "en": "Shih Chung-liang",
+      "note": "Minister of Health and Welfare."
+    }
+  ],
+  "chart": null
+}

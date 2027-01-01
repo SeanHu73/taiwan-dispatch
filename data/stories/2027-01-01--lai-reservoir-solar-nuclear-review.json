@@ -1,0 +1,347 @@
+{
+  "id": "lai-reservoir-solar-nuclear-review",
+  "date": "2027-01-01",
+  "beat": "energy",
+  "headline": "Lai orders a study on moving solar panels off reservoirs and says nuclear restarts will follow the law",
+  "headline_zh": "告別非核家園！賴總統：邁向2050淨零轉型、核三重啟依法進行",
+  "context": "Floating solar panels on reservoirs became a campaign issue before the November local elections, when voters also backed a referendum to abolish the nuclear-free homeland policy.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "President 賴清德 (Lai Ching-te) said on Friday that he had ordered a study on moving solar panels (光電板) off reservoirs (水庫) to flood detention ponds (滯洪池) or other suitable sites, although, he said, no scientific evidence shows that they pollute water. [1][3] Taking questions after his New Year's Day address, he said the panels had become a main point of attack at the end of the November local elections and had affected the result, and that polls showed nearly 40 percent of the public was not reassured. He said he acted to avoid the effect of 杯弓蛇影, an idiom for groundless fear. [1][3]",
+        "The 經濟部 (Ministry of Economic Affairs) said it had begun studying the move. It repeated that the panels are made of glass, aluminum frames and crystalline silicon, that broken panels soaked in purified water for seven days still met drinking-water standards, and that reservoirs supplying public water are tested at least once a quarter, with all results passing. [3] A deputy director-general of the 水利署 (Water Resources Agency) told PTS that officials would study how to end the contracts early, starting with reservoirs that supply households. [4]",
+        "On nuclear power, Mr. Lai said that because the November referendum (公投) passed, the government must act according to law; the cabinet had moved to amend the 環境基本法 (Environment Basic Act) to replace the \"nuclear-free homeland\" (非核家園) with a net-zero transition (淨零轉型), and to write in three conditions: assured safety, a solution for nuclear waste and public consensus, United Daily News reported. [1] He said the ministry and 台電 (Taiwan Power Company) were running safety checks with the reactors' original makers, after which plans would go to the 核安會 (Nuclear Safety Commission). [1][2] In the address itself he said the government would re-examine the energy transition while expanding renewable energy. [11]"
+      ]
+    },
+    {
+      "label": "Context",
+      "paragraphs": [
+        "Six reservoirs in Chiayi, Tainan, Kaohsiung and Kinmen carry floating solar arrays, as does one dam pond in Taichung; three of the reservoirs, Wushantou, Agongdian and Jinhu, supply drinking water, PTS reported. [4] The ministry said floating solar began in late 2015, under former President 馬英九 (Ma Ying-jeou). [3] 陳亭妃 (Chen Ting-fei), who won the Tainan mayoralty by more than 70,000 votes, faced the issue throughout her campaign; her city government said it welcomed the instruction. [5][10]"
+      ]
+    },
+    {
+      "label": "Reactions",
+      "paragraphs": [
+        "謝龍介 (Hsieh Lung-chieh), a 國民黨 (Kuomintang) legislator who ran for Tainan mayor promising to remove the Wushantou panels, said he welcomed the move but called the idiom \"unfair\" to people who are careful about their drinking water, and asked for an investigation, China Times reported. [5] The Kuomintang chairwoman, 鄭麗文 (Cheng Li-wun), urged that all reservoir panels be removed. [7]",
+        "詹順貴 (Chan Shun-kuei), an environmental lawyer opposed to nuclear power, told PTS the decision \"puts a big cross\" through eight years of renewable energy policy under former President 蔡英文 (Tsai Ing-wen) and might pave the way for restarting nuclear plants (translated). A citizens' group that opposes panels on drinking-water reservoirs said there was still no scientific proof that they carry no risk. [4]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "梁啟源 (Liang Chi-yuan), a chair professor at National Central University, told United Daily News that keeping the 2050 net-zero goal requires restarting the 核二 (Kuosheng) and 核三 (Maanshan) plants in 2028 and 2029. He said the government's own outlook puts the reserve margin at 8.2 percent in 2028 and 7 percent in 2029, and that the two plants would lift the operating reserve margin (備轉容量率) by about 9 percentage points. [6]",
+        "A writer interviewed by SETN said the phrase \"re-examine the energy transition\" signaled flexibility in the face of power demand from artificial intelligence and pressure from the opposition. [9] 許舒博 (Hsu Shu-po), chairman of the 商總 (General Chamber of Commerce), told the Central News Agency that companies need to believe power supply will \"never be a problem\" (translated), not only in 2030 or 2032, before they invest. [8]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The cost of ending the contracts early, and who would pay, has not been announced. [4] Reports differ on whom Mr. Lai instructed: United Daily News quoted him naming the Ministry of Economic Affairs, while China Times and the Central News Agency said he instructed the cabinet. [1][3][5] No date has been given for a decision on any reactor restart. [2]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Taipei Times, SETN",
+      "text": "Reported the speech's pledge to keep net zero and review the energy transition; the reservoir decision drew little attention in the green coverage found."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, China Times",
+      "text": "Framed the day as a farewell to the nuclear-free homeland, gave space to an economist urging quick restarts, and stressed opposition claims that the panels were a mistake."
+    },
+    {
+      "camp": "independent",
+      "outlets": "CNA, PTS, Focus Taiwan",
+      "text": "Gave the ministry's test results and the contract questions, and quoted both anti-nuclear and anti-panel critics."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "告別非核家園！賴總統：邁向2050淨零轉型、核三重啟依法進行",
+      "title_en": "Farewell to the nuclear-free homeland: Lai says Taiwan moves to 2050 net zero, Maanshan restart proceeds by law",
+      "url": "https://udn.com/news/story/6656/9974576",
+      "date": "2027-01-01"
+    },
+    {
+      "n": 2,
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "TSMC's U.S. investment shows Taiwan is distinct from China: Lai",
+      "title_en": "TSMC's U.S. investment shows Taiwan is distinct from China: Lai",
+      "url": "https://focustaiwan.tw/politics/202701010007",
+      "date": "2027-01-01"
+    },
+    {
+      "n": 3,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "總統指示遷移水庫光電　經部：正研議移至更合適場域",
+      "title_en": "President orders reservoir solar moved; economics ministry studying more suitable sites",
+      "url": "https://www.cna.com.tw/news/afe/202701010192.aspx",
+      "date": "2027-01-01"
+    },
+    {
+      "n": 4,
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "民調顯示近4成民眾不安心 賴清德指示研究移走水庫光電板",
+      "title_en": "Poll shows nearly 40% uneasy; Lai orders study on removing reservoir solar panels",
+      "url": "https://news.pts.org.tw/article/842634",
+      "date": "2027-01-01"
+    },
+    {
+      "n": 5,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "賴清德水庫光電「杯弓蛇影」說 謝龍介批：對人民有失公允",
+      "title_en": "Lai's 'groundless fear' remark on reservoir solar; Hsieh Lung-chieh: unfair to the public",
+      "url": "https://www.chinatimes.com/realtimenews/20270101002868-260407",
+      "date": "2027-01-01"
+    },
+    {
+      "n": 6,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "賴總統宣示能源轉型！專家提核二、核三重啟發電時間表 否則會缺電",
+      "title_en": "Lai pledges energy transition; expert gives timetable for Kuosheng and Maanshan restarts or power will run short",
+      "url": "https://udn.com/news/story/7238/9974901",
+      "date": "2027-01-01"
+    },
+    {
+      "n": 7,
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "KMT chairwoman unveils New Year's wishes, eyes return to power in 2028",
+      "title_en": "KMT chairwoman unveils New Year's wishes, eyes return to power in 2028",
+      "url": "https://focustaiwan.tw/politics/202701010005",
+      "date": "2027-01-01"
+    },
+    {
+      "n": 8,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "總統新年談話　工商團體肯定轉型方向籲細分產業需求",
+      "title_en": "Business groups back transition direction in president's speech, urge finer analysis of industry needs",
+      "url": "https://www.cna.com.tw/news/afe/202701010131.aspx",
+      "date": "2027-01-01"
+    },
+    {
+      "n": 9,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "「賴清德元旦談話絕對不軟弱」作家解析背後玄機：對川習發出明確訊號",
+      "title_en": "'Lai's New Year speech is absolutely not weak': writer says it sent clear signals to Trump and Xi",
+      "url": "https://www.setn.com/news/1965115",
+      "date": "2027-01-01"
+    },
+    {
+      "n": 10,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "賴總統指示水庫光電板移到合適之處 陳亭妃：盼政院盡快落實總統指示",
+      "title_en": "Lai orders reservoir panels moved; Chen Ting-fei hopes cabinet acts quickly",
+      "url": "https://udn.com/news/story/125082/9974768",
+      "date": "2027-01-01"
+    },
+    {
+      "n": 11,
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "Lai outlines economic, defense and sustainability goals for the new year",
+      "title_en": "Lai outlines economic, defense and sustainability goals for the new year",
+      "url": "https://www.taipeitimes.com/News/front/archives/2027/01/01/2003870460",
+      "date": "2027-01-01"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "賴清德",
+      "pinyin": "lài qīng dé",
+      "zhuyin": "ㄌㄞˋ ㄑㄧㄥ ㄉㄜˊ",
+      "en": "Lai Ching-te",
+      "note": "President of Taiwan, Democratic Progressive Party."
+    },
+    {
+      "zh": "光電板",
+      "pinyin": "guāng diàn bǎn",
+      "zhuyin": "ㄍㄨㄤ ㄉㄧㄢˋ ㄅㄢˇ",
+      "en": "solar panel",
+      "note": "Short for 太陽光電板, a photovoltaic panel."
+    },
+    {
+      "zh": "水庫",
+      "pinyin": "shuǐ kù",
+      "zhuyin": "ㄕㄨㄟˇ ㄎㄨˋ",
+      "en": "reservoir",
+      "note": "A dammed lake used for water supply or irrigation."
+    },
+    {
+      "zh": "滯洪池",
+      "pinyin": "zhì hóng chí",
+      "zhuyin": "ㄓˋ ㄏㄨㄥˊ ㄔˊ",
+      "en": "flood detention pond",
+      "note": "A basin that holds storm water to prevent flooding."
+    },
+    {
+      "zh": "杯弓蛇影",
+      "pinyin": "bēi gōng shé yǐng",
+      "zhuyin": "ㄅㄟ ㄍㄨㄥ ㄕㄜˊ ㄧㄥˇ",
+      "en": "a bow's reflection taken for a snake",
+      "note": "An idiom for needless fear caused by imagined danger."
+    },
+    {
+      "zh": "經濟部",
+      "pinyin": "jīng jì bù",
+      "zhuyin": "ㄐㄧㄥ ㄐㄧˋ ㄅㄨˋ",
+      "en": "Ministry of Economic Affairs",
+      "note": "Ministry of Economic Affairs."
+    },
+    {
+      "zh": "水利署",
+      "pinyin": "shuǐ lì shǔ",
+      "zhuyin": "ㄕㄨㄟˇ ㄌㄧˋ ㄕㄨˇ",
+      "en": "Water Resources Agency",
+      "note": "The economics ministry agency that manages reservoirs and water supply."
+    },
+    {
+      "zh": "公投",
+      "pinyin": "gōng tóu",
+      "zhuyin": "ㄍㄨㄥ ㄊㄡˊ",
+      "en": "referendum",
+      "note": "Short for 公民投票, a national or local vote on a question."
+    },
+    {
+      "zh": "環境基本法",
+      "pinyin": "huán jìng jī běn fǎ",
+      "zhuyin": "ㄏㄨㄢˊ ㄐㄧㄥˋ ㄐㄧ ㄅㄣˇ ㄈㄚˇ",
+      "en": "Environment Basic Act",
+      "note": "The law that contains the nuclear-free homeland goal."
+    },
+    {
+      "zh": "非核家園",
+      "pinyin": "fēi hé jiā yuán",
+      "zhuyin": "ㄈㄟ ㄏㄜˊ ㄐㄧㄚ ㄩㄢˊ",
+      "en": "nuclear-free homeland",
+      "note": "The policy goal of ending nuclear power in Taiwan."
+    },
+    {
+      "zh": "淨零轉型",
+      "pinyin": "jìng líng zhuǎn xíng",
+      "zhuyin": "ㄐㄧㄥˋ ㄌㄧㄥˊ ㄓㄨㄢˇ ㄒㄧㄥˊ",
+      "en": "net-zero transition",
+      "note": "The shift to net-zero carbon emissions, which Taiwan targets for 2050."
+    },
+    {
+      "zh": "台電",
+      "pinyin": "tái diàn",
+      "zhuyin": "ㄊㄞˊ ㄉㄧㄢˋ",
+      "en": "Taiwan Power Company",
+      "note": "Taiwan Power Company (Taipower), the state-run electricity utility."
+    },
+    {
+      "zh": "核安會",
+      "pinyin": "hé ān huì",
+      "zhuyin": "ㄏㄜˊ ㄢ ㄏㄨㄟˋ",
+      "en": "Nuclear Safety Commission",
+      "note": "The nuclear regulator that reviews restart plans and issues licenses."
+    },
+    {
+      "zh": "馬英九",
+      "pinyin": "mǎ yīng jiǔ",
+      "zhuyin": "ㄇㄚˇ ㄧㄥ ㄐㄧㄡˇ",
+      "en": "Ma Ying-jeou",
+      "note": "Former president of Taiwan, Kuomintang, in office 2008-2016."
+    },
+    {
+      "zh": "陳亭妃",
+      "pinyin": "chén tíng fēi",
+      "zhuyin": "ㄔㄣˊ ㄊㄧㄥˊ ㄈㄟ",
+      "en": "Chen Ting-fei",
+      "note": "Mayor of Tainan, Democratic Progressive Party."
+    },
+    {
+      "zh": "謝龍介",
+      "pinyin": "xiè lóng jiè",
+      "zhuyin": "ㄒㄧㄝˋ ㄌㄨㄥˊ ㄐㄧㄝˋ",
+      "en": "Hsieh Lung-chieh",
+      "note": "Kuomintang legislator and Tainan party chairman, who lost the 2026 Tainan mayoral race."
+    },
+    {
+      "zh": "國民黨",
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "Taiwan's main opposition party."
+    },
+    {
+      "zh": "鄭麗文",
+      "pinyin": "zhèng lì wén",
+      "zhuyin": "ㄓㄥˋ ㄌㄧˋ ㄨㄣˊ",
+      "en": "Cheng Li-wun",
+      "note": "Chairwoman of the Kuomintang."
+    },
+    {
+      "zh": "詹順貴",
+      "pinyin": "zhān shùn guì",
+      "zhuyin": "ㄓㄢ ㄕㄨㄣˋ ㄍㄨㄟˋ",
+      "en": "Chan Shun-kuei",
+      "note": "Environmental lawyer opposed to nuclear power."
+    },
+    {
+      "zh": "蔡英文",
+      "pinyin": "cài yīng wén",
+      "zhuyin": "ㄘㄞˋ ㄧㄥ ㄨㄣˊ",
+      "en": "Tsai Ing-wen",
+      "note": "Former president of Taiwan, Democratic Progressive Party."
+    },
+    {
+      "zh": "梁啟源",
+      "pinyin": "liáng qǐ yuán",
+      "zhuyin": "ㄌㄧㄤˊ ㄑㄧˇ ㄩㄢˊ",
+      "en": "Liang Chi-yuan",
+      "note": "Chair professor of management at National Central University."
+    },
+    {
+      "zh": "核二",
+      "pinyin": "hé èr",
+      "zhuyin": "ㄏㄜˊ ㄦˋ",
+      "en": "Kuosheng plant",
+      "note": "Short for the Second Nuclear Power Plant, Kuosheng, in New Taipei."
+    },
+    {
+      "zh": "核三",
+      "pinyin": "hé sān",
+      "zhuyin": "ㄏㄜˊ ㄙㄢ",
+      "en": "Maanshan plant",
+      "note": "Short for the Third Nuclear Power Plant, Maanshan, in Pingtung."
+    },
+    {
+      "zh": "備轉容量率",
+      "pinyin": "bèi zhuǎn róng liàng lǜ",
+      "zhuyin": "ㄅㄟˋ ㄓㄨㄢˇ ㄖㄨㄥˊ ㄌㄧㄤˋ ㄌㄩˋ",
+      "en": "operating reserve margin",
+      "note": "The share of spare generating capacity available on a given day; 10 percent is considered adequate."
+    },
+    {
+      "zh": "許舒博",
+      "pinyin": "xǔ shū bó",
+      "zhuyin": "ㄒㄩˇ ㄕㄨ ㄅㄛˊ",
+      "en": "Hsu Shu-po",
+      "note": "Chairman of the General Chamber of Commerce."
+    },
+    {
+      "zh": "商總",
+      "pinyin": "shāng zǒng",
+      "zhuyin": "ㄕㄤ ㄗㄨㄥˇ",
+      "en": "General Chamber of Commerce",
+      "note": "Short for 全國商業總會, a national business lobby."
+    }
+  ],
+  "chart": null
+}

@@ -1,0 +1,756 @@
+{
+  "date": "2027-01-01",
+  "week": "2026-12-28",
+  "summaries": {
+    "all": "The day's links are dominated by President Lai's New Year address and the reactions to it, from cross-strait scholars to the opposition. They also cover the by-election contests, reservoir solar panels and the rules that took effect on Jan. 1, plus the Taiwan dollar's weak close to 2026.",
+    "cross-strait": "Lai's defense passages, scholars on both leaders' New Year messages, Beijing's reply to the Porcupine Act, a record year for the Kinmen ferry links and the Hai Kun submarine.",
+    "politics": "Reactions to the New Year address, by-election line-ups in Chiayi, Changhua, Tainan and Taichung, and the death penalty debate, including a Jan. 10 protest called by the TPP.",
+    "energy": "Lai's order to study moving reservoir solar panels and his remarks on nuclear restarts, with reactions from all sides.",
+    "society": "The new minimum wage, leave rules and cash handout timetable, doctors' fees, the food-waste pig-feeding ban, flu vaccines and the death penalty debate.",
+    "world": "The EU's statement on Chinese activity east of Taiwan and Vice President Hsiao's thanks for the Porcupine and NASA acts.",
+    "economy": "The Taiwan dollar's 23-year-low close for 2026 and TSMC's share of the stock market's gain.",
+    "culture": "New Year's Eve fireworks at Taipei 101, a record Presidential Office open house and more Japanese students studying in Taiwan."
+  },
+  "links": [
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "賴總統：願對等尊嚴與中國交流　追求民主不應被視為挑釁【談話全文】",
+      "title_en": "Lai: willing to hold exchanges with China with parity and dignity; pursuing democracy should not be seen as provocation (full text)",
+      "url": "https://www.cna.com.tw/news/aipl/202701010034.aspx",
+      "date": "2027-01-01",
+      "note": "Source for: Lai says Taiwan and China are not subordinate to each other and calls Trump's chip remarks not factual"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "TSMC's U.S. investment shows Taiwan is distinct from China: Lai",
+      "title_en": "TSMC's U.S. investment shows Taiwan is distinct from China: Lai",
+      "url": "https://focustaiwan.tw/politics/202701010007",
+      "date": "2027-01-01",
+      "note": "Source for: Lai says Taiwan and China are not subordinate to each other and calls Trump's chip remarks not factual"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Lai says China expanding gray-zone activities around Taiwan",
+      "title_en": "Lai says China expanding gray-zone activities around Taiwan",
+      "url": "https://focustaiwan.tw/politics/202701010008",
+      "date": "2027-01-01",
+      "note": "Source for: Lai says Taiwan and China are not subordinate to each other and calls Trump's chip remarks not factual"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "習近平新年賀辭稱中國經濟頂壓前行  對台重彈統一舊調",
+      "title_en": "Xi's New Year message says China's economy pushed ahead under pressure, repeats old unification line on Taiwan",
+      "url": "https://www.cna.com.tw/news/acn/202612310294.aspx",
+      "date": "2026-12-31",
+      "note": "Source for: Lai says Taiwan and China are not subordinate to each other and calls Trump's chip remarks not factual"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "總統元旦談話　藍籲回到九二共識、兩岸對話務實避戰",
+      "title_en": "On president's New Year speech, KMT urges return to 1992 consensus and cross-strait dialogue to avoid war",
+      "url": "https://www.cna.com.tw/news/aipl/202701010202.aspx",
+      "date": "2027-01-01",
+      "note": "Source for: Lai says Taiwan and China are not subordinate to each other and calls Trump's chip remarks not factual"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "賴總統稱和平不能靠一紙協定…白委：也不能只靠嘴 請告訴國人具體方案",
+      "title_en": "Lai says peace can't rely on a piece of paper; TPP lawmaker: nor on talk, tell the public the concrete plan",
+      "url": "https://udn.com/news/story/6656/9975271",
+      "date": "2027-01-01",
+      "note": "Source for: Lai says Taiwan and China are not subordinate to each other and calls Trump's chip remarks not factual"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "賴總統2027年新年談話　學者：兩岸論述訴諸「和平」",
+      "title_en": "Lai's 2027 New Year address: scholars say cross-strait message appeals to 'peace'",
+      "url": "https://www.cna.com.tw/news/acn/202701010145.aspx",
+      "date": "2027-01-01",
+      "note": "Source for: Lai says Taiwan and China are not subordinate to each other and calls Trump's chip remarks not factual"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "學者評賴總統新年談話對美「小心謹慎」有意對中交流是因灰色侵擾升溫",
+      "title_en": "Scholar: Lai 'cautious' toward U.S.; offer of exchanges with China reflects rising gray-zone pressure",
+      "url": "https://udn.com/news/story/6656/9975282",
+      "date": "2027-01-01",
+      "note": "Source for: Lai says Taiwan and China are not subordinate to each other and calls Trump's chip remarks not factual"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "「賴清德元旦談話絕對不軟弱」作家解析背後玄機：對川習發出明確訊號",
+      "title_en": "'Lai's New Year speech is absolutely not weak': writer says it sent clear signals to Trump and Xi",
+      "url": "https://www.setn.com/news/1965115",
+      "date": "2027-01-01",
+      "note": "Source for: Lai says Taiwan and China are not subordinate to each other and calls Trump's chip remarks not factual"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Reuters (as carried by CNA)",
+      "lean": "international",
+      "title": "歐盟：反對片面改變台海現狀　中國近期活動恐危及區域穩定",
+      "title_en": "EU: opposes unilateral change to Taiwan Strait status quo; China's recent activity may endanger regional stability",
+      "url": "https://www.cna.com.tw/news/aipl/202701010205.aspx",
+      "date": "2027-01-01",
+      "note": "Source for: Lai says Taiwan and China are not subordinate to each other and calls Trump's chip remarks not factual"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "歐盟關切中國侵擾台灣東部海域　吳釗燮：理應被點名譴責",
+      "title_en": "EU concerned at Chinese incursions east of Taiwan; Joseph Wu: China should be named and condemned",
+      "url": "https://www.cna.com.tw/news/aipl/202701010209.aspx",
+      "date": "2027-01-01",
+      "note": "Source for: Lai says Taiwan and China are not subordinate to each other and calls Trump's chip remarks not factual"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Taipei Times",
+      "lean": "green",
+      "title": "Lai outlines economic, defense and sustainability goals for the new year",
+      "title_en": "Lai outlines economic, defense and sustainability goals for the new year",
+      "url": "https://www.taipeitimes.com/News/front/archives/2027/01/01/2003870460",
+      "date": "2027-01-01",
+      "note": "Source for: Lai says Taiwan and China are not subordinate to each other and calls Trump's chip remarks not factual"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "新年談話反差大！賴清德談國政如公僕 官員：習近平清一色站「C位」",
+      "title_en": "Sharp contrast in New Year speeches: Lai talks like a public servant, official says Xi always stands centre stage",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5689927",
+      "date": "2027-01-01",
+      "note": "Source for: Lai says Taiwan and China are not subordinate to each other and calls Trump's chip remarks not factual"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "總統元旦肯定台灣經濟成長 強調台灣、中國製造勿混為一談",
+      "title_en": "President hails growth on New Year's Day, says Taiwan-made and China-made must not be confused",
+      "url": "https://news.pts.org.tw/article/842646",
+      "date": "2027-01-01",
+      "note": "Source for: Lai says Taiwan and China are not subordinate to each other and calls Trump's chip remarks not factual"
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "面對共軍擾台 總統：有信心守護主權、安全",
+      "title_en": "Facing PLA harassment, president says he is confident of safeguarding sovereignty and security",
+      "url": "https://news.pts.org.tw/article/842757",
+      "date": "2027-01-01",
+      "note": "Source for: Lai says Taiwan and China are not subordinate to each other and calls Trump's chip remarks not factual"
+    },
+    {
+      "beat": "energy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "告別非核家園！賴總統：邁向2050淨零轉型、核三重啟依法進行",
+      "title_en": "Farewell to the nuclear-free homeland: Lai says Taiwan moves to 2050 net zero, Maanshan restart proceeds by law",
+      "url": "https://udn.com/news/story/6656/9974576",
+      "date": "2027-01-01",
+      "note": "Source for: Lai orders a study on moving solar panels off reservoirs and says nuclear restarts will follow the law"
+    },
+    {
+      "beat": "energy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "總統指示遷移水庫光電　經部：正研議移至更合適場域",
+      "title_en": "President orders reservoir solar moved; economics ministry studying more suitable sites",
+      "url": "https://www.cna.com.tw/news/afe/202701010192.aspx",
+      "date": "2027-01-01",
+      "note": "Source for: Lai orders a study on moving solar panels off reservoirs and says nuclear restarts will follow the law"
+    },
+    {
+      "beat": "energy",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "民調顯示近4成民眾不安心 賴清德指示研究移走水庫光電板",
+      "title_en": "Poll shows nearly 40% uneasy; Lai orders study on removing reservoir solar panels",
+      "url": "https://news.pts.org.tw/article/842634",
+      "date": "2027-01-01",
+      "note": "Source for: Lai orders a study on moving solar panels off reservoirs and says nuclear restarts will follow the law"
+    },
+    {
+      "beat": "energy",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "賴清德水庫光電「杯弓蛇影」說 謝龍介批：對人民有失公允",
+      "title_en": "Lai's 'groundless fear' remark on reservoir solar; Hsieh Lung-chieh: unfair to the public",
+      "url": "https://www.chinatimes.com/realtimenews/20270101002868-260407",
+      "date": "2027-01-01",
+      "note": "Source for: Lai orders a study on moving solar panels off reservoirs and says nuclear restarts will follow the law"
+    },
+    {
+      "beat": "energy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "賴總統宣示能源轉型！專家提核二、核三重啟發電時間表 否則會缺電",
+      "title_en": "Lai pledges energy transition; expert gives timetable for Kuosheng and Maanshan restarts or power will run short",
+      "url": "https://udn.com/news/story/7238/9974901",
+      "date": "2027-01-01",
+      "note": "Source for: Lai orders a study on moving solar panels off reservoirs and says nuclear restarts will follow the law"
+    },
+    {
+      "beat": "energy",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "KMT chairwoman unveils New Year's wishes, eyes return to power in 2028",
+      "title_en": "KMT chairwoman unveils New Year's wishes, eyes return to power in 2028",
+      "url": "https://focustaiwan.tw/politics/202701010005",
+      "date": "2027-01-01",
+      "note": "Source for: Lai orders a study on moving solar panels off reservoirs and says nuclear restarts will follow the law"
+    },
+    {
+      "beat": "energy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "總統新年談話　工商團體肯定轉型方向籲細分產業需求",
+      "title_en": "Business groups back transition direction in president's speech, urge finer analysis of industry needs",
+      "url": "https://www.cna.com.tw/news/afe/202701010131.aspx",
+      "date": "2027-01-01",
+      "note": "Source for: Lai orders a study on moving solar panels off reservoirs and says nuclear restarts will follow the law"
+    },
+    {
+      "beat": "energy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "賴總統指示水庫光電板移到合適之處 陳亭妃：盼政院盡快落實總統指示",
+      "title_en": "Lai orders reservoir panels moved; Chen Ting-fei hopes cabinet acts quickly",
+      "url": "https://udn.com/news/story/125082/9974768",
+      "date": "2027-01-01",
+      "note": "Source for: Lai orders a study on moving solar panels off reservoirs and says nuclear restarts will follow the law"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "嘉縣市藍營建請黨中央　由黃敏惠、吳品叡補選立委",
+      "title_en": "KMT in Chiayi County and City ask headquarters to field Huang Min-hui and Wu Pin-jui in by-elections",
+      "url": "https://www.cna.com.tw/news/aipl/202701010151.aspx",
+      "date": "2027-01-01",
+      "note": "Source for: Kuomintang branches back Huang Min-hui and Wu Pin-jui for March by-elections as the Changhua pick stalls"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "嘉義市立委補選 黃敏惠鬆口：審慎朝參選方向評估",
+      "title_en": "Chiayi City by-election: Huang Min-hui says she is carefully weighing a run",
+      "url": "https://udn.com/news/story/125103/9975392",
+      "date": "2027-01-01",
+      "note": "Source for: Kuomintang branches back Huang Min-hui and Wu Pin-jui for March by-elections as the Changhua pick stalls"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "國民黨嘉義縣黨部拍板挺吳品叡戰立委 將呈報中央核備",
+      "title_en": "KMT Chiayi County chapter decides to back Wu Pin-jui for legislature, will report to headquarters",
+      "url": "https://udn.com/news/story/125103/9975113",
+      "date": "2027-01-01",
+      "note": "Source for: Kuomintang branches back Huang Min-hui and Wu Pin-jui for March by-elections as the Changhua pick stalls"
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "參選嘉義縣長失利！藍黨部今推薦吳品叡「再戰」嘉義海線立委補選",
+      "title_en": "After losing magistrate race, Wu Pin-jui recommended by KMT to run again in Chiayi coastal by-election",
+      "url": "https://www.setn.com/news/1965200",
+      "date": "2027-01-01",
+      "note": "Source for: Kuomintang branches back Huang Min-hui and Wu Pin-jui for March by-elections as the Changhua pick stalls"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "彰化立委補選藍營民調魏平政、黃正盛領先 中央綜合評估再決定人選",
+      "title_en": "Changhua by-election: Wei Ping-cheng and Huang Cheng-sheng lead KMT poll; headquarters to decide",
+      "url": "https://udn.com/news/story/125103/9974945",
+      "date": "2027-01-01",
+      "note": "Source for: Kuomintang branches back Huang Min-hui and Wu Pin-jui for March by-elections as the Changhua pick stalls"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "彰化立委補選藍白合卡關 李哲華：尊重白營自提人選",
+      "title_en": "Blue-white cooperation stalls in Changhua; Lee Che-hua: KMT respects TPP's own candidate",
+      "url": "https://udn.com/news/story/125103/9975062",
+      "date": "2027-01-01",
+      "note": "Source for: Kuomintang branches back Huang Min-hui and Wu Pin-jui for March by-elections as the Changhua pick stalls"
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "國民黨彰化立委補選「人選難產」！「4搶1」協調無果　交黨中央決定",
+      "title_en": "KMT struggles to pick Changhua candidate; four-way contest unresolved, headquarters to decide",
+      "url": "https://www.setn.com/news/1965183",
+      "date": "2027-01-01",
+      "note": "Source for: Kuomintang branches back Huang Min-hui and Wu Pin-jui for March by-elections as the Changhua pick stalls"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "李中岑聲明不選立委 國民黨蔡宗豪願挑戰王義川：收到兵單就出戰",
+      "title_en": "Councilor says she won't run; KMT colleague ready to challenge Wang Yi-chuan",
+      "url": "https://udn.com/news/story/125103/9975337",
+      "date": "2027-01-01",
+      "note": "Source for: Kuomintang branches back Huang Min-hui and Wu Pin-jui for March by-elections as the Changhua pick stalls"
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "林宜瑾閃辭立委！黃偉哲戰補選呼聲高「回應曖昧」　綠營這2人表態爭取",
+      "title_en": "After Lin I-chin quits, Huang Wei-che tipped for by-election but noncommittal; two in DPP seek nomination",
+      "url": "https://www.setn.com/news/1965195",
+      "date": "2027-01-01",
+      "note": "Source for: Kuomintang branches back Huang Min-hui and Wu Pin-jui for March by-elections as the Changhua pick stalls"
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "林宜瑾閃辭 藍傳勸進「前警局長」補選南市 本尊3字回應",
+      "title_en": "After Lin I-chin quits, KMT reportedly courts former police chief for Tainan by-election; he replies in three words",
+      "url": "https://www.chinatimes.com/realtimenews/20270101002660-260407",
+      "date": "2027-01-01",
+      "note": "Source for: Kuomintang branches back Huang Min-hui and Wu Pin-jui for March by-elections as the Changhua pick stalls"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "林宜瑾涉助理費案請辭立委　黃國昌將與許忠信商討補選佈局",
+      "title_en": "Lin I-chin resigns over assistant-fee case; Huang Kuo-chang to discuss by-election plans with Hsu Chung-hsin",
+      "url": "https://www.cna.com.tw/news/aipl/202701010133.aspx",
+      "date": "2027-01-01",
+      "note": "Source for: Kuomintang branches back Huang Min-hui and Wu Pin-jui for March by-elections as the Changhua pick stalls"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "台南第4選區立委補選》郭貞慧喊「永康媳婦」有信心承擔責任",
+      "title_en": "Tainan fourth district by-election: Kuo Chen-hui says she is confident",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5689966",
+      "date": "2027-01-01",
+      "note": "Source for: Kuomintang branches back Huang Min-hui and Wu Pin-jui for March by-elections as the Changhua pick stalls"
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "永康補選呼聲高！選不選？　黃偉哲先肯定「這人」積極投入、非常努力",
+      "title_en": "Tipped for Yongkang by-election, Huang Wei-che praises a rival's hard work",
+      "url": "https://www.setn.com/news/1965313",
+      "date": "2027-01-01",
+      "note": "Source for: Kuomintang branches back Huang Min-hui and Wu Pin-jui for March by-elections as the Changhua pick stalls"
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "2027元旦新制一次看　育兒留停放寬、最低工資調漲至3萬900元",
+      "title_en": "New rules from Jan. 1, 2027: parental leave widened, minimum wage rises to NT$30,900",
+      "url": "https://www.cna.com.tw/news/ahel/202612285002.aspx",
+      "date": "2026-12-28",
+      "note": "Source for: Minimum wage passes NT$30,000 as new-year rules take effect, and the cash handout will start Jan. 26"
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "普發現金1萬　莊翠雲：領有國民年金等約458萬人1/26直接入帳",
+      "title_en": "NT$10,000 handout: Chuang Tsui-yun says about 4.58 million pension recipients paid directly on Jan. 26",
+      "url": "https://www.cna.com.tw/news/afe/202701010103.aspx",
+      "date": "2027-01-01",
+      "note": "Source for: Minimum wage passes NT$30,000 as new-year rules take effect, and the cash handout will start Jan. 26"
+    },
+    {
+      "beat": "society",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "普發1萬現金最快1/26入帳！莊翠雲：1/20開放網路預登記、458萬人免登記",
+      "title_en": "NT$10,000 handout arrives from Jan. 26 at the earliest; online pre-registration opens Jan. 20, 4.58 million need not register",
+      "url": "https://www.setn.com/news/1965154",
+      "date": "2027-01-01",
+      "note": "Source for: Minimum wage passes NT$30,000 as new-year rules take effect, and the cash handout will start Jan. 26"
+    },
+    {
+      "beat": "society",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "0至18歲津貼元旦上路 成年至少可領108萬元",
+      "title_en": "Allowance for ages 0 to 18 starts on New Year's Day; at least NT$1.08 million by adulthood",
+      "url": "https://news.pts.org.tw/article/842590",
+      "date": "2027-01-01",
+      "note": "Source for: Minimum wage passes NT$30,000 as new-year rules take effect, and the cash handout will start Jan. 26"
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "挹注102.6億元　衛福部調升全國醫師診察費",
+      "title_en": "Health ministry adds NT$10.26 billion to raise doctors' consultation fees nationwide",
+      "url": "https://www.cna.com.tw/news/ahel/202701010154.aspx",
+      "date": "2027-01-01",
+      "note": "Source for: Minimum wage passes NT$30,000 as new-year rules take effect, and the cash handout will start Jan. 26"
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "禁廚餘養豬新制首日　聯合稽查揪3家違規",
+      "title_en": "First day of food-waste pig-feeding ban: joint inspections find three violators",
+      "url": "https://www.cna.com.tw/news/ahel/202701010218.aspx",
+      "date": "2027-01-01",
+      "note": "Source for: Minimum wage passes NT$30,000 as new-year rules take effect, and the cash handout will start Jan. 26"
+    },
+    {
+      "beat": "society",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "國民黨團5點回應元旦談話 籲賴清德尊重憲政、務實避戰",
+      "title_en": "KMT caucus gives five-point response to New Year speech, urges Lai to respect the constitution and avoid war",
+      "url": "https://www.chinatimes.com/realtimenews/20270101002491-260407",
+      "date": "2027-01-01",
+      "note": "Source for: Minimum wage passes NT$30,000 as new-year rules take effect, and the cash handout will start Jan. 26"
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "竹市元旦升旗　高虹安：6000元消費金估首季發放",
+      "title_en": "Hsinchu New Year flag-raising: Kao Hung-an says NT$6,000 vouchers expected in first quarter",
+      "url": "https://www.cna.com.tw/news/aipl/202701010163.aspx",
+      "date": "2027-01-01",
+      "note": "Source for: Minimum wage passes NT$30,000 as new-year rules take effect, and the cash handout will start Jan. 26"
+    },
+    {
+      "beat": "society",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "賴總統新年談話 商總籲政府助企業拓市場、穩能源供應、檢討勞保分擔",
+      "title_en": "On Lai's speech, commerce chamber urges help finding markets, stable power and a review of labor insurance shares",
+      "url": "https://udn.com/news/story/7238/9975176",
+      "date": "2027-01-01",
+      "note": "Source for: Minimum wage passes NT$30,000 as new-year rules take effect, and the cash handout will start Jan. 26"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "新台幣封關價33.088元寫23年新低　全年重貶1.65元",
+      "title_en": "Taiwan dollar ends 2026 at 33.088, a 23-year low, after losing NT$1.65 over the year",
+      "url": "https://www.cna.com.tw/news/afe/202612310252.aspx",
+      "date": "2026-12-31",
+      "note": "The currency fell 4.99 percent in 2026 as foreign investors pulled money out of stocks."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Taiwan dollar slumps almost 5% against U.S. dollar in 2026",
+      "title_en": "Taiwan dollar slumps almost 5% against U.S. dollar in 2026",
+      "url": "https://focustaiwan.tw/business/202701010014",
+      "date": "2027-01-01",
+      "note": "Dealers blame foreign selling of local shares and a strong U.S. dollar."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "TSMC contributes 48% of Taiex's 9,871-point gain in 2026",
+      "title_en": "TSMC contributes 48% of Taiex's 9,871-point gain in 2026",
+      "url": "https://focustaiwan.tw/business/202701010012",
+      "date": "2027-01-01",
+      "note": "TSMC shares rose 38.71 percent in 2026 to close at NT$2,150."
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "公費加強型流感疫苗1/5起放寬資格　專家籲長者接種",
+      "title_en": "Enhanced flu vaccine opened to all over-65s from Jan. 5; experts urge older people to get it",
+      "url": "https://www.cna.com.tw/news/ahel/202701010142.aspx",
+      "date": "2027-01-01",
+      "note": "About 100,000 doses remain as the CDC expects flu to rise after New Year."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "共軍2026無宣布對台大型軍演原因？  中國國防部不正面回應",
+      "title_en": "Why no large PLA drills around Taiwan in 2026? China's defense ministry declines to answer",
+      "url": "https://www.cna.com.tw/news/acn/202612310281.aspx",
+      "date": "2026-12-31",
+      "note": "China held seven large drills around Taiwan from 2022 to 2025 but none appears to have been announced in 2026."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台船拚海鯤號交艦　賴總統邀民眾鼓掌打氣",
+      "title_en": "CSBC pushes to deliver Hai Kun submarine; Lai asks public to cheer team on",
+      "url": "https://www.cna.com.tw/news/aipl/202701010135.aspx",
+      "date": "2027-01-01",
+      "note": "The domestically built submarine has entered deep-dive testing, the shipbuilder said."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "川普簽豪豬法案 陸籲美：將不支持台獨落到實處",
+      "title_en": "After Trump signs Porcupine Act, Beijing urges U.S. to act on not supporting independence",
+      "url": "https://udn.com/news/story/10930/9974184",
+      "date": "2027-01-01",
+      "note": "China's defense ministry spokesman warns of a resolute response to provocations."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Kinmen mini-three links set passenger record in 2026: County gov't",
+      "title_en": "Kinmen mini-three links set passenger record in 2026: County gov't",
+      "url": "https://focustaiwan.tw/society/202701010016",
+      "date": "2027-01-01",
+      "note": "More than 2.28 million passenger trips between Kinmen and Fujian in 2026, above the 2019 record."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Scholars see stability as priority for Taipei, Beijing in New Year",
+      "title_en": "Scholars see stability as priority for Taipei, Beijing in New Year",
+      "url": "https://focustaiwan.tw/politics/202701010017",
+      "date": "2027-01-01",
+      "note": "English version of CNA's interviews with Wang Chih-sheng and Chen Shih-min."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Lai says Taiwan must strengthen defenses to deter China, safeguard peace",
+      "title_en": "Lai says Taiwan must strengthen defenses to deter China, safeguard peace",
+      "url": "https://focustaiwan.tw/politics/202701010003",
+      "date": "2027-01-01",
+      "note": "The defense passages of the New Year address."
+    },
+    {
+      "beat": "world",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "蕭副總統：豪豬法案助台灣更有效率取得防衛裝備",
+      "title_en": "Vice President Hsiao: Porcupine Act helps Taiwan obtain defense equipment more efficiently",
+      "url": "https://www.cna.com.tw/news/aipl/202701010167.aspx",
+      "date": "2027-01-01",
+      "note": "Hsiao Bi-khim, absent from the flag-raising, thanks Trump for signing the Porcupine and NASA acts."
+    },
+    {
+      "beat": "world",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "批中國侵擾台灣海域「帶來風險」　歐盟：反對片面改變台海現狀",
+      "title_en": "EU says Chinese incursions around Taiwan bring risks, opposes unilateral change to status quo",
+      "url": "https://www.setn.com/news/1965329",
+      "date": "2027-01-01",
+      "note": "SETN's report of the EU spokesman's statement."
+    },
+    {
+      "beat": "politics",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "賴總統首公開表態 符合死刑判決要件就會依法執行",
+      "title_en": "Lai says for the first time that executions will be carried out when legal requirements are met",
+      "url": "https://news.pts.org.tw/article/842737",
+      "date": "2027-01-01",
+      "note": "Families of slain police officers and opposition leaders say the death penalty is blocked in practice."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "TPP chair calls for protest over stalled judicial reforms",
+      "title_en": "TPP chair calls for protest over stalled judicial reforms",
+      "url": "https://focustaiwan.tw/politics/202701010015",
+      "date": "2027-01-01",
+      "note": "Huang Kuo-chang calls a Jan. 10 rally outside the Judicial Yuan over judicial reform and the death penalty."
+    },
+    {
+      "beat": "society",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "回應賴總統元旦死刑說 殉職警凃二姊：拿出修法與執行決心還社會公道",
+      "title_en": "Slain officer's sister responds to Lai on death penalty: show resolve to amend the law and carry out sentences",
+      "url": "https://udn.com/news/story/6656/9974782",
+      "date": "2027-01-01",
+      "note": "She says 34 people on death row cannot be executed under current rules."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "民眾黨公職黨籍遭誤載　內政部：苗縣審核上傳、已先下架",
+      "title_en": "TPP official's party wrongly listed; interior ministry says Miaoli approved the upload and it has been removed",
+      "url": "https://www.cna.com.tw/news/aipl/202701010198.aspx",
+      "date": "2027-01-01",
+      "note": "A Tongxiao township representative was listed as a member of a 'China People's Party' on a ministry website."
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "元旦升旗 賴總統、韓國瑜握手寒暄 與鄭麗文零互動",
+      "title_en": "At flag-raising, Lai shakes hands with Han Kuo-yu but has no exchange with Cheng Li-wun",
+      "url": "https://udn.com/news/story/6656/9974350",
+      "date": "2027-01-01",
+      "note": "Vice President Hsiao was absent from the ceremony."
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "賴清德元旦談話還沒講…黃國昌先罵：別逃避現實！民眾黨會持續當反對黨",
+      "title_en": "Before Lai's speech, Huang Kuo-chang says don't evade reality; TPP will remain an opposition party",
+      "url": "https://www.setn.com/news/1965094",
+      "date": "2027-01-01",
+      "note": "Mr. Huang wrote that Trump had called Taiwan part of China three times in 10 days."
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "從歷史定義2027！解析賴清德元旦談話　三層次勾勒「台灣掌握自身命運」",
+      "title_en": "Defining 2027 through history: three layers of Lai's New Year speech",
+      "url": "https://www.setn.com/news/1965148",
+      "date": "2027-01-01",
+      "note": "Analysis of the speech's structure around anniversaries."
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "出戰台南立委補選　王義川曝「明發3千張春聯」：忙到沒空上政論節目",
+      "title_en": "Running in Tainan by-election, Wang Yi-chuan says he is handing out 3,000 couplets a day",
+      "url": "https://www.setn.com/news/1965237",
+      "date": "2027-01-01",
+      "note": "Campaign color from the Tainan third district."
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "劉方慈出戰台中立委補選！何欣純親自陪跑基層　承諾「拜訪再拜訪」",
+      "title_en": "Taichung mayor Ho Hsin-chun pledges to campaign with by-election candidate Liu Fang-tzu",
+      "url": "https://www.setn.com/news/1965227",
+      "date": "2027-01-01",
+      "note": "The TPP has drafted Wu Huang-sheng for the same Taichung seat."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "賴總統發表元旦談話 經民連提2建議化解朝野衝突",
+      "title_en": "After Lai's speech, Economic Democracy Union proposes two steps to ease party conflict",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5689921",
+      "date": "2027-01-01",
+      "note": "Proposes a national fiscal conference and prior consultation on nominees for the Constitutional Court and regulators."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "總統元旦談話　黨政人士：掌握國家自主詮釋權重新定義2027",
+      "title_en": "Party officials: president's speech redefines 2027",
+      "url": "https://www.cna.com.tw/news/aipl/202701010147.aspx",
+      "date": "2027-01-01",
+      "note": "Unnamed governing-party officials explain the speech's use of anniversaries."
+    },
+    {
+      "beat": "energy",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "賴清德下令水庫光電板移滯洪池   陳沂酸：奇怪了！沒錯幹嘛要移？",
+      "title_en": "Lai orders reservoir panels moved; commentator asks why move them if nothing is wrong",
+      "url": "https://www.chinatimes.com/realtimenews/20270101003169-260407",
+      "date": "2027-01-01",
+      "note": "Online commentator mocks the reversal."
+    },
+    {
+      "beat": "energy",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "賴清德下令水庫光電搬家 高雄兩案恐涉賠償？市府回應了",
+      "title_en": "Could two Kaohsiung reservoir solar projects involve compensation? City responds",
+      "url": "https://www.chinatimes.com/realtimenews/20270101002520-260407",
+      "date": "2027-01-01",
+      "note": "Kaohsiung says relocation and compensation are for the contracting parties."
+    },
+    {
+      "beat": "society",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "若領國民年金、中低收入補助 普發一萬採直接入帳",
+      "title_en": "Pension and low-income recipients to get NT$10,000 handout by direct deposit",
+      "url": "https://news.pts.org.tw/article/842753",
+      "date": "2027-01-01",
+      "note": "Also covers the 2027 culture, sports and Hakka vouchers."
+    },
+    {
+      "beat": "culture",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台北101跨年煙火迎2027　5大章節點亮夜空",
+      "title_en": "Taipei 101 fireworks welcome 2027 in five chapters",
+      "url": "https://www.cna.com.tw/news/ahel/202701010002.aspx",
+      "date": "2027-01-01",
+      "note": "A six-minute show with a NT$30 million budget, with singer A-Lin as music adviser."
+    },
+    {
+      "beat": "culture",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "總統府元旦大開放　入府參觀逾1.5萬人創歷年新高",
+      "title_en": "Presidential Office open house draws a record 15,560 visitors",
+      "url": "https://www.cna.com.tw/news/aipl/202701010156.aspx",
+      "date": "2027-01-01",
+      "note": "The open day included a defense industry exhibition."
+    },
+    {
+      "beat": "culture",
+      "outlet": "Focus Taiwan",
+      "lean": "independent",
+      "title": "Short-term study in Taiwan draws more Japanese students: Ministry",
+      "title_en": "Short-term study in Taiwan draws more Japanese students: Ministry",
+      "url": "https://focustaiwan.tw/culture/202701010011",
+      "date": "2027-01-01",
+      "note": "A weaker yen has made Taiwan attractive for short programs, the education ministry said."
+    }
+  ]
+}
