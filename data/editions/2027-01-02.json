@@ -1,0 +1,71 @@
+{
+  "date": "2027-01-02",
+  "week": "2026-12-28",
+  "written_hour": 22,
+  "sentence": "Vice President Hsiao returns from an unannounced Austria visit, the Kuomintang sets its by-election slate, Taiwan freezes fuel prices after new strikes on Iran, and a ban on feeding pigs kitchen waste begins.",
+  "source_count": 87,
+  "blocked": [
+    "Liberty Times (news.ltn.com.tw) - HTTP 403 to direct requests; two articles read only through a summarizing fetch tool that would not return full text",
+    "Taipei Times, Focus Taiwan, FTV (ftvnews.com.tw) and CommonWealth (cw.com.tw) - HTTP 403 to direct requests",
+    "TVBS article pages - page loaded but article text is rendered by script and could not be extracted",
+    "Two older United Daily News archive pages on the 2025 swine fever outbreak - HTTP 404",
+    "The Reporter, The News Lens, Nikkei Asia, BBC, NHK, The Guardian and The Diplomat Taiwan pages - not checked in this run; Reuters read only as carried by Internazionale and CNA"
+  ],
+  "audit": {
+    "checked": 190,
+    "corrected": 15,
+    "removed": 6
+  },
+  "stories": [
+    {
+      "id": "hsiao-austria-visit",
+      "beat": "world",
+      "headline": "Vice President Hsiao makes an unannounced visit to Austria, and Beijing condemns it",
+      "headline_zh": "蕭美琴：各國跟中國往來　不該成為與台灣互動阻礙",
+      "context": "Austria, like most European countries, has no formal diplomatic ties with Taiwan; Beijing objects to visits by senior Taiwanese leaders and pressures host governments.",
+      "camps": [
+        "independent",
+        "green",
+        "blue",
+        "international"
+      ]
+    },
+    {
+      "id": "kmt-by-election-slate",
+      "beat": "politics",
+      "headline": "Kuomintang sets its by-election slate, stepping aside in Taichung as Changhua becomes a three-way race",
+      "headline_zh": "國民黨立委補選名單出爐　徵召黃敏惠魏平政、台中市禮讓民眾黨",
+      "context": "Eight legislative seats fell vacant when their holders won local posts in November; the by-elections are on March 13, with candidate registration from Jan. 4 to 8.",
+      "camps": [
+        "independent",
+        "green",
+        "blue"
+      ]
+    },
+    {
+      "id": "iran-strikes-taiwan-fuel-freeze-markets",
+      "beat": "economy",
+      "headline": "Renewed U.S.-Israeli strikes on Iran lead Taiwan to hold fuel prices and brace for a market fall",
+      "headline_zh": "中油：1/4起汽柴油價格維持不調整",
+      "context": "The first U.S.-Israeli war on Iran, from February 2026, drove up oil prices; Taiwan's state refiner has since absorbed part of the cost to hold pump prices down.",
+      "camps": [
+        "independent",
+        "green",
+        "blue",
+        "international"
+      ]
+    },
+    {
+      "id": "kitchen-waste-pig-feed-ban",
+      "beat": "society",
+      "headline": "Ban on feeding kitchen waste to pigs takes effect, and black-pig farmers expect herds to shrink",
+      "headline_zh": "全面禁廚餘　豬農估黑豬數量恐減半、價格上揚",
+      "context": "Taiwan confirmed its first African swine fever case in October 2025 on a Taichung farm that fed pigs kitchen waste; the government set Jan. 1, 2027, for a total ban.",
+      "camps": [
+        "independent",
+        "green",
+        "blue"
+      ]
+    }
+  ]
+}

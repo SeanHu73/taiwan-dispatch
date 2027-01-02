@@ -1,0 +1,349 @@
+{
+  "id": "iran-strikes-taiwan-fuel-freeze-markets",
+  "date": "2027-01-02",
+  "beat": "economy",
+  "headline": "Renewed U.S.-Israeli strikes on Iran lead Taiwan to hold fuel prices and brace for a market fall",
+  "headline_zh": "中油：1/4起汽柴油價格維持不調整",
+  "context": "The first U.S.-Israeli war on Iran, from February 2026, drove up oil prices; Taiwan's state refiner has since absorbed part of the cost to hold pump prices down.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "The United States and Israel resumed large-scale strikes on Iran early Saturday, Taipei time, and Iran fired missiles back, leading Taiwan's government to activate protection for citizens in the Middle East and the state refiner to hold fuel prices for another week. [2][5][12] Analysts warned that Taiwan's stock market could fall 1,000 points or more when it reopens on Monday. [8][9]",
+        "The strikes came about 10 months after the two countries first attacked Iran at the end of February 2026, in a war that pushed up oil prices and global inflation, the Central News Agency reported from Washington. [14] Talks over shipping through the Strait of Hormuz (荷莫茲海峽) and Iran's nuclear program had been deadlocked for months, and Democrats, who won control of the U.S. Congress in November, take over on Jan. 3 and have vowed to cut off funding for the war, Reuters reported. [1]",
+        "The 外交部 (Ministry of Foreign Affairs) said Iran, Iraq and Israel had closed or restricted their airspace, told its missions to start procedures for protecting nationals (護僑) and urged people to avoid travel to the Middle East. [2][3] 星宇航空 (Starlux Airlines) rerouted its Jan. 1 Taipei-Prague flight around Iran; 長榮航空 (EVA Air) and 中華航空 (China Airlines) said they were not affected. [4]",
+        "台灣中油 (CPC Corp.) said gasoline and diesel prices would stay unchanged from Jan. 4 to 10, with 95-octane gasoline at NT$32.7 a liter, citing the fighting and higher international oil prices (油價). An expanded cut in the commodity tax (貨物稅) absorbs NT$3.7 a liter on gasoline and NT$2.1 on diesel, and the company will absorb a further NT$0.8 and NT$2.1, for NT$4.5 and NT$4.2 in all. CPC said it had absorbed about NT$38.98 billion under its stabilization measures from Feb. 28, 2026, to Jan. 3. [5] The China Times, citing an unnamed person familiar with the matter, reported that the 經濟部 (Ministry of Economic Affairs) had decided internally to keep prices frozen (凍漲) through the Lunar New Year, until Feb. 14, however crude prices move. [6]",
+        "Taiwan's markets were closed after Dec. 31. Even before the strikes, Taiex futures (台指期) fell 509 points, or 1.3 percent, to 38,366 in the night session that opened on Dec. 31, SETN and the China Times reported. [8][9] 林漢偉 (Lin Han-wei), an analyst at an investment advisory firm, said the index could fall 1,000 points or more on Monday if crude futures rose more than 5 percent at the open, and might test about 37,000, though the National Financial Stabilization Fund (國安基金) was still supporting the market in January. [8][9] 蔡明翰 (Tsai Ming-han), an analyst quoted by United Daily News, said such shocks had had limited effect before and that AI demand and the mid-January investor conference (法說會) of 台積電 (TSMC) mattered more. [10]",
+        "中國外交部 (China's Foreign Ministry) said it \"opposes and condemns\" (translated) the strikes and urged an immediate halt. [13]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Forecasts for oil vary widely. Bloomberg Economics analysts, quoted by United Daily News, projected that in an escalation scenario oil could peak at US$130 a barrel in the first quarter and global inflation could reach 4.6 percent, forcing central banks to raise rates; in a prolonged, low-intensity conflict they saw oil at US$85. [11] Analysts quoted by the China Times said Brent could approach US$100 when trading resumes on Monday. [7] CPC still has room to raise 95-octane gasoline by NT$1.2 under a pledge to keep it below last year's peak of NT$33.9, the China Times reported. [6] United Daily News reported that domestic airlines, for which fuel is a large share of costs, would be hit hardest if the conflict widened; shipping companies said fuel costs were manageable for now. [15]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "How long the operation will last is unclear; the China Times cited Israeli sources estimating three to seven days. [8] The China Times described the strikes as the first in more than three months, while the Central News Agency's Washington report counted 10 months from the first strikes; the reports did not explain the difference. [8][14] Whether fuel prices will rise after Feb. 14 will be decided then, the China Times' source said. [6]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "SETN",
+      "text": "Led with the foreign ministry's warnings and an analyst's forecast of a 1,000-point fall, balanced by his view that a second shock is usually milder."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, China Times",
+      "text": "Gave the most space to the economic cost, including oil forecasts as high as US$130, and a report that fuel prices will be frozen through the Lunar New Year."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, PTS",
+      "text": "Covered the strikes mainly through wire reports and official Taiwanese responses on travel, airlines and fuel prices."
+    },
+    {
+      "camp": "international",
+      "outlets": "Reuters (as carried by CNA)",
+      "text": "Framed the strikes as the end of a months-long deadlock, with political risks for President Donald Trump before a Democratic Congress takes office."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Reuters (as carried by the Central News Agency)",
+      "lean": "international",
+      "title": "荷莫茲海峽與核計畫談判陷僵局　美以時隔數月再襲伊朗",
+      "title_en": "With talks on Hormuz and the nuclear program deadlocked, U.S. and Israel strike Iran again after months",
+      "url": "https://www.cna.com.tw/news/aopl/202701020019.aspx",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 2,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "中東情勢緊張　外交部指示駐外館處啟動護僑應變機制",
+      "title_en": "Amid Middle East tension, foreign ministry tells missions to activate protection for nationals",
+      "url": "https://www.cna.com.tw/news/aipl/202701020162.aspx",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 3,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "美以空襲伊朗引爆飛彈反擊！外交部急啟動護僑機制　籲國人非必要勿前往",
+      "title_en": "U.S.-Israeli strikes on Iran trigger missile retaliation; foreign ministry activates protection for nationals and urges no non-essential travel",
+      "url": "https://www.setn.com/news/1965598",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 4,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "美國以色列再襲伊朗　星宇航空飛布拉格航班調整航路",
+      "title_en": "As U.S. and Israel strike Iran again, Starlux reroutes Prague flight",
+      "url": "https://www.cna.com.tw/news/ahel/202701020167.aspx",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 5,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "中油：1/4起汽柴油價格維持不調整",
+      "title_en": "CPC: gasoline and diesel prices unchanged from Jan. 4",
+      "url": "https://www.cna.com.tw/news/ahel/202701020155.aspx",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 6,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "獨家》美伊再開戰原油恐飆百美元！經濟部定調春節前凍漲油價",
+      "title_en": "Exclusive: with renewed U.S.-Iran fighting, crude may top US$100; economy ministry settles on freezing fuel prices before Lunar New Year",
+      "url": "https://www.chinatimes.com/realtimenews/20270102002396-260410",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 7,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "美伊又轟炸 國際油價狂飆8％！中油「下周最新油價」出來了",
+      "title_en": "U.S. and Iran trade strikes, oil jumps 8 percent; CPC announces next week's prices",
+      "url": "https://www.chinatimes.com/realtimenews/20270102002291-260410",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 8,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "台股下周恐血洗千點！專家曝兇手不只美伊開戰 台指期夜盤早有凶兆",
+      "title_en": "Taiex could plunge 1,000 points next week; analyst says the war is not the only cause and futures gave early warning",
+      "url": "https://www.chinatimes.com/realtimenews/20270102002068-260410",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 9,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "戰爭恐釀台股下週挫逾1000點　分析師點名「風向標」先看它",
+      "title_en": "War could push Taiex down more than 1,000 points next week; analyst names the indicator to watch",
+      "url": "https://www.setn.com/news/1965704",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 10,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "美國再打伊朗 分析師：政治因素影響有限 股市關鍵仍在AI",
+      "title_en": "U.S. strikes Iran again; analyst says political factors have limited effect and AI remains key for stocks",
+      "url": "https://udn.com/news/story/7251/9976082",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 11,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "美國伊朗又再互轟 彭博：油價最高漲至130美元",
+      "title_en": "U.S. and Iran trade strikes again; Bloomberg says oil could reach US$130",
+      "url": "https://udn.com/news/story/124061/9976515",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 12,
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "美國、以色列聯手再襲伊朗 動用「炸彈之母」戰事升級",
+      "title_en": "U.S. and Israel strike Iran again, using the 'mother of all bombs' as fighting escalates",
+      "url": "https://news.pts.org.tw/article/842790",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 13,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "美國以色列再襲伊朗 陸外交部發聲了：反對和譴責",
+      "title_en": "As U.S. and Israel strike Iran again, China's foreign ministry says it opposes and condemns",
+      "url": "https://udn.com/news/story/7331/9976386",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 14,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "美以再度空襲伊朗　全球經濟不確定因素提高",
+      "title_en": "U.S. and Israel strike Iran again, raising global economic uncertainty",
+      "url": "https://www.cna.com.tw/news/aopl/202701020026.aspx",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 15,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "川普再度空襲伊朗！油價應聲反彈 航空、貨櫃航運成本添變數",
+      "title_en": "Trump strikes Iran again; oil rebounds, adding uncertainty for airline and container shipping costs",
+      "url": "https://udn.com/news/story/7238/9976248",
+      "date": "2027-01-02"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "荷莫茲海峽",
+      "pinyin": "hé mò zī hǎi xiá",
+      "zhuyin": "ㄏㄜˊ ㄇㄛˋ ㄗ ㄏㄞˇ ㄒㄧㄚˊ",
+      "en": "Strait of Hormuz",
+      "note": "The Gulf shipping lane through which much of the world's oil passes."
+    },
+    {
+      "zh": "外交部",
+      "pinyin": "wàijiāobù",
+      "zhuyin": "ㄨㄞˋ ㄐㄧㄠ ㄅㄨˋ",
+      "en": "Ministry of Foreign Affairs",
+      "note": "Taiwan's foreign ministry."
+    },
+    {
+      "zh": "護僑",
+      "pinyin": "hù qiáo",
+      "zhuyin": "ㄏㄨˋ ㄑㄧㄠˊ",
+      "en": "protecting nationals abroad",
+      "note": "Consular work to contact and help citizens caught in a crisis overseas."
+    },
+    {
+      "zh": "星宇航空",
+      "pinyin": "xīng yǔ háng kōng",
+      "zhuyin": "ㄒㄧㄥ ㄩˇ ㄏㄤˊ ㄎㄨㄥ",
+      "en": "Starlux Airlines",
+      "note": "Taiwanese airline founded in 2018."
+    },
+    {
+      "zh": "長榮航空",
+      "pinyin": "cháng róng háng kōng",
+      "zhuyin": "ㄔㄤˊ ㄖㄨㄥˊ ㄏㄤˊ ㄎㄨㄥ",
+      "en": "EVA Air",
+      "note": "Taiwanese airline, part of the Evergreen group."
+    },
+    {
+      "zh": "中華航空",
+      "pinyin": "zhōng huá háng kōng",
+      "zhuyin": "ㄓㄨㄥ ㄏㄨㄚˊ ㄏㄤˊ ㄎㄨㄥ",
+      "en": "China Airlines",
+      "note": "Taiwan's largest airline, often called 華航."
+    },
+    {
+      "zh": "台灣中油",
+      "pinyin": "tái wān zhōng yóu",
+      "zhuyin": "ㄊㄞˊ ㄨㄢ ㄓㄨㄥ ㄧㄡˊ",
+      "en": "CPC Corp.",
+      "note": "Taiwan's state-owned oil refiner and fuel retailer."
+    },
+    {
+      "zh": "油價",
+      "pinyin": "yóu jià",
+      "zhuyin": "ㄧㄡˊ ㄐㄧㄚˋ",
+      "en": "oil price",
+      "note": "The price of crude oil or of gasoline and diesel at the pump."
+    },
+    {
+      "zh": "貨物稅",
+      "pinyin": "huò wù shuì",
+      "zhuyin": "ㄏㄨㄛˋ ㄨˋ ㄕㄨㄟˋ",
+      "en": "commodity tax",
+      "note": "An excise tax on goods such as fuel, cars and appliances."
+    },
+    {
+      "zh": "經濟部",
+      "pinyin": "jīng jì bù",
+      "zhuyin": "ㄐㄧㄥ ㄐㄧˋ ㄅㄨˋ",
+      "en": "Ministry of Economic Affairs",
+      "note": "The ministry that oversees industry, trade and energy, including CPC."
+    },
+    {
+      "zh": "凍漲",
+      "pinyin": "dòng zhǎng",
+      "zhuyin": "ㄉㄨㄥˋ ㄓㄤˇ",
+      "en": "price freeze",
+      "note": "Holding a price unchanged instead of raising it."
+    },
+    {
+      "zh": "台指期",
+      "pinyin": "tái zhǐ qí",
+      "zhuyin": "ㄊㄞˊ ㄓˇ ㄑㄧˊ",
+      "en": "Taiwan index futures",
+      "note": "Futures contracts on the Taiex, which also trade at night."
+    },
+    {
+      "zh": "林漢偉",
+      "pinyin": "lín hàn wěi",
+      "zhuyin": "ㄌㄧㄣˊ ㄏㄢˋ ㄨㄟˇ",
+      "en": "Lin Han-wei",
+      "note": "Securities investment adviser quoted on the Taiwan stock market."
+    },
+    {
+      "zh": "國安基金",
+      "pinyin": "guó ān jī jīn",
+      "zhuyin": "ㄍㄨㄛˊ ㄢ ㄐㄧ ㄐㄧㄣ",
+      "en": "National Financial Stabilization Fund",
+      "note": "Government fund that buys shares to steady the market in a crisis."
+    },
+    {
+      "zh": "蔡明翰",
+      "pinyin": "cài míng hàn",
+      "zhuyin": "ㄘㄞˋ ㄇㄧㄥˊ ㄏㄢˋ",
+      "en": "Tsai Ming-han",
+      "note": "Securities analyst."
+    },
+    {
+      "zh": "台積電",
+      "pinyin": "tái jī diàn",
+      "zhuyin": "ㄊㄞˊ ㄐㄧ ㄉㄧㄢˋ",
+      "en": "Taiwan Semiconductor Manufacturing Co.",
+      "note": "The world's largest contract chipmaker and Taiwan's biggest company."
+    },
+    {
+      "zh": "法說會",
+      "pinyin": "fǎ shuō huì",
+      "zhuyin": "ㄈㄚˇ ㄕㄨㄛ ㄏㄨㄟˋ",
+      "en": "investor conference",
+      "note": "A company's earnings briefing for institutional investors."
+    },
+    {
+      "zh": "中國外交部",
+      "pinyin": "zhōng guó wài jiāo bù",
+      "zhuyin": "ㄓㄨㄥ ㄍㄨㄛˊ ㄨㄞˋ ㄐㄧㄠ ㄅㄨˋ",
+      "en": "Chinese Foreign Ministry",
+      "note": "The People's Republic of China's foreign ministry."
+    }
+  ],
+  "chart": {
+    "title": "CPC and the tax cut are absorbing about NT$4 a liter to keep pump prices unchanged",
+    "subtitle": "Amount absorbed per liter, Jan. 4 to 10, in New Taiwan dollars",
+    "type": "bar",
+    "rows": [
+      {
+        "label": "Gasoline: commodity tax cut",
+        "value": 3.7,
+        "party": null
+      },
+      {
+        "label": "Gasoline: CPC",
+        "value": 0.8,
+        "party": null
+      },
+      {
+        "label": "Diesel: commodity tax cut",
+        "value": 2.1,
+        "party": null
+      },
+      {
+        "label": "Diesel: CPC",
+        "value": 2.1,
+        "party": null
+      }
+    ],
+    "source": "CPC Corp., as reported by the Central News Agency",
+    "source_url": "https://www.cna.com.tw/news/ahel/202701020155.aspx"
+  }
+}

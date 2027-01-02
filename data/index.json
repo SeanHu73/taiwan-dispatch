@@ -1,5 +1,6 @@
 {
   "editions": [
+    "2027-01-02",
     "2027-01-01",
     "2026-12-31",
     "2026-12-30",
@@ -38,6 +39,7 @@
     "2026-11-27"
   ],
   "linkdays": [
+    "2027-01-02",
     "2027-01-01",
     "2026-12-31",
     "2026-12-30",
@@ -83,6 +85,54 @@
     "2026-11-23"
   ],
   "stories": {
+    "2027-01-02": [
+      "hsiao-austria-visit",
+      "kmt-by-election-slate",
+      "iran-strikes-taiwan-fuel-freeze-markets",
+      "kitchen-waste-pig-feed-ban"
+    ],
+    "2027-01-01": [
+      "lai-new-year-address-china-trump",
+      "lai-reservoir-solar-nuclear-review",
+      "kmt-branches-back-huang-wu-by-elections",
+      "minimum-wage-new-rules-cash-handout-dates"
+    ],
+    "2026-12-31": [
+      "lin-i-chin-resigns-tainan-by-election",
+      "mydata-breach-letters-compensation-fight",
+      "porcupine-act-signed-trump-remarks-xi-message",
+      "taiex-ends-2026-with-record-point-gain"
+    ],
+    "2026-12-30": [
+      "lin-i-chin-open-mic-lai",
+      "dpp-confirms-by-election-slate-kmt-tpp-move",
+      "china-coast-guard-east-patrol-pratas-standoff",
+      "taoyuan-airport-baggage-delays-ground-staff"
+    ],
+    "2026-12-29": [
+      "lai-taiwan-is-taiwan-young-kim-honored",
+      "mydata-breach-household-records",
+      "dpp-names-by-election-slate-anchor-taichung",
+      "academia-sinica-raises-growth-forecast-13-62"
+    ],
+    "2026-12-28": [
+      "trump-texts-taiwan-is-china-chip-law",
+      "prosecutors-search-kmt-legislator-cheng-offices",
+      "huang-kuo-chang-says-he-will-not-run-2028",
+      "business-signal-red-12th-month-confidence-falls"
+    ],
+    "2026-12-27": [
+      "liuying-derailment-drag-marks",
+      "penghu-underwater-drone-beidou-antennas",
+      "by-election-lineups-lu-floats-coalition",
+      "kinmen-health-chief-chinese-degrees"
+    ],
+    "2026-12-26": [
+      "china-ends-second-east-taiwan-operation",
+      "chiang-rules-out-2028-run-kmt-urged-to-name-nominee",
+      "overseas-council-chip-firm-lion-travel-report-breaches",
+      "cangjie-inventor-chu-bong-foo-dies"
+    ],
     "2026-12-25": [
       "kmt-wins-most-speakerships-but-loses-keelung",
       "lu-shiow-yen-booed-at-taichung-handover",
@@ -95,11 +145,66 @@
       "prosecutors-seek-detention-of-yilan-magistrate-lin-zi-miao",
       "taiwan-stocks-rebound-as-us-china-truce-extended"
     ],
+    "2026-12-23": [
+      "kmt-councilors-reject-sharing-taipei-speakership",
+      "taiwan-stocks-drop-as-trump-questions-chip-bill",
+      "opposition-vigil-sets-lai-deadline-on-death-penalty",
+      "cash-handout-registration-opens-jan-20"
+    ],
+    "2026-12-22": [
+      "us-chip-export-bill-hits-taiwan-stocks",
+      "parties-weigh-life-without-parole-after-police-killings-ruling",
+      "lawmakers-agree-penalty-for-troops-pledging-loyalty-to-enemy"
+    ],
+    "2026-12-21": [
+      "prosecutors-appeal-tainan-police-killer-life-term",
+      "keelung-councilors-quit-kmt-speaker-votes",
+      "police-bust-prince-group-linked-laundering-ring"
+    ],
+    "2026-12-20": [
+      "cathay-united-bank-login-attack",
+      "migrant-caregivers-employers-rival-rallies",
+      "tpp-taipei-deputy-speaker-bid-chiang-cabinet"
+    ],
+    "2026-12-19": [
+      "us-blacklists-ten-taiwan-firms-chip-diversion",
+      "tpp-secretary-general-new-taipei-deputy-mayor",
+      "trump-calls-taiwan-chips-made-in-china",
+      "taichung-first-local-zika-case-mosquito-hunt"
+    ],
     "2026-12-18": [
       "legislature-clears-early-funding-cash-handout",
       "us-disputes-beijing-account-trump-taiwan-remarks",
       "taipower-files-kuosheng-restart-plan",
       "high-court-spares-tainan-police-killer-death"
+    ],
+    "2026-12-17": [
+      "central-bank-raises-rates-eases-housing-curbs",
+      "taiwan-to-widen-chip-export-controls-smuggling-claims",
+      "ma-de-espionage-case-detention-court-clash",
+      "us-congress-passes-porcupine-act-f16v-arrivals"
+    ],
+    "2026-12-16": [
+      "taipei-rejects-xinhua-trump-xi-account",
+      "taiwan-japan-economic-framework-arrangement",
+      "electricity-prices-unchanged-taipower-subsidy",
+      "kmt-caucus-march-deadline-2028-nominee"
+    ],
+    "2026-12-15": [
+      "shanghai-vice-mayor-arrives-twin-city-forum",
+      "kmt-chair-mortgage-staff-pay",
+      "budget-countdown-cash-handout",
+      "growth-forecast-rate-rise-expected-stocks-fall"
+    ],
+    "2026-12-14": [
+      "hualien-recount-confirms-yu",
+      "kmt-nomination-timing-feud",
+      "national-security-cases-pass-last-year"
+    ],
+    "2026-12-13": [
+      "gnss-base-stations-beidou-warning",
+      "parties-regroup-after-local-elections",
+      "xi-heads-to-miami-taiwan-arms-package"
     ],
     "2026-12-12": [
       "yunlin-recount-upholds-liu-hualien-suit",
@@ -201,103 +306,6 @@
       "us-section-301-overcapacity-tariff-15-percent",
       "new-taipei-psychiatric-nursing-homes-confinement",
       "taiwan-travelogue-waterstones-fiction-book-of-the-year"
-    ],
-    "2026-12-13": [
-      "gnss-base-stations-beidou-warning",
-      "parties-regroup-after-local-elections",
-      "xi-heads-to-miami-taiwan-arms-package"
-    ],
-    "2026-12-14": [
-      "hualien-recount-confirms-yu",
-      "kmt-nomination-timing-feud",
-      "national-security-cases-pass-last-year"
-    ],
-    "2026-12-15": [
-      "shanghai-vice-mayor-arrives-twin-city-forum",
-      "kmt-chair-mortgage-staff-pay",
-      "budget-countdown-cash-handout",
-      "growth-forecast-rate-rise-expected-stocks-fall"
-    ],
-    "2026-12-16": [
-      "taipei-rejects-xinhua-trump-xi-account",
-      "taiwan-japan-economic-framework-arrangement",
-      "electricity-prices-unchanged-taipower-subsidy",
-      "kmt-caucus-march-deadline-2028-nominee"
-    ],
-    "2026-12-17": [
-      "central-bank-raises-rates-eases-housing-curbs",
-      "taiwan-to-widen-chip-export-controls-smuggling-claims",
-      "ma-de-espionage-case-detention-court-clash",
-      "us-congress-passes-porcupine-act-f16v-arrivals"
-    ],
-    "2026-12-19": [
-      "us-blacklists-ten-taiwan-firms-chip-diversion",
-      "tpp-secretary-general-new-taipei-deputy-mayor",
-      "trump-calls-taiwan-chips-made-in-china",
-      "taichung-first-local-zika-case-mosquito-hunt"
-    ],
-    "2026-12-20": [
-      "cathay-united-bank-login-attack",
-      "migrant-caregivers-employers-rival-rallies",
-      "tpp-taipei-deputy-speaker-bid-chiang-cabinet"
-    ],
-    "2026-12-21": [
-      "prosecutors-appeal-tainan-police-killer-life-term",
-      "keelung-councilors-quit-kmt-speaker-votes",
-      "police-bust-prince-group-linked-laundering-ring"
-    ],
-    "2026-12-22": [
-      "us-chip-export-bill-hits-taiwan-stocks",
-      "parties-weigh-life-without-parole-after-police-killings-ruling",
-      "lawmakers-agree-penalty-for-troops-pledging-loyalty-to-enemy"
-    ],
-    "2026-12-23": [
-      "kmt-councilors-reject-sharing-taipei-speakership",
-      "taiwan-stocks-drop-as-trump-questions-chip-bill",
-      "opposition-vigil-sets-lai-deadline-on-death-penalty",
-      "cash-handout-registration-opens-jan-20"
-    ],
-    "2026-12-26": [
-      "china-ends-second-east-taiwan-operation",
-      "chiang-rules-out-2028-run-kmt-urged-to-name-nominee",
-      "overseas-council-chip-firm-lion-travel-report-breaches",
-      "cangjie-inventor-chu-bong-foo-dies"
-    ],
-    "2026-12-27": [
-      "liuying-derailment-drag-marks",
-      "penghu-underwater-drone-beidou-antennas",
-      "by-election-lineups-lu-floats-coalition",
-      "kinmen-health-chief-chinese-degrees"
-    ],
-    "2026-12-28": [
-      "trump-texts-taiwan-is-china-chip-law",
-      "prosecutors-search-kmt-legislator-cheng-offices",
-      "huang-kuo-chang-says-he-will-not-run-2028",
-      "business-signal-red-12th-month-confidence-falls"
-    ],
-    "2026-12-29": [
-      "lai-taiwan-is-taiwan-young-kim-honored",
-      "mydata-breach-household-records",
-      "dpp-names-by-election-slate-anchor-taichung",
-      "academia-sinica-raises-growth-forecast-13-62"
-    ],
-    "2026-12-30": [
-      "lin-i-chin-open-mic-lai",
-      "dpp-confirms-by-election-slate-kmt-tpp-move",
-      "china-coast-guard-east-patrol-pratas-standoff",
-      "taoyuan-airport-baggage-delays-ground-staff"
-    ],
-    "2026-12-31": [
-      "lin-i-chin-resigns-tainan-by-election",
-      "mydata-breach-letters-compensation-fight",
-      "porcupine-act-signed-trump-remarks-xi-message",
-      "taiex-ends-2026-with-record-point-gain"
-    ],
-    "2027-01-01": [
-      "lai-new-year-address-china-trump",
-      "lai-reservoir-solar-nuclear-review",
-      "kmt-branches-back-huang-wu-by-elections",
-      "minimum-wage-new-rules-cash-handout-dates"
     ]
   },
   "context": [

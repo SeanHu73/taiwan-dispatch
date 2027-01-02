@@ -1,0 +1,401 @@
+{
+  "id": "kmt-by-election-slate",
+  "date": "2027-01-02",
+  "beat": "politics",
+  "headline": "Kuomintang sets its by-election slate, stepping aside in Taichung as Changhua becomes a three-way race",
+  "headline_zh": "國民黨立委補選名單出爐　徵召黃敏惠魏平政、台中市禮讓民眾黨",
+  "context": "Eight legislative seats fell vacant when their holders won local posts in November; the by-elections are on March 13, with candidate registration from Jan. 4 to 8.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "The 國民黨 (Kuomintang) named its candidates on Saturday for eight legislative by-elections (補選) on March 13, drafting (徵召) party members in six districts, stepping aside (禮讓) in Taichung for the 民眾黨 (Taiwan People's Party) and backing an independent in Chiayi County, the Central News Agency reported. [1] In Changhua, where the People's Party already has a candidate, the choice set up a three-way race (三腳督). [2][3]",
+        "The seats fell vacant when eight district legislators won mayor and magistrate posts in the Nov. 28 local elections (九合一). Candidates register from Jan. 4 to 8. [1][4] A ninth seat, in Tainan's fourth district, opened when 林宜瑾 (Lin I-chin) of the 民進黨 (Democratic Progressive Party) resigned with effect from Jan. 1, after a court of first instance sentenced her to seven years in prison for fraudulently claiming assistants' fees. [5][6]",
+        "陳以信 (Chen Yi-hsin), who heads the party's 文傳會 (Culture and Communications Committee), said the party chose former Chiayi mayor 黃敏惠 (Huang Min-hui) for Chiayi City; 魏平政 (Wei Ping-cheng), a lawyer, for Changhua's fourth district, on the basis of polling; city councillor 蔡宗豪 (Tsai Tsung-hao) for Tainan's third; former Kaohsiung councillor 蔡武宏 (Tsai Wu-hung) for Kaohsiung's eighth; former magistrate 楊鎮浯 (Yang Chen-wu) for Kinmen; and a candidate with experience running social media accounts for Yunlin's second. It will back the People's Party nominee in Taichung's seventh district and independent 吳品叡 (Wu Pin-jui) in Chiayi County. [1]",
+        "In Taichung, the arrangement leaves 吳皇昇 (Wu Huang-sheng) of the People's Party facing 劉方慈 (Liu Fang-tzu), a news anchor at 民視 (Formosa Television) drafted by the governing party. [2][7] 盧秀燕 (Lu Shiow-yen), the former Taichung mayor, called it a concrete step toward the \"grand opposition alliance\" (在野大聯盟) she has proposed. [8]",
+        "In Changhua, the governing party has drafted 吳音寧 (Wu Yin-ning) and the People's Party has nominated 賴銀柱 (Lai Yin-chu). [9] Mr. Lai's campaign said Mr. Wei had repeatedly promised before the magistrate race that he would not run for this seat and asked him to explain. [15] Mr. Wei said he made that pledge because he expected to win the magistrate race, and acknowledged that the district was hard ground for his party. [10] The People's Party's county chairman said the seat lay outside the parties' 2026 framework for blue-white cooperation (藍白合) and that any deal should be settled by the two party headquarters. [9]",
+        "President 賴清德 (Lai Ching-te), who also chairs the governing party, visited temples in Chiayi County and Chiayi City on Saturday with 翁章梁 (Weng Chang-liang) and 曾錦源 (Tseng Chin-yuan), its candidates there, telling residents that \"the central government very much needs the Chiayi City by-election seat\" (translated). [11][12] Ms. Huang said the term would last less than a year and that Chiayi needed someone able to work \"from the first day\" (translated). [13]",
+        "In Tainan's fourth district, 許忠信 (Hsu Chung-hsin), a People's Party legislator, said he would \"definitely run\" (translated), and Mr. Chen said he would not refuse if the Kuomintang drafted him. [5][6]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Commentators read the slate as a test of opposition unity. 沈政男 (Shen Cheng-nan), a psychiatrist and political commentator, predicted in a post carried by the China Times that the Kuomintang would win only Kinmen and Chiayi City, for \"two blue, six green,\" arguing that the split in Changhua would let the governing party hold a district where the Kuomintang won 52 percent of the 2026 council vote, and that Kuomintang support in Taichung looked half-hearted. [14] Kuomintang members in Kaohsiung told United Daily News that headquarters had lost a chance to announce before the governing party. [4] President Lai has called the by-elections a \"playoff\" and urged all-out efforts to win, SETN reported. [2]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The sources read did not say whether the Tainan fourth district vote will be held on March 13 with the other eight. The People's Party said it would discuss Tainan and Chiayi City at its central committee on Jan. 6, and whether the opposition parties will reach a deal in Changhua before registration closes is open. [2][9]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "SETN",
+      "text": "Set out all three parties' line-ups and stressed the opposition split in Changhua, giving prominence to the People's Party's accusation that Mr. Wei broke a promise."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, China Times",
+      "text": "Focused on the Kuomintang's choices and their prospects, including internal grumbling over timing in Kaohsiung, a commentator's seat-by-seat forecast and Mr. Lai's campaigning with central-government funding figures."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, PTS",
+      "text": "Reported the Kuomintang list and each camp's responses in turn, with candidates' own statements."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "國民黨立委補選名單出爐　徵召黃敏惠魏平政、台中市禮讓民眾黨",
+      "title_en": "KMT by-election list out: Huang Min-hui and Wei Ping-cheng drafted, Taichung ceded to the TPP",
+      "url": "https://www.cna.com.tw/news/aipl/202701020036.aspx",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 2,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "8席立委補選313投票！藍綠白人選出爐名單一次看　彰化恐陷三腳督激戰",
+      "title_en": "Eight seats vote on March 13: the blue, green and white line-ups at a glance, with Changhua facing a three-way fight",
+      "url": "https://www.setn.com/news/1965618",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 3,
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "國民黨公布立委補選名單 彰化選戰形成藍綠白三腳督",
+      "title_en": "KMT announces by-election list; Changhua becomes a three-way blue-green-white race",
+      "url": "https://news.pts.org.tw/article/842794",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 4,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "原擬搶先綠營宣布…藍徵召蔡武宏出戰高雄 黨內人士嘆錯失時機：看不懂黨中央",
+      "title_en": "KMT had planned to announce before the DPP; drafting Tsai Wu-hung for Kaohsiung, party insiders lament a missed chance",
+      "url": "https://udn.com/news/story/125103/9976377",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 5,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "林宜瑾辭立委　民眾黨許忠信：當仁不讓絕對參選",
+      "title_en": "After Lin I-chin resigns, TPP's Hsu Chung-hsin says he will definitely run",
+      "url": "https://www.cna.com.tw/news/aipl/202701020176.aspx",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 6,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "林宜瑾辭立委…台南第4選區補選 陳以信表態：若黨徵召「義不容辭」",
+      "title_en": "Lin I-chin resigns; for the Tainan fourth district by-election, Chen Yi-hsin says he would not refuse a draft",
+      "url": "https://udn.com/news/story/125103/9976444",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 7,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台中立委補選 劉方慈吳皇昇同場相遇盼君子之爭",
+      "title_en": "Taichung by-election: Liu Fang-tzu and Wu Huang-sheng meet and hope for a gentlemanly contest",
+      "url": "https://www.cna.com.tw/news/aloc/202701020185.aspx",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 8,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台中立委補選藍禮讓白　盧秀燕：基層期盼在野團結",
+      "title_en": "KMT cedes Taichung by-election to TPP; Lu Shiow-yen says grassroots want opposition unity",
+      "url": "https://www.cna.com.tw/news/aipl/202701020202.aspx",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 9,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "彰化立委補選是否藍白合 民眾黨：應回歸兩黨中央協商機制",
+      "title_en": "On blue-white cooperation in the Changhua by-election, TPP says it should return to talks between party headquarters",
+      "url": "https://udn.com/news/story/125103/9976223",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 10,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "獲徵召戰彰化立委補選！魏平政揭「選前喊不選」內幕：當時以為會贏縣長",
+      "title_en": "Drafted for Changhua, Wei Ping-cheng explains his earlier pledge not to run: he thought he would win the magistrate race",
+      "url": "https://www.setn.com/news/1965458",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 11,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "賴總統至嘉義市廟宇參拜　推薦立委補選參選人曾錦源",
+      "title_en": "President Lai visits Chiayi City temples and recommends by-election candidate Tseng Chin-yuan",
+      "url": "https://www.cna.com.tw/news/aipl/202701020152.aspx",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 12,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "賴清德1日跑4廟催票 打中央資源牌 力守嘉義2席立委",
+      "title_en": "Lai visits four temples in a day, plays the central-funding card to hold two Chiayi seats",
+      "url": "https://www.chinatimes.com/realtimenews/20270102002141-260407",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 13,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "國民黨立委補選徵召　黃敏惠：嘉市最強後盾爭取建設",
+      "title_en": "Drafted by the KMT, Huang Min-hui pledges to be Chiayi City's strongest backer",
+      "url": "https://www.cna.com.tw/news/aloc/202701020166.aspx",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 14,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "國民黨立委補選名單出爐 名醫預測最後結局",
+      "title_en": "KMT by-election list out; a well-known doctor predicts the result",
+      "url": "https://www.chinatimes.com/realtimenews/20270102002501-260407",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 15,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "彰化立委補選藍白裂成三角督！藍徵召魏平政惹怒白營　賴銀柱轟承諾跳票",
+      "title_en": "Changhua by-election splits blue and white into a three-way race; Lai Yin-chu says Wei broke his promise",
+      "url": "https://www.setn.com/news/1965463",
+      "date": "2027-01-02"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "國民黨",
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "Taiwan's main opposition party."
+    },
+    {
+      "zh": "補選",
+      "pinyin": "bǔ xuǎn",
+      "zhuyin": "ㄅㄨˇ ㄒㄩㄢˇ",
+      "en": "by-election",
+      "note": "A vote to fill a seat that fell vacant mid-term."
+    },
+    {
+      "zh": "徵召",
+      "pinyin": "zhēng zhào",
+      "zhuyin": "ㄓㄥ ㄓㄠˋ",
+      "en": "to draft (a candidate)",
+      "note": "When party headquarters picks a candidate directly instead of holding a primary."
+    },
+    {
+      "zh": "禮讓",
+      "pinyin": "lǐ ràng",
+      "zhuyin": "ㄌㄧˇ ㄖㄤˋ",
+      "en": "to step aside",
+      "note": "A party declining to field a candidate so that an ally can run."
+    },
+    {
+      "zh": "民眾黨",
+      "pinyin": "mín zhòng dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄓㄨㄥˋ ㄉㄤˇ",
+      "en": "Taiwan People's Party",
+      "note": "The smaller opposition party, known by its white color."
+    },
+    {
+      "zh": "三腳督",
+      "pinyin": "sān jiǎo dū",
+      "zhuyin": "ㄙㄢ ㄐㄧㄠˇ ㄉㄨ",
+      "en": "three-way race",
+      "note": "Taiwanese expression for a race with three strong candidates."
+    },
+    {
+      "zh": "九合一",
+      "pinyin": "jiǔ hé yī",
+      "zhuyin": "ㄐㄧㄡˇ ㄏㄜˊ ㄧ",
+      "en": "nine-in-one",
+      "note": "The local elections that choose nine kinds of local officials on one day."
+    },
+    {
+      "zh": "林宜瑾",
+      "pinyin": "lín yí jǐn",
+      "zhuyin": "ㄌㄧㄣˊ ㄧˊ ㄐㄧㄣˇ",
+      "en": "Lin I-chin",
+      "note": "Former Democratic Progressive Party legislator for Tainan who resigned on Jan. 1."
+    },
+    {
+      "zh": "民進黨",
+      "pinyin": "mín jìn dǎng",
+      "zhuyin": "ㄇㄧㄣˊ ㄐㄧㄣˋ ㄉㄤˇ",
+      "en": "Democratic Progressive Party",
+      "note": "Taiwan's governing party."
+    },
+    {
+      "zh": "陳以信",
+      "pinyin": "Chén Yǐxìn",
+      "zhuyin": "ㄔㄣˊ ㄧˇ ㄒㄧㄣˋ",
+      "en": "Chen Yi-hsin",
+      "note": "Head of the Kuomintang's Culture and Communications Committee."
+    },
+    {
+      "zh": "文傳會",
+      "pinyin": "wén chuán huì",
+      "zhuyin": "ㄨㄣˊ ㄔㄨㄢˊ ㄏㄨㄟˋ",
+      "en": "Culture and Communications Committee",
+      "note": "The Kuomintang's publicity department."
+    },
+    {
+      "zh": "黃敏惠",
+      "pinyin": "huáng mǐn huì",
+      "zhuyin": "ㄏㄨㄤˊ ㄇㄧㄣˇ ㄏㄨㄟˋ",
+      "en": "Huang Min-hui",
+      "note": "Former Chiayi City mayor, Kuomintang candidate for the Chiayi City seat."
+    },
+    {
+      "zh": "魏平政",
+      "pinyin": "wèi píng zhèng",
+      "zhuyin": "ㄨㄟˋ ㄆㄧㄥˊ ㄓㄥˋ",
+      "en": "Wei Ping-cheng",
+      "note": "Lawyer and Kuomintang candidate in Changhua's fourth district."
+    },
+    {
+      "zh": "蔡宗豪",
+      "pinyin": "cài zōng háo",
+      "zhuyin": "ㄘㄞˋ ㄗㄨㄥ ㄏㄠˊ",
+      "en": "Tsai Tsung-hao",
+      "note": "Tainan city councillor, Kuomintang candidate in Tainan's third district."
+    },
+    {
+      "zh": "蔡武宏",
+      "pinyin": "cài wǔ hóng",
+      "zhuyin": "ㄘㄞˋ ㄨˇ ㄏㄨㄥˊ",
+      "en": "Tsai Wu-hung",
+      "note": "Former Kaohsiung councillor, Kuomintang candidate in Kaohsiung's eighth district."
+    },
+    {
+      "zh": "楊鎮浯",
+      "pinyin": "yáng zhèn wú",
+      "zhuyin": "ㄧㄤˊ ㄓㄣˋ ㄨˊ",
+      "en": "Yang Chen-wu",
+      "note": "Former Kinmen magistrate, Kuomintang candidate for Kinmen."
+    },
+    {
+      "zh": "吳品叡",
+      "pinyin": "wú pǐn ruì",
+      "zhuyin": "ㄨˊ ㄆㄧㄣˇ ㄖㄨㄟˋ",
+      "en": "Wu Pin-jui",
+      "note": "Independent former mayor of Puzi backed by the Kuomintang in Chiayi County."
+    },
+    {
+      "zh": "吳皇昇",
+      "pinyin": "wú huáng shēng",
+      "zhuyin": "ㄨˊ ㄏㄨㄤˊ ㄕㄥ",
+      "en": "Wu Huang-sheng",
+      "note": "Taiwan People's Party candidate in Taichung's seventh district."
+    },
+    {
+      "zh": "劉方慈",
+      "pinyin": "liú fāng cí",
+      "zhuyin": "ㄌㄧㄡˊ ㄈㄤ ㄘˊ",
+      "en": "Liu Fang-tzu",
+      "note": "News anchor drafted by the Democratic Progressive Party in Taichung."
+    },
+    {
+      "zh": "民視",
+      "pinyin": "mín shì",
+      "zhuyin": "ㄇㄧㄣˊ ㄕˋ",
+      "en": "Formosa Television",
+      "note": "Taiwanese television network, also known as FTV."
+    },
+    {
+      "zh": "盧秀燕",
+      "pinyin": "lú xiù yàn",
+      "zhuyin": "ㄌㄨˊ ㄒㄧㄡˋ ㄧㄢˋ",
+      "en": "Lu Shiow-yen",
+      "note": "Former Taichung mayor, Kuomintang."
+    },
+    {
+      "zh": "在野大聯盟",
+      "pinyin": "zài yě dà lián méng",
+      "zhuyin": "ㄗㄞˋ ㄧㄝˇ ㄉㄚˋ ㄌㄧㄢˊ ㄇㄥˊ",
+      "en": "grand opposition alliance",
+      "note": "Ms. Lu's proposal for the opposition parties to join forces."
+    },
+    {
+      "zh": "吳音寧",
+      "pinyin": "wú yīn níng",
+      "zhuyin": "ㄨˊ ㄧㄣ ㄋㄧㄥˊ",
+      "en": "Wu Yin-ning",
+      "note": "Democratic Progressive Party candidate in Changhua's fourth district."
+    },
+    {
+      "zh": "賴銀柱",
+      "pinyin": "lài yín zhù",
+      "zhuyin": "ㄌㄞˋ ㄧㄣˊ ㄓㄨˋ",
+      "en": "Lai Yin-chu",
+      "note": "Taiwan People's Party candidate in Changhua's fourth district."
+    },
+    {
+      "zh": "藍白合",
+      "pinyin": "lán bái hé",
+      "zhuyin": "ㄌㄢˊ ㄅㄞˊ ㄏㄜˊ",
+      "en": "blue-white cooperation",
+      "note": "Cooperation between the Kuomintang (blue) and the Taiwan People's Party (white)."
+    },
+    {
+      "zh": "賴清德",
+      "pinyin": "lài qīng dé",
+      "zhuyin": "ㄌㄞˋ ㄑㄧㄥ ㄉㄜˊ",
+      "en": "Lai Ching-te",
+      "note": "President of Taiwan and chairman of the Democratic Progressive Party."
+    },
+    {
+      "zh": "翁章梁",
+      "pinyin": "wēng zhāng liáng",
+      "zhuyin": "ㄨㄥ ㄓㄤ ㄌㄧㄤˊ",
+      "en": "Weng Chang-liang",
+      "note": "Former Chiayi County magistrate, Democratic Progressive Party candidate there."
+    },
+    {
+      "zh": "曾錦源",
+      "pinyin": "zēng jǐn yuán",
+      "zhuyin": "ㄗㄥ ㄐㄧㄣˇ ㄩㄢˊ",
+      "en": "Tseng Chin-yuan",
+      "note": "Lawyer, Democratic Progressive Party candidate for the Chiayi City seat."
+    },
+    {
+      "zh": "許忠信",
+      "pinyin": "xǔ zhōng xìn",
+      "zhuyin": "ㄒㄩˇ ㄓㄨㄥ ㄒㄧㄣˋ",
+      "en": "Hsu Chung-hsin",
+      "note": "Taiwan People's Party legislator seeking the Tainan fourth district seat."
+    },
+    {
+      "zh": "沈政男",
+      "pinyin": "shěn zhèng nán",
+      "zhuyin": "ㄕㄣˇ ㄓㄥˋ ㄋㄢˊ",
+      "en": "Shen Cheng-nan",
+      "note": "Psychiatrist and political commentator."
+    }
+  ],
+  "chart": null
+}

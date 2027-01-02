@@ -1,0 +1,816 @@
+{
+  "date": "2027-01-02",
+  "week": "2026-12-28",
+  "summaries": {
+    "all": "The day's links cover Vice President Hsiao's Austria visit and reactions, the by-election line-ups, Taiwan's response to renewed U.S.-Israeli strikes on Iran, and the start of the ban on feeding kitchen waste to pigs, along with economic outlooks for 2027, rail safety, health and culture items.",
+    "world": "Ms. Hsiao's Austria trip, Beijing's condemnation and the U.S. strikes on Iran, including what scholars say they mean for Taiwan.",
+    "politics": "The Kuomintang's by-election slate, the Changhua three-way race, the Tainan seat and Mr. Lai's campaigning, plus local council gender figures and a Kuomintang personnel dispute.",
+    "economy": "Fuel price freeze, stock market forecasts and oil scenarios after the Iran strikes, and 2027 outlooks for growth and the Taiwan dollar.",
+    "society": "The kitchen-waste ban for pigs, rail safety after the Liuying derailment, MERS risk, cold weather and school bus rules.",
+    "energy": "Reservoir solar relocation costs in Kaohsiung and subsidies for restaurant food-waste machines.",
+    "cross-strait": "Coast guard readiness problems and Fujian's cheap cancer drug offer to Taiwanese.",
+    "culture": "'Taiwan Travelogue' sales and the Wenhsun literary archive's search for space."
+  },
+  "links": [
+    {
+      "beat": "world",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "府證實副總統蕭美琴海外訪問　下午茶敘將對外說明",
+      "title_en": "Presidential Office confirms Vice President Hsiao's overseas visit; will explain at afternoon tea",
+      "url": "https://www.cna.com.tw/news/aipl/202701020033.aspx",
+      "date": "2027-01-02",
+      "note": "Source for: Vice President Hsiao makes an unannounced visit to Austria, and Beijing condemns it"
+    },
+    {
+      "beat": "world",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "蕭副總統：民選領袖出訪遭打壓不合理　台灣要走出去",
+      "title_en": "Vice President Hsiao: obstruction of elected leaders' travel is unreasonable; Taiwan must go out into the world",
+      "url": "https://www.cna.com.tw/news/aipl/202701020105.aspx",
+      "date": "2027-01-02",
+      "note": "Source for: Vice President Hsiao makes an unannounced visit to Austria, and Beijing condemns it"
+    },
+    {
+      "beat": "world",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "蕭美琴：各國跟中國往來　不該成為與台灣互動阻礙",
+      "title_en": "Hsiao: countries' dealings with China should not block interaction with Taiwan",
+      "url": "https://www.cna.com.tw/news/aipl/202701020118.aspx",
+      "date": "2027-01-02",
+      "note": "Source for: Vice President Hsiao makes an unannounced visit to Austria, and Beijing condemns it"
+    },
+    {
+      "beat": "world",
+      "outlet": "Reuters (as carried by Internazionale)",
+      "lean": "international",
+      "title": "Taiwan vice president visited Austria in rare 'cultural diplomacy' trip",
+      "title_en": "Taiwan vice president visited Austria in rare 'cultural diplomacy' trip",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2027/01/02/taiwan-vice-president-made-rare-visit-to-austria-senior-official",
+      "date": "2027-01-02",
+      "note": "Source for: Vice President Hsiao makes an unannounced visit to Austria, and Beijing condemns it"
+    },
+    {
+      "beat": "world",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "蕭副總統訪奧地利　林佳龍：盼讓台灣存在成為歐洲日常",
+      "title_en": "Vice President visits Austria; Lin Chia-lung hopes Taiwan's presence becomes part of everyday life in Europe",
+      "url": "https://www.cna.com.tw/news/aipl/202701020137.aspx",
+      "date": "2027-01-02",
+      "note": "Source for: Vice President Hsiao makes an unannounced visit to Austria, and Beijing condemns it"
+    },
+    {
+      "beat": "world",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "副總統盼台日建立海事情資分享管道　維持區域穩定",
+      "title_en": "Vice President hopes Taiwan and Japan set up a maritime information-sharing channel to keep the region stable",
+      "url": "https://www.cna.com.tw/news/aipl/202701020126.aspx",
+      "date": "2027-01-02",
+      "note": "Source for: Vice President Hsiao makes an unannounced visit to Austria, and Beijing condemns it"
+    },
+    {
+      "beat": "world",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "肯定蕭美琴訪歐　總統：台灣走向世界道路不只一條",
+      "title_en": "Praising Hsiao's Europe visit, President says Taiwan has more than one road to the world",
+      "url": "https://www.cna.com.tw/news/aipl/202701020182.aspx",
+      "date": "2027-01-02",
+      "note": "Source for: Vice President Hsiao makes an unannounced visit to Austria, and Beijing condemns it"
+    },
+    {
+      "beat": "world",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "蕭副總統訪奧地利　藍籲如實報告具體進展",
+      "title_en": "Vice President visits Austria; KMT urges a truthful report of concrete progress",
+      "url": "https://www.cna.com.tw/news/aipl/202701020178.aspx",
+      "date": "2027-01-02",
+      "note": "Source for: Vice President Hsiao makes an unannounced visit to Austria, and Beijing condemns it"
+    },
+    {
+      "beat": "world",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "副總統蕭美琴出訪奧地利 學者點外交3指標：難看出對我實質幫助",
+      "title_en": "Vice President Hsiao visits Austria; scholars cite three diplomatic yardsticks and see little real help",
+      "url": "https://udn.com/news/story/6656/9976446",
+      "date": "2027-01-02",
+      "note": "Source for: Vice President Hsiao makes an unannounced visit to Austria, and Beijing condemns it"
+    },
+    {
+      "beat": "world",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "巧合？蕭美琴3度成功訪歐 都恰逢中共外館人事「空窗期」",
+      "title_en": "Coincidence? Hsiao's three Europe visits all fell in Chinese embassy staffing gaps",
+      "url": "https://udn.com/news/story/6656/9976208",
+      "date": "2027-01-02",
+      "note": "Source for: Vice President Hsiao makes an unannounced visit to Austria, and Beijing condemns it"
+    },
+    {
+      "beat": "world",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "總統、副總統、外長「外交鐵三角」　開啟台歐互動新常態",
+      "title_en": "President, vice president and foreign minister form a diplomatic 'iron triangle' and open a new normal in Taiwan-Europe ties",
+      "url": "https://www.cna.com.tw/news/aipl/202701020193.aspx",
+      "date": "2027-01-02",
+      "note": "Source for: Vice President Hsiao makes an unannounced visit to Austria, and Beijing condemns it"
+    },
+    {
+      "beat": "world",
+      "outlet": "Storm Media",
+      "lean": "independent",
+      "title": "Taiwan's VP Slips Into Austria, First Such Visit in Nearly 30 Years",
+      "title_en": "Taiwan's VP slips into Austria, first such visit in nearly 30 years",
+      "url": "https://world.storm.mg/articles/1196789",
+      "date": "2027-01-02",
+      "note": "Source for: Vice President Hsiao makes an unannounced visit to Austria, and Beijing condemns it"
+    },
+    {
+      "beat": "world",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "台灣副總統首度在維也納跨年！蕭美琴訪奧拚文化外交　官員揭幕後佈局",
+      "title_en": "Taiwan's vice president sees in the New Year in Vienna for the first time; officials describe the planning behind Hsiao's cultural diplomacy",
+      "url": "https://www.setn.com/news/1965602",
+      "date": "2027-01-02",
+      "note": "Source for: Vice President Hsiao makes an unannounced visit to Austria, and Beijing condemns it"
+    },
+    {
+      "beat": "world",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "不懼中共封鎖！蕭美琴「低調訪奧地利」　周軒：戰貓又發威了",
+      "title_en": "Undeterred by China's blockade, Hsiao quietly visits Austria; commentator Chou Hsuan: the war cat strikes again",
+      "url": "https://www.setn.com/news/1965428",
+      "date": "2027-01-02",
+      "note": "Source for: Vice President Hsiao makes an unannounced visit to Austria, and Beijing condemns it"
+    },
+    {
+      "beat": "world",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "蕭美琴訪歐  林佳龍一年前著手籌劃「以多元方式走出去」",
+      "title_en": "Hsiao visits Europe; Lin Chia-lung began planning a year ago to 'go out in diverse ways'",
+      "url": "https://www.chinatimes.com/realtimenews/20270102002308-260407",
+      "date": "2027-01-02",
+      "note": "Source for: Vice President Hsiao makes an unannounced visit to Austria, and Beijing condemns it"
+    },
+    {
+      "beat": "world",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "蕭美琴結束訪奧地利返抵國門 擔任副總統以來第三度密訪歐洲",
+      "title_en": "Hsiao returns from Austria, her third unannounced Europe visit as vice president",
+      "url": "https://news.pts.org.tw/article/842799",
+      "date": "2027-01-02",
+      "note": "Source for: Vice President Hsiao makes an unannounced visit to Austria, and Beijing condemns it"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "國民黨立委補選名單出爐　徵召黃敏惠魏平政、台中市禮讓民眾黨",
+      "title_en": "KMT by-election list out: Huang Min-hui and Wei Ping-cheng drafted, Taichung ceded to the TPP",
+      "url": "https://www.cna.com.tw/news/aipl/202701020036.aspx",
+      "date": "2027-01-02",
+      "note": "Source for: Kuomintang sets its by-election slate, stepping aside in Taichung as Changhua becomes a three-way race"
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "8席立委補選313投票！藍綠白人選出爐名單一次看　彰化恐陷三腳督激戰",
+      "title_en": "Eight seats vote on March 13: the blue, green and white line-ups at a glance, with Changhua facing a three-way fight",
+      "url": "https://www.setn.com/news/1965618",
+      "date": "2027-01-02",
+      "note": "Source for: Kuomintang sets its by-election slate, stepping aside in Taichung as Changhua becomes a three-way race"
+    },
+    {
+      "beat": "politics",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "國民黨公布立委補選名單 彰化選戰形成藍綠白三腳督",
+      "title_en": "KMT announces by-election list; Changhua becomes a three-way blue-green-white race",
+      "url": "https://news.pts.org.tw/article/842794",
+      "date": "2027-01-02",
+      "note": "Source for: Kuomintang sets its by-election slate, stepping aside in Taichung as Changhua becomes a three-way race"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "原擬搶先綠營宣布…藍徵召蔡武宏出戰高雄 黨內人士嘆錯失時機：看不懂黨中央",
+      "title_en": "KMT had planned to announce before the DPP; drafting Tsai Wu-hung for Kaohsiung, party insiders lament a missed chance",
+      "url": "https://udn.com/news/story/125103/9976377",
+      "date": "2027-01-02",
+      "note": "Source for: Kuomintang sets its by-election slate, stepping aside in Taichung as Changhua becomes a three-way race"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "林宜瑾辭立委　民眾黨許忠信：當仁不讓絕對參選",
+      "title_en": "After Lin I-chin resigns, TPP's Hsu Chung-hsin says he will definitely run",
+      "url": "https://www.cna.com.tw/news/aipl/202701020176.aspx",
+      "date": "2027-01-02",
+      "note": "Source for: Kuomintang sets its by-election slate, stepping aside in Taichung as Changhua becomes a three-way race"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "林宜瑾辭立委…台南第4選區補選 陳以信表態：若黨徵召「義不容辭」",
+      "title_en": "Lin I-chin resigns; for the Tainan fourth district by-election, Chen Yi-hsin says he would not refuse a draft",
+      "url": "https://udn.com/news/story/125103/9976444",
+      "date": "2027-01-02",
+      "note": "Source for: Kuomintang sets its by-election slate, stepping aside in Taichung as Changhua becomes a three-way race"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台中立委補選 劉方慈吳皇昇同場相遇盼君子之爭",
+      "title_en": "Taichung by-election: Liu Fang-tzu and Wu Huang-sheng meet and hope for a gentlemanly contest",
+      "url": "https://www.cna.com.tw/news/aloc/202701020185.aspx",
+      "date": "2027-01-02",
+      "note": "Source for: Kuomintang sets its by-election slate, stepping aside in Taichung as Changhua becomes a three-way race"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台中立委補選藍禮讓白　盧秀燕：基層期盼在野團結",
+      "title_en": "KMT cedes Taichung by-election to TPP; Lu Shiow-yen says grassroots want opposition unity",
+      "url": "https://www.cna.com.tw/news/aipl/202701020202.aspx",
+      "date": "2027-01-02",
+      "note": "Source for: Kuomintang sets its by-election slate, stepping aside in Taichung as Changhua becomes a three-way race"
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "彰化立委補選是否藍白合 民眾黨：應回歸兩黨中央協商機制",
+      "title_en": "On blue-white cooperation in the Changhua by-election, TPP says it should return to talks between party headquarters",
+      "url": "https://udn.com/news/story/125103/9976223",
+      "date": "2027-01-02",
+      "note": "Source for: Kuomintang sets its by-election slate, stepping aside in Taichung as Changhua becomes a three-way race"
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "獲徵召戰彰化立委補選！魏平政揭「選前喊不選」內幕：當時以為會贏縣長",
+      "title_en": "Drafted for Changhua, Wei Ping-cheng explains his earlier pledge not to run: he thought he would win the magistrate race",
+      "url": "https://www.setn.com/news/1965458",
+      "date": "2027-01-02",
+      "note": "Source for: Kuomintang sets its by-election slate, stepping aside in Taichung as Changhua becomes a three-way race"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "賴總統至嘉義市廟宇參拜　推薦立委補選參選人曾錦源",
+      "title_en": "President Lai visits Chiayi City temples and recommends by-election candidate Tseng Chin-yuan",
+      "url": "https://www.cna.com.tw/news/aipl/202701020152.aspx",
+      "date": "2027-01-02",
+      "note": "Source for: Kuomintang sets its by-election slate, stepping aside in Taichung as Changhua becomes a three-way race"
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "賴清德1日跑4廟催票 打中央資源牌 力守嘉義2席立委",
+      "title_en": "Lai visits four temples in a day, plays the central-funding card to hold two Chiayi seats",
+      "url": "https://www.chinatimes.com/realtimenews/20270102002141-260407",
+      "date": "2027-01-02",
+      "note": "Source for: Kuomintang sets its by-election slate, stepping aside in Taichung as Changhua becomes a three-way race"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "國民黨立委補選徵召　黃敏惠：嘉市最強後盾爭取建設",
+      "title_en": "Drafted by the KMT, Huang Min-hui pledges to be Chiayi City's strongest backer",
+      "url": "https://www.cna.com.tw/news/aloc/202701020166.aspx",
+      "date": "2027-01-02",
+      "note": "Source for: Kuomintang sets its by-election slate, stepping aside in Taichung as Changhua becomes a three-way race"
+    },
+    {
+      "beat": "politics",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "國民黨立委補選名單出爐 名醫預測最後結局",
+      "title_en": "KMT by-election list out; a well-known doctor predicts the result",
+      "url": "https://www.chinatimes.com/realtimenews/20270102002501-260407",
+      "date": "2027-01-02",
+      "note": "Source for: Kuomintang sets its by-election slate, stepping aside in Taichung as Changhua becomes a three-way race"
+    },
+    {
+      "beat": "politics",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "彰化立委補選藍白裂成三角督！藍徵召魏平政惹怒白營　賴銀柱轟承諾跳票",
+      "title_en": "Changhua by-election splits blue and white into a three-way race; Lai Yin-chu says Wei broke his promise",
+      "url": "https://www.setn.com/news/1965463",
+      "date": "2027-01-02",
+      "note": "Source for: Kuomintang sets its by-election slate, stepping aside in Taichung as Changhua becomes a three-way race"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Reuters (as carried by the Central News Agency)",
+      "lean": "international",
+      "title": "荷莫茲海峽與核計畫談判陷僵局　美以時隔數月再襲伊朗",
+      "title_en": "With talks on Hormuz and the nuclear program deadlocked, U.S. and Israel strike Iran again after months",
+      "url": "https://www.cna.com.tw/news/aopl/202701020019.aspx",
+      "date": "2027-01-02",
+      "note": "Source for: Renewed U.S.-Israeli strikes on Iran lead Taiwan to hold fuel prices and brace for a market fall"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "中東情勢緊張　外交部指示駐外館處啟動護僑應變機制",
+      "title_en": "Amid Middle East tension, foreign ministry tells missions to activate protection for nationals",
+      "url": "https://www.cna.com.tw/news/aipl/202701020162.aspx",
+      "date": "2027-01-02",
+      "note": "Source for: Renewed U.S.-Israeli strikes on Iran lead Taiwan to hold fuel prices and brace for a market fall"
+    },
+    {
+      "beat": "economy",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "美以空襲伊朗引爆飛彈反擊！外交部急啟動護僑機制　籲國人非必要勿前往",
+      "title_en": "U.S.-Israeli strikes on Iran trigger missile retaliation; foreign ministry activates protection for nationals and urges no non-essential travel",
+      "url": "https://www.setn.com/news/1965598",
+      "date": "2027-01-02",
+      "note": "Source for: Renewed U.S.-Israeli strikes on Iran lead Taiwan to hold fuel prices and brace for a market fall"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "美國以色列再襲伊朗　星宇航空飛布拉格航班調整航路",
+      "title_en": "As U.S. and Israel strike Iran again, Starlux reroutes Prague flight",
+      "url": "https://www.cna.com.tw/news/ahel/202701020167.aspx",
+      "date": "2027-01-02",
+      "note": "Source for: Renewed U.S.-Israeli strikes on Iran lead Taiwan to hold fuel prices and brace for a market fall"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "中油：1/4起汽柴油價格維持不調整",
+      "title_en": "CPC: gasoline and diesel prices unchanged from Jan. 4",
+      "url": "https://www.cna.com.tw/news/ahel/202701020155.aspx",
+      "date": "2027-01-02",
+      "note": "Source for: Renewed U.S.-Israeli strikes on Iran lead Taiwan to hold fuel prices and brace for a market fall"
+    },
+    {
+      "beat": "economy",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "獨家》美伊再開戰原油恐飆百美元！經濟部定調春節前凍漲油價",
+      "title_en": "Exclusive: with renewed U.S.-Iran fighting, crude may top US$100; economy ministry settles on freezing fuel prices before Lunar New Year",
+      "url": "https://www.chinatimes.com/realtimenews/20270102002396-260410",
+      "date": "2027-01-02",
+      "note": "Source for: Renewed U.S.-Israeli strikes on Iran lead Taiwan to hold fuel prices and brace for a market fall"
+    },
+    {
+      "beat": "economy",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "美伊又轟炸 國際油價狂飆8％！中油「下周最新油價」出來了",
+      "title_en": "U.S. and Iran trade strikes, oil jumps 8 percent; CPC announces next week's prices",
+      "url": "https://www.chinatimes.com/realtimenews/20270102002291-260410",
+      "date": "2027-01-02",
+      "note": "Source for: Renewed U.S.-Israeli strikes on Iran lead Taiwan to hold fuel prices and brace for a market fall"
+    },
+    {
+      "beat": "economy",
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "台股下周恐血洗千點！專家曝兇手不只美伊開戰 台指期夜盤早有凶兆",
+      "title_en": "Taiex could plunge 1,000 points next week; analyst says the war is not the only cause and futures gave early warning",
+      "url": "https://www.chinatimes.com/realtimenews/20270102002068-260410",
+      "date": "2027-01-02",
+      "note": "Source for: Renewed U.S.-Israeli strikes on Iran lead Taiwan to hold fuel prices and brace for a market fall"
+    },
+    {
+      "beat": "economy",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "戰爭恐釀台股下週挫逾1000點　分析師點名「風向標」先看它",
+      "title_en": "War could push Taiex down more than 1,000 points next week; analyst names the indicator to watch",
+      "url": "https://www.setn.com/news/1965704",
+      "date": "2027-01-02",
+      "note": "Source for: Renewed U.S.-Israeli strikes on Iran lead Taiwan to hold fuel prices and brace for a market fall"
+    },
+    {
+      "beat": "economy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "美國再打伊朗 分析師：政治因素影響有限 股市關鍵仍在AI",
+      "title_en": "U.S. strikes Iran again; analyst says political factors have limited effect and AI remains key for stocks",
+      "url": "https://udn.com/news/story/7251/9976082",
+      "date": "2027-01-02",
+      "note": "Source for: Renewed U.S.-Israeli strikes on Iran lead Taiwan to hold fuel prices and brace for a market fall"
+    },
+    {
+      "beat": "economy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "美國伊朗又再互轟 彭博：油價最高漲至130美元",
+      "title_en": "U.S. and Iran trade strikes again; Bloomberg says oil could reach US$130",
+      "url": "https://udn.com/news/story/124061/9976515",
+      "date": "2027-01-02",
+      "note": "Source for: Renewed U.S.-Israeli strikes on Iran lead Taiwan to hold fuel prices and brace for a market fall"
+    },
+    {
+      "beat": "economy",
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "美國、以色列聯手再襲伊朗 動用「炸彈之母」戰事升級",
+      "title_en": "U.S. and Israel strike Iran again, using the 'mother of all bombs' as fighting escalates",
+      "url": "https://news.pts.org.tw/article/842790",
+      "date": "2027-01-02",
+      "note": "Source for: Renewed U.S.-Israeli strikes on Iran lead Taiwan to hold fuel prices and brace for a market fall"
+    },
+    {
+      "beat": "economy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "美國以色列再襲伊朗 陸外交部發聲了：反對和譴責",
+      "title_en": "As U.S. and Israel strike Iran again, China's foreign ministry says it opposes and condemns",
+      "url": "https://udn.com/news/story/7331/9976386",
+      "date": "2027-01-02",
+      "note": "Source for: Renewed U.S.-Israeli strikes on Iran lead Taiwan to hold fuel prices and brace for a market fall"
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "美以再度空襲伊朗　全球經濟不確定因素提高",
+      "title_en": "U.S. and Israel strike Iran again, raising global economic uncertainty",
+      "url": "https://www.cna.com.tw/news/aopl/202701020026.aspx",
+      "date": "2027-01-02",
+      "note": "Source for: Renewed U.S.-Israeli strikes on Iran lead Taiwan to hold fuel prices and brace for a market fall"
+    },
+    {
+      "beat": "economy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "川普再度空襲伊朗！油價應聲反彈 航空、貨櫃航運成本添變數",
+      "title_en": "Trump strikes Iran again; oil rebounds, adding uncertainty for airline and container shipping costs",
+      "url": "https://udn.com/news/story/7238/9976248",
+      "date": "2027-01-02",
+      "note": "Source for: Renewed U.S.-Israeli strikes on Iran lead Taiwan to hold fuel prices and brace for a market fall"
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "廚餘養豬禁令第2天　稽查6高風險養豬場均無違規",
+      "title_en": "Day 2 of kitchen-waste pig feeding ban: six high-risk farms inspected, no violations",
+      "url": "https://www.cna.com.tw/news/ahel/202701020196.aspx",
+      "date": "2027-01-02",
+      "note": "Source for: Ban on feeding kitchen waste to pigs takes effect, and black-pig farmers expect herds to shrink"
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "全面禁廚餘　豬農估黑豬數量恐減半、價格上揚",
+      "title_en": "With kitchen waste banned, farmers expect black-pig numbers to halve and prices to rise",
+      "url": "https://www.cna.com.tw/news/ahel/202701020120.aspx",
+      "date": "2027-01-02",
+      "note": "Source for: Ban on feeding kitchen waste to pigs takes effect, and black-pig farmers expect herds to shrink"
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "農業部：黑豬產業應保存  育種、飼料改良助轉型",
+      "title_en": "Agriculture ministry: black-pig industry should be preserved; breeding and feed improvements to aid transition",
+      "url": "https://www.cna.com.tw/news/ahel/202701020123.aspx",
+      "date": "2027-01-02",
+      "note": "Source for: Ban on feeding kitchen waste to pigs takes effect, and black-pig farmers expect herds to shrink"
+    },
+    {
+      "beat": "society",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "全面禁止廚餘養豬 環境部：最高罰1,500萬元、關七年",
+      "title_en": "Total ban on kitchen-waste pig feeding; environment ministry: fines up to NT$15 million and seven years in prison",
+      "url": "https://udn.com/news/story/7266/9976416",
+      "date": "2027-01-02",
+      "note": "Source for: Ban on feeding kitchen waste to pigs takes effect, and black-pig farmers expect herds to shrink"
+    },
+    {
+      "beat": "society",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "廚餘養豬禁令首日 環境部凌晨出擊查獲3家養豬場違規",
+      "title_en": "First day of kitchen-waste ban: environment ministry's dawn raids find three farms in violation",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5689928",
+      "date": "2027-01-01",
+      "note": "Source for: Ban on feeding kitchen waste to pigs takes effect, and black-pig farmers expect herds to shrink"
+    },
+    {
+      "beat": "society",
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "廚餘養豬高風險場 鎖定57處",
+      "title_en": "Kitchen-waste pig farms: 57 high-risk sites targeted",
+      "url": "https://news.ltn.com.tw/news/life/paper/1784487",
+      "date": "2027-01-01",
+      "note": "Source for: Ban on feeding kitchen waste to pigs takes effect, and black-pig farmers expect herds to shrink"
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台灣首例非洲豬瘟台中梧棲案場確診　將通報世界動物衛生組織",
+      "title_en": "Taiwan's first African swine fever case confirmed at Wuqi, Taichung farm; to be reported to WOAH",
+      "url": "https://www.cna.com.tw/news/ahel/202510250152.aspx",
+      "date": "2025-10-25",
+      "note": "Source for: Ban on feeding kitchen waste to pigs takes effect, and black-pig farmers expect herds to shrink"
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台中非洲豬瘟首例廚餘蒸煮擺好看　鄰近場守規定無事",
+      "title_en": "In Taichung's first swine fever case, waste-boiling equipment was for show; nearby farm that followed rules was unaffected",
+      "url": "https://www.cna.com.tw/news/ahel/202511030217.aspx",
+      "date": "2025-11-03",
+      "note": "Source for: Ban on feeding kitchen waste to pigs takes effect, and black-pig farmers expect herds to shrink"
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "賴總統：普發現金1萬元　春節前就能領到",
+      "title_en": "President Lai: NT$10,000 cash handout will arrive before Lunar New Year",
+      "url": "https://www.cna.com.tw/news/aipl/202701020115.aspx",
+      "date": "2027-01-02",
+      "note": "Mr. Lai, in Chiayi County, promised the handout before the holiday and set out the new child allowance."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "地方民代女性當選比例創新高　內政部：女性參政增長",
+      "title_en": "Share of women elected to local councils hits a record, interior ministry says",
+      "url": "https://www.cna.com.tw/news/aipl/202701020042.aspx",
+      "date": "2027-01-02",
+      "note": "Women won 43.83 percent of special-municipality council seats in November, the highest in 24 years."
+    },
+    {
+      "beat": "politics",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "遭影射介入國民黨務撤換李乾龍 「CK楊」發長文要求媒體公開更正",
+      "title_en": "Accused of meddling in KMT affairs and ousting its secretary-general, businessman 'CK Yang' demands a correction",
+      "url": "https://udn.com/news/story/6656/9976329",
+      "date": "2027-01-02",
+      "note": "A businessman denies reports that he steers Kuomintang personnel decisions."
+    },
+    {
+      "beat": "politics",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "公益出租人地價稅房屋稅等3優惠　政院拍板再延長5年",
+      "title_en": "Cabinet extends three tax breaks for social-purpose landlords by five years",
+      "url": "https://www.cna.com.tw/news/aipl/202701020067.aspx",
+      "date": "2027-01-02",
+      "note": "Land, house and income tax breaks for landlords renting to qualifying tenants run to 2032."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "海巡艦艇靠歐洲主機頂風浪抗中共海警船 卻因待料因素妥善率不佳",
+      "title_en": "Coast guard cutters rely on European engines to face Chinese coast guard ships, but parts delays hurt readiness",
+      "url": "https://udn.com/news/story/10930/9976495",
+      "date": "2027-01-02",
+      "note": "A legislative budget report says coast guard readiness missed its 67 percent target because of slow European parts supply."
+    },
+    {
+      "beat": "cross-strait",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "福建推低價買肺癌藥　醫提醒赴陸購藥無救濟",
+      "title_en": "Fujian offers cheap lung cancer drugs to Taiwanese; doctors warn there is no compensation for harm",
+      "url": "https://www.cna.com.tw/news/ahel/202701020177.aspx",
+      "date": "2027-01-02",
+      "note": "Doctors caution against buying drugs under one of Fujian's 19 new measures aimed at Taiwanese."
+    },
+    {
+      "beat": "world",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "蕭美琴：豪豬法案反映台美互信　信任成為MIT標章",
+      "title_en": "Hsiao: the Porcupine Act reflects Taiwan-U.S. trust, which has become a 'made in Taiwan' label",
+      "url": "https://www.cna.com.tw/news/aipl/202701020131.aspx",
+      "date": "2027-01-02",
+      "note": "Ms. Hsiao on U.S. ties, trade surpluses and Mr. Trump's remarks."
+    },
+    {
+      "beat": "world",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "輝達風波後新法上路　美限制中國取得AI晶片",
+      "title_en": "After the Nvidia affair, new U.S. law limiting China's access to AI chips takes effect",
+      "url": "https://www.cna.com.tw/news/aopl/202701020104.aspx",
+      "date": "2027-01-02",
+      "note": "The chip export bill became law without Mr. Trump's signature, Reuters reported."
+    },
+    {
+      "beat": "world",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "為何剛說沒計畫打、隔天卻突攻伊朗？學者曝川普3大盤算",
+      "title_en": "Why strike Iran a day after saying there was no plan? Scholars on Trump's three calculations",
+      "url": "https://www.setn.com/news/1965549",
+      "date": "2027-01-02",
+      "note": "Analysts on the timing of the strikes before the new Congress."
+    },
+    {
+      "beat": "world",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "川普轟炸古巴後再宣布對伊朗出手 翁履中：不代表美願為台與中開戰",
+      "title_en": "After bombing Cuba, Trump strikes Iran; scholar says this does not mean the U.S. would fight China for Taiwan",
+      "url": "https://udn.com/news/story/10930/9976099",
+      "date": "2027-01-02",
+      "note": "A U.S.-based scholar on what the strikes mean for Taiwan."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "2027年首季新台幣難脫偏弱格局　AI前景成升貶關鍵",
+      "title_en": "NT dollar likely to stay weak in first quarter; AI outlook key",
+      "url": "https://www.cna.com.tw/news/afe/202701020040.aspx",
+      "date": "2027-01-02",
+      "note": "The Taiwan dollar ended 2026 at 33.088 to the U.S. dollar, its weakest year-end close in 23 years."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "AI續撐2027年經濟成長　投資效益待檢驗與資安風險成變數",
+      "title_en": "AI to keep supporting growth in 2027, with returns on investment and cyber risks as variables",
+      "url": "https://www.cna.com.tw/news/afe/202701020027.aspx",
+      "date": "2027-01-02",
+      "note": "Forecasters expect 5.9 to 7.2 percent growth in 2027 after more than 13 percent in 2026."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台股去年第4季劇烈震盪　2027年由基本面驅動新行情",
+      "title_en": "Taiex swung sharply in the fourth quarter; analysts expect fundamentals to drive 2027",
+      "url": "https://www.cna.com.tw/news/afe/202701020054.aspx",
+      "date": "2027-01-02",
+      "note": "The Taiex closed 2026 at 38,835.27, up 9,871.67 points for the year."
+    },
+    {
+      "beat": "economy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台股市值變大、匯市沒變寬　經濟學家揭台灣穩匯與順差課題",
+      "title_en": "Stock market grew but currency market did not widen; economist on exchange-rate management and surpluses",
+      "url": "https://www.cna.com.tw/news/afe/202701020023.aspx",
+      "date": "2027-01-02",
+      "note": "An economist on the central bank's currency management after the 2026 market turmoil."
+    },
+    {
+      "beat": "economy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "賴總統：台灣在AI領域具優勢 未來至少30年掌握發展契機",
+      "title_en": "President Lai: Taiwan has an AI advantage and a development window of at least 30 years",
+      "url": "https://udn.com/news/story/6656/9976485",
+      "date": "2027-01-02",
+      "note": "Mr. Lai cited the minimum wage rise to NT$30,900 and the 4 percent public-sector pay rise."
+    },
+    {
+      "beat": "energy",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "賴清德下令水庫光電板搬家…高雄2案「恐賠天價」？市府回應了",
+      "title_en": "Lai orders reservoir solar panels moved; Kaohsiung responds on possible compensation for two projects",
+      "url": "https://www.setn.com/news/1965396",
+      "date": "2027-01-02",
+      "note": "Kaohsiung says compensation for moving two reservoir solar projects is for the contracting parties."
+    },
+    {
+      "beat": "energy",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "環境部補助廚餘機　開放線上登記需求",
+      "title_en": "Environment ministry opens registration for food-waste machine subsidies",
+      "url": "https://www.cna.com.tw/news/ahel/202701020088.aspx",
+      "date": "2027-01-02",
+      "note": "Restaurants and hotels can register for 50 percent subsidies on commercial food-waste machines; details due in mid-to-late January."
+    },
+    {
+      "beat": "energy",
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "環境部持續走訪餐飲業 廚餘機補助方案拚1月中下旬端出",
+      "title_en": "Environment ministry visits restaurants; food-waste machine subsidy plan due by late January",
+      "url": "https://udn.com/news/story/7241/9976122",
+      "date": "2027-01-02",
+      "note": "Environment Minister Peng Chi-ming visited restaurant chains about food-waste machines."
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "新自強號跳線螺栓鬆脫　台鐵：已完成全面特檢及加固",
+      "title_en": "Loose bolts on new Tze-Chiang trains: Taiwan Railway says all units inspected and reinforced",
+      "url": "https://www.cna.com.tw/news/ahel/202701020069.aspx",
+      "date": "2027-01-02",
+      "note": "Follow-up to the Dec. 26 derailment at Liuying station."
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "中國新疆MERS接觸者抗體陽性  疾管署評對台風險低",
+      "title_en": "Xinjiang MERS contact tests antibody-positive; CDC rates risk to Taiwan as low",
+      "url": "https://www.cna.com.tw/news/ahel/202701020073.aspx",
+      "date": "2027-01-02",
+      "note": "China's first MERS cases since 2015 remain at three."
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "雙北等16縣市防10度低溫　更強冷空氣6日報到局部探8度",
+      "title_en": "16 cities and counties warned of 10C lows; stronger cold air arrives Jan. 6",
+      "url": "https://www.cna.com.tw/news/ahel/202701020154.aspx",
+      "date": "2027-01-02",
+      "note": "Weather forecast for a colder week ahead."
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "加強防範性侵犯任學生交通車駕駛　教育部預告修法",
+      "title_en": "Education ministry proposes rules to bar sex offenders from driving school buses",
+      "url": "https://www.cna.com.tw/news/ahel/202701020087.aspx",
+      "date": "2027-01-02",
+      "note": "Draft amendments are open for comment until March 2."
+    },
+    {
+      "beat": "society",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "高雄0至6歲成長津貼加碼千元　每月最高領6000元",
+      "title_en": "Kaohsiung adds NT$1,000 to monthly allowance for children under six",
+      "url": "https://www.cna.com.tw/news/aloc/202701020103.aspx",
+      "date": "2027-01-02",
+      "note": "Kaohsiung's top-up and a higher birth grant."
+    },
+    {
+      "beat": "culture",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "文策院2026第3季出版報告　臺灣漫遊錄6通路銷售榜首",
+      "title_en": "Taiwan Creative Content Agency report: 'Taiwan Travelogue' tops six retailers' sales in Q3 2026",
+      "url": "https://www.cna.com.tw/news/acul/202701020068.aspx",
+      "date": "2027-01-02",
+      "note": "Yang Shuang-zi's novel, the gift Ms. Hsiao took to Austria, led bestseller lists."
+    },
+    {
+      "beat": "culture",
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "文訊租約到期11萬冊藏書待安置　盼各界協尋合適地點",
+      "title_en": "Wenhsun's lease expires, leaving 110,000 books needing a home",
+      "url": "https://www.cna.com.tw/news/acul/202701020150.aspx",
+      "date": "2027-01-02",
+      "note": "The literary magazine seeks 300 ping of space for its archive."
+    },
+    {
+      "beat": "world",
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "訪奧拚外交意外掛彩！林佳龍眼周紅腫、臉部瘀青　本人曝受傷原因",
+      "title_en": "Foreign Minister Lin appears bruised after the Austria trip and explains a fall",
+      "url": "https://www.setn.com/news/1965564",
+      "date": "2027-01-02",
+      "note": "Mr. Lin said he fell on arrival in Taipei before dawn."
+    }
+  ]
+}

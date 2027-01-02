@@ -1,0 +1,358 @@
+{
+  "id": "hsiao-austria-visit",
+  "date": "2027-01-02",
+  "beat": "world",
+  "headline": "Vice President Hsiao makes an unannounced visit to Austria, and Beijing condemns it",
+  "headline_zh": "蕭美琴：各國跟中國往來　不該成為與台灣互動阻礙",
+  "context": "Austria, like most European countries, has no formal diplomatic ties with Taiwan; Beijing objects to visits by senior Taiwanese leaders and pressures host governments.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "蕭美琴 (Hsiao Bi-khim), Taiwan's vice president (副總統), returned to Taipei early Saturday from a visit to Austria that was not announced until she was home, and said it was \"not normal, not reasonable, and it should not be\" (translated) that Taiwan's elected leaders face obstruction whenever they travel. [2][3] China's Foreign Ministry condemned the trip, Reuters reported. [4]",
+        "The 外交部 (Ministry of Foreign Affairs) said Ms. Hsiao was in Austria from Dec. 29 to Jan. 1 at the invitation of Werner Amon, president of the 奧地利友台協會 (Austrian-Taiwanese Friendship Society), accompanied by Foreign Minister 林佳龍 (Lin Chia-lung) and 劉玄詠 (Liu Suan-yung), Taiwan's representative in Austria. She attended the Vienna Philharmonic's New Year's Eve concert on Dec. 31, toured the Austrian parliament, visited the Styrian state parliament in Graz and, through the Catholic church there, gave 15,000 euros to three projects for homeless people, the ministry said, according to the Central News Agency. [5] SETN reported that it was the first time a Taiwanese vice president had seen in the New Year in Vienna. [13]",
+        "It was Ms. Hsiao's third trip to Europe since taking office in May 2024, after a speech at the European Parliament in Brussels in November 2025 and a democracy forum in Italy in September 2026. [4][1][16] Storm Media reported that the last Taiwanese vice president to visit Austria was 連戰 (Lien Chan), in October 1997. [12] Ms. Hsiao missed the New Year's Day flag-raising at the 總統府 (Presidential Office), which said only that she had other official duties; the Liberty Times first reported the trip on Saturday morning. [1][14]"
+      ]
+    },
+    {
+      "label": "What was said",
+      "paragraphs": [
+        "At a meeting with reporters on Saturday afternoon, Ms. Hsiao described the visit as cultural diplomacy (文化外交) and said Mr. Lin had begun planning it last year. [15] Taiwan had long faced obstacles, \"as if China had a veto (否決權) over Taiwan making friends,\" she said, adding, \"This is wrong\" (translated), and said countries' dealings with China should not stand in the way of engaging with Taiwan. [3] She said Taiwan and Japan, both facing rising \"gray zone\" (灰色地帶) pressure at sea, should set up a channel to share maritime information in real time to avoid misjudgment. [6]",
+        "President 賴清德 (Lai Ching-te) wrote on Facebook that \"Taiwan's road to the world has never been only one\" (translated) and that culture could cross borders. [7]",
+        "中國外交部 (China's Foreign Ministry) said in a statement that some in Taiwan's ruling party and \"certain individual politicians\" were using cultural diplomacy as cover to bring in external forces for independence, and that their \"sinister intentions are laid bare and are despicable,\" Reuters reported. [4] United Daily News reported that each of Ms. Hsiao's three European trips coincided with what it called a gap in the Chinese embassy's leadership in the host country, based on the embassies' published records. [10]",
+        "許宇甄 (Hsu Yu-chen), secretary-general of the 國民黨 (Kuomintang) caucus, said it welcomed any exchange that widened Taiwan's international space but urged the government to report concrete gains rather than package a non-official trip as a major diplomatic victory, which she called \"big internal propaganda\" (大內宣). [8]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Taiwanese officials say they want such trips to become routine. A senior official told Reuters that Taipei hopes to make them the \"new normal\" (新常態), so that hosting Taiwanese leaders is \"not a big deal.\" [4] 吳志中 (Wu Chih-chung), a deputy foreign minister, told the Central News Agency that Europe now sees Taiwan \"not as a problem but a solution,\" and a foreign ministry aide said the approach had shifted from confronting Chinese pressure to managing it, using cultural, human rights and trade events that give host countries a justification. The ministry calls its strategy \"total diplomacy\" (總合外交). [11]",
+        "Scholars quoted by United Daily News were more doubtful. 黃奎博 (Huang Kuei-po) of 政治大學 (National Chengchi University) said Ms. Hsiao met mainly lawmakers rather than government leaders, and described the gains as scattered minor wounds to Beijing with very limited effect on Taiwan's overall position. [9]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "The sources read did not report any comment from the Austrian government, or any meeting between Ms. Hsiao and Austrian federal ministers; the foreign ministry listed lawmakers, state officials, a bishop and cultural figures. [5] United Daily News reported at midday that Beijing had not yet responded; Reuters later carried the Foreign Ministry statement. [10][4]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "SETN (citing the Liberty Times)",
+      "text": "Presented the trip as breaking China's diplomatic blockade and quoted a commentator hailing Ms. Hsiao's \"war cat\" diplomacy."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News, China Times",
+      "text": "Carried Ms. Hsiao's remarks but gave room to the Kuomintang's call for concrete results and to scholars who doubted the trip's substance; UDN examined the timing against Chinese embassy vacancies."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency, PTS, Storm Media",
+      "text": "Detailed the official itinerary and officials' account of the strategy, and also carried the Kuomintang reaction; PTS linked the trip to China's gray-zone pressure east of Taiwan."
+    },
+    {
+      "camp": "international",
+      "outlets": "Reuters (as carried by Internazionale)",
+      "text": "Called it a rare trip by such a senior leader and reported Beijing's condemnation alongside Taipei's aim of making such visits routine."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "府證實副總統蕭美琴海外訪問　下午茶敘將對外說明",
+      "title_en": "Presidential Office confirms Vice President Hsiao's overseas visit; will explain at afternoon tea",
+      "url": "https://www.cna.com.tw/news/aipl/202701020033.aspx",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 2,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "蕭副總統：民選領袖出訪遭打壓不合理　台灣要走出去",
+      "title_en": "Vice President Hsiao: obstruction of elected leaders' travel is unreasonable; Taiwan must go out into the world",
+      "url": "https://www.cna.com.tw/news/aipl/202701020105.aspx",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 3,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "蕭美琴：各國跟中國往來　不該成為與台灣互動阻礙",
+      "title_en": "Hsiao: countries' dealings with China should not block interaction with Taiwan",
+      "url": "https://www.cna.com.tw/news/aipl/202701020118.aspx",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 4,
+      "outlet": "Reuters (as carried by Internazionale)",
+      "lean": "international",
+      "title": "Taiwan vice president visited Austria in rare 'cultural diplomacy' trip",
+      "title_en": "Taiwan vice president visited Austria in rare 'cultural diplomacy' trip",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2027/01/02/taiwan-vice-president-made-rare-visit-to-austria-senior-official",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 5,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "蕭副總統訪奧地利　林佳龍：盼讓台灣存在成為歐洲日常",
+      "title_en": "Vice President visits Austria; Lin Chia-lung hopes Taiwan's presence becomes part of everyday life in Europe",
+      "url": "https://www.cna.com.tw/news/aipl/202701020137.aspx",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 6,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "副總統盼台日建立海事情資分享管道　維持區域穩定",
+      "title_en": "Vice President hopes Taiwan and Japan set up a maritime information-sharing channel to keep the region stable",
+      "url": "https://www.cna.com.tw/news/aipl/202701020126.aspx",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 7,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "肯定蕭美琴訪歐　總統：台灣走向世界道路不只一條",
+      "title_en": "Praising Hsiao's Europe visit, President says Taiwan has more than one road to the world",
+      "url": "https://www.cna.com.tw/news/aipl/202701020182.aspx",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 8,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "蕭副總統訪奧地利　藍籲如實報告具體進展",
+      "title_en": "Vice President visits Austria; KMT urges a truthful report of concrete progress",
+      "url": "https://www.cna.com.tw/news/aipl/202701020178.aspx",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 9,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "副總統蕭美琴出訪奧地利 學者點外交3指標：難看出對我實質幫助",
+      "title_en": "Vice President Hsiao visits Austria; scholars cite three diplomatic yardsticks and see little real help",
+      "url": "https://udn.com/news/story/6656/9976446",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 10,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "巧合？蕭美琴3度成功訪歐 都恰逢中共外館人事「空窗期」",
+      "title_en": "Coincidence? Hsiao's three Europe visits all fell in Chinese embassy staffing gaps",
+      "url": "https://udn.com/news/story/6656/9976208",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 11,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "總統、副總統、外長「外交鐵三角」　開啟台歐互動新常態",
+      "title_en": "President, vice president and foreign minister form a diplomatic 'iron triangle' and open a new normal in Taiwan-Europe ties",
+      "url": "https://www.cna.com.tw/news/aipl/202701020193.aspx",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 12,
+      "outlet": "Storm Media",
+      "lean": "independent",
+      "title": "Taiwan's VP Slips Into Austria, First Such Visit in Nearly 30 Years",
+      "title_en": "Taiwan's VP slips into Austria, first such visit in nearly 30 years",
+      "url": "https://world.storm.mg/articles/1196789",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 13,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "台灣副總統首度在維也納跨年！蕭美琴訪奧拚文化外交　官員揭幕後佈局",
+      "title_en": "Taiwan's vice president sees in the New Year in Vienna for the first time; officials describe the planning behind Hsiao's cultural diplomacy",
+      "url": "https://www.setn.com/news/1965602",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 14,
+      "outlet": "SETN",
+      "lean": "green",
+      "title": "不懼中共封鎖！蕭美琴「低調訪奧地利」　周軒：戰貓又發威了",
+      "title_en": "Undeterred by China's blockade, Hsiao quietly visits Austria; commentator Chou Hsuan: the war cat strikes again",
+      "url": "https://www.setn.com/news/1965428",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 15,
+      "outlet": "China Times",
+      "lean": "blue",
+      "title": "蕭美琴訪歐  林佳龍一年前著手籌劃「以多元方式走出去」",
+      "title_en": "Hsiao visits Europe; Lin Chia-lung began planning a year ago to 'go out in diverse ways'",
+      "url": "https://www.chinatimes.com/realtimenews/20270102002308-260407",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 16,
+      "outlet": "PTS",
+      "lean": "independent",
+      "title": "蕭美琴結束訪奧地利返抵國門 擔任副總統以來第三度密訪歐洲",
+      "title_en": "Hsiao returns from Austria, her third unannounced Europe visit as vice president",
+      "url": "https://news.pts.org.tw/article/842799",
+      "date": "2027-01-02"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "蕭美琴",
+      "pinyin": "xiāo měi qín",
+      "zhuyin": "ㄒㄧㄠ ㄇㄟˇ ㄑㄧㄣˊ",
+      "en": "Hsiao Bi-khim",
+      "note": "Vice president of Taiwan, Democratic Progressive Party."
+    },
+    {
+      "zh": "副總統",
+      "pinyin": "fù zǒng tǒng",
+      "zhuyin": "ㄈㄨˋ ㄗㄨㄥˇ ㄊㄨㄥˇ",
+      "en": "vice president",
+      "note": "The deputy head of state, elected on the same ticket as the president."
+    },
+    {
+      "zh": "外交部",
+      "pinyin": "wàijiāobù",
+      "zhuyin": "ㄨㄞˋ ㄐㄧㄠ ㄅㄨˋ",
+      "en": "Ministry of Foreign Affairs",
+      "note": "Taiwan's foreign ministry."
+    },
+    {
+      "zh": "奧地利友台協會",
+      "pinyin": "ào dì lì yǒu tái xié huì",
+      "zhuyin": "ㄠˋ ㄉㄧˋ ㄌㄧˋ ㄧㄡˇ ㄊㄞˊ ㄒㄧㄝˊ ㄏㄨㄟˋ",
+      "en": "Austrian-Taiwanese Friendship Society",
+      "note": "Austrian group led by Werner Amon that invited Ms. Hsiao."
+    },
+    {
+      "zh": "林佳龍",
+      "pinyin": "Lín Jiā lóng",
+      "zhuyin": "ㄌㄧㄣˊ ㄐㄧㄚ ㄌㄨㄥˊ",
+      "en": "Lin Chia-lung",
+      "note": "Foreign minister of Taiwan."
+    },
+    {
+      "zh": "劉玄詠",
+      "pinyin": "liú xuán yǒng",
+      "zhuyin": "ㄌㄧㄡˊ ㄒㄩㄢˊ ㄩㄥˇ",
+      "en": "Liu Suan-yung",
+      "note": "Taiwan's representative in Austria, a conductor and former head of the National Taiwan Symphony Orchestra."
+    },
+    {
+      "zh": "連戰",
+      "pinyin": "lián zhàn",
+      "zhuyin": "ㄌㄧㄢˊ ㄓㄢˋ",
+      "en": "Lien Chan",
+      "note": "Former vice president and Kuomintang chairman who visited Austria in 1997."
+    },
+    {
+      "zh": "總統府",
+      "pinyin": "zǒng tǒng fǔ",
+      "zhuyin": "ㄗㄨㄥˇ ㄊㄨㄥˇ ㄈㄨˇ",
+      "en": "Presidential Office",
+      "note": "The office of Taiwan's president in Taipei."
+    },
+    {
+      "zh": "文化外交",
+      "pinyin": "wén huà wài jiāo",
+      "zhuyin": "ㄨㄣˊ ㄏㄨㄚˋ ㄨㄞˋ ㄐㄧㄠ",
+      "en": "cultural diplomacy",
+      "note": "Using arts and cultural exchange to build foreign ties, often where official contact is blocked."
+    },
+    {
+      "zh": "否決權",
+      "pinyin": "fǒu jué quán",
+      "zhuyin": "ㄈㄡˇ ㄐㄩㄝˊ ㄑㄩㄢˊ",
+      "en": "veto",
+      "note": "The power to block a decision."
+    },
+    {
+      "zh": "灰色地帶",
+      "pinyin": "huī sè dì dài",
+      "zhuyin": "ㄏㄨㄟ ㄙㄜˋ ㄉㄧˋ ㄉㄞˋ",
+      "en": "gray zone",
+      "note": "Coercion short of war, such as coast guard patrols and balloon incursions."
+    },
+    {
+      "zh": "賴清德",
+      "pinyin": "lài qīng dé",
+      "zhuyin": "ㄌㄞˋ ㄑㄧㄥ ㄉㄜˊ",
+      "en": "Lai Ching-te",
+      "note": "President of Taiwan and chairman of the Democratic Progressive Party."
+    },
+    {
+      "zh": "中國外交部",
+      "pinyin": "zhōng guó wài jiāo bù",
+      "zhuyin": "ㄓㄨㄥ ㄍㄨㄛˊ ㄨㄞˋ ㄐㄧㄠ ㄅㄨˋ",
+      "en": "Chinese Foreign Ministry",
+      "note": "The People's Republic of China's foreign ministry."
+    },
+    {
+      "zh": "許宇甄",
+      "pinyin": "Xǔ Yǔzhēn",
+      "zhuyin": "ㄒㄩˇ ㄩˇ ㄓㄣ",
+      "en": "Hsu Yu-chen",
+      "note": "Secretary-general of the Kuomintang caucus in the Legislative Yuan."
+    },
+    {
+      "zh": "國民黨",
+      "pinyin": "guó mín dǎng",
+      "zhuyin": "ㄍㄨㄛˊ ㄇㄧㄣˊ ㄉㄤˇ",
+      "en": "Kuomintang",
+      "note": "Taiwan's main opposition party."
+    },
+    {
+      "zh": "大內宣",
+      "pinyin": "dà nèi xuān",
+      "zhuyin": "ㄉㄚˋ ㄋㄟˋ ㄒㄩㄢ",
+      "en": "big internal propaganda",
+      "note": "A jibe at publicity aimed mainly at a domestic audience."
+    },
+    {
+      "zh": "新常態",
+      "pinyin": "xīn cháng tài",
+      "zhuyin": "ㄒㄧㄣ ㄔㄤˊ ㄊㄞˋ",
+      "en": "new normal",
+      "note": "A situation that was once unusual becoming routine."
+    },
+    {
+      "zh": "吳志中",
+      "pinyin": "wú zhì zhōng",
+      "zhuyin": "ㄨˊ ㄓˋ ㄓㄨㄥ",
+      "en": "Wu Chih-chung",
+      "note": "Deputy foreign minister of Taiwan and former envoy to France."
+    },
+    {
+      "zh": "總合外交",
+      "pinyin": "zǒng hé wài jiāo",
+      "zhuyin": "ㄗㄨㄥˇ ㄏㄜˊ ㄨㄞˋ ㄐㄧㄠ",
+      "en": "total diplomacy",
+      "note": "Lin Chia-lung's strategy of combining government, business, culture and civil society in foreign relations."
+    },
+    {
+      "zh": "黃奎博",
+      "pinyin": "huáng kuí bó",
+      "zhuyin": "ㄏㄨㄤˊ ㄎㄨㄟˊ ㄅㄛˊ",
+      "en": "Huang Kuei-po",
+      "note": "Professor of diplomacy at National Chengchi University."
+    },
+    {
+      "zh": "政治大學",
+      "pinyin": "zhèng zhì dà xué",
+      "zhuyin": "ㄓㄥˋ ㄓˋ ㄉㄚˋ ㄒㄩㄝˊ",
+      "en": "National Chengchi University",
+      "note": "Public university in Taipei, often shortened to 政大."
+    }
+  ],
+  "chart": null
+}

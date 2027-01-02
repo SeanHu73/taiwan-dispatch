@@ -1,0 +1,225 @@
+{
+  "id": "kitchen-waste-pig-feed-ban",
+  "date": "2027-01-02",
+  "beat": "society",
+  "headline": "Ban on feeding kitchen waste to pigs takes effect, and black-pig farmers expect herds to shrink",
+  "headline_zh": "全面禁廚餘　豬農估黑豬數量恐減半、價格上揚",
+  "context": "Taiwan confirmed its first African swine fever case in October 2025 on a Taichung farm that fed pigs kitchen waste; the government set Jan. 1, 2027, for a total ban.",
+  "sections": [
+    {
+      "label": "What happened",
+      "paragraphs": [
+        "A nationwide ban on feeding kitchen waste (廚餘) to pigs took effect on Jan. 1, and inspectors found violations at three farms on the first day, officials said. [1][5] Farmers who raise Taiwan's black pigs (黑豬), a slower-growing breed long fed on scraps, told the Central News Agency they expect the number of black pigs to fall by about half and prices to rise. [2]",
+        "The government moved to end the practice after Taiwan confirmed its first case of African swine fever (非洲豬瘟) at a farm in Wuqi, Taichung, on Oct. 25, 2025. [7] The 中央災害應變中心 (Central Disaster Response Center) for the disease concluded that the virus most likely came from kitchen waste the farm had not properly boiled; a nearby farm that used waste from the same source but boiled it stayed free of infection. [8]",
+        "Joint teams are inspecting (稽查) 57 high-risk farms in 11 cities and counties over the Jan. 1 to 3 holiday. By Saturday they had checked 43 farms in nine, and the three violations, in Taichung's Dadu and Daya districts and Changhua's Fenyuan township, were all found on the first day, the center said. [1] United Daily News, citing the 環境部 (Ministry of Environment), reported four violations in the first two days. [4]",
+        "A first offense brings a fine of NT$500,000 under each of two laws, and hauling or accepting kitchen waste without a permit can bring one to seven years in prison and a fine of up to NT$15 million under the 廢棄物清理法 (Waste Disposal Act), officials said. [1][4] The environment ministry will inspect farms that held kitchen-waste permits at least once a quarter, weekly where waste is found, and check waste records against trucks' GPS tracks monthly. [1][4]",
+        "About 495,000 black pigs were being raised as of May 2026, nearly a tenth of the national herd of 5.071 million, according to a 農業部 (Ministry of Agriculture) survey. Black pigs take at least 11 to 12 months to reach market weight, against about six months for white pigs. [2] 方志源 (Fang Chih-yuan), who heads the Pingtung County black-pig raising association, said about 90 percent of Taiwan's black pigs come from Pingtung and that feed (飼料) costs more than kitchen waste. A pork vendor at a Taipei market said the auction premium for black pigs over white had widened from NT$10 to 15 a kilogram before the swine fever outbreak to NT$20 to 30 last year. [2]",
+        "周志勲 (Chou Chih-hsun), a deputy director-general at the agriculture ministry, said a black-pig feed formula developed by the 畜產試驗所 (Livestock Research Institute) had shortened the raising period by about two months; the institute found it cost about NT$19 more per kilogram of weight gained than kitchen waste. [3] Two makers of recycled-material feed (循環原料飼料) are operating, and eight will be able to produce by the second quarter, with output of nearly 1,400 tonnes a day, enough for about 90,000 pigs, the ministry said. [3]"
+      ]
+    },
+    {
+      "label": "Implications",
+      "paragraphs": [
+        "Mr. Fang and 王文通 (Wang Wen-tung), a Taichung farmer who raises about 2,000 black pigs, both estimated that the black-pig herd would fall by about half and that prices would rise as supply shrinks; some farmers have already switched to white pigs or stopped buying piglets. [2] Mr. Fang said recycled feed output was far too small for the 400,000-plus black pigs. [3] The agriculture ministry said black pigs are a distinctive industry that must be preserved and that it would strengthen black-pork branding and marketing. [3] About 240 farms fitted with AIoT monitoring equipment have been asked to apply for second-stage transition subsidies by the end of January, the Liberty Times reported. [6]"
+      ]
+    },
+    {
+      "label": "What is unsettled",
+      "paragraphs": [
+        "Counts of first violations differ: the disaster response center reported three, while the environment ministry, as reported by United Daily News, said four cases had been cited in the first two days. [1][4] The agriculture ministry did not estimate how retail prices would change, saying they vary by cut, brand and sales channel. [3]"
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "camp": "green",
+      "outlets": "Liberty Times",
+      "text": "Concentrated on enforcement: the first-day raids, the violations found and the subsidies for farms converting to feed."
+    },
+    {
+      "camp": "blue",
+      "outlets": "United Daily News",
+      "text": "Stressed the penalties, including prison terms of up to seven years, and the environment ministry's enforcement plan; coverage was similar to the other camps'."
+    },
+    {
+      "camp": "independent",
+      "outlets": "Central News Agency",
+      "text": "Reported the inspections and gave the most attention to black-pig farmers' costs, the expected fall in numbers and the ministry's feed plans."
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "廚餘養豬禁令第2天　稽查6高風險養豬場均無違規",
+      "title_en": "Day 2 of kitchen-waste pig feeding ban: six high-risk farms inspected, no violations",
+      "url": "https://www.cna.com.tw/news/ahel/202701020196.aspx",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 2,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "全面禁廚餘　豬農估黑豬數量恐減半、價格上揚",
+      "title_en": "With kitchen waste banned, farmers expect black-pig numbers to halve and prices to rise",
+      "url": "https://www.cna.com.tw/news/ahel/202701020120.aspx",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 3,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "農業部：黑豬產業應保存  育種、飼料改良助轉型",
+      "title_en": "Agriculture ministry: black-pig industry should be preserved; breeding and feed improvements to aid transition",
+      "url": "https://www.cna.com.tw/news/ahel/202701020123.aspx",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 4,
+      "outlet": "United Daily News",
+      "lean": "blue",
+      "title": "全面禁止廚餘養豬 環境部：最高罰1,500萬元、關七年",
+      "title_en": "Total ban on kitchen-waste pig feeding; environment ministry: fines up to NT$15 million and seven years in prison",
+      "url": "https://udn.com/news/story/7266/9976416",
+      "date": "2027-01-02"
+    },
+    {
+      "n": 5,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "廚餘養豬禁令首日 環境部凌晨出擊查獲3家養豬場違規",
+      "title_en": "First day of kitchen-waste ban: environment ministry's dawn raids find three farms in violation",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5689928",
+      "date": "2027-01-01"
+    },
+    {
+      "n": 6,
+      "outlet": "Liberty Times",
+      "lean": "green",
+      "title": "廚餘養豬高風險場 鎖定57處",
+      "title_en": "Kitchen-waste pig farms: 57 high-risk sites targeted",
+      "url": "https://news.ltn.com.tw/news/life/paper/1784487",
+      "date": "2027-01-01"
+    },
+    {
+      "n": 7,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台灣首例非洲豬瘟台中梧棲案場確診　將通報世界動物衛生組織",
+      "title_en": "Taiwan's first African swine fever case confirmed at Wuqi, Taichung farm; to be reported to WOAH",
+      "url": "https://www.cna.com.tw/news/ahel/202510250152.aspx",
+      "date": "2025-10-25"
+    },
+    {
+      "n": 8,
+      "outlet": "Central News Agency",
+      "lean": "independent",
+      "title": "台中非洲豬瘟首例廚餘蒸煮擺好看　鄰近場守規定無事",
+      "title_en": "In Taichung's first swine fever case, waste-boiling equipment was for show; nearby farm that followed rules was unaffected",
+      "url": "https://www.cna.com.tw/news/ahel/202511030217.aspx",
+      "date": "2025-11-03"
+    }
+  ],
+  "terms": [
+    {
+      "zh": "廚餘",
+      "pinyin": "chú yú",
+      "zhuyin": "ㄔㄨˊ ㄩˊ",
+      "en": "food waste",
+      "note": "Kitchen and food scraps, collected separately from other rubbish in Taiwan."
+    },
+    {
+      "zh": "黑豬",
+      "pinyin": "hēi zhū",
+      "zhuyin": "ㄏㄟ ㄓㄨ",
+      "en": "black pig",
+      "note": "Taiwan's native-type black pig, slower-growing and prized for its meat."
+    },
+    {
+      "zh": "非洲豬瘟",
+      "pinyin": "fēi zhōu zhū wēn",
+      "zhuyin": "ㄈㄟ ㄓㄡ ㄓㄨ ㄨㄣ",
+      "en": "African swine fever",
+      "note": "A deadly pig virus with no vaccine; Taiwan found its first case in 2025."
+    },
+    {
+      "zh": "中央災害應變中心",
+      "pinyin": "zhōng yāng zāi hài yìng biàn zhōng xīn",
+      "zhuyin": "ㄓㄨㄥ ㄧㄤ ㄗㄞ ㄏㄞˋ ㄧㄥˋ ㄅㄧㄢˋ ㄓㄨㄥ ㄒㄧㄣ",
+      "en": "Central Disaster Response Center",
+      "note": "An emergency command center the cabinet sets up for a disaster or outbreak."
+    },
+    {
+      "zh": "稽查",
+      "pinyin": "jī chá",
+      "zhuyin": "ㄐㄧ ㄔㄚˊ",
+      "en": "inspection",
+      "note": "An official check for compliance with the law."
+    },
+    {
+      "zh": "環境部",
+      "pinyin": "huán jìng bù",
+      "zhuyin": "ㄏㄨㄢˊ ㄐㄧㄥˋ ㄅㄨˋ",
+      "en": "Ministry of Environment",
+      "note": "Taiwan's environment ministry."
+    },
+    {
+      "zh": "廢棄物清理法",
+      "pinyin": "fèi qì wù qīng lǐ fǎ",
+      "zhuyin": "ㄈㄟˋ ㄑㄧˋ ㄨˋ ㄑㄧㄥ ㄌㄧˇ ㄈㄚˇ",
+      "en": "Waste Disposal Act",
+      "note": "The law governing how waste is collected and disposed of."
+    },
+    {
+      "zh": "農業部",
+      "pinyin": "nóng yè bù",
+      "zhuyin": "ㄋㄨㄥˊ ㄧㄝˋ ㄅㄨˋ",
+      "en": "Ministry of Agriculture",
+      "note": "Taiwan's agriculture ministry."
+    },
+    {
+      "zh": "方志源",
+      "pinyin": "fāng zhì yuán",
+      "zhuyin": "ㄈㄤ ㄓˋ ㄩㄢˊ",
+      "en": "Fang Chih-yuan",
+      "note": "Head of the Pingtung County black-pig raising association."
+    },
+    {
+      "zh": "飼料",
+      "pinyin": "sì liào",
+      "zhuyin": "ㄙˋ ㄌㄧㄠˋ",
+      "en": "feed",
+      "note": "Animal feed."
+    },
+    {
+      "zh": "周志勲",
+      "pinyin": "zhōu zhì xūn",
+      "zhuyin": "ㄓㄡ ㄓˋ ㄒㄩㄣ",
+      "en": "Chou Chih-hsun",
+      "note": "Deputy director-general of the agriculture ministry's animal industry department."
+    },
+    {
+      "zh": "畜產試驗所",
+      "pinyin": "xù chǎn shì yàn suǒ",
+      "zhuyin": "ㄒㄩˋ ㄔㄢˇ ㄕˋ ㄧㄢˋ ㄙㄨㄛˇ",
+      "en": "Livestock Research Institute",
+      "note": "The agriculture ministry's livestock research institute."
+    },
+    {
+      "zh": "循環原料飼料",
+      "pinyin": "xún huán yuán liào sì liào",
+      "zhuyin": "ㄒㄩㄣˊ ㄏㄨㄢˊ ㄩㄢˊ ㄌㄧㄠˋ ㄙˋ ㄌㄧㄠˋ",
+      "en": "recycled-material feed",
+      "note": "Factory feed made from processed food by-products, promoted to replace kitchen waste."
+    },
+    {
+      "zh": "王文通",
+      "pinyin": "wáng wén tōng",
+      "zhuyin": "ㄨㄤˊ ㄨㄣˊ ㄊㄨㄥ",
+      "en": "Wang Wen-tung",
+      "note": "Taichung pig farmer who raises about 2,000 black pigs."
+    }
+  ],
+  "chart": null
+}
